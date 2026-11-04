@@ -1,0 +1,8 @@
+{
+  "seed": 17,
+  "facts": 841,
+  "provenance_coverage_full": 1.0,
+  "provenance_coverage_no_provenance": 0.0,
+  "mean_retrieved_fact_jaccard": 1.0,
+  "interpretation": "Provenance is deliberately an auditability field, not a matching feature; removing it should not improve or degrade tuple decisions in this benchmark."
+}

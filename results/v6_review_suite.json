@@ -1,0 +1,1101 @@
+{
+  "version": "v6",
+  "headline_precision_audit": {
+    "main_bindingdb_5seed": {
+      "precision_mean": 0.9981176470588234,
+      "false_discovery_rate_mean": 0.0018823529411765572,
+      "recall_mean": 0.9981176470588234,
+      "f1_mean": 0.9981176470588234,
+      "false_positives_mean": 1.6,
+      "pair_false_positive_rate_mean": 1.8842371783548254e-06,
+      "per_seed_safety": [
+        {
+          "seed": 11,
+          "false_positives": 1,
+          "pair_fpr": 1.1776482364717658e-06
+        },
+        {
+          "seed": 17,
+          "false_positives": 1,
+          "pair_fpr": 1.1776482364717658e-06
+        },
+        {
+          "seed": 23,
+          "false_positives": 1,
+          "pair_fpr": 1.1776482364717658e-06
+        },
+        {
+          "seed": 31,
+          "false_positives": 4,
+          "pair_fpr": 4.710592945887063e-06
+        },
+        {
+          "seed": 47,
+          "false_positives": 1,
+          "pair_fpr": 1.1776482364717658e-06
+        }
+      ],
+      "note": "precision/FDR/FPR are empirical benchmark metrics, not quantities certified by the candidate-coverage contract"
+    },
+    "scale_12m_logical_pairs": {
+      "logical_pairs": 12035275,
+      "evaluation_queries": 3395,
+      "precision": 0.9807112718505123,
+      "false_discovery_rate": 0.019288728149487677,
+      "recall": 0.9584683357879235,
+      "estimated_true_positives_from_exact_reported_fractions": 3254,
+      "estimated_false_positives_from_exact_reported_fractions": 64,
+      "estimated_false_negatives_from_exact_reported_fractions": 141,
+      "pair_false_positive_rate": 5.319201986721942e-06,
+      "scored_pairs": 161946,
+      "pair_evaluation_reduction": 0.9865440548720324
+    }
+  },
+  "public_crossref_safety": {
+    "positive_public_crossrefs": 10,
+    "hard_negative_public_compounds": 2,
+    "positive_query_variants": 40,
+    "negative_query_variants": 10,
+    "scope": "Positive/negative identities are frozen from public PubChem cross-references; SMILES randomization/salt/protonation variants are locally controlled stress. This is not an independently curated activity-level gold standard.",
+    "rows": [
+      {
+        "neutralize": false,
+        "verify_all_approximate": false,
+        "threshold": 0.65,
+        "epsilon": 0.05,
+        "K": 10,
+        "fingerprint_family": "morgan",
+        "metrics": {
+          "true_positives": 40,
+          "false_positives": 5,
+          "false_negatives": 0,
+          "true_negatives": 455,
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1": 0.9411764705882353,
+          "false_discovery_rate": 0.1111111111111111,
+          "pair_fpr": 0.010869565217391304,
+          "query_overmerge_rate": 0.1,
+          "exact_pair_accuracy": 0.8
+        },
+        "trace": {
+          "exact_raw_matches": 0,
+          "exact_canonical_matches": 37,
+          "approximate_matches": 0,
+          "unverified_approximate_matches": 0,
+          "oracle_rejected_queries": 0,
+          "execution_oracle_calls": 0,
+          "unmatched": 5,
+          "contract_commitment": "bdc6286be6255c5a"
+        },
+        "optimizer": {
+          "global": {
+            "logical_pairs": 500,
+            "blocked_selectivity": 1.0,
+            "scored_selectivity": 0.1,
+            "ambiguity_rate": 0.0,
+            "oracle_escalation_rate": 0.0,
+            "selected_threshold": 0.65,
+            "contract_met": false,
+            "calibration_queries": 0,
+            "lower_bound": null,
+            "block_size_mean": 10,
+            "block_size_p50": 10,
+            "block_size_p95": 10.0,
+            "block_size_max": 10,
+            "contract_commitment": "bdc6286be6255c5a",
+            "approximate_queries": 0,
+            "singleton_approximate_queries": 0,
+            "verified_approximate_queries": 0,
+            "verify_all_trigger_queries": 0,
+            "many_to_many_queries": 0,
+            "verify_all_trigger_rate": 0.0,
+            "singleton_approximate_rate": 0.0
+          },
+          "blocks": {
+            "(('target', 'chemical_identity'),)": {
+              "left_block_size": 10,
+              "queries": 50,
+              "mean_candidates_per_query": 0.0,
+              "candidate_count_p50": 0,
+              "candidate_count_p95": 0.0,
+              "top_margin_mean": 0.0,
+              "top_margin_p10": 0.0,
+              "ambiguity_rate_per_query": 0.0,
+              "oracle_calls_per_query": 0.0
+            }
+          }
+        }
+      },
+      {
+        "neutralize": false,
+        "verify_all_approximate": true,
+        "threshold": 0.65,
+        "epsilon": 0.05,
+        "K": 10,
+        "fingerprint_family": "morgan",
+        "metrics": {
+          "true_positives": 40,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "true_negatives": 460,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_discovery_rate": 0.0,
+          "pair_fpr": 0.0,
+          "query_overmerge_rate": 0.0,
+          "exact_pair_accuracy": 0.8
+        },
+        "trace": {
+          "exact_raw_matches": 0,
+          "exact_canonical_matches": 37,
+          "approximate_matches": 0,
+          "unverified_approximate_matches": 0,
+          "oracle_rejected_queries": 5,
+          "execution_oracle_calls": 13,
+          "unmatched": 10,
+          "contract_commitment": "e70d157bd4be8d3c"
+        },
+        "optimizer": {
+          "global": {
+            "logical_pairs": 500,
+            "blocked_selectivity": 1.0,
+            "scored_selectivity": 0.2,
+            "ambiguity_rate": 0.28888888888888886,
+            "oracle_escalation_rate": 0.13,
+            "selected_threshold": 0.65,
+            "contract_met": false,
+            "calibration_queries": 0,
+            "lower_bound": null,
+            "block_size_mean": 10,
+            "block_size_p50": 10,
+            "block_size_p95": 10.0,
+            "block_size_max": 10,
+            "contract_commitment": "e70d157bd4be8d3c",
+            "approximate_queries": 5,
+            "singleton_approximate_queries": 5,
+            "verified_approximate_queries": 0,
+            "verify_all_trigger_queries": 5,
+            "many_to_many_queries": 0,
+            "verify_all_trigger_rate": 1.0,
+            "singleton_approximate_rate": 1.0
+          },
+          "blocks": {
+            "(('target', 'chemical_identity'),)": {
+              "left_block_size": 10,
+              "queries": 50,
+              "mean_candidates_per_query": 0.1,
+              "candidate_count_p50": 0.5,
+              "candidate_count_p95": 1.0,
+              "top_margin_mean": 0.5,
+              "top_margin_p10": 0.0,
+              "ambiguity_rate_per_query": 0.1,
+              "oracle_calls_per_query": 0.26
+            }
+          }
+        }
+      },
+      {
+        "neutralize": true,
+        "verify_all_approximate": false,
+        "threshold": 0.65,
+        "epsilon": 0.05,
+        "K": 10,
+        "fingerprint_family": "morgan",
+        "metrics": {
+          "true_positives": 40,
+          "false_positives": 5,
+          "false_negatives": 0,
+          "true_negatives": 455,
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1": 0.9411764705882353,
+          "false_discovery_rate": 0.1111111111111111,
+          "pair_fpr": 0.010869565217391304,
+          "query_overmerge_rate": 0.1,
+          "exact_pair_accuracy": 0.8
+        },
+        "trace": {
+          "exact_raw_matches": 0,
+          "exact_canonical_matches": 40,
+          "approximate_matches": 0,
+          "unverified_approximate_matches": 0,
+          "oracle_rejected_queries": 0,
+          "execution_oracle_calls": 0,
+          "unmatched": 5,
+          "contract_commitment": "ece69544b8488383"
+        },
+        "optimizer": {
+          "global": {
+            "logical_pairs": 500,
+            "blocked_selectivity": 1.0,
+            "scored_selectivity": 0.1,
+            "ambiguity_rate": 0.0,
+            "oracle_escalation_rate": 0.0,
+            "selected_threshold": 0.65,
+            "contract_met": false,
+            "calibration_queries": 0,
+            "lower_bound": null,
+            "block_size_mean": 10,
+            "block_size_p50": 10,
+            "block_size_p95": 10.0,
+            "block_size_max": 10,
+            "contract_commitment": "ece69544b8488383",
+            "approximate_queries": 0,
+            "singleton_approximate_queries": 0,
+            "verified_approximate_queries": 0,
+            "verify_all_trigger_queries": 0,
+            "many_to_many_queries": 0,
+            "verify_all_trigger_rate": 0.0,
+            "singleton_approximate_rate": 0.0
+          },
+          "blocks": {
+            "(('target', 'chemical_identity'),)": {
+              "left_block_size": 10,
+              "queries": 50,
+              "mean_candidates_per_query": 0.0,
+              "candidate_count_p50": 0,
+              "candidate_count_p95": 0.0,
+              "top_margin_mean": 0.0,
+              "top_margin_p10": 0.0,
+              "ambiguity_rate_per_query": 0.0,
+              "oracle_calls_per_query": 0.0
+            }
+          }
+        }
+      },
+      {
+        "neutralize": true,
+        "verify_all_approximate": true,
+        "threshold": 0.65,
+        "epsilon": 0.05,
+        "K": 10,
+        "fingerprint_family": "morgan",
+        "metrics": {
+          "true_positives": 40,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "true_negatives": 460,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_discovery_rate": 0.0,
+          "pair_fpr": 0.0,
+          "query_overmerge_rate": 0.0,
+          "exact_pair_accuracy": 0.8
+        },
+        "trace": {
+          "exact_raw_matches": 0,
+          "exact_canonical_matches": 40,
+          "approximate_matches": 0,
+          "unverified_approximate_matches": 0,
+          "oracle_rejected_queries": 5,
+          "execution_oracle_calls": 10,
+          "unmatched": 10,
+          "contract_commitment": "3ec87071ba1ee53e"
+        },
+        "optimizer": {
+          "global": {
+            "logical_pairs": 500,
+            "blocked_selectivity": 1.0,
+            "scored_selectivity": 0.2,
+            "ambiguity_rate": 0.2222222222222222,
+            "oracle_escalation_rate": 0.1,
+            "selected_threshold": 0.65,
+            "contract_met": false,
+            "calibration_queries": 0,
+            "lower_bound": null,
+            "block_size_mean": 10,
+            "block_size_p50": 10,
+            "block_size_p95": 10.0,
+            "block_size_max": 10,
+            "contract_commitment": "3ec87071ba1ee53e",
+            "approximate_queries": 5,
+            "singleton_approximate_queries": 5,
+            "verified_approximate_queries": 0,
+            "verify_all_trigger_queries": 5,
+            "many_to_many_queries": 0,
+            "verify_all_trigger_rate": 1.0,
+            "singleton_approximate_rate": 1.0
+          },
+          "blocks": {
+            "(('target', 'chemical_identity'),)": {
+              "left_block_size": 10,
+              "queries": 50,
+              "mean_candidates_per_query": 0.1,
+              "candidate_count_p50": 0.5,
+              "candidate_count_p95": 1.0,
+              "top_margin_mean": 0.5,
+              "top_margin_p10": 0.0,
+              "ambiguity_rate_per_query": 0.1,
+              "oracle_calls_per_query": 0.2
+            }
+          }
+        }
+      }
+    ]
+  },
+  "overmerge_sensitivity": [
+    {
+      "threshold": 0.9,
+      "epsilon": 0.0,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "3bb9e8479f7435b5"
+    },
+    {
+      "threshold": 0.9,
+      "epsilon": 0.0,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "caca37515eea8b0a"
+    },
+    {
+      "threshold": 0.9,
+      "epsilon": 0.0,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "dcd57dbb40017f73"
+    },
+    {
+      "threshold": 0.9,
+      "epsilon": 0.03,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "0ce129a961505d6b"
+    },
+    {
+      "threshold": 0.9,
+      "epsilon": 0.03,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "1eceb6e472642ea2"
+    },
+    {
+      "threshold": 0.9,
+      "epsilon": 0.03,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "a929f05954387165"
+    },
+    {
+      "threshold": 0.9,
+      "epsilon": 0.08,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "cf678dadd8951983"
+    },
+    {
+      "threshold": 0.9,
+      "epsilon": 0.08,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "0af2a9b47fbf6436"
+    },
+    {
+      "threshold": 0.9,
+      "epsilon": 0.08,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "d4df9297c972b37a"
+    },
+    {
+      "threshold": 0.75,
+      "epsilon": 0.0,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "bef7f1eadf45defa"
+    },
+    {
+      "threshold": 0.75,
+      "epsilon": 0.0,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "e98ed648d21bde7d"
+    },
+    {
+      "threshold": 0.75,
+      "epsilon": 0.0,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "97c9b9878e311043"
+    },
+    {
+      "threshold": 0.75,
+      "epsilon": 0.03,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "1f557ae71bf28421"
+    },
+    {
+      "threshold": 0.75,
+      "epsilon": 0.03,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "00a1fd9afa005517"
+    },
+    {
+      "threshold": 0.75,
+      "epsilon": 0.03,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "210e8b2771a03bee"
+    },
+    {
+      "threshold": 0.75,
+      "epsilon": 0.08,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "c9fb4b346161d562"
+    },
+    {
+      "threshold": 0.75,
+      "epsilon": 0.08,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "9f8db21cd2d3217d"
+    },
+    {
+      "threshold": 0.75,
+      "epsilon": 0.08,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "3160d48ad4609921"
+    },
+    {
+      "threshold": 0.6,
+      "epsilon": 0.0,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "f09ce16ed32129e7"
+    },
+    {
+      "threshold": 0.6,
+      "epsilon": 0.0,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "c337e33f6a72dc50"
+    },
+    {
+      "threshold": 0.6,
+      "epsilon": 0.0,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "70e6fc5f3a6de97f"
+    },
+    {
+      "threshold": 0.6,
+      "epsilon": 0.03,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "8a45231757f04281"
+    },
+    {
+      "threshold": 0.6,
+      "epsilon": 0.03,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "3e4ae4f020027671"
+    },
+    {
+      "threshold": 0.6,
+      "epsilon": 0.03,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "079d88014495de6b"
+    },
+    {
+      "threshold": 0.6,
+      "epsilon": 0.08,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "1de6be25bd69a75f"
+    },
+    {
+      "threshold": 0.6,
+      "epsilon": 0.08,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "a5e97cc93aa2393f"
+    },
+    {
+      "threshold": 0.6,
+      "epsilon": 0.08,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "0fa068f7b61c067c"
+    },
+    {
+      "threshold": 0.45,
+      "epsilon": 0.0,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "b50d8b6c3ab926f5"
+    },
+    {
+      "threshold": 0.45,
+      "epsilon": 0.0,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "2b95f7a487e60ebe"
+    },
+    {
+      "threshold": 0.45,
+      "epsilon": 0.0,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "f3efdff512490cfe"
+    },
+    {
+      "threshold": 0.45,
+      "epsilon": 0.03,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "05dc9eeebc5f3907"
+    },
+    {
+      "threshold": 0.45,
+      "epsilon": 0.03,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "6caf2e1239189803"
+    },
+    {
+      "threshold": 0.45,
+      "epsilon": 0.03,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "3b4f26f36576eddd"
+    },
+    {
+      "threshold": 0.45,
+      "epsilon": 0.08,
+      "K": 1,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "22f2f26662d2fe38"
+    },
+    {
+      "threshold": 0.45,
+      "epsilon": 0.08,
+      "K": 3,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "c9d3bfb345fd70dd"
+    },
+    {
+      "threshold": 0.45,
+      "epsilon": 0.08,
+      "K": 10,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "false_discovery_rate": 0.1111111111111111,
+      "query_overmerge_rate": 0.1,
+      "pair_fpr": 0.010869565217391304,
+      "oracle_calls": 0,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "b5275010da32a4d0"
+    },
+    {
+      "threshold": 0.6,
+      "epsilon": 0.03,
+      "K": 10,
+      "mode": "verify_all_approximate",
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_discovery_rate": 0.0,
+      "query_overmerge_rate": 0.0,
+      "pair_fpr": 0.0,
+      "oracle_calls": 13,
+      "oracle_rejected_queries": 5,
+      "unverified_approximate_matches": 0,
+      "commitment": "044bc3d8d1a5b6d9"
+    }
+  ],
+  "proxy_family_sensitivity": [
+    {
+      "family": "morgan",
+      "selected_threshold_empirical_sensitivity_only": 0.9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fdr": 0.0,
+      "oracle_calls": 13,
+      "contract_commitment": "dca80dbf0b821a29",
+      "note": "threshold sweep is a proxy-family sensitivity analysis, not the paper's formal calibration certificate"
+    },
+    {
+      "family": "maccs",
+      "selected_threshold_empirical_sensitivity_only": 0.9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fdr": 0.0,
+      "oracle_calls": 13,
+      "contract_commitment": "662a01ddfb0593fe",
+      "note": "threshold sweep is a proxy-family sensitivity analysis, not the paper's formal calibration certificate"
+    },
+    {
+      "family": "rdkit",
+      "selected_threshold_empirical_sensitivity_only": 0.9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fdr": 0.0,
+      "oracle_calls": 13,
+      "contract_commitment": "d9f072e44b4aaa02",
+      "note": "threshold sweep is a proxy-family sensitivity analysis, not the paper's formal calibration certificate"
+    }
+  ],
+  "ambiguous_stereo_collision": [
+    {
+      "epsilon": 0.0,
+      "K": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fdr": 1.0,
+      "oracle_calls": 1,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 1,
+      "commitment": "16ca50acb65798a8"
+    },
+    {
+      "epsilon": 0.0,
+      "K": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fdr": 1.0,
+      "oracle_calls": 2,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 1,
+      "commitment": "d5048ecd6a6cd20b"
+    },
+    {
+      "epsilon": 0.0,
+      "K": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fdr": 0.0,
+      "oracle_calls": 3,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "881413ba9d3801bf"
+    },
+    {
+      "epsilon": 0.001,
+      "K": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fdr": 0.0,
+      "oracle_calls": 2,
+      "oracle_rejected_queries": 1,
+      "unverified_approximate_matches": 0,
+      "commitment": "3ce571a48ee15172"
+    },
+    {
+      "epsilon": 0.001,
+      "K": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fdr": 0.0,
+      "oracle_calls": 4,
+      "oracle_rejected_queries": 1,
+      "unverified_approximate_matches": 0,
+      "commitment": "b4820b7a37c1f886"
+    },
+    {
+      "epsilon": 0.001,
+      "K": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fdr": 0.0,
+      "oracle_calls": 3,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "323ec4d61f20135e"
+    },
+    {
+      "epsilon": 0.05,
+      "K": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fdr": 0.0,
+      "oracle_calls": 2,
+      "oracle_rejected_queries": 1,
+      "unverified_approximate_matches": 0,
+      "commitment": "fd08bc526ca404b8"
+    },
+    {
+      "epsilon": 0.05,
+      "K": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fdr": 0.0,
+      "oracle_calls": 4,
+      "oracle_rejected_queries": 1,
+      "unverified_approximate_matches": 0,
+      "commitment": "66d11dd19355fce7"
+    },
+    {
+      "epsilon": 0.05,
+      "K": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fdr": 0.0,
+      "oracle_calls": 3,
+      "oracle_rejected_queries": 0,
+      "unverified_approximate_matches": 0,
+      "commitment": "ec030e1686f4e292"
+    }
+  ],
+  "blocking_and_record_linkage_controls": {
+    "SparseSignatureBlocker": {
+      "name": "SparseSignatureBlocker",
+      "recall": 1.0,
+      "precision": 0.2,
+      "reduction_ratio": 0.9242424242424242,
+      "mean_candidates": 5.0,
+      "pairs_emitted": 330,
+      "queries": 66
+    },
+    "DenseNgramBlocker": {
+      "name": "DenseNgramBlocker",
+      "recall": 1.0,
+      "precision": 0.2,
+      "reduction_ratio": 0.9242424242424242,
+      "mean_candidates": 5.0,
+      "pairs_emitted": 330,
+      "queries": 66
+    },
+    "PPJoinStyleBlocker": {
+      "name": "PPJoinStyleBlocker",
+      "candidate_recall": 1.0,
+      "candidate_precision": 0.3548387096774194,
+      "emitted_pairs": 186,
+      "logical_pairs": 4356,
+      "pair_reduction": 0.9573002754820936,
+      "mean_candidates": 2.8181818181818183
+    },
+    "MinHashLSHBlocker": {
+      "name": "MinHashLSHBlocker",
+      "candidate_recall": 1.0,
+      "candidate_precision": 0.3142857142857143,
+      "emitted_pairs": 210,
+      "logical_pairs": 4356,
+      "pair_reduction": 0.9517906336088154,
+      "mean_candidates": 3.1818181818181817
+    },
+    "FellegiSunterStyle": {
+      "true_positives": 33,
+      "false_positives": 12,
+      "false_negatives": 0,
+      "true_negatives": 318,
+      "precision": 0.7333333333333333,
+      "recall": 1.0,
+      "pair_fpr": 0.03636363636363636,
+      "note": "transparent Fellegi-Sunter-style mechanism control; not a full probabilistic-ER package reproduction"
+    }
+  },
+  "qualifier_availability_audit": {
+    "target": {
+      "availability_in_main_harness": 1.0,
+      "correctness_reliability_estimate": null,
+      "handling": "hard"
+    },
+    "measurement": {
+      "availability_in_main_harness": 1.0,
+      "value": "Kd",
+      "correctness_reliability_estimate": null,
+      "handling": "hard by dataset partition"
+    },
+    "assay": {
+      "availability_in_main_harness": 0.0,
+      "correctness_reliability_estimate": null,
+      "handling": "not used as hard predicate in main TDC workload"
+    },
+    "organism": {
+      "availability_in_main_harness": 0.0,
+      "correctness_reliability_estimate": null,
+      "handling": "not used as hard predicate in main TDC workload"
+    },
+    "statement": "The selected public export supports an availability audit but not a defensible empirical correctness-reliability estimate; synthetic corruption remains a stress test only."
+  },
+  "canonicalization_policy_risks": [
+    {
+      "policy": "largest fragment",
+      "benefit": "removes common counterions",
+      "risk": "may drop meaningful co-former/mixture component",
+      "safe_default": "warning + provenance"
+    },
+    {
+      "policy": "neutralize",
+      "benefit": "links free acid/base with simple salt forms",
+      "risk": "collapses charge/protonation state",
+      "safe_default": "off"
+    },
+    {
+      "policy": "tautomer canonicalization",
+      "benefit": "recovers tautomeric spelling variants",
+      "risk": "may collapse experimentally relevant tautomer state/stereo",
+      "safe_default": "off; skip when assigned stereo is present"
+    },
+    {
+      "policy": "stereo-insensitive",
+      "benefit": "connectivity-level matching",
+      "risk": "can merge enantiomers/diastereomers",
+      "safe_default": "off"
+    },
+    {
+      "policy": "reject multi-fragment",
+      "benefit": "fail closed on mixtures",
+      "risk": "recall loss for legitimate salts/co-crystals",
+      "safe_default": "optional"
+    }
+  ],
+  "precommitment": {
+    "rule": "threshold family, epsilon, K, weights, proxy family, canonicalization policy and random seed are frozen in JoinContract before calibration",
+    "enforcement": "JoinContract is frozen and the trace records a contract commitment hash"
+  }
+}

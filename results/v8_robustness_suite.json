@@ -1,0 +1,723 @@
+{
+  "version": "v8",
+  "bound_and_sample_size": {
+    "default_certificate": "Bonferroni + exact one-sided Clopper-Pearson over a fixed threshold family",
+    "diagnostic_comparators": [
+      "Bonferroni-Wilson",
+      "Bonferroni-Jeffreys"
+    ],
+    "rows": [
+      {
+        "n": 80,
+        "successes": 78,
+        "empirical": 0.975,
+        "family_size": 11,
+        "clopper_pearson": 0.8878932633436438,
+        "wilson": 0.8803405160784281,
+        "jeffreys": 0.8984204092844874
+      },
+      {
+        "n": 160,
+        "successes": 156,
+        "empirical": 0.975,
+        "family_size": 11,
+        "clopper_pearson": 0.9225938558799184,
+        "wilson": 0.9186101440331372,
+        "jeffreys": 0.927407723293622
+      },
+      {
+        "n": 320,
+        "successes": 312,
+        "empirical": 0.975,
+        "family_size": 11,
+        "clopper_pearson": 0.9424260235722229,
+        "wilson": 0.9405050143333439,
+        "jeffreys": 0.9446241621193129
+      }
+    ],
+    "sample_size_guidance": [
+      {
+        "Rmin": 0.8,
+        "ideal_all_success_n_T11": 25,
+        "anticipated_99pct_n_T11": 35
+      },
+      {
+        "Rmin": 0.9,
+        "ideal_all_success_n_T11": 52,
+        "anticipated_99pct_n_T11": 73
+      },
+      {
+        "Rmin": 0.95,
+        "ideal_all_success_n_T11": 106,
+        "anticipated_99pct_n_T11": 185
+      },
+      {
+        "Rmin": 0.98,
+        "ideal_all_success_n_T11": 267,
+        "anticipated_99pct_n_T11": 1278
+      }
+    ],
+    "label_free_precommitted_block_plan": [
+      {
+        "block": "ABL1",
+        "available": 210,
+        "ambiguity": 0.18,
+        "requested": 29
+      },
+      {
+        "block": "EGFR",
+        "available": 500,
+        "ambiguity": 0.12,
+        "requested": 38
+      },
+      {
+        "block": "JAK2",
+        "available": 60,
+        "ambiguity": 0.72,
+        "requested": 30
+      },
+      {
+        "block": "MAPK1",
+        "available": 90,
+        "ambiguity": 0.55,
+        "requested": 31
+      },
+      {
+        "block": "SRC",
+        "available": 160,
+        "ambiguity": 0.34,
+        "requested": 32
+      },
+      {
+        "block": "rare",
+        "available": 20,
+        "ambiguity": 0.88,
+        "requested": 20
+      }
+    ],
+    "claim_boundary": "Wilson/Jeffreys are sensitivity comparators only; Adaptive block allocation uses no oracle labels and the headline certificate remains pooled unless blockwise multiplicity is separately corrected."
+  },
+  "qualifier_reliability_transition": {
+    "rows": [
+      {
+        "trusted_noise": 0.0,
+        "tau_H": 0.7,
+        "rho_empirical": 1.0,
+        "rho_lcb": 0.9753445989443437,
+        "hard_eligible": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_discovery_rate": 0.0,
+        "unmatched": 20
+      },
+      {
+        "trusted_noise": 0.0,
+        "tau_H": 0.8,
+        "rho_empirical": 1.0,
+        "rho_lcb": 0.9753445989443437,
+        "hard_eligible": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_discovery_rate": 0.0,
+        "unmatched": 20
+      },
+      {
+        "trusted_noise": 0.0,
+        "tau_H": 0.9,
+        "rho_empirical": 1.0,
+        "rho_lcb": 0.9753445989443437,
+        "hard_eligible": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_discovery_rate": 0.0,
+        "unmatched": 20
+      },
+      {
+        "trusted_noise": 0.05,
+        "tau_H": 0.7,
+        "rho_empirical": 0.9416666666666667,
+        "rho_lcb": 0.8932282745846778,
+        "hard_eligible": true,
+        "precision": 1.0,
+        "recall": 0.95,
+        "false_discovery_rate": 0.0,
+        "unmatched": 25
+      },
+      {
+        "trusted_noise": 0.05,
+        "tau_H": 0.8,
+        "rho_empirical": 0.9416666666666667,
+        "rho_lcb": 0.8932282745846778,
+        "hard_eligible": true,
+        "precision": 1.0,
+        "recall": 0.95,
+        "false_discovery_rate": 0.0,
+        "unmatched": 25
+      },
+      {
+        "trusted_noise": 0.05,
+        "tau_H": 0.9,
+        "rho_empirical": 0.9416666666666667,
+        "rho_lcb": 0.8932282745846778,
+        "hard_eligible": false,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "false_discovery_rate": 0.16666666666666666,
+        "unmatched": 0
+      },
+      {
+        "trusted_noise": 0.1,
+        "tau_H": 0.7,
+        "rho_empirical": 0.925,
+        "rho_lcb": 0.8727744636727051,
+        "hard_eligible": true,
+        "precision": 1.0,
+        "recall": 0.9,
+        "false_discovery_rate": 0.0,
+        "unmatched": 30
+      },
+      {
+        "trusted_noise": 0.1,
+        "tau_H": 0.8,
+        "rho_empirical": 0.925,
+        "rho_lcb": 0.8727744636727051,
+        "hard_eligible": true,
+        "precision": 1.0,
+        "recall": 0.9,
+        "false_discovery_rate": 0.0,
+        "unmatched": 30
+      },
+      {
+        "trusted_noise": 0.1,
+        "tau_H": 0.9,
+        "rho_empirical": 0.925,
+        "rho_lcb": 0.8727744636727051,
+        "hard_eligible": false,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "false_discovery_rate": 0.16666666666666666,
+        "unmatched": 0
+      },
+      {
+        "trusted_noise": 0.2,
+        "tau_H": 0.7,
+        "rho_empirical": 0.75,
+        "rho_lcb": 0.6765365873160197,
+        "hard_eligible": false,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "false_discovery_rate": 0.16666666666666666,
+        "unmatched": 0
+      },
+      {
+        "trusted_noise": 0.2,
+        "tau_H": 0.8,
+        "rho_empirical": 0.75,
+        "rho_lcb": 0.6765365873160197,
+        "hard_eligible": false,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "false_discovery_rate": 0.16666666666666666,
+        "unmatched": 0
+      },
+      {
+        "trusted_noise": 0.2,
+        "tau_H": 0.9,
+        "rho_empirical": 0.75,
+        "rho_lcb": 0.6765365873160197,
+        "hard_eligible": false,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "false_discovery_rate": 0.16666666666666666,
+        "unmatched": 0
+      },
+      {
+        "trusted_noise": 0.35,
+        "tau_H": 0.7,
+        "rho_empirical": 0.6083333333333333,
+        "rho_lcb": 0.5294492655547387,
+        "hard_eligible": false,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "false_discovery_rate": 0.16666666666666666,
+        "unmatched": 0
+      },
+      {
+        "trusted_noise": 0.35,
+        "tau_H": 0.8,
+        "rho_empirical": 0.6083333333333333,
+        "rho_lcb": 0.5294492655547387,
+        "hard_eligible": false,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "false_discovery_rate": 0.16666666666666666,
+        "unmatched": 0
+      },
+      {
+        "trusted_noise": 0.35,
+        "tau_H": 0.9,
+        "rho_empirical": 0.6083333333333333,
+        "rho_lcb": 0.5294492655547387,
+        "hard_eligible": false,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "false_discovery_rate": 0.16666666666666666,
+        "unmatched": 0
+      }
+    ],
+    "rule": "Estimate rho_q on trusted same-identity cross-source pairs; hard-block a contradiction only when a simultaneous one-sided CP lower bound for agreement clears tau_H.",
+    "scope": "Controlled corruption stress. It demonstrates the recall/false-merge trade-off but is not a real assay-protocol reliability estimate."
+  },
+  "verify_all_budget_profile": {
+    "rows": [
+      {
+        "negative_variants_per_public_negative": 2,
+        "right_queries": 44,
+        "verify_all": false,
+        "positive_fraction": 0.9090909090909091,
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "fdr": 0.047619047619047616,
+        "execution_oracle_calls": 0,
+        "approximate_queries": 0,
+        "singleton_approximate_queries": 0,
+        "verify_all_trigger_queries": 0,
+        "oracle_rejected_queries": 0,
+        "oracle_calls_per_query": 0.0
+      },
+      {
+        "negative_variants_per_public_negative": 2,
+        "right_queries": 44,
+        "verify_all": true,
+        "positive_fraction": 0.9090909090909091,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fdr": 0.0,
+        "execution_oracle_calls": 7,
+        "approximate_queries": 2,
+        "singleton_approximate_queries": 2,
+        "verify_all_trigger_queries": 2,
+        "oracle_rejected_queries": 2,
+        "oracle_calls_per_query": 0.1590909090909091
+      },
+      {
+        "negative_variants_per_public_negative": 5,
+        "right_queries": 50,
+        "verify_all": false,
+        "positive_fraction": 0.8,
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "fdr": 0.1111111111111111,
+        "execution_oracle_calls": 0,
+        "approximate_queries": 0,
+        "singleton_approximate_queries": 0,
+        "verify_all_trigger_queries": 0,
+        "oracle_rejected_queries": 0,
+        "oracle_calls_per_query": 0.0
+      },
+      {
+        "negative_variants_per_public_negative": 5,
+        "right_queries": 50,
+        "verify_all": true,
+        "positive_fraction": 0.8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fdr": 0.0,
+        "execution_oracle_calls": 13,
+        "approximate_queries": 5,
+        "singleton_approximate_queries": 5,
+        "verify_all_trigger_queries": 5,
+        "oracle_rejected_queries": 5,
+        "oracle_calls_per_query": 0.26
+      },
+      {
+        "negative_variants_per_public_negative": 15,
+        "right_queries": 70,
+        "verify_all": false,
+        "positive_fraction": 0.5714285714285714,
+        "precision": 0.7272727272727273,
+        "recall": 1.0,
+        "fdr": 0.2727272727272727,
+        "execution_oracle_calls": 0,
+        "approximate_queries": 0,
+        "singleton_approximate_queries": 0,
+        "verify_all_trigger_queries": 0,
+        "oracle_rejected_queries": 0,
+        "oracle_calls_per_query": 0.0
+      },
+      {
+        "negative_variants_per_public_negative": 15,
+        "right_queries": 70,
+        "verify_all": true,
+        "positive_fraction": 0.5714285714285714,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fdr": 0.0,
+        "execution_oracle_calls": 33,
+        "approximate_queries": 15,
+        "singleton_approximate_queries": 15,
+        "verify_all_trigger_queries": 15,
+        "oracle_rejected_queries": 15,
+        "oracle_calls_per_query": 0.4714285714285714
+      },
+      {
+        "negative_variants_per_public_negative": 40,
+        "right_queries": 120,
+        "verify_all": false,
+        "positive_fraction": 0.3333333333333333,
+        "precision": 0.5,
+        "recall": 1.0,
+        "fdr": 0.5,
+        "execution_oracle_calls": 0,
+        "approximate_queries": 0,
+        "singleton_approximate_queries": 0,
+        "verify_all_trigger_queries": 0,
+        "oracle_rejected_queries": 0,
+        "oracle_calls_per_query": 0.0
+      },
+      {
+        "negative_variants_per_public_negative": 40,
+        "right_queries": 120,
+        "verify_all": true,
+        "positive_fraction": 0.3333333333333333,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fdr": 0.0,
+        "execution_oracle_calls": 83,
+        "approximate_queries": 40,
+        "singleton_approximate_queries": 40,
+        "verify_all_trigger_queries": 40,
+        "oracle_rejected_queries": 40,
+        "oracle_calls_per_query": 0.6916666666666667
+      }
+    ],
+    "scope": "Public PubChem cross-reference identities plus locally controlled representation variants and replicated public hard negatives. Class imbalance is a stress parameter, not a prevalence estimate for production drug integration."
+  },
+  "ambiguity_shift_study": {
+    "rows": [
+      {
+        "ambiguity_shift_fraction": 0.0,
+        "global_top_score_warning_rate": 0.0,
+        "feature_warning_rate": 0.0,
+        "split_conformal_warning_rate": 0.0,
+        "mean_top_score_KS": 0.0,
+        "mean_top_margin_KS": 0.0,
+        "mean_conformal_KS": 0.0
+      },
+      {
+        "ambiguity_shift_fraction": 0.1,
+        "global_top_score_warning_rate": 0.0,
+        "feature_warning_rate": 0.0,
+        "split_conformal_warning_rate": 0.0,
+        "mean_top_score_KS": 0.0,
+        "mean_top_margin_KS": 0.08802083333333333,
+        "mean_conformal_KS": 0.08802083333333333
+      },
+      {
+        "ambiguity_shift_fraction": 0.2,
+        "global_top_score_warning_rate": 0.0,
+        "feature_warning_rate": 0.6666666666666666,
+        "split_conformal_warning_rate": 0.5833333333333334,
+        "mean_top_score_KS": 0.0,
+        "mean_top_margin_KS": 0.19583333333333333,
+        "mean_conformal_KS": 0.19583333333333333
+      },
+      {
+        "ambiguity_shift_fraction": 0.35,
+        "global_top_score_warning_rate": 0.0,
+        "feature_warning_rate": 1.0,
+        "split_conformal_warning_rate": 1.0,
+        "mean_top_score_KS": 0.0,
+        "mean_top_margin_KS": 0.3572916666666667,
+        "mean_conformal_KS": 0.3572916666666667
+      },
+      {
+        "ambiguity_shift_fraction": 0.5,
+        "global_top_score_warning_rate": 0.0,
+        "feature_warning_rate": 1.0,
+        "split_conformal_warning_rate": 1.0,
+        "mean_top_score_KS": 0.0,
+        "mean_top_margin_KS": 0.4984375,
+        "mean_conformal_KS": 0.4984375
+      }
+    ],
+    "design": "Execution substitutes duplicate-candidate exact identities while keeping max fingerprint score at 1; the failure mode is invisible to a max-score-only monitor but changes ambiguity margin.",
+    "claim_boundary": "All three are label-free warnings. Feature and split-conformal diagnostics broaden observable sensitivity but do not make absence of a warning an exchangeability certificate or anytime-valid coverage guarantee."
+  },
+  "many_to_many_policy": {
+    "engine_rows": [
+      {
+        "K_m": 1,
+        "correspondence_recall": 0.16666666666666666,
+        "matches": 40,
+        "oracle_calls": 27,
+        "mean_matches_per_query": 1.0
+      },
+      {
+        "K_m": 2,
+        "correspondence_recall": 0.3333333333333333,
+        "matches": 80,
+        "oracle_calls": 80,
+        "mean_matches_per_query": 2.0
+      },
+      {
+        "K_m": 4,
+        "correspondence_recall": 0.6666666666666666,
+        "matches": 160,
+        "oracle_calls": 160,
+        "mean_matches_per_query": 4.0
+      },
+      {
+        "K_m": 6,
+        "correspondence_recall": 1.0,
+        "matches": 240,
+        "oracle_calls": 240,
+        "mean_matches_per_query": 6.0
+      }
+    ],
+    "policy": [
+      "Km=1 unless the workflow expects legitimate multiple source correspondences.",
+      "Exact-identity fan-out may materialize multiple qualifier-compatible evidence rows.",
+      "Approximate fan-out is emitted only after oracle verification when require_verified_approximate_many_to_many=True.",
+      "HyperRelationalContextRetriever caps repeated sameAs facts per join_right_record (default 2) before top-n retrieval to prevent one source record from monopolizing context."
+    ]
+  },
+  "canonicalization_portability": {
+    "rdkit_random_smiles_rows": [
+      {
+        "index": 0,
+        "randomized_variants": 12,
+        "rdkit_inchikey_agreement": 1.0
+      },
+      {
+        "index": 1,
+        "randomized_variants": 12,
+        "rdkit_inchikey_agreement": 1.0
+      },
+      {
+        "index": 2,
+        "randomized_variants": 12,
+        "rdkit_inchikey_agreement": 1.0
+      },
+      {
+        "index": 3,
+        "randomized_variants": 12,
+        "rdkit_inchikey_agreement": 1.0
+      },
+      {
+        "index": 4,
+        "randomized_variants": 12,
+        "rdkit_inchikey_agreement": 1.0
+      },
+      {
+        "index": 5,
+        "randomized_variants": 12,
+        "rdkit_inchikey_agreement": 1.0
+      },
+      {
+        "index": 6,
+        "randomized_variants": 12,
+        "rdkit_inchikey_agreement": 1.0
+      },
+      {
+        "index": 7,
+        "randomized_variants": 12,
+        "rdkit_inchikey_agreement": 1.0
+      },
+      {
+        "index": 8,
+        "randomized_variants": 12,
+        "rdkit_inchikey_agreement": 1.0
+      },
+      {
+        "index": 9,
+        "randomized_variants": 12,
+        "rdkit_inchikey_agreement": 1.0
+      },
+      {
+        "index": 10,
+        "randomized_variants": 12,
+        "rdkit_inchikey_agreement": 1.0
+      }
+    ],
+    "rdkit_mean_inchikey_agreement": 1.0,
+    "rdkit_version": "2025.09.4",
+    "openbabel": {
+      "openbabel_available": false,
+      "n": 6,
+      "comparable": 0,
+      "exact_canonical_string_agreement": null,
+      "rows": [
+        {
+          "input_smiles": "Cc1ccc(CNS(=O)(=O)c2ccc(S(N)(=O)=O)s2)cc1",
+          "rdkit_canonical": "Cc1ccc(CNS(=O)(=O)c2ccc(S(N)(=O)=O)s2)cc1",
+          "openbabel_canonical": null,
+          "exact_string_agreement": null,
+          "rdkit_inchikey": "GUNRMHMEAWSZQE-UHFFFAOYSA-N",
+          "openbabel_available": false,
+          "note": "OpenBabel executable not installed in this environment"
+        },
+        {
+          "input_smiles": "COc1ccc(CNS(=O)(=O)c2ccc(S(N)(=O)=O)s2)cc1",
+          "rdkit_canonical": "COc1ccc(CNS(=O)(=O)c2ccc(S(N)(=O)=O)s2)cc1",
+          "openbabel_canonical": null,
+          "exact_string_agreement": null,
+          "rdkit_inchikey": "LRRAIRJIZOLGPR-UHFFFAOYSA-N",
+          "openbabel_available": false,
+          "note": "OpenBabel executable not installed in this environment"
+        },
+        {
+          "input_smiles": "NS(=O)(=O)c1ccc(S(=O)(=O)NCc2cccs2)s1",
+          "rdkit_canonical": "NS(=O)(=O)c1ccc(S(=O)(=O)NCc2cccs2)s1",
+          "openbabel_canonical": null,
+          "exact_string_agreement": null,
+          "rdkit_inchikey": "STOTVDLYLKWVJB-UHFFFAOYSA-N",
+          "openbabel_available": false,
+          "note": "OpenBabel executable not installed in this environment"
+        },
+        {
+          "input_smiles": "NS(=O)(=O)c1cc2c(s1)S(=O)(=O)N(Cc1cccs1)CC2O",
+          "rdkit_canonical": "NS(=O)(=O)c1cc2c(s1)S(=O)(=O)N(Cc1cccs1)CC2O",
+          "openbabel_canonical": null,
+          "exact_string_agreement": null,
+          "rdkit_inchikey": "HHPUQNGRNUOYCD-UHFFFAOYSA-N",
+          "openbabel_available": false,
+          "note": "OpenBabel executable not installed in this environment"
+        },
+        {
+          "input_smiles": "COc1ccc(N2CC(O)c3cc(S(N)(=O)=O)sc3S2(=O)=O)cc1",
+          "rdkit_canonical": "COc1ccc(N2CC(O)c3cc(S(N)(=O)=O)sc3S2(=O)=O)cc1",
+          "openbabel_canonical": null,
+          "exact_string_agreement": null,
+          "rdkit_inchikey": "ZWTSOJQGEWPWGO-UHFFFAOYSA-N",
+          "openbabel_available": false,
+          "note": "OpenBabel executable not installed in this environment"
+        },
+        {
+          "input_smiles": "CCN[C@H]1CN(CCOC)S(=O)(=O)c2sc(S(N)(=O)=O)cc21",
+          "rdkit_canonical": "CCN[C@H]1CN(CCOC)S(=O)(=O)c2sc(S(N)(=O)=O)cc21",
+          "openbabel_canonical": null,
+          "exact_string_agreement": null,
+          "rdkit_inchikey": "XACIEZJJSXJZMD-VIFPVBQESA-N",
+          "openbabel_available": false,
+          "note": "OpenBabel executable not installed in this environment"
+        }
+      ],
+      "claim_boundary": "No cross-toolkit parity number is claimed when OpenBabel is unavailable; the artifact records the missing dependency rather than fabricating a comparison."
+    },
+    "claim_boundary": "Within-toolkit randomized-SMILES invariance is measured. Cross-toolkit RDKit/OpenBabel parity is reported only when the OpenBabel executable is actually installed."
+  },
+  "physical_cost_model": {
+    "rows": [
+      {
+        "pairs": 800,
+        "scalar_s": 0.0009277500212192535,
+        "bulk_s": 9.666598634794354e-05,
+        "speedup": 9.59748155757571
+      },
+      {
+        "pairs": 1600,
+        "scalar_s": 0.0017380829667672515,
+        "bulk_s": 0.00018595799338072538,
+        "speedup": 9.346642944295207
+      },
+      {
+        "pairs": 3200,
+        "scalar_s": 0.0035394590231589973,
+        "bulk_s": 0.00037383404560387135,
+        "speedup": 9.467995397373576
+      },
+      {
+        "pairs": 6400,
+        "scalar_s": 0.007217458973173052,
+        "bulk_s": 0.0007537920027971268,
+        "speedup": 9.574868062265097
+      },
+      {
+        "pairs": 12800,
+        "scalar_s": 0.014411125041078776,
+        "bulk_s": 0.0015004999586381018,
+        "speedup": 9.60421555370034
+      },
+      {
+        "pairs": 25600,
+        "scalar_s": 0.028123666997998953,
+        "bulk_s": 0.0029664160101674497,
+        "speedup": 9.480688784581975
+      }
+    ],
+    "scalar_r2": 0.9998149566044341,
+    "bulk_r2": 0.9999596129352515,
+    "heldout_pairs": 20000,
+    "predicted_scalar_s": 0.022090432318917046,
+    "predicted_bulk_s": 0.002323736879614188,
+    "predicted_plan": "rdkit_bulk",
+    "mean_measured_speedup": 9.511982049965317,
+    "claim_boundary": "This is a local micro-cost model over the existing RDKit bulk kernel, not a production DBMS implementation or a workload-general learned optimizer."
+  },
+  "official_baseline_registry": [
+    {
+      "name": "Splink",
+      "task_semantics": "Fellegi-Sunter probabilistic record linkage with blocking and EM-style estimation",
+      "official_artifact": "https://github.com/moj-analytical-services/splink",
+      "applicability": "strong structured-ER framework; chemistry fields require an adapted comparison setup",
+      "installed_here": false,
+      "executed_in_frozen_artifact": false,
+      "reason_not_executed": "not vendored; package/network availability is intentionally external to the frozen artifact"
+    },
+    {
+      "name": "Dedupe",
+      "task_semantics": "active-learning / learned record linkage and entity resolution",
+      "official_artifact": "https://github.com/dedupeio/dedupe",
+      "applicability": "strong learned ER framework; requires labeled training pairs and adapted chemistry comparators",
+      "installed_here": false,
+      "executed_in_frozen_artifact": false,
+      "reason_not_executed": "not vendored; package/network availability is intentionally external to the frozen artifact"
+    },
+    {
+      "name": "LOTUS",
+      "task_semantics": "LLM semantic operators including joins with accuracy/cost optimization",
+      "official_artifact": "https://github.com/stanford-futuredata/lotus",
+      "applicability": "architectural semantic-operator comparator; requires its LLM/embedding stack and NL predicate",
+      "installed_here": false,
+      "executed_in_frozen_artifact": false,
+      "reason_not_executed": "official environment/model dependencies are not vendored in the frozen artifact"
+    },
+    {
+      "name": "SemBench",
+      "task_semantics": "benchmark harness for semantic data-processing engines and query operators",
+      "official_artifact": "https://sembench.org/",
+      "applicability": "benchmark context rather than a chemistry-native correspondence engine",
+      "installed_here": false,
+      "executed_in_frozen_artifact": false,
+      "reason_not_executed": "the artifact provides a SemBench-style local control; it does not claim an official SemBench run"
+    },
+    {
+      "name": "FDJ",
+      "task_semantics": "featurized-decomposition semantic join with statistical guarantees",
+      "official_artifact": "paper artifact / authors' maintained implementation when available",
+      "applicability": "statistical semantic-join comparator; predicate semantics differ from chemical identity",
+      "installed_here": false,
+      "executed_in_frozen_artifact": false,
+      "reason_not_executed": "official implementation is not vendored in the frozen artifact"
+    },
+    {
+      "name": "SemJoin",
+      "task_semantics": "agent-routed cluster/classifier semantic join",
+      "official_artifact": "authors' implementation when available",
+      "applicability": "strategy-routing comparator; requires LLM advisor/embedding or classifier backend",
+      "installed_here": false,
+      "executed_in_frozen_artifact": false,
+      "reason_not_executed": "official implementation is not vendored in the frozen artifact"
+    },
+    {
+      "name": "MosaicJoin",
+      "task_semantics": "compact semantic sketches for value-level join discovery",
+      "official_artifact": "authors' implementation when available",
+      "applicability": "join-discovery comparator rather than correspondence materialization under scientific qualifiers",
+      "installed_here": false,
+      "executed_in_frozen_artifact": false,
+      "reason_not_executed": "official implementation is not vendored in the frozen artifact"
+    }
+  ]
+}

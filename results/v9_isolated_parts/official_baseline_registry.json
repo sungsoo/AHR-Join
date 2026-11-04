@@ -1,0 +1,65 @@
+[
+  {
+    "applicability": "strong structured-ER framework; chemistry fields require an adapted comparison setup",
+    "executed_in_frozen_artifact": false,
+    "installed_here": false,
+    "name": "Splink",
+    "official_artifact": "https://github.com/moj-analytical-services/splink",
+    "reason_not_executed": "not vendored; package/network availability is intentionally external to the frozen artifact",
+    "task_semantics": "Fellegi-Sunter probabilistic record linkage with blocking and EM-style estimation"
+  },
+  {
+    "applicability": "strong learned ER framework; requires labeled training pairs and adapted chemistry comparators",
+    "executed_in_frozen_artifact": false,
+    "installed_here": false,
+    "name": "Dedupe",
+    "official_artifact": "https://github.com/dedupeio/dedupe",
+    "reason_not_executed": "not vendored; package/network availability is intentionally external to the frozen artifact",
+    "task_semantics": "active-learning / learned record linkage and entity resolution"
+  },
+  {
+    "applicability": "architectural semantic-operator comparator; requires its LLM/embedding stack and NL predicate",
+    "executed_in_frozen_artifact": false,
+    "installed_here": false,
+    "name": "LOTUS",
+    "official_artifact": "https://github.com/stanford-futuredata/lotus",
+    "reason_not_executed": "official environment/model dependencies are not vendored in the frozen artifact",
+    "task_semantics": "LLM semantic operators including joins with accuracy/cost optimization"
+  },
+  {
+    "applicability": "benchmark context rather than a chemistry-native correspondence engine",
+    "executed_in_frozen_artifact": false,
+    "installed_here": false,
+    "name": "SemBench",
+    "official_artifact": "https://sembench.org/",
+    "reason_not_executed": "the artifact provides a SemBench-style local control; it does not claim an official SemBench run",
+    "task_semantics": "benchmark harness for semantic data-processing engines and query operators"
+  },
+  {
+    "applicability": "statistical semantic-join comparator; predicate semantics differ from chemical identity",
+    "executed_in_frozen_artifact": false,
+    "installed_here": false,
+    "name": "FDJ",
+    "official_artifact": "paper artifact / authors' maintained implementation when available",
+    "reason_not_executed": "official implementation is not vendored in the frozen artifact",
+    "task_semantics": "featurized-decomposition semantic join with statistical guarantees"
+  },
+  {
+    "applicability": "strategy-routing comparator; requires LLM advisor/embedding or classifier backend",
+    "executed_in_frozen_artifact": false,
+    "installed_here": false,
+    "name": "SemJoin",
+    "official_artifact": "authors' implementation when available",
+    "reason_not_executed": "official implementation is not vendored in the frozen artifact",
+    "task_semantics": "agent-routed cluster/classifier semantic join"
+  },
+  {
+    "applicability": "join-discovery comparator rather than correspondence materialization under scientific qualifiers",
+    "executed_in_frozen_artifact": false,
+    "installed_here": false,
+    "name": "MosaicJoin",
+    "official_artifact": "authors' implementation when available",
+    "reason_not_executed": "official implementation is not vendored in the frozen artifact",
+    "task_semantics": "compact semantic sketches for value-level join discovery"
+  }
+]

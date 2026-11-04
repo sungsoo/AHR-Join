@@ -1,0 +1,76 @@
+{
+  "dataset": "Natural DAVIS-BindingDB_Kd cross-dataset overlap",
+  "ground_truth": "same InChIKey + exact protein-sequence hash; source IDs are not used for scoring",
+  "seed": 17,
+  "calibration_rows": 200,
+  "evaluation_rows": 600,
+  "prep_and_eval_s": 3.4575211660121568,
+  "meta": {
+    "bindingdb_unique_pairs": 14107,
+    "davis_unique_pairs": 14107,
+    "natural_overlap_pairs": 14107,
+    "selected_pairs": 800,
+    "selected_targets": 20,
+    "source_local_id_equal_pairs": 0,
+    "raw_smiles_equal_pairs": 705
+  },
+  "results": [
+    {
+      "name": "source_local_id_exact",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "correct": 0,
+      "predicted": 0,
+      "elapsed_s": 0.00019029201939702034
+    },
+    {
+      "name": "raw_smiles_plus_sequence_exact",
+      "precision": 1.0,
+      "recall": 0.895,
+      "f1": 0.9445910290237467,
+      "correct": 537,
+      "predicted": 537,
+      "elapsed_s": 0.00017491698963567615
+    },
+    {
+      "name": "canonical_molecule_plus_sequence_exact",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "correct": 600,
+      "predicted": 600,
+      "elapsed_s": 0.2818564160261303
+    },
+    {
+      "name": "AHR-Join",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "correct": 600,
+      "predicted": 600,
+      "elapsed_s": 0.40208816702943295,
+      "selected_threshold": 1.0,
+      "contract_met": true,
+      "calibration_oracle_calls": 0,
+      "execution_oracle_calls": 0,
+      "total_oracle_calls": 0,
+      "calibration_scored_pairs": 0,
+      "execution_scored_pairs": 0,
+      "end_to_end_scored_pairs": 0,
+      "end_to_end_oracle_reduction_vs_scored_pairs": 1.0,
+      "pair_evaluation_reduction_ratio": 1.0,
+      "policy_steps": [
+        {
+          "threshold": 1.0,
+          "sampled_queries": 600,
+          "successes": 600,
+          "estimated_recall": 1.0,
+          "recall_lower_bound": 1.0,
+          "mean_candidates": 1.0,
+          "action": "STOP_DETERMINISTIC_EXACT"
+        }
+      ]
+    }
+  ]
+}

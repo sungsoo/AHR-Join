@@ -1,0 +1,707 @@
+{
+  "anytime_calibration": {
+    "all_success_sample_saving_fraction": 0.34594594594594597,
+    "assumption": "Optional sequential mode uses an i.i.d. Bernoulli stream and precommitted beta-mixture betting parameters; default fixed-n CP remains the weaker-assumption certificate.",
+    "beta_mixture_all_success_stop": 121,
+    "confidence": 0.95,
+    "fixed_n_cp_anticipated_99pct": 185,
+    "max_n": 400,
+    "p99_monte_carlo_reps": 48,
+    "stop_mean_if_stopped": 227.7674418604651,
+    "stop_median_if_stopped": 178,
+    "stopped_fraction": 0.8958333333333334,
+    "target_recall": 0.95,
+    "threshold_family": 11
+  },
+  "bindingdb_input": {
+    "bytes": 41414412,
+    "name": "BindingDB_Kd.csv",
+    "sha256": "cab88dd05a2d0aec348fb83e0411d549f0526baa5d8f077454d270bc7448c924"
+  },
+  "canonicalization_conflicts": {
+    "policy": "Canonicalization transformations are identity-policy choices. A materialized correspondence carries the policy label/hash so downstream retrieval can distinguish policy-sensitive links.",
+    "provenance_fields": [
+      "canonicalization_policy",
+      "join_contract_hash",
+      "join_method",
+      "join_verified",
+      "oracle_consensus_checks",
+      "oracle_vote_disagreements"
+    ],
+    "rows": [
+      {
+        "case": "salt",
+        "policy": "conservative",
+        "policy_label": "largest+stereo",
+        "same_canonical": false,
+        "same_inchikey": false,
+        "warning_a": "largest_fragment_selected",
+        "warning_b": null
+      },
+      {
+        "case": "salt",
+        "policy": "neutralize",
+        "policy_label": "largest+neutralize+stereo",
+        "same_canonical": true,
+        "same_inchikey": true,
+        "warning_a": "largest_fragment_selected",
+        "warning_b": null
+      },
+      {
+        "case": "salt",
+        "policy": "tautomer",
+        "policy_label": "largest+tautomer+stereo",
+        "same_canonical": false,
+        "same_inchikey": false,
+        "warning_a": "largest_fragment_selected",
+        "warning_b": null
+      },
+      {
+        "case": "salt",
+        "policy": "stereo_insensitive",
+        "policy_label": "largest+nostereo",
+        "same_canonical": false,
+        "same_inchikey": false,
+        "warning_a": "largest_fragment_selected",
+        "warning_b": null
+      },
+      {
+        "case": "salt",
+        "policy": "reject_multifragment",
+        "policy_label": "reject_multifragment+stereo",
+        "same_canonical": false,
+        "same_inchikey": false,
+        "warning_a": "multifragment_rejected",
+        "warning_b": null
+      },
+      {
+        "case": "tautomer",
+        "policy": "conservative",
+        "policy_label": "largest+stereo",
+        "same_canonical": false,
+        "same_inchikey": true,
+        "warning_a": null,
+        "warning_b": null
+      },
+      {
+        "case": "tautomer",
+        "policy": "neutralize",
+        "policy_label": "largest+neutralize+stereo",
+        "same_canonical": false,
+        "same_inchikey": true,
+        "warning_a": null,
+        "warning_b": null
+      },
+      {
+        "case": "tautomer",
+        "policy": "tautomer",
+        "policy_label": "largest+tautomer+stereo",
+        "same_canonical": true,
+        "same_inchikey": true,
+        "warning_a": null,
+        "warning_b": null
+      },
+      {
+        "case": "tautomer",
+        "policy": "stereo_insensitive",
+        "policy_label": "largest+nostereo",
+        "same_canonical": false,
+        "same_inchikey": true,
+        "warning_a": null,
+        "warning_b": null
+      },
+      {
+        "case": "tautomer",
+        "policy": "reject_multifragment",
+        "policy_label": "reject_multifragment+stereo",
+        "same_canonical": false,
+        "same_inchikey": true,
+        "warning_a": null,
+        "warning_b": null
+      },
+      {
+        "case": "stereo",
+        "policy": "conservative",
+        "policy_label": "largest+stereo",
+        "same_canonical": false,
+        "same_inchikey": false,
+        "warning_a": null,
+        "warning_b": null
+      },
+      {
+        "case": "stereo",
+        "policy": "neutralize",
+        "policy_label": "largest+neutralize+stereo",
+        "same_canonical": false,
+        "same_inchikey": false,
+        "warning_a": null,
+        "warning_b": null
+      },
+      {
+        "case": "stereo",
+        "policy": "tautomer",
+        "policy_label": "largest+tautomer+stereo",
+        "same_canonical": false,
+        "same_inchikey": false,
+        "warning_a": "tautomer_skipped_to_preserve_stereo",
+        "warning_b": "tautomer_skipped_to_preserve_stereo"
+      },
+      {
+        "case": "stereo",
+        "policy": "stereo_insensitive",
+        "policy_label": "largest+nostereo",
+        "same_canonical": true,
+        "same_inchikey": true,
+        "warning_a": null,
+        "warning_b": null
+      },
+      {
+        "case": "stereo",
+        "policy": "reject_multifragment",
+        "policy_label": "reject_multifragment+stereo",
+        "same_canonical": false,
+        "same_inchikey": false,
+        "warning_a": null,
+        "warning_b": null
+      },
+      {
+        "case": "multifragment",
+        "policy": "conservative",
+        "policy_label": "largest+stereo",
+        "same_canonical": true,
+        "same_inchikey": true,
+        "warning_a": "largest_fragment_selected",
+        "warning_b": null
+      },
+      {
+        "case": "multifragment",
+        "policy": "neutralize",
+        "policy_label": "largest+neutralize+stereo",
+        "same_canonical": true,
+        "same_inchikey": true,
+        "warning_a": "largest_fragment_selected",
+        "warning_b": null
+      },
+      {
+        "case": "multifragment",
+        "policy": "tautomer",
+        "policy_label": "largest+tautomer+stereo",
+        "same_canonical": true,
+        "same_inchikey": true,
+        "warning_a": "largest_fragment_selected",
+        "warning_b": null
+      },
+      {
+        "case": "multifragment",
+        "policy": "stereo_insensitive",
+        "policy_label": "largest+nostereo",
+        "same_canonical": true,
+        "same_inchikey": true,
+        "warning_a": "largest_fragment_selected",
+        "warning_b": null
+      },
+      {
+        "case": "multifragment",
+        "policy": "reject_multifragment",
+        "policy_label": "reject_multifragment+stereo",
+        "same_canonical": false,
+        "same_inchikey": false,
+        "warning_a": "multifragment_rejected",
+        "warning_b": null
+      }
+    ]
+  },
+  "dbms_concurrency": {
+    "fingerprint_cache_rss_delta_bytes": 8683520,
+    "left_rows": 10000,
+    "logical_pairs": 20000000,
+    "lookup_concurrency_rows": [
+      {
+        "candidate_rows_per_s": 3466930.5187703944,
+        "candidate_rows_returned": 400000,
+        "lookup_elapsed_s": 0.11537583399331197,
+        "lookup_queries_per_s": 17334.652593851974,
+        "workers": 1
+      },
+      {
+        "candidate_rows_per_s": 1900979.5618949833,
+        "candidate_rows_returned": 400000,
+        "lookup_elapsed_s": 0.21041783300461248,
+        "lookup_queries_per_s": 9504.897809474916,
+        "workers": 2
+      },
+      {
+        "candidate_rows_per_s": 602436.1765937476,
+        "candidate_rows_returned": 400000,
+        "lookup_elapsed_s": 0.6639707499998622,
+        "lookup_queries_per_s": 3012.180882968738,
+        "workers": 4
+      },
+      {
+        "candidate_rows_per_s": 99811.60661553069,
+        "candidate_rows_returned": 400000,
+        "lookup_elapsed_s": 4.007549959002063,
+        "lookup_queries_per_s": 499.0580330776534,
+        "workers": 8
+      }
+    ],
+    "pair_reduction": 0.98,
+    "physical_scored_pairs": 400000,
+    "query_plan": [
+      "SEARCH left_records USING INDEX idx_ahr_block (block_key=?)"
+    ],
+    "right_rows": 2000,
+    "rss_after_fingerprint_cache_bytes": 144654336,
+    "rss_before_fingerprint_cache_bytes": 135970816,
+    "scope": "Portable SQLite B-tree blocking plus a separately profiled RDKit bulk kernel. The concurrency profile intentionally isolates read-only DBMS lookup; it is not a native vectorized/columnar engine implementation. RSS is recorded when psutil is available.",
+    "single_thread_bulk_kernel_s": 0.19021212501684204,
+    "single_thread_bulk_pairs_per_s": 2102915.363384866,
+    "sqlite_build_s": 0.009941875003278255,
+    "sqlite_file_bytes": 958464
+  },
+  "natural_target_drift": {
+    "alias_modes": {
+      "randomized": 282,
+      "stereo_stripped": 198
+    },
+    "easy_targets": [
+      "P15056",
+      "P36888",
+      "Q9JI35"
+    ],
+    "hard_targets": [
+      "P00918",
+      "P51449",
+      "Q8K4Z4"
+    ],
+    "natural_stratum_warning": true,
+    "recommended_mitigation": {
+      "action": "VERIFY-ALL-RECALIBRATE",
+      "force_verify_all": true,
+      "reason": "proxy score or ambiguity changed",
+      "require_local_recalibration": true,
+      "tighten_qualifiers": false
+    },
+    "same_mixture_false_warning_rate": 0.0,
+    "same_mixture_mean_max_ks": 0.08263888888888889,
+    "scope": "Uses real BindingDB molecules/target composition; source-view aliasing remains controlled, so this is a natural-molecule/target drift stress rather than a fully natural multi-source gold standard.",
+    "stats": [
+      {
+        "cal_mean": 0.9920176090625978,
+        "exec_mean": 0.9539188110701997,
+        "feature": "top_score",
+        "ks": 0.21666666666666667,
+        "p": 0.0004096348359562848,
+        "warning": true
+      },
+      {
+        "cal_mean": 0.3254308227510042,
+        "exec_mean": 0.2818158704069515,
+        "feature": "top_margin",
+        "ks": 0.1111111111111111,
+        "p": 0.21682153886258185,
+        "warning": false
+      },
+      {
+        "cal_mean": 60.0,
+        "exec_mean": 60.0,
+        "feature": "candidate_count",
+        "ks": 0.0,
+        "p": 1.0,
+        "warning": false
+      },
+      {
+        "cal_mean": 60.0,
+        "exec_mean": 60.0,
+        "feature": "block_size",
+        "ks": 0.0,
+        "p": 1.0,
+        "warning": false
+      }
+    ],
+    "target_difficulty": [
+      [
+        0.016666666666666666,
+        "Q9JI35"
+      ],
+      [
+        0.06666666666666667,
+        "P15056"
+      ],
+      [
+        0.2,
+        "P36888"
+      ],
+      [
+        0.21666666666666667,
+        "P10721"
+      ],
+      [
+        0.35,
+        "P24941"
+      ],
+      [
+        0.6166666666666667,
+        "P00918"
+      ],
+      [
+        0.85,
+        "P51449"
+      ],
+      [
+        0.9833333333333333,
+        "Q8K4Z4"
+      ]
+    ]
+  },
+  "noisy_oracle": {
+    "budget_rows": [
+      {
+        "atomic_calls": 6,
+        "budget_exhausted_queries": 16,
+        "cap": 6,
+        "fdr": 0.0,
+        "precision": 1.0,
+        "recall": 0.975,
+        "unmatched": 31
+      },
+      {
+        "atomic_calls": 18,
+        "budget_exhausted_queries": 14,
+        "cap": 18,
+        "fdr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unmatched": 30
+      },
+      {
+        "atomic_calls": 36,
+        "budget_exhausted_queries": 11,
+        "cap": 36,
+        "fdr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unmatched": 30
+      },
+      {
+        "atomic_calls": 72,
+        "budget_exhausted_queries": 5,
+        "cap": 72,
+        "fdr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unmatched": 30
+      },
+      {
+        "atomic_calls": 99,
+        "budget_exhausted_queries": 0,
+        "cap": null,
+        "fdr": 0.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unmatched": 30
+      }
+    ],
+    "claim_boundary": "Injected oracle errors are independent Bernoulli flips. Majority voting does not protect against correlated or systematically biased oracle errors.",
+    "deployment_model": [
+      "Curated cross-reference or expert adjudication: high precision, high unit cost.",
+      "Model/ensemble verification: scalable, but correlated errors weaken repeated-vote gains.",
+      "Experimental labels: strongest domain evidence but generally too slow for online join control."
+    ],
+    "forced_ambiguous_budget_rows": [
+      {
+        "atomic_calls": 3,
+        "budget_exhausted_queries": 3,
+        "cap": 3,
+        "precision": 1.0,
+        "recall": 0.5,
+        "unmatched": 3
+      },
+      {
+        "atomic_calls": 6,
+        "budget_exhausted_queries": 2,
+        "cap": 6,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "unmatched": 2
+      },
+      {
+        "atomic_calls": 9,
+        "budget_exhausted_queries": 1,
+        "cap": 9,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "unmatched": 1
+      },
+      {
+        "atomic_calls": 12,
+        "budget_exhausted_queries": 1,
+        "cap": 12,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "unmatched": 1
+      },
+      {
+        "atomic_calls": 15,
+        "budget_exhausted_queries": 0,
+        "cap": 15,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unmatched": 0
+      },
+      {
+        "atomic_calls": 15,
+        "budget_exhausted_queries": 0,
+        "cap": null,
+        "precision": 1.0,
+        "recall": 1.0,
+        "unmatched": 0
+      }
+    ],
+    "rows": [
+      {
+        "atomic_oracle_calls_mean": 33,
+        "fdr_mean": 0.0,
+        "noise": 0.0,
+        "precision_mean": 1.0,
+        "recall_mean": 1.0,
+        "vote_disagreements_mean": 0,
+        "votes": 1
+      },
+      {
+        "atomic_oracle_calls_mean": 99,
+        "fdr_mean": 0.0,
+        "noise": 0.0,
+        "precision_mean": 1.0,
+        "recall_mean": 1.0,
+        "vote_disagreements_mean": 0,
+        "votes": 3
+      },
+      {
+        "atomic_oracle_calls_mean": 165,
+        "fdr_mean": 0.0,
+        "noise": 0.0,
+        "precision_mean": 1.0,
+        "recall_mean": 1.0,
+        "vote_disagreements_mean": 0,
+        "votes": 5
+      },
+      {
+        "atomic_oracle_calls_mean": 32.125,
+        "fdr_mean": 0.05116700465271792,
+        "noise": 0.05,
+        "precision_mean": 0.948832995347282,
+        "recall_mean": 0.996875,
+        "vote_disagreements_mean": 0,
+        "votes": 1
+      },
+      {
+        "atomic_oracle_calls_mean": 98.625,
+        "fdr_mean": 0.004500580720092915,
+        "noise": 0.05,
+        "precision_mean": 0.995499419279907,
+        "recall_mean": 1.0,
+        "vote_disagreements_mean": 4.25,
+        "votes": 3
+      },
+      {
+        "atomic_oracle_calls_mean": 164.6875,
+        "fdr_mean": 0.003048780487804878,
+        "noise": 0.05,
+        "precision_mean": 0.9969512195121951,
+        "recall_mean": 1.0,
+        "vote_disagreements_mean": 7.25,
+        "votes": 5
+      },
+      {
+        "atomic_oracle_calls_mean": 31.375,
+        "fdr_mean": 0.08109975755910304,
+        "noise": 0.1,
+        "precision_mean": 0.918900242440897,
+        "recall_mean": 0.9953125,
+        "vote_disagreements_mean": 0,
+        "votes": 1
+      },
+      {
+        "atomic_oracle_calls_mean": 97.5,
+        "fdr_mean": 0.020838397752748292,
+        "noise": 0.1,
+        "precision_mean": 0.9791616022472517,
+        "recall_mean": 1.0,
+        "vote_disagreements_mean": 8.4375,
+        "votes": 3
+      },
+      {
+        "atomic_oracle_calls_mean": 165,
+        "fdr_mean": 0.006097560975609756,
+        "noise": 0.1,
+        "precision_mean": 0.9939024390243902,
+        "recall_mean": 1.0,
+        "vote_disagreements_mean": 13.0625,
+        "votes": 5
+      },
+      {
+        "atomic_oracle_calls_mean": 30.5625,
+        "fdr_mean": 0.12759223178042964,
+        "noise": 0.2,
+        "precision_mean": 0.8724077682195703,
+        "recall_mean": 0.990625,
+        "vote_disagreements_mean": 0,
+        "votes": 1
+      },
+      {
+        "atomic_oracle_calls_mean": 93.9375,
+        "fdr_mean": 0.07511741145083625,
+        "noise": 0.2,
+        "precision_mean": 0.9248825885491637,
+        "recall_mean": 1.0,
+        "vote_disagreements_mean": 13.625,
+        "votes": 3
+      },
+      {
+        "atomic_oracle_calls_mean": 161.5625,
+        "fdr_mean": 0.042853428949571885,
+        "noise": 0.2,
+        "precision_mean": 0.9571465710504281,
+        "recall_mean": 0.9984375,
+        "vote_disagreements_mean": 21,
+        "votes": 5
+      }
+    ]
+  },
+  "official_baseline_registry": [
+    {
+      "applicability": "strong structured-ER framework; chemistry fields require an adapted comparison setup",
+      "executed_in_frozen_artifact": false,
+      "installed_here": false,
+      "name": "Splink",
+      "official_artifact": "https://github.com/moj-analytical-services/splink",
+      "reason_not_executed": "not vendored; package/network availability is intentionally external to the frozen artifact",
+      "task_semantics": "Fellegi-Sunter probabilistic record linkage with blocking and EM-style estimation"
+    },
+    {
+      "applicability": "strong learned ER framework; requires labeled training pairs and adapted chemistry comparators",
+      "executed_in_frozen_artifact": false,
+      "installed_here": false,
+      "name": "Dedupe",
+      "official_artifact": "https://github.com/dedupeio/dedupe",
+      "reason_not_executed": "not vendored; package/network availability is intentionally external to the frozen artifact",
+      "task_semantics": "active-learning / learned record linkage and entity resolution"
+    },
+    {
+      "applicability": "architectural semantic-operator comparator; requires its LLM/embedding stack and NL predicate",
+      "executed_in_frozen_artifact": false,
+      "installed_here": false,
+      "name": "LOTUS",
+      "official_artifact": "https://github.com/stanford-futuredata/lotus",
+      "reason_not_executed": "official environment/model dependencies are not vendored in the frozen artifact",
+      "task_semantics": "LLM semantic operators including joins with accuracy/cost optimization"
+    },
+    {
+      "applicability": "benchmark context rather than a chemistry-native correspondence engine",
+      "executed_in_frozen_artifact": false,
+      "installed_here": false,
+      "name": "SemBench",
+      "official_artifact": "https://sembench.org/",
+      "reason_not_executed": "the artifact provides a SemBench-style local control; it does not claim an official SemBench run",
+      "task_semantics": "benchmark harness for semantic data-processing engines and query operators"
+    },
+    {
+      "applicability": "statistical semantic-join comparator; predicate semantics differ from chemical identity",
+      "executed_in_frozen_artifact": false,
+      "installed_here": false,
+      "name": "FDJ",
+      "official_artifact": "paper artifact / authors' maintained implementation when available",
+      "reason_not_executed": "official implementation is not vendored in the frozen artifact",
+      "task_semantics": "featurized-decomposition semantic join with statistical guarantees"
+    },
+    {
+      "applicability": "strategy-routing comparator; requires LLM advisor/embedding or classifier backend",
+      "executed_in_frozen_artifact": false,
+      "installed_here": false,
+      "name": "SemJoin",
+      "official_artifact": "authors' implementation when available",
+      "reason_not_executed": "official implementation is not vendored in the frozen artifact",
+      "task_semantics": "agent-routed cluster/classifier semantic join"
+    },
+    {
+      "applicability": "join-discovery comparator rather than correspondence materialization under scientific qualifiers",
+      "executed_in_frozen_artifact": false,
+      "installed_here": false,
+      "name": "MosaicJoin",
+      "official_artifact": "authors' implementation when available",
+      "reason_not_executed": "official implementation is not vendored in the frozen artifact",
+      "task_semantics": "compact semantic sketches for value-level join discovery"
+    }
+  ],
+  "proxy_and_er": {
+    "alias_modes": {
+      "randomized": 35,
+      "stereo_stripped": 13
+    },
+    "calibration_queries": 12,
+    "evaluation_queries": 36,
+    "public_dataset": "BindingDB_Kd",
+    "rows": [
+      {
+        "elapsed_s": 0.18748483300441876,
+        "mrr": 1.0,
+        "name": "Morgan-2D",
+        "pairs_scored": 432,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "top1_accuracy": 1.0
+      },
+      {
+        "elapsed_s": 1.5458107910235412,
+        "mrr": 0.9652777777777778,
+        "name": "USRCAT-1conf",
+        "pairs_scored": 432,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "top1_accuracy": 0.9444444444444444
+      },
+      {
+        "elapsed_s": 6.073964957962744,
+        "mrr": 1.0,
+        "name": "USRCAT-4conf",
+        "pairs_scored": 432,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "top1_accuracy": 1.0
+      },
+      {
+        "elapsed_s": 0.23812691698549315,
+        "mrr": 1.0,
+        "name": "Supervised-ER",
+        "pairs_scored": 432,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "top1_accuracy": 1.0
+      },
+      {
+        "elapsed_s": 0.18701474997214973,
+        "mrr": 0.9861111111111112,
+        "name": "Fellegi-Sunter-local",
+        "pairs_scored": 432,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "top1_accuracy": 0.9722222222222222
+      },
+      {
+        "elapsed_s": 0.020168041985016316,
+        "mrr": 1.0,
+        "name": "TFIDF-SemBench-style-local",
+        "pairs_scored": 432,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0,
+        "top1_accuracy": 1.0
+      }
+    ],
+    "rows_total": 48,
+    "scope": "CPU-only reduced public BindingDB proxy/ER robustness subset. Supervised-ER and TFIDF are local controls; they are not official Splink/Dedupe/LOTUS/SemBench reproductions.",
+    "targets": 4
+  },
+  "seed": 17,
+  "version": "v9"
+}

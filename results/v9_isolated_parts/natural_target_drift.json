@@ -1,0 +1,95 @@
+{
+  "alias_modes": {
+    "randomized": 282,
+    "stereo_stripped": 198
+  },
+  "easy_targets": [
+    "P15056",
+    "P36888",
+    "Q9JI35"
+  ],
+  "hard_targets": [
+    "P00918",
+    "P51449",
+    "Q8K4Z4"
+  ],
+  "natural_stratum_warning": true,
+  "recommended_mitigation": {
+    "action": "VERIFY-ALL-RECALIBRATE",
+    "force_verify_all": true,
+    "reason": "proxy score or ambiguity changed",
+    "require_local_recalibration": true,
+    "tighten_qualifiers": false
+  },
+  "same_mixture_false_warning_rate": 0.0,
+  "same_mixture_mean_max_ks": 0.08263888888888889,
+  "scope": "Uses real BindingDB molecules/target composition; source-view aliasing remains controlled, so this is a natural-molecule/target drift stress rather than a fully natural multi-source gold standard.",
+  "stats": [
+    {
+      "cal_mean": 0.9920176090625978,
+      "exec_mean": 0.9539188110701997,
+      "feature": "top_score",
+      "ks": 0.21666666666666667,
+      "p": 0.0004096348359562848,
+      "warning": true
+    },
+    {
+      "cal_mean": 0.3254308227510042,
+      "exec_mean": 0.2818158704069515,
+      "feature": "top_margin",
+      "ks": 0.1111111111111111,
+      "p": 0.21682153886258185,
+      "warning": false
+    },
+    {
+      "cal_mean": 60.0,
+      "exec_mean": 60.0,
+      "feature": "candidate_count",
+      "ks": 0.0,
+      "p": 1.0,
+      "warning": false
+    },
+    {
+      "cal_mean": 60.0,
+      "exec_mean": 60.0,
+      "feature": "block_size",
+      "ks": 0.0,
+      "p": 1.0,
+      "warning": false
+    }
+  ],
+  "target_difficulty": [
+    [
+      0.016666666666666666,
+      "Q9JI35"
+    ],
+    [
+      0.06666666666666667,
+      "P15056"
+    ],
+    [
+      0.2,
+      "P36888"
+    ],
+    [
+      0.21666666666666667,
+      "P10721"
+    ],
+    [
+      0.35,
+      "P24941"
+    ],
+    [
+      0.6166666666666667,
+      "P00918"
+    ],
+    [
+      0.85,
+      "P51449"
+    ],
+    [
+      0.9833333333333333,
+      "Q8K4Z4"
+    ]
+  ]
+}

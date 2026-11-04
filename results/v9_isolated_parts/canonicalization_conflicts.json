@@ -1,0 +1,193 @@
+{
+  "policy": "Canonicalization transformations are identity-policy choices. A materialized correspondence carries the policy label/hash so downstream retrieval can distinguish policy-sensitive links.",
+  "provenance_fields": [
+    "canonicalization_policy",
+    "join_contract_hash",
+    "join_method",
+    "join_verified",
+    "oracle_consensus_checks",
+    "oracle_vote_disagreements"
+  ],
+  "rows": [
+    {
+      "case": "salt",
+      "policy": "conservative",
+      "policy_label": "largest+stereo",
+      "same_canonical": false,
+      "same_inchikey": false,
+      "warning_a": "largest_fragment_selected",
+      "warning_b": null
+    },
+    {
+      "case": "salt",
+      "policy": "neutralize",
+      "policy_label": "largest+neutralize+stereo",
+      "same_canonical": true,
+      "same_inchikey": true,
+      "warning_a": "largest_fragment_selected",
+      "warning_b": null
+    },
+    {
+      "case": "salt",
+      "policy": "tautomer",
+      "policy_label": "largest+tautomer+stereo",
+      "same_canonical": false,
+      "same_inchikey": false,
+      "warning_a": "largest_fragment_selected",
+      "warning_b": null
+    },
+    {
+      "case": "salt",
+      "policy": "stereo_insensitive",
+      "policy_label": "largest+nostereo",
+      "same_canonical": false,
+      "same_inchikey": false,
+      "warning_a": "largest_fragment_selected",
+      "warning_b": null
+    },
+    {
+      "case": "salt",
+      "policy": "reject_multifragment",
+      "policy_label": "reject_multifragment+stereo",
+      "same_canonical": false,
+      "same_inchikey": false,
+      "warning_a": "multifragment_rejected",
+      "warning_b": null
+    },
+    {
+      "case": "tautomer",
+      "policy": "conservative",
+      "policy_label": "largest+stereo",
+      "same_canonical": false,
+      "same_inchikey": true,
+      "warning_a": null,
+      "warning_b": null
+    },
+    {
+      "case": "tautomer",
+      "policy": "neutralize",
+      "policy_label": "largest+neutralize+stereo",
+      "same_canonical": false,
+      "same_inchikey": true,
+      "warning_a": null,
+      "warning_b": null
+    },
+    {
+      "case": "tautomer",
+      "policy": "tautomer",
+      "policy_label": "largest+tautomer+stereo",
+      "same_canonical": true,
+      "same_inchikey": true,
+      "warning_a": null,
+      "warning_b": null
+    },
+    {
+      "case": "tautomer",
+      "policy": "stereo_insensitive",
+      "policy_label": "largest+nostereo",
+      "same_canonical": false,
+      "same_inchikey": true,
+      "warning_a": null,
+      "warning_b": null
+    },
+    {
+      "case": "tautomer",
+      "policy": "reject_multifragment",
+      "policy_label": "reject_multifragment+stereo",
+      "same_canonical": false,
+      "same_inchikey": true,
+      "warning_a": null,
+      "warning_b": null
+    },
+    {
+      "case": "stereo",
+      "policy": "conservative",
+      "policy_label": "largest+stereo",
+      "same_canonical": false,
+      "same_inchikey": false,
+      "warning_a": null,
+      "warning_b": null
+    },
+    {
+      "case": "stereo",
+      "policy": "neutralize",
+      "policy_label": "largest+neutralize+stereo",
+      "same_canonical": false,
+      "same_inchikey": false,
+      "warning_a": null,
+      "warning_b": null
+    },
+    {
+      "case": "stereo",
+      "policy": "tautomer",
+      "policy_label": "largest+tautomer+stereo",
+      "same_canonical": false,
+      "same_inchikey": false,
+      "warning_a": "tautomer_skipped_to_preserve_stereo",
+      "warning_b": "tautomer_skipped_to_preserve_stereo"
+    },
+    {
+      "case": "stereo",
+      "policy": "stereo_insensitive",
+      "policy_label": "largest+nostereo",
+      "same_canonical": true,
+      "same_inchikey": true,
+      "warning_a": null,
+      "warning_b": null
+    },
+    {
+      "case": "stereo",
+      "policy": "reject_multifragment",
+      "policy_label": "reject_multifragment+stereo",
+      "same_canonical": false,
+      "same_inchikey": false,
+      "warning_a": null,
+      "warning_b": null
+    },
+    {
+      "case": "multifragment",
+      "policy": "conservative",
+      "policy_label": "largest+stereo",
+      "same_canonical": true,
+      "same_inchikey": true,
+      "warning_a": "largest_fragment_selected",
+      "warning_b": null
+    },
+    {
+      "case": "multifragment",
+      "policy": "neutralize",
+      "policy_label": "largest+neutralize+stereo",
+      "same_canonical": true,
+      "same_inchikey": true,
+      "warning_a": "largest_fragment_selected",
+      "warning_b": null
+    },
+    {
+      "case": "multifragment",
+      "policy": "tautomer",
+      "policy_label": "largest+tautomer+stereo",
+      "same_canonical": true,
+      "same_inchikey": true,
+      "warning_a": "largest_fragment_selected",
+      "warning_b": null
+    },
+    {
+      "case": "multifragment",
+      "policy": "stereo_insensitive",
+      "policy_label": "largest+nostereo",
+      "same_canonical": true,
+      "same_inchikey": true,
+      "warning_a": "largest_fragment_selected",
+      "warning_b": null
+    },
+    {
+      "case": "multifragment",
+      "policy": "reject_multifragment",
+      "policy_label": "reject_multifragment+stereo",
+      "same_canonical": false,
+      "same_inchikey": false,
+      "warning_a": "multifragment_rejected",
+      "warning_b": null
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "fingerprint_cache_rss_delta_bytes": 8667136,
+  "left_rows": 10000,
+  "logical_pairs": 20000000,
+  "lookup_concurrency_rows": [
+    {
+      "candidate_rows_per_s": 3442324.76592503,
+      "candidate_rows_returned": 400000,
+      "lookup_elapsed_s": 0.11620054097147658,
+      "lookup_queries_per_s": 17211.62382962515,
+      "workers": 1
+    },
+    {
+      "candidate_rows_per_s": 1924521.0908740887,
+      "candidate_rows_returned": 400000,
+      "lookup_elapsed_s": 0.20784391602501273,
+      "lookup_queries_per_s": 9622.605454370443,
+      "workers": 2
+    },
+    {
+      "candidate_rows_per_s": 617948.3881436232,
+      "candidate_rows_returned": 400000,
+      "lookup_elapsed_s": 0.6473032500362024,
+      "lookup_queries_per_s": 3089.7419407181164,
+      "workers": 4
+    },
+    {
+      "candidate_rows_per_s": 101407.71548878241,
+      "candidate_rows_returned": 400000,
+      "lookup_elapsed_s": 3.9444730420364067,
+      "lookup_queries_per_s": 507.03857744391206,
+      "workers": 8
+    }
+  ],
+  "pair_reduction": 0.98,
+  "physical_scored_pairs": 400000,
+  "query_plan": [
+    "SEARCH left_records USING INDEX idx_ahr_block (block_key=?)"
+  ],
+  "right_rows": 2000,
+  "rss_after_fingerprint_cache_bytes": 144572416,
+  "rss_before_fingerprint_cache_bytes": 135905280,
+  "scope": "Portable SQLite B-tree blocking plus a separately profiled RDKit bulk kernel. The concurrency profile intentionally isolates read-only DBMS lookup; it is not a native vectorized/columnar engine implementation. RSS is recorded when psutil is available.",
+  "single_thread_bulk_kernel_s": 0.1906819170108065,
+  "single_thread_bulk_pairs_per_s": 2097734.3120445493,
+  "sqlite_build_s": 0.01011437497800216,
+  "sqlite_file_bytes": 958464
+}

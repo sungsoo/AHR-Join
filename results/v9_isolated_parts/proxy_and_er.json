@@ -1,0 +1,68 @@
+{
+  "alias_modes": {
+    "randomized": 35,
+    "stereo_stripped": 13
+  },
+  "calibration_queries": 12,
+  "evaluation_queries": 36,
+  "public_dataset": "BindingDB_Kd",
+  "rows": [
+    {
+      "elapsed_s": 0.18748483300441876,
+      "mrr": 1.0,
+      "name": "Morgan-2D",
+      "pairs_scored": 432,
+      "recall_at_10": 1.0,
+      "recall_at_5": 1.0,
+      "top1_accuracy": 1.0
+    },
+    {
+      "elapsed_s": 1.5458107910235412,
+      "mrr": 0.9652777777777778,
+      "name": "USRCAT-1conf",
+      "pairs_scored": 432,
+      "recall_at_10": 1.0,
+      "recall_at_5": 1.0,
+      "top1_accuracy": 0.9444444444444444
+    },
+    {
+      "elapsed_s": 6.073964957962744,
+      "mrr": 1.0,
+      "name": "USRCAT-4conf",
+      "pairs_scored": 432,
+      "recall_at_10": 1.0,
+      "recall_at_5": 1.0,
+      "top1_accuracy": 1.0
+    },
+    {
+      "elapsed_s": 0.23812691698549315,
+      "mrr": 1.0,
+      "name": "Supervised-ER",
+      "pairs_scored": 432,
+      "recall_at_10": 1.0,
+      "recall_at_5": 1.0,
+      "top1_accuracy": 1.0
+    },
+    {
+      "elapsed_s": 0.18701474997214973,
+      "mrr": 0.9861111111111112,
+      "name": "Fellegi-Sunter-local",
+      "pairs_scored": 432,
+      "recall_at_10": 1.0,
+      "recall_at_5": 1.0,
+      "top1_accuracy": 0.9722222222222222
+    },
+    {
+      "elapsed_s": 0.020168041985016316,
+      "mrr": 1.0,
+      "name": "TFIDF-SemBench-style-local",
+      "pairs_scored": 432,
+      "recall_at_10": 1.0,
+      "recall_at_5": 1.0,
+      "top1_accuracy": 1.0
+    }
+  ],
+  "rows_total": 48,
+  "scope": "CPU-only reduced public BindingDB proxy/ER robustness subset. Supervised-ER and TFIDF are local controls; they are not official Splink/Dedupe/LOTUS/SemBench reproductions.",
+  "targets": 4
+}

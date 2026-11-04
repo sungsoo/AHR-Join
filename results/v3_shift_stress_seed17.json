@@ -1,0 +1,230 @@
+{
+  "seed": 17,
+  "difficulty_metric": "fraction_stereo_stripped_aliases",
+  "low_difficulty_targets": [
+    "Q9JI35",
+    "P15056",
+    "P27694",
+    "P48736",
+    "O00329",
+    "P07900",
+    "P36888",
+    "O00750"
+  ],
+  "high_difficulty_targets": [
+    "P06239",
+    "Q96GD4",
+    "P00918",
+    "P21731",
+    "P51449",
+    "Q8K4Z4",
+    "P17931",
+    "P55899"
+  ],
+  "target_difficulty": [
+    {
+      "target": "Q9JI35",
+      "stereo_fraction": 0.0
+    },
+    {
+      "target": "P15056",
+      "stereo_fraction": 0.08
+    },
+    {
+      "target": "P27694",
+      "stereo_fraction": 0.16
+    },
+    {
+      "target": "P48736",
+      "stereo_fraction": 0.16
+    },
+    {
+      "target": "O00329",
+      "stereo_fraction": 0.18
+    },
+    {
+      "target": "P07900",
+      "stereo_fraction": 0.18
+    },
+    {
+      "target": "P36888",
+      "stereo_fraction": 0.2
+    },
+    {
+      "target": "O00750",
+      "stereo_fraction": 0.24
+    },
+    {
+      "target": "P10721",
+      "stereo_fraction": 0.24
+    },
+    {
+      "target": "P42345",
+      "stereo_fraction": 0.26
+    },
+    {
+      "target": "P24941",
+      "stereo_fraction": 0.32
+    },
+    {
+      "target": "P31389",
+      "stereo_fraction": 0.36
+    },
+    {
+      "target": "P06239",
+      "stereo_fraction": 0.44
+    },
+    {
+      "target": "Q96GD4",
+      "stereo_fraction": 0.54
+    },
+    {
+      "target": "P00918",
+      "stereo_fraction": 0.68
+    },
+    {
+      "target": "P21731",
+      "stereo_fraction": 0.78
+    },
+    {
+      "target": "P51449",
+      "stereo_fraction": 0.86
+    },
+    {
+      "target": "Q8K4Z4",
+      "stereo_fraction": 0.98
+    },
+    {
+      "target": "P17931",
+      "stereo_fraction": 1.0
+    },
+    {
+      "target": "P55899",
+      "stereo_fraction": 1.0
+    }
+  ],
+  "cross_target_shift": {
+    "calibration_rows": 400,
+    "evaluation_rows": 400,
+    "selected_threshold": 0.2,
+    "contract_met": false,
+    "calibration_lower_bound": 0.9278424754944854,
+    "observed_candidate_coverage": 1.0,
+    "observed_residual_candidate_coverage": 1.0,
+    "calibration_scope": "residual",
+    "bound_procedure": "fixed_sequence",
+    "final_join": {
+      "precision": 0.974293059125964,
+      "recall": 0.9475,
+      "f1": 0.9607097591888466,
+      "correct": 379,
+      "predicted": 389
+    },
+    "decision": {
+      "topk": 5,
+      "targets": 8,
+      "mean_jaccard": 1.0,
+      "mean_recall_at_k": 1.0,
+      "mean_recall_at_1": 1.0,
+      "mean_recall_at_5": 1.0,
+      "mean_recall_at_10": 0.9625,
+      "mean_ndcg_at_10": 0.999411326241541
+    },
+    "total_oracle_calls": 127,
+    "shift_diagnostic": {
+      "calibration_n": 400,
+      "execution_n": 400,
+      "ks_stat": 0.4125,
+      "pvalue": 7.60618944770852e-31,
+      "calibration_mean_top_score": 0.9729971102358551,
+      "execution_mean_top_score": 0.8449823927407656,
+      "warning": true,
+      "threshold": 0.15,
+      "pvalue_threshold": 0.05,
+      "recommended_action": "RECALIBRATE_SHIFT"
+    }
+  },
+  "cross_target_shift_v20_mixture": {
+    "calibration_rows": 400,
+    "evaluation_rows": 400,
+    "selected_threshold": 0.6,
+    "contract_met": true,
+    "calibration_lower_bound": 0.9502961439768487,
+    "observed_candidate_coverage": 0.8425,
+    "observed_residual_candidate_coverage": 0.7224669603524229,
+    "calibration_scope": "mixture",
+    "bound_procedure": "bonferroni",
+    "final_join": {
+      "precision": 0.9851632047477745,
+      "recall": 0.83,
+      "f1": 0.9009497964721845,
+      "correct": 332,
+      "predicted": 337
+    },
+    "decision": {
+      "topk": 5,
+      "targets": 8,
+      "mean_jaccard": 0.875,
+      "mean_recall_at_k": 0.875,
+      "mean_recall_at_1": 0.875,
+      "mean_recall_at_5": 0.875,
+      "mean_recall_at_10": 0.875,
+      "mean_ndcg_at_10": 0.8750000000000002
+    },
+    "total_oracle_calls": 70,
+    "shift_diagnostic": {
+      "calibration_n": 400,
+      "execution_n": 400,
+      "ks_stat": 0.4125,
+      "pvalue": 7.60618944770852e-31,
+      "calibration_mean_top_score": 0.9729971102358551,
+      "execution_mean_top_score": 0.8449823927407656,
+      "warning": true,
+      "threshold": 0.15,
+      "pvalue_threshold": 0.05,
+      "recommended_action": "RECALIBRATE_SHIFT"
+    }
+  },
+  "after_target_local_recalibration": {
+    "calibration_rows": 120,
+    "evaluation_rows": 280,
+    "selected_threshold": 0.4,
+    "contract_met": true,
+    "calibration_lower_bound": 0.9627893239384198,
+    "observed_candidate_coverage": 0.9928571428571429,
+    "observed_residual_candidate_coverage": 0.9864864864864865,
+    "calibration_scope": "residual",
+    "bound_procedure": "fixed_sequence",
+    "final_join": {
+      "precision": 0.9816849816849816,
+      "recall": 0.9571428571428572,
+      "f1": 0.969258589511754,
+      "correct": 268,
+      "predicted": 273
+    },
+    "decision": {
+      "topk": 5,
+      "targets": 8,
+      "mean_jaccard": 1.0,
+      "mean_recall_at_k": 1.0,
+      "mean_recall_at_1": 1.0,
+      "mean_recall_at_5": 1.0,
+      "mean_recall_at_10": 0.9625,
+      "mean_ndcg_at_10": 0.9987312887192296
+    },
+    "total_oracle_calls": 177,
+    "shift_diagnostic": {
+      "calibration_n": 120,
+      "execution_n": 280,
+      "ks_stat": 0.1392857142857143,
+      "pvalue": 0.0702179047073699,
+      "calibration_mean_top_score": 0.8296691578955621,
+      "execution_mean_top_score": 0.8515452076744241,
+      "warning": false,
+      "threshold": 0.15,
+      "pvalue_threshold": 0.05,
+      "recommended_action": "PROCEED"
+    }
+  },
+  "interpretation": "Candidate-coverage certification requires exchangeability. The label-free KS diagnostic is a warning, not a new guarantee."
+}

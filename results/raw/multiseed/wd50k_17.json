@@ -1,0 +1,10 @@
+{
+  "dataset": "WD50K(100) test statements",
+  "statements": 5297,
+  "duplicate_triple_groups": 211,
+  "evaluation_queries": 470,
+  "entity_only_expected_accuracy": 0.44893617021276594,
+  "qualifier_aware_expected_accuracy": 0.8154255319148936,
+  "absolute_gain": 0.3664893617021277,
+  "seed": 17
+}

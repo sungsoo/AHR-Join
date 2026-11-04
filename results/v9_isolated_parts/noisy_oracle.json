@@ -1,0 +1,215 @@
+{
+  "budget_rows": [
+    {
+      "atomic_calls": 6,
+      "budget_exhausted_queries": 16,
+      "cap": 6,
+      "fdr": 0.0,
+      "precision": 1.0,
+      "recall": 0.975,
+      "unmatched": 31
+    },
+    {
+      "atomic_calls": 18,
+      "budget_exhausted_queries": 14,
+      "cap": 18,
+      "fdr": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "unmatched": 30
+    },
+    {
+      "atomic_calls": 36,
+      "budget_exhausted_queries": 11,
+      "cap": 36,
+      "fdr": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "unmatched": 30
+    },
+    {
+      "atomic_calls": 72,
+      "budget_exhausted_queries": 5,
+      "cap": 72,
+      "fdr": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "unmatched": 30
+    },
+    {
+      "atomic_calls": 99,
+      "budget_exhausted_queries": 0,
+      "cap": null,
+      "fdr": 0.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "unmatched": 30
+    }
+  ],
+  "claim_boundary": "Injected oracle errors are independent Bernoulli flips. Majority voting does not protect against correlated or systematically biased oracle errors.",
+  "deployment_model": [
+    "Curated cross-reference or expert adjudication: high precision, high unit cost.",
+    "Model/ensemble verification: scalable, but correlated errors weaken repeated-vote gains.",
+    "Experimental labels: strongest domain evidence but generally too slow for online join control."
+  ],
+  "forced_ambiguous_budget_rows": [
+    {
+      "atomic_calls": 3,
+      "budget_exhausted_queries": 3,
+      "cap": 3,
+      "precision": 1.0,
+      "recall": 0.5,
+      "unmatched": 3
+    },
+    {
+      "atomic_calls": 6,
+      "budget_exhausted_queries": 2,
+      "cap": 6,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "unmatched": 2
+    },
+    {
+      "atomic_calls": 9,
+      "budget_exhausted_queries": 1,
+      "cap": 9,
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "unmatched": 1
+    },
+    {
+      "atomic_calls": 12,
+      "budget_exhausted_queries": 1,
+      "cap": 12,
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "unmatched": 1
+    },
+    {
+      "atomic_calls": 15,
+      "budget_exhausted_queries": 0,
+      "cap": 15,
+      "precision": 1.0,
+      "recall": 1.0,
+      "unmatched": 0
+    },
+    {
+      "atomic_calls": 15,
+      "budget_exhausted_queries": 0,
+      "cap": null,
+      "precision": 1.0,
+      "recall": 1.0,
+      "unmatched": 0
+    }
+  ],
+  "rows": [
+    {
+      "atomic_oracle_calls_mean": 33,
+      "fdr_mean": 0.0,
+      "noise": 0.0,
+      "precision_mean": 1.0,
+      "recall_mean": 1.0,
+      "vote_disagreements_mean": 0,
+      "votes": 1
+    },
+    {
+      "atomic_oracle_calls_mean": 99,
+      "fdr_mean": 0.0,
+      "noise": 0.0,
+      "precision_mean": 1.0,
+      "recall_mean": 1.0,
+      "vote_disagreements_mean": 0,
+      "votes": 3
+    },
+    {
+      "atomic_oracle_calls_mean": 165,
+      "fdr_mean": 0.0,
+      "noise": 0.0,
+      "precision_mean": 1.0,
+      "recall_mean": 1.0,
+      "vote_disagreements_mean": 0,
+      "votes": 5
+    },
+    {
+      "atomic_oracle_calls_mean": 32.125,
+      "fdr_mean": 0.05116700465271792,
+      "noise": 0.05,
+      "precision_mean": 0.948832995347282,
+      "recall_mean": 0.996875,
+      "vote_disagreements_mean": 0,
+      "votes": 1
+    },
+    {
+      "atomic_oracle_calls_mean": 98.625,
+      "fdr_mean": 0.004500580720092915,
+      "noise": 0.05,
+      "precision_mean": 0.995499419279907,
+      "recall_mean": 1.0,
+      "vote_disagreements_mean": 4.25,
+      "votes": 3
+    },
+    {
+      "atomic_oracle_calls_mean": 164.6875,
+      "fdr_mean": 0.003048780487804878,
+      "noise": 0.05,
+      "precision_mean": 0.9969512195121951,
+      "recall_mean": 1.0,
+      "vote_disagreements_mean": 7.25,
+      "votes": 5
+    },
+    {
+      "atomic_oracle_calls_mean": 31.375,
+      "fdr_mean": 0.08109975755910304,
+      "noise": 0.1,
+      "precision_mean": 0.918900242440897,
+      "recall_mean": 0.9953125,
+      "vote_disagreements_mean": 0,
+      "votes": 1
+    },
+    {
+      "atomic_oracle_calls_mean": 97.5,
+      "fdr_mean": 0.020838397752748292,
+      "noise": 0.1,
+      "precision_mean": 0.9791616022472517,
+      "recall_mean": 1.0,
+      "vote_disagreements_mean": 8.4375,
+      "votes": 3
+    },
+    {
+      "atomic_oracle_calls_mean": 165,
+      "fdr_mean": 0.006097560975609756,
+      "noise": 0.1,
+      "precision_mean": 0.9939024390243902,
+      "recall_mean": 1.0,
+      "vote_disagreements_mean": 13.0625,
+      "votes": 5
+    },
+    {
+      "atomic_oracle_calls_mean": 30.5625,
+      "fdr_mean": 0.12759223178042964,
+      "noise": 0.2,
+      "precision_mean": 0.8724077682195703,
+      "recall_mean": 0.990625,
+      "vote_disagreements_mean": 0,
+      "votes": 1
+    },
+    {
+      "atomic_oracle_calls_mean": 93.9375,
+      "fdr_mean": 0.07511741145083625,
+      "noise": 0.2,
+      "precision_mean": 0.9248825885491637,
+      "recall_mean": 1.0,
+      "vote_disagreements_mean": 13.625,
+      "votes": 3
+    },
+    {
+      "atomic_oracle_calls_mean": 161.5625,
+      "fdr_mean": 0.042853428949571885,
+      "noise": 0.2,
+      "precision_mean": 0.9571465710504281,
+      "recall_mean": 0.9984375,
+      "vote_disagreements_mean": 21,
+      "votes": 5
+    }
+  ]
+}

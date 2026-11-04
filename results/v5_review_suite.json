@@ -1,0 +1,216 @@
+{
+  "blocking_baselines": {
+    "SparseSignatureBlocker": {
+      "name": "SparseSignatureBlocker",
+      "recall": 1.0,
+      "precision": 0.2,
+      "reduction_ratio": 0.9242424242424242,
+      "mean_candidates": 5.0,
+      "pairs_emitted": 330,
+      "queries": 66
+    },
+    "DenseDescriptorBlocker": {
+      "name": "DenseDescriptorBlocker",
+      "recall": 0.45454545454545453,
+      "precision": 0.09090909090909091,
+      "reduction_ratio": 0.9242424242424242,
+      "mean_candidates": 5.0,
+      "pairs_emitted": 330,
+      "queries": 66
+    },
+    "DenseNgramBlocker": {
+      "name": "DenseNgramBlocker",
+      "recall": 1.0,
+      "precision": 0.2,
+      "reduction_ratio": 0.9242424242424242,
+      "mean_candidates": 5.0,
+      "pairs_emitted": 330,
+      "queries": 66
+    },
+    "MorganTop5TargetBlock": {
+      "name": "MorganTop5TargetBlock",
+      "recall": 1.0,
+      "precision": 0.2,
+      "reduction_ratio": 0.9242424242424242,
+      "mean_candidates": 5.0,
+      "pairs_emitted": 330,
+      "queries": 66
+    }
+  },
+  "shift_error_rates": [
+    {
+      "shift_fraction": 0.0,
+      "global_warning_rate": 0.0,
+      "conditional_warning_rate": 0.0
+    },
+    {
+      "shift_fraction": 0.1,
+      "global_warning_rate": 0.0,
+      "conditional_warning_rate": 0.0
+    },
+    {
+      "shift_fraction": 0.2,
+      "global_warning_rate": 0.0125,
+      "conditional_warning_rate": 0.0125
+    },
+    {
+      "shift_fraction": 0.35,
+      "global_warning_rate": 0.6375,
+      "conditional_warning_rate": 0.45
+    },
+    {
+      "shift_fraction": 0.5,
+      "global_warning_rate": 0.9875,
+      "conditional_warning_rate": 0.9625
+    }
+  ],
+  "many_to_many": [
+    {
+      "K_m": 1,
+      "correspondence_recall": 0.16666666666666666,
+      "matches": 40,
+      "oracle_calls": 27,
+      "mean_matches_per_query": 1.0
+    },
+    {
+      "K_m": 2,
+      "correspondence_recall": 0.3333333333333333,
+      "matches": 80,
+      "oracle_calls": 80,
+      "mean_matches_per_query": 2.0
+    },
+    {
+      "K_m": 4,
+      "correspondence_recall": 0.6666666666666666,
+      "matches": 160,
+      "oracle_calls": 160,
+      "mean_matches_per_query": 4.0
+    },
+    {
+      "K_m": 6,
+      "correspondence_recall": 1.0,
+      "matches": 240,
+      "oracle_calls": 240,
+      "mean_matches_per_query": 6.0
+    }
+  ],
+  "qualifier_noise_soft": [
+    {
+      "noise": 0.0,
+      "hard_recall": 1.0,
+      "soft_recall": 1.0,
+      "hard_unmatched": 0,
+      "soft_unmatched": 0
+    },
+    {
+      "noise": 0.1,
+      "hard_recall": 0.8833333333333333,
+      "soft_recall": 1.0,
+      "hard_unmatched": 28,
+      "soft_unmatched": 0
+    },
+    {
+      "noise": 0.25,
+      "hard_recall": 0.7541666666666667,
+      "soft_recall": 1.0,
+      "hard_unmatched": 59,
+      "soft_unmatched": 0
+    },
+    {
+      "noise": 0.4,
+      "hard_recall": 0.575,
+      "soft_recall": 1.0,
+      "hard_unmatched": 102,
+      "soft_unmatched": 0
+    },
+    {
+      "noise": 0.6,
+      "hard_recall": 0.4083333333333333,
+      "soft_recall": 1.0,
+      "hard_unmatched": 142,
+      "soft_unmatched": 0
+    }
+  ],
+  "vectorized_profile": {
+    "pairs": 25000,
+    "scalar_s": 0.034079791978001595,
+    "bulk_s": 0.0031007090001367033,
+    "speedup": 10.990967542100563,
+    "max_abs_diff": 0.0
+  },
+  "curated_cross_source_smoke": {
+    "n": 5,
+    "default_recall": 0.8,
+    "neutralized_recall": 1,
+    "rows": [
+      {
+        "name": "aspirin",
+        "chembl": "CHEMBL25",
+        "drugbank": "DB00945",
+        "default_exact": true,
+        "neutralized_exact": true,
+        "default_tanimoto": 1.0
+      },
+      {
+        "name": "acetaminophen",
+        "chembl": "CHEMBL112",
+        "drugbank": "DB00316",
+        "default_exact": true,
+        "neutralized_exact": true,
+        "default_tanimoto": 1.0
+      },
+      {
+        "name": "ibuprofen",
+        "chembl": "CHEMBL521",
+        "drugbank": "DB01050",
+        "default_exact": false,
+        "neutralized_exact": true,
+        "default_tanimoto": 0.7241379310344828
+      },
+      {
+        "name": "caffeine",
+        "chembl": "CHEMBL113",
+        "drugbank": "DB00201",
+        "default_exact": true,
+        "neutralized_exact": true,
+        "default_tanimoto": 1.0
+      },
+      {
+        "name": "diazepam",
+        "chembl": "CHEMBL12",
+        "drugbank": "DB00829",
+        "default_exact": true,
+        "neutralized_exact": true,
+        "default_tanimoto": 1.0
+      }
+    ],
+    "scope": "public cross-reference IDs + locally normalized structures; not an independently curated activity-level ambiguous gold standard"
+  },
+  "operator_api": {
+    "inputs": [
+      "left/right JoinRecord",
+      "JoinContract",
+      "optional oracle",
+      "optional calibration_right"
+    ],
+    "outputs": [
+      "JoinResult.matches",
+      "JoinTrace",
+      "multimap",
+      "optimizer_stats"
+    ],
+    "certifies": "candidate coverage under stated exchangeability and finite threshold family",
+    "does_not_certify": [
+      "semantic precision",
+      "oracle correctness",
+      "scientific truth",
+      "decision quality without bridge assumptions"
+    ],
+    "when_not_to_use": [
+      "no stable canonical identity or qualifier semantics",
+      "unobservable severe conditional shift",
+      "oracle is unreliable and unvalidated",
+      "hard qualifier metadata is known to be corrupted without reliability model"
+    ]
+  }
+}
