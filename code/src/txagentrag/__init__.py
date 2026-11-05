@@ -8,4 +8,4 @@ Modules used by the AHR-Join paper artifact:
 The full TxAgentRAG system (adapters, LLM providers, reflexive controller) is not part of the public artifact.
 """
 
-__version__ = "13.0.0"
+__version__ = "17.0.0"

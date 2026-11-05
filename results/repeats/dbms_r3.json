@@ -1,34 +1,34 @@
 {
-  "fingerprint_cache_rss_delta_bytes": 8568832,
+  "fingerprint_cache_rss_delta_bytes": 8617984,
   "left_rows": 10000,
   "logical_pairs": 20000000,
   "lookup_concurrency_rows": [
     {
-      "candidate_rows_per_s": 3476683.7558138478,
+      "candidate_rows_per_s": 3443833.762306637,
       "candidate_rows_returned": 400000,
-      "lookup_elapsed_s": 0.11505216697696596,
-      "lookup_queries_per_s": 17383.41877906924,
+      "lookup_elapsed_s": 0.11614962498424575,
+      "lookup_queries_per_s": 17219.168811533185,
       "workers": 1
     },
     {
-      "candidate_rows_per_s": 1945432.6374905847,
+      "candidate_rows_per_s": 1900757.1182335408,
       "candidate_rows_returned": 400000,
-      "lookup_elapsed_s": 0.20560979202855378,
-      "lookup_queries_per_s": 9727.163187452923,
+      "lookup_elapsed_s": 0.21044245798839256,
+      "lookup_queries_per_s": 9503.785591167703,
       "workers": 2
     },
     {
-      "candidate_rows_per_s": 622553.5590472159,
+      "candidate_rows_per_s": 602242.4500640554,
       "candidate_rows_returned": 400000,
-      "lookup_elapsed_s": 0.6425150000141002,
-      "lookup_queries_per_s": 3112.767795236079,
+      "lookup_elapsed_s": 0.6641843329998665,
+      "lookup_queries_per_s": 3011.212250320277,
       "workers": 4
     },
     {
-      "candidate_rows_per_s": 104484.12904091993,
+      "candidate_rows_per_s": 102987.72209285997,
       "candidate_rows_returned": 400000,
-      "lookup_elapsed_s": 3.8283326249802485,
-      "lookup_queries_per_s": 522.4206452045996,
+      "lookup_elapsed_s": 3.8839581250213087,
+      "lookup_queries_per_s": 514.9386104642998,
       "workers": 8
     }
   ],
@@ -38,11 +38,11 @@
     "SEARCH left_records USING INDEX idx_ahr_block (block_key=?)"
   ],
   "right_rows": 2000,
-  "rss_after_fingerprint_cache_bytes": 144654336,
-  "rss_before_fingerprint_cache_bytes": 136085504,
+  "rss_after_fingerprint_cache_bytes": 144769024,
+  "rss_before_fingerprint_cache_bytes": 136151040,
   "scope": "Portable SQLite B-tree blocking plus a separately profiled RDKit bulk kernel. The concurrency profile intentionally isolates read-only DBMS lookup; it is not a native vectorized/columnar engine implementation. RSS is recorded when psutil is available.",
-  "single_thread_bulk_kernel_s": 0.18913512502331287,
-  "single_thread_bulk_pairs_per_s": 2114890.081631827,
-  "sqlite_build_s": 0.009898458025418222,
+  "single_thread_bulk_kernel_s": 0.19982650002930313,
+  "single_thread_bulk_pairs_per_s": 2001736.5061257784,
+  "sqlite_build_s": 0.010168584005441517,
   "sqlite_file_bytes": 958464
 }

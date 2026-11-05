@@ -48,3 +48,18 @@ def test_mixture_bound_uses_execution_exact_fraction():
     lb = [st for st in tr.policy_steps if st.action != "SAMPLE"][-1].recall_lower_bound
     assert abs(tr.execution_exact_fraction - .5) < 1e-12
     assert abs(tr.mixture_lower_bound - (.5 + .5 * lb)) < 1e-12
+
+
+def test_rank_capped_calibration_scan_policies():
+    """v16: a cap of 0 confirms nothing; 'exclude' drops every residual query, 'fail' counts each as a failure."""
+    left, right = _workload()
+    oracle = lambda l, r: l.truth_key == r.truth_key
+    base = dict(sample_size=100, thresholds=(.9, .5, .0), target_recall=.5, qualifier_keys=("target",))
+    tr_full = AHRJoinEngine(JoinContract(**base)).join(left, right, oracle=oracle, calibration_right=right).trace
+    tr_exc = AHRJoinEngine(JoinContract(**base, calibration_scan_cap=0)).join(left, right, oracle=oracle, calibration_right=right).trace
+    tr_fail = AHRJoinEngine(JoinContract(**base, calibration_scan_cap=0, calibration_cap_policy="fail")).join(
+        left, right, oracle=oracle, calibration_right=right).trace
+    assert tr_full.calibration_no_truth == 0 and tr_full.calibration_residual_queries == 5
+    assert tr_exc.calibration_no_truth == 5 and tr_exc.calibration_residual_queries == 0
+    assert tr_fail.calibration_residual_queries == 5 and not tr_fail.contract_met
+    assert tr_exc.calibration_oracle_calls < tr_full.calibration_oracle_calls

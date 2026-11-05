@@ -221,6 +221,120 @@
         0.2
       ]
     },
+    "AHR-Join verify-all, scan cap 10 (exclude)": {
+      "precision": 0.9989384288747346,
+      "recall": 0.9957671957671957,
+      "f1": 0.9973502914679385,
+      "negative_false_merge_rate": 0.0,
+      "oracle_calls": 1197.0,
+      "family_recall": {
+        "charge": 1.0,
+        "randomized": 1.0,
+        "salt": 1.0,
+        "stereo_loss": 0.972972972972973,
+        "tautomer": 0.978021978021978
+      },
+      "contract_mets": [
+        true
+      ],
+      "residual_lower_bounds": [
+        0.9698938013052268
+      ],
+      "mixture_lower_bounds": [
+        0.9950708478607577
+      ],
+      "calibration_residual_queriess": [
+        98
+      ],
+      "calibration_oracle_callss": [
+        729
+      ],
+      "execution_oracle_callss": [
+        468
+      ],
+      "calibration_no_truths": [
+        79
+      ],
+      "selected_thresholds": [
+        0.2
+      ]
+    },
+    "AHR-Join verify-all, scan cap 10 (fail)": {
+      "precision": 0.9989384288747346,
+      "recall": 0.9957671957671957,
+      "f1": 0.9973502914679385,
+      "negative_false_merge_rate": 0.0,
+      "oracle_calls": 1197.0,
+      "family_recall": {
+        "charge": 1.0,
+        "randomized": 1.0,
+        "salt": 1.0,
+        "stereo_loss": 0.972972972972973,
+        "tautomer": 0.978021978021978
+      },
+      "contract_mets": [
+        false
+      ],
+      "residual_lower_bounds": [
+        0.5841941243195159
+      ],
+      "mixture_lower_bounds": [
+        0.9319219791778031
+      ],
+      "calibration_residual_queriess": [
+        150
+      ],
+      "calibration_oracle_callss": [
+        729
+      ],
+      "execution_oracle_callss": [
+        468
+      ],
+      "calibration_no_truths": [
+        27
+      ],
+      "selected_thresholds": [
+        0.2
+      ]
+    },
+    "AHR-Join verify-all, scan cap 5 (exclude)": {
+      "precision": 0.9989384288747346,
+      "recall": 0.9957671957671957,
+      "f1": 0.9973502914679385,
+      "negative_false_merge_rate": 0.0,
+      "oracle_calls": 920.0,
+      "family_recall": {
+        "charge": 1.0,
+        "randomized": 1.0,
+        "salt": 1.0,
+        "stereo_loss": 0.972972972972973,
+        "tautomer": 0.978021978021978
+      },
+      "contract_mets": [
+        true
+      ],
+      "residual_lower_bounds": [
+        0.9695881959630689
+      ],
+      "mixture_lower_bounds": [
+        0.9950208124763064
+      ],
+      "calibration_residual_queriess": [
+        97
+      ],
+      "calibration_oracle_callss": [
+        452
+      ],
+      "execution_oracle_callss": [
+        468
+      ],
+      "calibration_no_truths": [
+        80
+      ],
+      "selected_thresholds": [
+        0.2
+      ]
+    },
     "AHR-Join verify-all, uncalibrated (fixed .20)": {
       "precision": 0.9989384288747346,
       "recall": 0.9957671957671957,
@@ -396,7 +510,7 @@
           "mixture_lower_bound": 0.9951593955039777,
           "connectivity_matches": 160,
           "approximate_matches": 128,
-          "elapsed_s": 0.9499951250036247
+          "elapsed_s": 0.9432305410155095
         },
         {
           "name": "AHR-Join verify-all",
@@ -433,7 +547,7 @@
           "mixture_lower_bound": 0.9950708478607577,
           "connectivity_matches": 157,
           "approximate_matches": 89,
-          "elapsed_s": 0.5847681669984013
+          "elapsed_s": 0.5763940829783678
         },
         {
           "name": "AHR-Join (no connectivity tier)",
@@ -470,7 +584,7 @@
           "mixture_lower_bound": 0.9907167159346582,
           "connectivity_matches": 0,
           "approximate_matches": 285,
-          "elapsed_s": 0.5934831660124473
+          "elapsed_s": 0.5831441670306958
         },
         {
           "name": "AHR-Join verify-all, extended family",
@@ -507,7 +621,118 @@
           "mixture_lower_bound": 0.9950708478607577,
           "connectivity_matches": 157,
           "approximate_matches": 89,
-          "elapsed_s": 0.5829690410173498
+          "elapsed_s": 0.5750290420255624
+        },
+        {
+          "name": "AHR-Join verify-all, scan cap 10 (exclude)",
+          "precision": 0.9989384288747346,
+          "recall": 0.9957671957671957,
+          "f1": 0.9973502914679385,
+          "predicted": 942,
+          "correct": 941,
+          "negatives": 75,
+          "negative_false_merges": 0,
+          "negative_false_merge_rate": 0.0,
+          "family_recall": {
+            "charge": 1.0,
+            "randomized": 1.0,
+            "salt": 1.0,
+            "stereo_loss": 0.972972972972973,
+            "tautomer": 0.978021978021978
+          },
+          "family_counts": {
+            "charge": 85,
+            "randomized": 332,
+            "salt": 363,
+            "stereo_loss": 74,
+            "tautomer": 91
+          },
+          "oracle_calls": 1197,
+          "calibration_oracle_calls": 729,
+          "execution_oracle_calls": 468,
+          "contract_met": true,
+          "selected_threshold": 0.2,
+          "residual_lower_bound": 0.9698938013052268,
+          "calibration_residual_queries": 98,
+          "calibration_no_truth": 79,
+          "mixture_lower_bound": 0.9950708478607577,
+          "connectivity_matches": 157,
+          "approximate_matches": 89,
+          "elapsed_s": 0.5730993340257555
+        },
+        {
+          "name": "AHR-Join verify-all, scan cap 10 (fail)",
+          "precision": 0.9989384288747346,
+          "recall": 0.9957671957671957,
+          "f1": 0.9973502914679385,
+          "predicted": 942,
+          "correct": 941,
+          "negatives": 75,
+          "negative_false_merges": 0,
+          "negative_false_merge_rate": 0.0,
+          "family_recall": {
+            "charge": 1.0,
+            "randomized": 1.0,
+            "salt": 1.0,
+            "stereo_loss": 0.972972972972973,
+            "tautomer": 0.978021978021978
+          },
+          "family_counts": {
+            "charge": 85,
+            "randomized": 332,
+            "salt": 363,
+            "stereo_loss": 74,
+            "tautomer": 91
+          },
+          "oracle_calls": 1197,
+          "calibration_oracle_calls": 729,
+          "execution_oracle_calls": 468,
+          "contract_met": false,
+          "selected_threshold": 0.2,
+          "residual_lower_bound": 0.5841941243195159,
+          "calibration_residual_queries": 150,
+          "calibration_no_truth": 27,
+          "mixture_lower_bound": 0.9319219791778031,
+          "connectivity_matches": 157,
+          "approximate_matches": 89,
+          "elapsed_s": 0.5725502910208888
+        },
+        {
+          "name": "AHR-Join verify-all, scan cap 5 (exclude)",
+          "precision": 0.9989384288747346,
+          "recall": 0.9957671957671957,
+          "f1": 0.9973502914679385,
+          "predicted": 942,
+          "correct": 941,
+          "negatives": 75,
+          "negative_false_merges": 0,
+          "negative_false_merge_rate": 0.0,
+          "family_recall": {
+            "charge": 1.0,
+            "randomized": 1.0,
+            "salt": 1.0,
+            "stereo_loss": 0.972972972972973,
+            "tautomer": 0.978021978021978
+          },
+          "family_counts": {
+            "charge": 85,
+            "randomized": 332,
+            "salt": 363,
+            "stereo_loss": 74,
+            "tautomer": 91
+          },
+          "oracle_calls": 920,
+          "calibration_oracle_calls": 452,
+          "execution_oracle_calls": 468,
+          "contract_met": true,
+          "selected_threshold": 0.2,
+          "residual_lower_bound": 0.9695881959630689,
+          "calibration_residual_queries": 97,
+          "calibration_no_truth": 80,
+          "mixture_lower_bound": 0.9950208124763064,
+          "connectivity_matches": 157,
+          "approximate_matches": 89,
+          "elapsed_s": 0.5725075420341454
         },
         {
           "name": "AHR-Join verify-all, uncalibrated (fixed .20)",
@@ -545,7 +770,7 @@
           "mixture_lower_bound": null,
           "connectivity_matches": 157,
           "approximate_matches": 89,
-          "elapsed_s": 0.5255627079750411
+          "elapsed_s": 0.5191658340045251
         }
       ]
     }

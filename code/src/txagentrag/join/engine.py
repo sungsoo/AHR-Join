@@ -402,15 +402,22 @@ class AHRJoinEngine:
         scores = [fp for fp, _ in fp_rows]
         max_true_fp: float | None = None
         floor = min(self.contract.thresholds) if self.contract.thresholds else 0.0
-        for fp, l in fp_rows:
+        cap = self.contract.calibration_scan_cap if residual_scope else None
+        capped = False
+        for rank, (fp, l) in enumerate(fp_rows):
             # v2 (D3): under residual scope, stop at the most permissive threshold.  A truth scoring below it is
             # lost at every threshold, so the query is reported as "no retained truth" (coverage is defined
             # conditional on z_r >= min(Theta)); v20 mixture scope keeps scanning the whole block.
             if residual_scope and fp < floor:
                 break
+            if cap is not None and rank >= cap:
+                capped = True  # v16: rank-capped calibration scan
+                break
             if cached_oracle(l, r):
                 max_true_fp = fp
                 break
+        if capped and max_true_fp is None and self.contract.calibration_cap_policy == "fail":
+            return (-1.0, scores)  # conservative: an unconfirmed query fails at every threshold (theta >= 0)
         return (max_true_fp, scores)
 
     def join(

@@ -19,7 +19,7 @@
       "mean_recall_at_5": 1.0,
       "mean_recall_at_10": 1.0,
       "mean_ndcg_at_10": 1.0000000000000002,
-      "elapsed_s": 0.015701333002652973,
+      "elapsed_s": 0.014475292002316564,
       "oracle_calls": 419947,
       "scored_pairs": 850000,
       "note": "pairwise oracle baseline"
@@ -39,7 +39,7 @@
       "mean_recall_at_5": 0.99,
       "mean_recall_at_10": 0.985,
       "mean_ndcg_at_10": 0.9961750040097941,
-      "elapsed_s": 0.6718278750195168,
+      "elapsed_s": 0.6641279170289636,
       "oracle_calls": 1056,
       "scored_pairs": 850000,
       "note": "general proxy->oracle cascade; mechanism-level, not official LOTUS"
@@ -59,7 +59,7 @@
       "mean_recall_at_5": 1.0,
       "mean_recall_at_10": 0.99,
       "mean_ndcg_at_10": 0.9998169926913814,
-      "elapsed_s": 0.4305688329623081,
+      "elapsed_s": 0.42696979199536145,
       "oracle_calls": 880,
       "scored_pairs": 42500,
       "note": "target-equality feature + molecular proxy; FDJ-inspired mechanism-level baseline, not official FDJ"
@@ -79,7 +79,7 @@
       "mean_recall_at_5": 1.0,
       "mean_recall_at_10": 1.0,
       "mean_ndcg_at_10": 1.0000000000000002,
-      "elapsed_s": 0.6710045000072569,
+      "elapsed_s": 0.6679053339757957,
       "oracle_calls": 1090,
       "scored_pairs": 850000,
       "note": "general proxy->oracle cascade; mechanism-level, not official LOTUS"
@@ -99,7 +99,7 @@
       "mean_recall_at_5": 1.0,
       "mean_recall_at_10": 1.0,
       "mean_ndcg_at_10": 1.0000000000000002,
-      "elapsed_s": 0.42914220795501024,
+      "elapsed_s": 0.43009716598317027,
       "oracle_calls": 900,
       "scored_pairs": 42500,
       "note": "target-equality feature + molecular proxy; FDJ-inspired mechanism-level baseline, not official FDJ"
@@ -119,7 +119,7 @@
       "mean_recall_at_5": 1.0,
       "mean_recall_at_10": 0.99,
       "mean_ndcg_at_10": 0.9998169926913814,
-      "elapsed_s": 0.8476157920085825,
+      "elapsed_s": 0.8460177500382997,
       "oracle_calls": 246,
       "execution_oracle_calls": 53,
       "calibration_oracle_calls": 193,

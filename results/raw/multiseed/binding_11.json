@@ -13,7 +13,7 @@
   "workload_generator": "v2 seeded atom renumbering (python random.Random), platform independent",
   "workload_sha256": "e161d895de4a73df2fb5a79edac33069fdd380fccee1d97bfb5e9f94c62bedd4",
   "seed": 11,
-  "prep_s": 0.8020088750054128,
+  "prep_s": 0.8028217499959283,
   "results": [
     {
       "name": "raw_exact",
@@ -30,7 +30,7 @@
       "mean_recall_at_5": 0.21000000000000002,
       "mean_recall_at_10": 0.2,
       "mean_ndcg_at_10": 0.19847391107241658,
-      "elapsed_s": 0.0002395000192336738
+      "elapsed_s": 0.00025020900648087263
     },
     {
       "name": "canonical_exact",
@@ -47,7 +47,7 @@
       "mean_recall_at_5": 0.8400000000000001,
       "mean_recall_at_10": 0.8300000000000001,
       "mean_ndcg_at_10": 0.8720963598697029,
-      "elapsed_s": 0.4179586249520071
+      "elapsed_s": 0.418157291947864
     },
     {
       "name": "fingerprint_global_fixed_0.90",
@@ -64,7 +64,7 @@
       "mean_recall_at_5": 0.51,
       "mean_recall_at_10": 0.62,
       "mean_ndcg_at_10": 0.5744208004465887,
-      "elapsed_s": 0.6117954579531215,
+      "elapsed_s": 0.6119965830002911,
       "candidate_pairs": 1189,
       "scored_pairs": 386000,
       "total_possible_pairs": 850000,
@@ -87,7 +87,7 @@
       "mean_recall_at_5": 0.85,
       "mean_recall_at_10": 0.8550000000000001,
       "mean_ndcg_at_10": 0.8820571818587432,
-      "elapsed_s": 0.4288962089922279,
+      "elapsed_s": 0.429799500037916,
       "candidate_pairs": 726,
       "scored_pairs": 7900,
       "total_possible_pairs": 850000,
@@ -110,7 +110,7 @@
       "mean_recall_at_5": 0.99,
       "mean_recall_at_10": 0.99,
       "mean_ndcg_at_10": 0.9992417596024584,
-      "elapsed_s": 0.8610459170304239,
+      "elapsed_s": 0.8432818750152364,
       "selected_threshold": 0.4,
       "contract_met": true,
       "total_oracle_calls": 269,
@@ -140,7 +140,7 @@
       "mean_recall_at_5": 1.0,
       "mean_recall_at_10": 1.0,
       "mean_ndcg_at_10": 1.0000000000000002,
-      "elapsed_s": 0.4660189169808291,
+      "elapsed_s": 0.4690849999897182,
       "selected_threshold": 0.2,
       "calibration_queries": 150,
       "contract_met": false,

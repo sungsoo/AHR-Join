@@ -611,48 +611,48 @@
     "rows": [
       {
         "pairs": 800,
-        "scalar_s": 0.0008752080029807985,
-        "bulk_s": 9.675003821030259e-05,
-        "speedup": 9.04607397754599
+        "scalar_s": 0.0008836659835651517,
+        "bulk_s": 9.554199641570449e-05,
+        "speedup": 9.248979681357184
       },
       {
         "pairs": 1600,
-        "scalar_s": 0.0017909160233102739,
-        "bulk_s": 0.0001920829527080059,
-        "speedup": 9.323659377689426
+        "scalar_s": 0.001788749999832362,
+        "bulk_s": 0.00019037496531382203,
+        "speedup": 9.39593079837841
       },
       {
         "pairs": 3200,
-        "scalar_s": 0.003651042003184557,
-        "bulk_s": 0.0003910830128006637,
-        "speedup": 9.335721275742307
+        "scalar_s": 0.0035631670034490526,
+        "bulk_s": 0.00037945801159366965,
+        "speedup": 9.390148302533548
       },
       {
         "pairs": 6400,
-        "scalar_s": 0.0072946250438690186,
-        "bulk_s": 0.0007427920354530215,
-        "speedup": 9.820548276907815
+        "scalar_s": 0.0070552079705521464,
+        "bulk_s": 0.0007236669771373272,
+        "speedup": 9.74924681303139
       },
       {
         "pairs": 12800,
-        "scalar_s": 0.014457375044003129,
-        "bulk_s": 0.001474916993174702,
-        "speedup": 9.80216182395742
+        "scalar_s": 0.014051833015400916,
+        "bulk_s": 0.0014607079792767763,
+        "speedup": 9.619878315690615
       },
       {
         "pairs": 25600,
-        "scalar_s": 0.028864166990388185,
-        "bulk_s": 0.0030112499953247607,
-        "speedup": 9.58544359824074
+        "scalar_s": 0.02813970803981647,
+        "bulk_s": 0.003024042001925409,
+        "speedup": 9.305329761259898
       }
     ],
-    "scalar_r2": 0.9999866433090072,
-    "bulk_r2": 0.9998232123285832,
+    "scalar_r2": 0.9999966250563492,
+    "bulk_r2": 0.999592014059769,
     "heldout_pairs": 20000,
-    "predicted_scalar_s": 0.022568559853547717,
-    "predicted_bulk_s": 0.002343155773015336,
+    "predicted_scalar_s": 0.02198254852472952,
+    "predicted_bulk_s": 0.0023444451875478294,
     "predicted_plan": "rdkit_bulk",
-    "mean_measured_speedup": 9.485601388347282,
+    "mean_measured_speedup": 9.451585612041841,
     "claim_boundary": "This is a local micro-cost model over the existing RDKit bulk kernel, not a production DBMS implementation or a workload-general learned optimizer."
   },
   "official_baseline_registry": [

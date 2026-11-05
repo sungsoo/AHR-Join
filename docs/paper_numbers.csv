@@ -19,11 +19,11 @@ macro,value,source
 \NumWDTripleOnly,.4489,wd50k100.entity_only_expected_accuracy.mean
 \NumWDQualifier,.8165,wd50k100.qualifier_aware_expected_accuracy.mean
 \NumProxyMorganTopOne,1.000,proxy_and_er rows[Morgan-2D].top1_accuracy
-\NumProxyMorganSec,.19,proxy_and_er rows[Morgan-2D].elapsed_s (machine)
+\NumProxyMorganSec,.18,proxy_and_er rows[Morgan-2D].elapsed_s (machine)
 \NumProxyUsrcatOneTopOne,.9444,proxy_and_er rows[USRCAT-1conf].top1_accuracy
-\NumProxyUsrcatOneSec,1.55,proxy_and_er rows[USRCAT-1conf].elapsed_s (machine)
+\NumProxyUsrcatOneSec,1.52,proxy_and_er rows[USRCAT-1conf].elapsed_s (machine)
 \NumProxyUsrcatFourTopOne,1.000,proxy_and_er rows[USRCAT-4conf].top1_accuracy
-\NumProxyUsrcatFourSec,6.07,proxy_and_er rows[USRCAT-4conf].elapsed_s (machine)
+\NumProxyUsrcatFourSec,5.96,proxy_and_er rows[USRCAT-4conf].elapsed_s (machine)
 \NumProxySupervisedERTopOne,1.000,proxy_and_er rows[Supervised-ER].top1_accuracy
 \NumProxySupervisedERSec,.24,proxy_and_er rows[Supervised-ER].elapsed_s (machine)
 \NumProxyFellegiSunterTopOne,.9722,proxy_and_er rows[Fellegi-Sunter-local].top1_accuracy
@@ -122,6 +122,16 @@ macro,value,source
 \NumMxExtTheta,.15/.20,extended family selected_thresholds (set)
 \NumMxExtSeedsBelow,1,extended family: seeds selecting below .20
 \NumMxExtRecall,.9960,v2_mixed summary[extended family].recall
+\NumCapTenCal,729,scan cap 10 (exclude) calibration_oracle_calls mean
+\NumCapTenSavePct,62\%,1 - cap10/default calibration calls
+\NumCapTenSame,identical,cap 10 (exclude) vs default mappings
+\NumCapTenLB,.969--.971,cap 10 (exclude) residual_lower_bounds
+\NumCapTenLost,1,residual partners ranked below 10 that cap 10 (exclude) drops (sum over seeds)
+\NumCapResidTotal,494,default residual calibration queries with a retained partner (sum)
+\NumCapFailLB,.57--.60,cap 10 (fail) residual_lower_bounds
+\NumCapFiveCal,450,scan cap 5 (exclude) calibration_oracle_calls mean
+\NumCapFiveRecall,.9937,scan cap 5 (exclude) recall mean
+\NumCapFiveLost,7,cap 5 dropped partners (sum)
 \NumBlockMin,46,v2_mixed per_seed block_sizes min
 \NumBlockMax,59,v2_mixed per_seed block_sizes max
 \NumBlockCount,20,v2_mixed per_seed block_sizes blocks
@@ -254,8 +264,8 @@ macro,value,source
 \NumScalePairFPR,$5.32\times10^{-6}$,v6 scale_12m pair_false_positive_rate
 \NumScaleSaved,98.65\%,v3_scalability rows[-1].pair_evaluation_reduction
 \NumScaleOracle,689,v3_scalability rows[-1].total_oracle_calls
-\NumKernelSpeedupFixed,11.0,v5_review_suite vectorized_profile.speedup (machine)
-\NumKernelSpeedupMean,9.51,v8 physical_cost_model.mean_measured_speedup (machine)
+\NumKernelSpeedupFixed,9.8,v5_review_suite vectorized_profile.speedup (machine)
+\NumKernelSpeedupMean,9.57,v8 physical_cost_model.mean_measured_speedup (machine)
 \NumXrSelPrec,.8889,v6 public_crossref_safety selective precision
 \NumXrSelRecall,1.000,v6 public_crossref_safety selective recall
 \NumXrSelFP,5,v6 public_crossref_safety selective false_positives
@@ -290,13 +300,13 @@ macro,value,source
 \NumDriftFalseWarn,0,v9 natural_target_drift same_mixture_false_warning_rate
 \NumDbRepeats,5,repeats/dbms_r*.json count (machine)
 \NumDbOneThreadQpsRange,17.2K--17.4K,repeats lookup 1 worker min--max (machine)
-\NumDbMultiThreadQpsRange,9.6K--9.8K/3.1K--3.1K/0.51K--0.53K,repeats lookup 2/4/8 workers min--max (machine)
-\NumDbBulkPairsPerSRange,2.09M--2.11M,repeats bulk pairs/s min--max (machine)
-\NumDbRssMBRange,8.57--8.68,repeats rss delta MB min--max (machine)
-\NumDbOneThreadQps,17.3K,dbms_concurrency lookup 1 worker (machine)
-\NumDbMultiThreadQps,9.5K/3.0K/0.50K,dbms_concurrency lookup 2/4/8 workers (machine)
-\NumDbBulkPairsPerS,2.10M,dbms_concurrency single_thread_bulk_pairs_per_s (machine)
-\NumDbRssMB,8.68,dbms_concurrency fingerprint_cache_rss_delta_bytes (machine)
+\NumDbMultiThreadQpsRange,9.4K--9.9K/3.0K--3.1K/0.49K--0.53K,repeats lookup 2/4/8 workers min--max (machine)
+\NumDbBulkPairsPerSRange,2.00M--2.13M,repeats bulk pairs/s min--max (machine)
+\NumDbRssMBRange,8.57--8.63,repeats rss delta MB min--max (machine)
+\NumDbOneThreadQps,17.6K,dbms_concurrency lookup 1 worker (machine)
+\NumDbMultiThreadQps,9.4K/3.1K/0.54K,dbms_concurrency lookup 2/4/8 workers (machine)
+\NumDbBulkPairsPerS,2.15M,dbms_concurrency single_thread_bulk_pairs_per_s (machine)
+\NumDbRssMB,8.62,dbms_concurrency fingerprint_cache_rss_delta_bytes (machine)
 \NumDbLogicalPairs,20M,dbms_concurrency logical_pairs
 \NumDbPostBlockPairs,400K,dbms_concurrency physical_scored_pairs
 \NumDbReductionPct,98\%,dbms_concurrency pair_reduction

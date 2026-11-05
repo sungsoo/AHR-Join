@@ -13,7 +13,7 @@
   "workload_generator": "v2 seeded atom renumbering (python random.Random), platform independent",
   "workload_sha256": "2a517ffc302bebcfb0ded94b6e4a530f682b5b391c4b7b3db37a8a7ff2e1b5de",
   "seed": 31,
-  "prep_s": 0.7993958329898305,
+  "prep_s": 0.8086209999746643,
   "results": [
     {
       "name": "raw_exact",
@@ -30,7 +30,7 @@
       "mean_recall_at_5": 0.16999999999999998,
       "mean_recall_at_10": 0.155,
       "mean_ndcg_at_10": 0.23338893256103885,
-      "elapsed_s": 0.00024349999148398638
+      "elapsed_s": 0.00026299996534362435
     },
     {
       "name": "canonical_exact",
@@ -47,7 +47,7 @@
       "mean_recall_at_5": 0.8300000000000001,
       "mean_recall_at_10": 0.8099999999999999,
       "mean_ndcg_at_10": 0.8719712131162171,
-      "elapsed_s": 0.4130836660042405
+      "elapsed_s": 0.4160866249585524
     },
     {
       "name": "fingerprint_global_fixed_0.90",
@@ -64,7 +64,7 @@
       "mean_recall_at_5": 0.5700000000000001,
       "mean_recall_at_10": 0.595,
       "mean_ndcg_at_10": 0.6022924935070023,
-      "elapsed_s": 0.59363670804305,
+      "elapsed_s": 0.5956457090214826,
       "candidate_pairs": 1183,
       "scored_pairs": 358000,
       "total_possible_pairs": 850000,
@@ -87,7 +87,7 @@
       "mean_recall_at_5": 0.8699999999999999,
       "mean_recall_at_10": 0.8550000000000001,
       "mean_ndcg_at_10": 0.880755446532398,
-      "elapsed_s": 0.42348220897838473,
+      "elapsed_s": 0.42755308299092576,
       "candidate_pairs": 743,
       "scored_pairs": 6850,
       "total_possible_pairs": 850000,
@@ -110,7 +110,7 @@
       "mean_recall_at_5": 1.0,
       "mean_recall_at_10": 0.9949999999999999,
       "mean_ndcg_at_10": 0.9999908024067927,
-      "elapsed_s": 0.8453331659547985,
+      "elapsed_s": 0.8422599170007743,
       "selected_threshold": 0.4,
       "contract_met": true,
       "total_oracle_calls": 220,
@@ -140,7 +140,7 @@
       "mean_recall_at_5": 1.0,
       "mean_recall_at_10": 1.0,
       "mean_ndcg_at_10": 1.0000000000000002,
-      "elapsed_s": 0.46454662503674626,
+      "elapsed_s": 0.47662974998820573,
       "selected_threshold": 0.2,
       "calibration_queries": 150,
       "contract_met": false,

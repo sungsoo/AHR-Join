@@ -212,36 +212,36 @@
     ]
   },
   "dbms_concurrency": {
-    "fingerprint_cache_rss_delta_bytes": 8683520,
+    "fingerprint_cache_rss_delta_bytes": 8617984,
     "left_rows": 10000,
     "logical_pairs": 20000000,
     "lookup_concurrency_rows": [
       {
-        "candidate_rows_per_s": 3466930.5187703944,
+        "candidate_rows_per_s": 3528990.1021318925,
         "candidate_rows_returned": 400000,
-        "lookup_elapsed_s": 0.11537583399331197,
-        "lookup_queries_per_s": 17334.652593851974,
+        "lookup_elapsed_s": 0.11334687500493601,
+        "lookup_queries_per_s": 17644.950510659462,
         "workers": 1
       },
       {
-        "candidate_rows_per_s": 1900979.5618949833,
+        "candidate_rows_per_s": 1873239.8193646057,
         "candidate_rows_returned": 400000,
-        "lookup_elapsed_s": 0.21041783300461248,
-        "lookup_queries_per_s": 9504.897809474916,
+        "lookup_elapsed_s": 0.21353379095671698,
+        "lookup_queries_per_s": 9366.19909682303,
         "workers": 2
       },
       {
-        "candidate_rows_per_s": 602436.1765937476,
+        "candidate_rows_per_s": 629320.6797671574,
         "candidate_rows_returned": 400000,
-        "lookup_elapsed_s": 0.6639707499998622,
-        "lookup_queries_per_s": 3012.180882968738,
+        "lookup_elapsed_s": 0.635606000025291,
+        "lookup_queries_per_s": 3146.603398835787,
         "workers": 4
       },
       {
-        "candidate_rows_per_s": 99811.60661553069,
+        "candidate_rows_per_s": 107867.17924197536,
         "candidate_rows_returned": 400000,
-        "lookup_elapsed_s": 4.007549959002063,
-        "lookup_queries_per_s": 499.0580330776534,
+        "lookup_elapsed_s": 3.7082642079913057,
+        "lookup_queries_per_s": 539.3358962098769,
         "workers": 8
       }
     ],
@@ -252,11 +252,11 @@
     ],
     "right_rows": 2000,
     "rss_after_fingerprint_cache_bytes": 144654336,
-    "rss_before_fingerprint_cache_bytes": 135970816,
+    "rss_before_fingerprint_cache_bytes": 136036352,
     "scope": "Portable SQLite B-tree blocking plus a separately profiled RDKit bulk kernel. The concurrency profile intentionally isolates read-only DBMS lookup; it is not a native vectorized/columnar engine implementation. RSS is recorded when psutil is available.",
-    "single_thread_bulk_kernel_s": 0.19021212501684204,
-    "single_thread_bulk_pairs_per_s": 2102915.363384866,
-    "sqlite_build_s": 0.009941875003278255,
+    "single_thread_bulk_kernel_s": 0.18637249997118488,
+    "single_thread_bulk_pairs_per_s": 2146239.3865073663,
+    "sqlite_build_s": 0.00987945799715817,
     "sqlite_file_bytes": 958464
   },
   "natural_target_drift": {
@@ -644,7 +644,7 @@
     "public_dataset": "BindingDB_Kd",
     "rows": [
       {
-        "elapsed_s": 0.18748483300441876,
+        "elapsed_s": 0.18434949999209493,
         "mrr": 1.0,
         "name": "Morgan-2D",
         "pairs_scored": 432,
@@ -653,7 +653,7 @@
         "top1_accuracy": 1.0
       },
       {
-        "elapsed_s": 1.5458107910235412,
+        "elapsed_s": 1.5179840420023538,
         "mrr": 0.9652777777777778,
         "name": "USRCAT-1conf",
         "pairs_scored": 432,
@@ -662,7 +662,7 @@
         "top1_accuracy": 0.9444444444444444
       },
       {
-        "elapsed_s": 6.073964957962744,
+        "elapsed_s": 5.958170959027484,
         "mrr": 1.0,
         "name": "USRCAT-4conf",
         "pairs_scored": 432,
@@ -671,7 +671,7 @@
         "top1_accuracy": 1.0
       },
       {
-        "elapsed_s": 0.23812691698549315,
+        "elapsed_s": 0.23680045799119398,
         "mrr": 1.0,
         "name": "Supervised-ER",
         "pairs_scored": 432,
@@ -680,7 +680,7 @@
         "top1_accuracy": 1.0
       },
       {
-        "elapsed_s": 0.18701474997214973,
+        "elapsed_s": 0.18590787501307204,
         "mrr": 0.9861111111111112,
         "name": "Fellegi-Sunter-local",
         "pairs_scored": 432,
@@ -689,7 +689,7 @@
         "top1_accuracy": 0.9722222222222222
       },
       {
-        "elapsed_s": 0.020168041985016316,
+        "elapsed_s": 0.02033187501365319,
         "mrr": 1.0,
         "name": "TFIDF-SemBench-style-local",
         "pairs_scored": 432,

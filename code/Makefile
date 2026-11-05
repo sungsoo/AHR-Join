@@ -1,4 +1,4 @@
-# ICDEv13/code — AHR-Join implementation v2.
+# ICDEv17/code — AHR-Join implementation v2.
 # v1 changes: pinned `setup` (no PyTDC/realdata), data under the workspace, experiment outputs never
 # written into the frozen ../results evidence folder, v4/v7/v8 suites added to the rerun list.
 PYTHON ?= python

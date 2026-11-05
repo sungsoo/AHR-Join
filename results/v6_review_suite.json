@@ -86,7 +86,7 @@
           "oracle_rejected_queries": 0,
           "execution_oracle_calls": 0,
           "unmatched": 5,
-          "contract_commitment": "bdc6286be6255c5a"
+          "contract_commitment": "0054f11a063aee97"
         },
         "optimizer": {
           "global": {
@@ -103,7 +103,7 @@
             "block_size_p50": 10,
             "block_size_p95": 10.0,
             "block_size_max": 10,
-            "contract_commitment": "bdc6286be6255c5a",
+            "contract_commitment": "0054f11a063aee97",
             "approximate_queries": 0,
             "singleton_approximate_queries": 0,
             "verified_approximate_queries": 0,
@@ -155,7 +155,7 @@
           "oracle_rejected_queries": 5,
           "execution_oracle_calls": 13,
           "unmatched": 10,
-          "contract_commitment": "e70d157bd4be8d3c"
+          "contract_commitment": "35b2e6602abb4f4b"
         },
         "optimizer": {
           "global": {
@@ -172,7 +172,7 @@
             "block_size_p50": 10,
             "block_size_p95": 10.0,
             "block_size_max": 10,
-            "contract_commitment": "e70d157bd4be8d3c",
+            "contract_commitment": "35b2e6602abb4f4b",
             "approximate_queries": 5,
             "singleton_approximate_queries": 5,
             "verified_approximate_queries": 0,
@@ -224,7 +224,7 @@
           "oracle_rejected_queries": 0,
           "execution_oracle_calls": 0,
           "unmatched": 5,
-          "contract_commitment": "ece69544b8488383"
+          "contract_commitment": "26d0d9dd503e615b"
         },
         "optimizer": {
           "global": {
@@ -241,7 +241,7 @@
             "block_size_p50": 10,
             "block_size_p95": 10.0,
             "block_size_max": 10,
-            "contract_commitment": "ece69544b8488383",
+            "contract_commitment": "26d0d9dd503e615b",
             "approximate_queries": 0,
             "singleton_approximate_queries": 0,
             "verified_approximate_queries": 0,
@@ -293,7 +293,7 @@
           "oracle_rejected_queries": 5,
           "execution_oracle_calls": 10,
           "unmatched": 10,
-          "contract_commitment": "3ec87071ba1ee53e"
+          "contract_commitment": "b4ab75697e21f6d2"
         },
         "optimizer": {
           "global": {
@@ -310,7 +310,7 @@
             "block_size_p50": 10,
             "block_size_p95": 10.0,
             "block_size_max": 10,
-            "contract_commitment": "3ec87071ba1ee53e",
+            "contract_commitment": "b4ab75697e21f6d2",
             "approximate_queries": 5,
             "singleton_approximate_queries": 5,
             "verified_approximate_queries": 0,
@@ -349,7 +349,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "3bb9e8479f7435b5"
+      "commitment": "d13a8274dcc2b7fe"
     },
     {
       "threshold": 0.9,
@@ -363,7 +363,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "caca37515eea8b0a"
+      "commitment": "9184afed45a82863"
     },
     {
       "threshold": 0.9,
@@ -377,7 +377,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "dcd57dbb40017f73"
+      "commitment": "fe2d44c02208c60e"
     },
     {
       "threshold": 0.9,
@@ -391,7 +391,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "0ce129a961505d6b"
+      "commitment": "38026ec45a66d05c"
     },
     {
       "threshold": 0.9,
@@ -405,7 +405,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "1eceb6e472642ea2"
+      "commitment": "d3e097c100f38714"
     },
     {
       "threshold": 0.9,
@@ -419,7 +419,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "a929f05954387165"
+      "commitment": "d8a74af8c9f6c69e"
     },
     {
       "threshold": 0.9,
@@ -433,7 +433,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "cf678dadd8951983"
+      "commitment": "99ea45c38120985c"
     },
     {
       "threshold": 0.9,
@@ -447,7 +447,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "0af2a9b47fbf6436"
+      "commitment": "8fa4c0e86f229347"
     },
     {
       "threshold": 0.9,
@@ -461,7 +461,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "d4df9297c972b37a"
+      "commitment": "72c46e2629293a86"
     },
     {
       "threshold": 0.75,
@@ -475,7 +475,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "bef7f1eadf45defa"
+      "commitment": "f86047e0cb89779a"
     },
     {
       "threshold": 0.75,
@@ -489,7 +489,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "e98ed648d21bde7d"
+      "commitment": "c06c8c7451ff3dce"
     },
     {
       "threshold": 0.75,
@@ -503,7 +503,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "97c9b9878e311043"
+      "commitment": "3a4904339aa7c5ff"
     },
     {
       "threshold": 0.75,
@@ -517,7 +517,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "1f557ae71bf28421"
+      "commitment": "90e2ebd3a4181136"
     },
     {
       "threshold": 0.75,
@@ -531,7 +531,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "00a1fd9afa005517"
+      "commitment": "ad6f63dfdddc6dec"
     },
     {
       "threshold": 0.75,
@@ -545,7 +545,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "210e8b2771a03bee"
+      "commitment": "c9d0fe21e7864a26"
     },
     {
       "threshold": 0.75,
@@ -559,7 +559,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "c9fb4b346161d562"
+      "commitment": "2cf7d252988a8cf1"
     },
     {
       "threshold": 0.75,
@@ -573,7 +573,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "9f8db21cd2d3217d"
+      "commitment": "742ba15f064bb323"
     },
     {
       "threshold": 0.75,
@@ -587,7 +587,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "3160d48ad4609921"
+      "commitment": "8170cae11b3f430d"
     },
     {
       "threshold": 0.6,
@@ -601,7 +601,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "f09ce16ed32129e7"
+      "commitment": "46f2f24ffe1e11a4"
     },
     {
       "threshold": 0.6,
@@ -615,7 +615,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "c337e33f6a72dc50"
+      "commitment": "3f557b16962c528a"
     },
     {
       "threshold": 0.6,
@@ -629,7 +629,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "70e6fc5f3a6de97f"
+      "commitment": "38a773071b30aacf"
     },
     {
       "threshold": 0.6,
@@ -643,7 +643,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "8a45231757f04281"
+      "commitment": "90bc7b0e272f751e"
     },
     {
       "threshold": 0.6,
@@ -657,7 +657,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "3e4ae4f020027671"
+      "commitment": "0a65c62d6cc795f4"
     },
     {
       "threshold": 0.6,
@@ -671,7 +671,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "079d88014495de6b"
+      "commitment": "6f9a30937bcab03d"
     },
     {
       "threshold": 0.6,
@@ -685,7 +685,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "1de6be25bd69a75f"
+      "commitment": "b0e2f6d5b9c4c0f1"
     },
     {
       "threshold": 0.6,
@@ -699,7 +699,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "a5e97cc93aa2393f"
+      "commitment": "3e4af5f8c0af302f"
     },
     {
       "threshold": 0.6,
@@ -713,7 +713,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "0fa068f7b61c067c"
+      "commitment": "9257388e3dc6853c"
     },
     {
       "threshold": 0.45,
@@ -727,7 +727,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "b50d8b6c3ab926f5"
+      "commitment": "d7eea0f1fa7b8704"
     },
     {
       "threshold": 0.45,
@@ -741,7 +741,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "2b95f7a487e60ebe"
+      "commitment": "aeef1f52bdf379e6"
     },
     {
       "threshold": 0.45,
@@ -755,7 +755,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "f3efdff512490cfe"
+      "commitment": "9f6d5c3189c85d47"
     },
     {
       "threshold": 0.45,
@@ -769,7 +769,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "05dc9eeebc5f3907"
+      "commitment": "9b8708b3d953d0b7"
     },
     {
       "threshold": 0.45,
@@ -783,7 +783,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "6caf2e1239189803"
+      "commitment": "ba085f5076384560"
     },
     {
       "threshold": 0.45,
@@ -797,7 +797,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "3b4f26f36576eddd"
+      "commitment": "6e887d69fb879922"
     },
     {
       "threshold": 0.45,
@@ -811,7 +811,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "22f2f26662d2fe38"
+      "commitment": "495496e92936df88"
     },
     {
       "threshold": 0.45,
@@ -825,7 +825,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "c9d3bfb345fd70dd"
+      "commitment": "313dc20c8f7f825c"
     },
     {
       "threshold": 0.45,
@@ -839,7 +839,7 @@
       "oracle_calls": 0,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "b5275010da32a4d0"
+      "commitment": "cbb0a641103c55c1"
     },
     {
       "threshold": 0.6,
@@ -854,7 +854,7 @@
       "oracle_calls": 13,
       "oracle_rejected_queries": 5,
       "unverified_approximate_matches": 0,
-      "commitment": "044bc3d8d1a5b6d9"
+      "commitment": "16524a718b08aa04"
     }
   ],
   "proxy_family_sensitivity": [
@@ -865,7 +865,7 @@
       "recall": 1.0,
       "fdr": 0.0,
       "oracle_calls": 13,
-      "contract_commitment": "dca80dbf0b821a29",
+      "contract_commitment": "95b6da813cbf4b0c",
       "note": "threshold sweep is a proxy-family sensitivity analysis, not the paper's formal calibration certificate"
     },
     {
@@ -875,7 +875,7 @@
       "recall": 1.0,
       "fdr": 0.0,
       "oracle_calls": 13,
-      "contract_commitment": "662a01ddfb0593fe",
+      "contract_commitment": "2655c6991a0c2952",
       "note": "threshold sweep is a proxy-family sensitivity analysis, not the paper's formal calibration certificate"
     },
     {
@@ -885,7 +885,7 @@
       "recall": 1.0,
       "fdr": 0.0,
       "oracle_calls": 13,
-      "contract_commitment": "d9f072e44b4aaa02",
+      "contract_commitment": "7b1113a8b4def9da",
       "note": "threshold sweep is a proxy-family sensitivity analysis, not the paper's formal calibration certificate"
     }
   ],
@@ -899,7 +899,7 @@
       "oracle_calls": 1,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 1,
-      "commitment": "16ca50acb65798a8"
+      "commitment": "8fbb8990c8428352"
     },
     {
       "epsilon": 0.0,
@@ -910,7 +910,7 @@
       "oracle_calls": 2,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 1,
-      "commitment": "d5048ecd6a6cd20b"
+      "commitment": "4796846e45965bac"
     },
     {
       "epsilon": 0.0,
@@ -921,7 +921,7 @@
       "oracle_calls": 3,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "881413ba9d3801bf"
+      "commitment": "36a3a34df516b68b"
     },
     {
       "epsilon": 0.001,
@@ -932,7 +932,7 @@
       "oracle_calls": 2,
       "oracle_rejected_queries": 1,
       "unverified_approximate_matches": 0,
-      "commitment": "3ce571a48ee15172"
+      "commitment": "9ad13be585136b2f"
     },
     {
       "epsilon": 0.001,
@@ -943,7 +943,7 @@
       "oracle_calls": 4,
       "oracle_rejected_queries": 1,
       "unverified_approximate_matches": 0,
-      "commitment": "b4820b7a37c1f886"
+      "commitment": "b70b33cc29765d21"
     },
     {
       "epsilon": 0.001,
@@ -954,7 +954,7 @@
       "oracle_calls": 3,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "323ec4d61f20135e"
+      "commitment": "c49ed4a30593466d"
     },
     {
       "epsilon": 0.05,
@@ -965,7 +965,7 @@
       "oracle_calls": 2,
       "oracle_rejected_queries": 1,
       "unverified_approximate_matches": 0,
-      "commitment": "fd08bc526ca404b8"
+      "commitment": "ef205cae05e82a1e"
     },
     {
       "epsilon": 0.05,
@@ -976,7 +976,7 @@
       "oracle_calls": 4,
       "oracle_rejected_queries": 1,
       "unverified_approximate_matches": 0,
-      "commitment": "66d11dd19355fce7"
+      "commitment": "d8d52d267fee6c19"
     },
     {
       "epsilon": 0.05,
@@ -987,7 +987,7 @@
       "oracle_calls": 3,
       "oracle_rejected_queries": 0,
       "unverified_approximate_matches": 0,
-      "commitment": "ec030e1686f4e292"
+      "commitment": "1fd0b9ab31c5562a"
     }
   ],
   "blocking_and_record_linkage_controls": {

@@ -278,6 +278,26 @@ def main():
         N.add("MxExtTheta", "/".join(dec(t, 2) for t in sorted(set(ex["selected_thresholds"]))), "extended family selected_thresholds (set)")
         N.add("MxExtSeedsBelow", str(sum(1 for t in ex["selected_thresholds"] if t < 0.2 - 1e-9)), "extended family: seeds selecting below .20")
         N.add("MxExtRecall", dec(ex["recall"]), "v2_mixed summary[extended family].recall")
+    def _rows(name):
+        return [next((x for x in p_["rows"] if x["name"] == name), None) for p_ in mx["per_seed"]]
+    capx, capf, cap5, base = (_rows("AHR-Join verify-all, scan cap 10 (exclude)"), _rows("AHR-Join verify-all, scan cap 10 (fail)"),
+                              _rows("AHR-Join verify-all, scan cap 5 (exclude)"), _rows("AHR-Join verify-all"))
+    if all(capx) and all(capf) and all(cap5):
+        mean = lambda rs, k: sum(r[k] for r in rs) / len(rs)
+        same10 = all((a_["correct"], a_["predicted"]) == (b_["correct"], b_["predicted"]) for a_, b_ in zip(capx, base))
+        N.add("CapTenCal", intc(mean(capx, "calibration_oracle_calls")), "scan cap 10 (exclude) calibration_oracle_calls mean")
+        N.add("CapTenSavePct", pct(1 - mean(capx, "calibration_oracle_calls") / mean(base, "calibration_oracle_calls"), 0), "1 - cap10/default calibration calls")
+        N.add("CapTenSame", "identical" if same10 else "different", "cap 10 (exclude) vs default mappings")
+        lbs10 = [r["residual_lower_bound"] for r in capx]
+        N.add("CapTenLB", f"{dec(min(lbs10), 3)}--{dec(max(lbs10), 3)}", "cap 10 (exclude) residual_lower_bounds")
+        N.add("CapTenLost", str(sum(b_["calibration_residual_queries"] - a_["calibration_residual_queries"] for a_, b_ in zip(capx, base))),
+              "residual partners ranked below 10 that cap 10 (exclude) drops (sum over seeds)")
+        N.add("CapResidTotal", str(sum(b_["calibration_residual_queries"] for b_ in base)), "default residual calibration queries with a retained partner (sum)")
+        lbf = [r["residual_lower_bound"] for r in capf]
+        N.add("CapFailLB", f"{dec(min(lbf), 2)}--{dec(max(lbf), 2)}", "cap 10 (fail) residual_lower_bounds")
+        N.add("CapFiveCal", intc(mean(cap5, "calibration_oracle_calls")), "scan cap 5 (exclude) calibration_oracle_calls mean")
+        N.add("CapFiveRecall", dec(mean(cap5, "recall")), "scan cap 5 (exclude) recall mean")
+        N.add("CapFiveLost", str(sum(b_["calibration_residual_queries"] - a_["calibration_residual_queries"] for a_, b_ in zip(cap5, base))), "cap 5 dropped partners (sum)")
     bsz = [p_["block_sizes"] for p_ in mx["per_seed"] if "block_sizes" in p_]
     if bsz:
         N.add("BlockMin", str(min(b["min"] for b in bsz)), "v2_mixed per_seed block_sizes min")

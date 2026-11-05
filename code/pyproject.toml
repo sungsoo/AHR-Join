@@ -1,6 +1,6 @@
 [project]
 name = "ahr-join-artifact"
-version = "13.0.0"
+version = "17.0.0"
 description = "AHR-Join: contract-certified approximate hyper-relational joins (paper artifact)"
 readme = "README.md"
 requires-python = ">=3.10"

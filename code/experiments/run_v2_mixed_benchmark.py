@@ -136,6 +136,24 @@ def run_seed(data, seed, neg_frac, residual_total, per_target=50):
                  "calibration_residual_queries": tr.calibration_residual_queries, "calibration_no_truth": tr.calibration_no_truth,
                  "mixture_lower_bound": tr.mixture_lower_bound, "connectivity_matches": tr.exact_connectivity_matches,
                  "approximate_matches": tr.approximate_matches, "elapsed_s": time.perf_counter() - t0})
+    # v16: rank-capped calibration scans (reviewer question on calibration cost under unmatched queries)
+    for cap_r, pol in ((10, "exclude"), (10, "fail"), (5, "exclude")):
+        c_cap = JoinContract(target_recall=.95, confidence=.95, sample_size=len(cal), thresholds=TH, uncertain_margin=.025,
+                             max_oracle_candidates=3, use_qualifier_blocking=True, random_seed=seed,
+                             connectivity_tier="verify_collisions", verify_all_approximate=True,
+                             calibration_scan_cap=cap_r, calibration_cap_policy=pol)
+        t0 = time.perf_counter()
+        res = AHRJoinEngine(c_cap).join(left, ev, oracle=oracle, calibrate=True, calibration_right=cal)
+        tr = res.trace
+        steps = [s_ for s_ in tr.policy_steps if s_.action != "SAMPLE"]
+        rows.append({"name": f"AHR-Join verify-all, scan cap {cap_r} ({pol})", **metrics(res.mapping(), left, ev),
+                     "oracle_calls": tr.total_oracle_calls, "calibration_oracle_calls": tr.calibration_oracle_calls,
+                     "execution_oracle_calls": tr.execution_oracle_calls, "contract_met": tr.contract_met,
+                     "selected_threshold": tr.selected_threshold,
+                     "residual_lower_bound": steps[-1].recall_lower_bound if steps else None,
+                     "calibration_residual_queries": tr.calibration_residual_queries, "calibration_no_truth": tr.calibration_no_truth,
+                     "mixture_lower_bound": tr.mixture_lower_bound, "connectivity_matches": tr.exact_connectivity_matches,
+                     "approximate_matches": tr.approximate_matches, "elapsed_s": time.perf_counter() - t0})
     blk = defaultdict(int)
     for l in left:
         blk[l.qualifiers["target"]] += 1

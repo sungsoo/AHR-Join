@@ -1,34 +1,34 @@
 {
-  "fingerprint_cache_rss_delta_bytes": 8667136,
+  "fingerprint_cache_rss_delta_bytes": 8634368,
   "left_rows": 10000,
   "logical_pairs": 20000000,
   "lookup_concurrency_rows": [
     {
-      "candidate_rows_per_s": 3442324.76592503,
+      "candidate_rows_per_s": 3458887.341489763,
       "candidate_rows_returned": 400000,
-      "lookup_elapsed_s": 0.11620054097147658,
-      "lookup_queries_per_s": 17211.62382962515,
+      "lookup_elapsed_s": 0.11564412497682497,
+      "lookup_queries_per_s": 17294.436707448815,
       "workers": 1
     },
     {
-      "candidate_rows_per_s": 1924521.0908740887,
+      "candidate_rows_per_s": 1972068.1202937574,
       "candidate_rows_returned": 400000,
-      "lookup_elapsed_s": 0.20784391602501273,
-      "lookup_queries_per_s": 9622.605454370443,
+      "lookup_elapsed_s": 0.20283274998655543,
+      "lookup_queries_per_s": 9860.340601468786,
       "workers": 2
     },
     {
-      "candidate_rows_per_s": 617948.3881436232,
+      "candidate_rows_per_s": 598552.0284353016,
       "candidate_rows_returned": 400000,
-      "lookup_elapsed_s": 0.6473032500362024,
-      "lookup_queries_per_s": 3089.7419407181164,
+      "lookup_elapsed_s": 0.668279415986035,
+      "lookup_queries_per_s": 2992.760142176508,
       "workers": 4
     },
     {
-      "candidate_rows_per_s": 101407.71548878241,
+      "candidate_rows_per_s": 98099.8207928635,
       "candidate_rows_returned": 400000,
-      "lookup_elapsed_s": 3.9444730420364067,
-      "lookup_queries_per_s": 507.03857744391206,
+      "lookup_elapsed_s": 4.077479416038841,
+      "lookup_queries_per_s": 490.4991039643175,
       "workers": 8
     }
   ],
@@ -38,11 +38,11 @@
     "SEARCH left_records USING INDEX idx_ahr_block (block_key=?)"
   ],
   "right_rows": 2000,
-  "rss_after_fingerprint_cache_bytes": 144572416,
+  "rss_after_fingerprint_cache_bytes": 144539648,
   "rss_before_fingerprint_cache_bytes": 135905280,
   "scope": "Portable SQLite B-tree blocking plus a separately profiled RDKit bulk kernel. The concurrency profile intentionally isolates read-only DBMS lookup; it is not a native vectorized/columnar engine implementation. RSS is recorded when psutil is available.",
-  "single_thread_bulk_kernel_s": 0.1906819170108065,
-  "single_thread_bulk_pairs_per_s": 2097734.3120445493,
-  "sqlite_build_s": 0.01011437497800216,
+  "single_thread_bulk_kernel_s": 0.19308454199926928,
+  "single_thread_bulk_pairs_per_s": 2071631.3996876755,
+  "sqlite_build_s": 0.009952374966815114,
   "sqlite_file_bytes": 958464
 }

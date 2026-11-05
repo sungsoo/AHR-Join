@@ -133,9 +133,9 @@
   ],
   "vectorized_profile": {
     "pairs": 25000,
-    "scalar_s": 0.034079791978001595,
-    "bulk_s": 0.0031007090001367033,
-    "speedup": 10.990967542100563,
+    "scalar_s": 0.027812750020530075,
+    "bulk_s": 0.002847041003406048,
+    "speedup": 9.76900226841004,
     "max_abs_diff": 0.0
   },
   "curated_cross_source_smoke": {

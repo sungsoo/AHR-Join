@@ -3,17 +3,17 @@
 # Layout (workspace = folder that contains the unpacked integrated package):
 #   <ws>/<repo>/          repository root: paper/ + code/ + results/ (this kit lives in <repo>/reproduce/)
 #   <ws>/<repo>/paper/    paper sources
-#   <ws>/.venv-ahr-v13/                   pinned Python environment (stage 03)
+#   <ws>/.venv-ahr-v17/                   pinned Python environment (stage 03)
 #   <ws>/data/public/                    public benchmarks (stage 05)
 #   <ws>/runs/<run-id>/                  everything this kit writes (logs, results, reports)
 # The kit never writes into the package folder.
 
-AHR_KIT_VERSION="v13"
+AHR_KIT_VERSION="v17"
 MAC_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 CODE_DIR="$(cd "$MAC_DIR/.." && pwd -P)"
 WS="${AHR_WORKSPACE:-$(cd "$CODE_DIR/.." && pwd -P)}"
 PAPER_DIR="${AHR_PAPER_DIR:-$CODE_DIR/paper}"   # CODE_DIR = package root (the repository)
-VENV="${AHR_VENV:-$WS/.venv-ahr-v13}"
+VENV="${AHR_VENV:-$WS/.venv-ahr-v17}"
 DATA_DIR="${AHR_DATA_DIR:-$WS/data/public}"
 RUNS="$WS/runs"
 mkdir -p "$RUNS"

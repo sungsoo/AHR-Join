@@ -180,7 +180,7 @@
           "execution_oracle_calls": 29,
           "calibration_oracle_calls": 20,
           "contract_met": false,
-          "elapsed_s": 0.47182625002460554
+          "elapsed_s": 0.46845895797014236
         },
         {
           "name": "raw_exact",
@@ -340,7 +340,7 @@
           "execution_oracle_calls": 22,
           "calibration_oracle_calls": 11,
           "contract_met": true,
-          "elapsed_s": 0.4651279160170816
+          "elapsed_s": 0.46263416699366644
         },
         {
           "name": "raw_exact",
@@ -500,7 +500,7 @@
           "execution_oracle_calls": 8,
           "calibration_oracle_calls": 7,
           "contract_met": true,
-          "elapsed_s": 0.4743669590097852
+          "elapsed_s": 0.4719777079881169
         },
         {
           "name": "raw_exact",
@@ -660,7 +660,7 @@
           "execution_oracle_calls": 18,
           "calibration_oracle_calls": 12,
           "contract_met": false,
-          "elapsed_s": 0.48098337498959154
+          "elapsed_s": 0.46627004200126976
         },
         {
           "name": "raw_exact",
@@ -820,7 +820,7 @@
           "execution_oracle_calls": 22,
           "calibration_oracle_calls": 14,
           "contract_met": true,
-          "elapsed_s": 0.48453779198462144
+          "elapsed_s": 0.4802720000152476
         },
         {
           "name": "raw_exact",

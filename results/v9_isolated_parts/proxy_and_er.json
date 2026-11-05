@@ -8,7 +8,7 @@
   "public_dataset": "BindingDB_Kd",
   "rows": [
     {
-      "elapsed_s": 0.18748483300441876,
+      "elapsed_s": 0.18434949999209493,
       "mrr": 1.0,
       "name": "Morgan-2D",
       "pairs_scored": 432,
@@ -17,7 +17,7 @@
       "top1_accuracy": 1.0
     },
     {
-      "elapsed_s": 1.5458107910235412,
+      "elapsed_s": 1.5179840420023538,
       "mrr": 0.9652777777777778,
       "name": "USRCAT-1conf",
       "pairs_scored": 432,
@@ -26,7 +26,7 @@
       "top1_accuracy": 0.9444444444444444
     },
     {
-      "elapsed_s": 6.073964957962744,
+      "elapsed_s": 5.958170959027484,
       "mrr": 1.0,
       "name": "USRCAT-4conf",
       "pairs_scored": 432,
@@ -35,7 +35,7 @@
       "top1_accuracy": 1.0
     },
     {
-      "elapsed_s": 0.23812691698549315,
+      "elapsed_s": 0.23680045799119398,
       "mrr": 1.0,
       "name": "Supervised-ER",
       "pairs_scored": 432,
@@ -44,7 +44,7 @@
       "top1_accuracy": 1.0
     },
     {
-      "elapsed_s": 0.18701474997214973,
+      "elapsed_s": 0.18590787501307204,
       "mrr": 0.9861111111111112,
       "name": "Fellegi-Sunter-local",
       "pairs_scored": 432,
@@ -53,7 +53,7 @@
       "top1_accuracy": 0.9722222222222222
     },
     {
-      "elapsed_s": 0.020168041985016316,
+      "elapsed_s": 0.02033187501365319,
       "mrr": 1.0,
       "name": "TFIDF-SemBench-style-local",
       "pairs_scored": 432,

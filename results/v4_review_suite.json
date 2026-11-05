@@ -198,7 +198,7 @@
     "block_size_p50": 12,
     "block_size_p95": 12.0,
     "block_size_max": 12,
-    "contract_commitment": "5108427f8bd32797"
+    "contract_commitment": "fe236ef1556f1882"
   },
   "decision_bridge": {
     "p90": {

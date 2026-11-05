@@ -53,6 +53,11 @@ class JoinContract:
     # (stereoisomers / unspecified-stereo siblings); "verify_all" verifies every connectivity match; "off" = v20.
     connectivity_tier: str = "verify_collisions"
     calibration_scope: str = "residual"
+    # v16: optional rank cap on the calibration oracle scan (None = scan down to min(Theta)).  With a cap, a query
+    # whose top-R candidates contain no oracle-true partner is either excluded as "no retained truth" ("exclude",
+    # optimistic: a partner ranked below R is lost silently) or counted as a coverage failure ("fail", conservative).
+    calibration_scan_cap: int | None = None
+    calibration_cap_policy: str = "exclude"
     bound_procedure: str = "fixed_sequence"
     max_sample_rounds: int = 0
     sample_batch: int = 25
