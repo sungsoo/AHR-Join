@@ -7,5 +7,9 @@
  "author_confirmation": {
   "date": "2026-12-28",
   "statement": "The author checked experiment 15 and the later descriptive runs (BARGAIN with beta = .02, comparison with the original SUPG program) and adopted the outcome (reply to the check sheets of experiments 12 to 16: \"확인했고 모두 채택\")."
+ },
+ "author_confirmation_later_computations": {
+  "date": "2026-12-28",
+  "statement": "The author checked the three rules for a negative or zero bound of SUPG (negative_bounds.json) and adopted them (reply to the check sheet of the last descriptive computations: \"확인했고 채택\")."
  }
 }

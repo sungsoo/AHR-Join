@@ -7,5 +7,9 @@
  "author_confirmation": {
   "date": "2026-12-28",
   "statement": "The author checked experiment 16, with its first hypothesis not supported, and the later descriptive runs (2,000 further samples per case, oracle errors, engine check) and adopted the outcome (reply to the check sheets of experiments 12 to 16: \"확인했고 모두 채택\")."
+ },
+ "author_confirmation_later_computations": {
+  "date": "2026-12-28",
+  "statement": "The author checked the comparison on the same records (same_records.json), the count over all residual partners and the price of the residual target (every_partner.json) and the comparison with the cheapest score (Table S51, from the result files of experiments 14 to 16) and adopted them (reply to the check sheet of the last descriptive computations: \"확인했고 채택\")."
  }
 }

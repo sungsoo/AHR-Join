@@ -3,8 +3,9 @@
 Code, locked experiment plans and result files for the manuscript *When Overall Recall Guarantees Miss the Hard Records:
 Certified Recall After Exact Keys in Entity Resolution*.
 
-AHR-Join resolves records with exact identity keys first. It then samples the residual, certifies the smallest verification limit whose
-recall on it reaches the target (a lower bound on the recall that the user receives), and **withholds** approximate matches when no certificate can be issued.
+AHR-Join resolves records with exact identity keys first. It then samples the residual, selects the candidates to verify so that
+recall on it is certified to reach the target: either by **one cut** through a fixed order of all candidate pairs (recommended; it always yields a certificate), or by the smallest of a **list of
+limits** on the candidates per query (it may refuse and then withholds the approximate matches).
 The paper also shows when a target on the whole result hides a failure on the hard records. If keys resolve a share p of the matchable records, a result with an overall recall between g and g + (1 - g) p meets the target g but misses it on the rest. Better keys widen this *window*.
 
 ## What produces what
@@ -23,7 +24,9 @@ The paper also shows when a target on the whole result hides a failure on the ha
 | **One further key, SUPG with an overall target and on the residual, higher targets, larger sample** (Sections 5.2 and 5.4, Tables 2 and 3, Fig. 2, Tables S38, S39 and S43; experiment 14) | `y_confirm` | `results/y_confirm` |
 | **Proposition 3, BARGAIN, a perfect score, one label budget for both keys** (Section 5.2, Table 1, Table S42; experiment 15) | `z_confirm` | `results/z_confirm` |
 | **One cut through a fixed order, Proposition 4, five label budgets of BARGAIN** (Sections 3.7 and 5.4, last column of Table 1, first AHR-Join row of Table 2, Table S44; experiment 16) | `q_confirm` | `results/q_confirm` |
-| **Outside the guarantee, the price of the further key, one cut with an oracle that errs** (two rows of Table 2, Sections 5.4 and 5.7, Tables S45 to S47; descriptive, after all plans) | `z_confirm/code/dense_z_confirm.py`, `q_confirm/code/errors_q_confirm.py` | `results/z_confirm/dense.json`, `results/q_confirm/errors.json`, `results/q_confirm/more.json` |
+| **Outside the guarantee, the price of the further key, one cut with an oracle that errs** (Sections 5.4 and 5.6, Tables S45 to S47; descriptive, after all plans) | `z_confirm/code/dense_z_confirm.py`, `q_confirm/code/errors_q_confirm.py` | `results/z_confirm/dense.json`, `results/q_confirm/errors.json`, `results/q_confirm/more.json` |
+| **The same records behind both keys, all residual partners, the price of the target alone, the exact quantile** (Sections 5.2 and 5.4, Tables S49 and S50, Section S12; descriptive, after all plans) | `q_confirm/code/same_records.py`, `q_confirm/code/every_partner.py`, `y_confirm/code/check_quantile.py` | `results/q_confirm/same_records.json`, `results/q_confirm/every_partner.json`, `results/y_confirm/quantile_check.json` |
+| **Negative bounds in the formulas of SUPG** (Section 5.2, Section S21; descriptive, after all plans) | `z_confirm/code/negative_bounds.py` | `results/z_confirm/negative_bounds.json` |
 | Checks: SUPG against the original program; the engine with one cut against a literal program | `z_confirm/code/check_supg_natural.py`, `q_confirm/code/check_engine_cut.py` | `results/z_confirm/supg_check.json`, `results/q_confirm/engine_check.json` |
 | Tautomer key on all records, planned comparison (Table S30, row of the tautomer key; Section S6), oracle errors (Table S3), qualifiers (experiment 5) | `w_confirm` | `results/w_confirm` |
 | Final recall against survival, BARGAIN test (experiment 2) | `k_confirm` | `results/k_confirm` |
@@ -66,7 +69,7 @@ was replaced by `<workspace>`.
 `delivered` repeats the seeds and samples of plans 2, 5, 6 and 7 and counts the partners that calibration has found, which
 the runners of these plans leave out. `compare_delivered.py` checks that everything else equals the stored results
 (one seed of plan 2 needs one oracle call less in some policies; all recalls are equal).
-The plans were locked with a hash before the runs (plans 1 to 4 approved by the author, plans 5 to 16 locked by the AI assistant under a general instruction; the author has checked and adopted the outcomes of plans 4 to 16, see `results/*/adoption.json`); they were not deposited with a registry.
+The plans were locked with a hash before the runs (plans 1 to 4 approved by the author, plans 5 to 16 locked by the AI assistant under a general instruction; the author has checked and adopted the outcomes of plans 4 to 16 and the later descriptive computations, see `results/*/adoption.json`); they were not deposited with a registry.
 
 `JoinContract()` keeps older defaults of the library. Use `residual_contract()` for the contract of the paper.
 

@@ -1,0 +1,1025 @@
+{
+ "seed": 1904,
+ "rows": [
+  {
+   "workload": "Amazon-Google",
+   "score": "jaccard",
+   "partners_first": 1224,
+   "partners_further": 472,
+   "pi_first": 0.0384917517674784,
+   "scan": 53994,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.0325,
+     "recall": 0.9820657679738563,
+     "low_hard": 0.0785,
+     "recall_hard": 0.9742817796610169,
+     "calls": 20465.8875
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 56019.335
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 56034.875
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 56026.77
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 56042.045
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "score": "tfidf",
+   "partners_first": 1233,
+   "partners_further": 476,
+   "pi_first": 0.038221528861154444,
+   "scan": 61170,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.0255,
+     "recall": 0.9819955393349553,
+     "low_hard": 0.3185,
+     "recall_hard": 0.9604737394957982,
+     "calls": 15464.457
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 63431.935
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 63450.485
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 63441.46
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 63453.83
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "score": "trigram",
+   "partners_first": 1236,
+   "partners_further": 479,
+   "pi_first": 0.03813229571984436,
+   "scan": 127117,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.025,
+     "recall": 0.9823110841423949,
+     "low_hard": 0.2235,
+     "recall_hard": 0.9687212943632568,
+     "calls": 18448.148
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 131730.745
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9999797734627832,
+     "low_hard": 0.0,
+     "recall_hard": 0.9999791231732778,
+     "calls": 131186.28
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 131738.505
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 131731.165
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "score": "neural",
+   "partners_first": 1129,
+   "partners_further": 439,
+   "pi_first": 0.04159592529711375,
+   "scan": 918338,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.029,
+     "recall": 0.9823489813994686,
+     "low_hard": 0.0315,
+     "recall_hard": 0.9813097949886105,
+     "calls": 762473.936
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 940835.68
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9980425155004429,
+     "low_hard": 0.0,
+     "recall_hard": 0.9980865603644647,
+     "calls": 920551.31
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 940781.915
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9991098317094773,
+     "low_hard": 0.005,
+     "recall_hard": 0.9991913439635536,
+     "calls": 932606.88
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "score": "learned",
+   "partners_first": 1224,
+   "partners_further": 470,
+   "pi_first": 0.0384917517674784,
+   "scan": 49745,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.028,
+     "recall": 0.9817871732026143,
+     "low_hard": 0.117,
+     "recall_hard": 0.9712372340425531,
+     "calls": 18379.6265
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.025,
+     "recall": 0.9911111111111112,
+     "low_hard": 0.15,
+     "recall_hard": 0.986404255319149,
+     "calls": 40755.195
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.987765522875817,
+     "low_hard": 0.075,
+     "recall_hard": 0.9820106382978725,
+     "calls": 31809.84
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.03,
+     "recall": 0.9937785947712419,
+     "low_hard": 0.09,
+     "recall_hard": 0.9905000000000002,
+     "calls": 43714.11
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9894240196078431,
+     "low_hard": 0.06,
+     "recall_hard": 0.9844148936170213,
+     "calls": 33812.535
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "score": "jaccard",
+   "partners_first": 214,
+   "partners_further": 48,
+   "pi_first": 0.9036470058532192,
+   "scan": 1781,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.0045,
+     "recall": 0.9893785046728973,
+     "low_hard": 0.2645,
+     "recall_hard": 0.9645520833333333,
+     "calls": 1069.344
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.77,
+     "recall": 0.8728037383177569,
+     "low_hard": 0.89,
+     "recall_hard": 0.766875,
+     "calls": 838.94
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.865,
+     "recall": 0.8213551401869159,
+     "low_hard": 0.94,
+     "recall_hard": 0.6990625,
+     "calls": 924.295
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 2423.175
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 2452.68
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "score": "tfidf",
+   "partners_first": 214,
+   "partners_further": 48,
+   "pi_first": 0.9036470058532192,
+   "scan": 1761,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.0045,
+     "recall": 0.9896471962616824,
+     "low_hard": 0.351,
+     "recall_hard": 0.9585104166666667,
+     "calls": 1067.555
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.9,
+     "recall": 0.8492056074766355,
+     "low_hard": 0.96,
+     "recall_hard": 0.7153125,
+     "calls": 755.125
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.935,
+     "recall": 0.8031542056074766,
+     "low_hard": 0.975,
+     "recall_hard": 0.6564583333333335,
+     "calls": 859.18
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 2332.04
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 2368.87
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "score": "trigram",
+   "partners_first": 214,
+   "partners_further": 48,
+   "pi_first": 0.9036470058532192,
+   "scan": 6846,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.0045,
+     "recall": 0.9895771028037385,
+     "low_hard": 0.3595,
+     "recall_hard": 0.9585520833333333,
+     "calls": 3440.118
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.945,
+     "recall": 0.8295327102803739,
+     "low_hard": 0.98,
+     "recall_hard": 0.6944791666666668,
+     "calls": 3006.58
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.89,
+     "recall": 0.8075,
+     "low_hard": 0.915,
+     "recall_hard": 0.6772916666666666,
+     "calls": 3193.045
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 9417.555
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 9468.165
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "score": "neural",
+   "partners_first": 213,
+   "partners_further": 48,
+   "pi_first": 0.904054054054054,
+   "scan": 49885,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.0045,
+     "recall": 0.9895586854460093,
+     "low_hard": 0.0265,
+     "recall_hard": 0.9938125,
+     "calls": 31295.647
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.985,
+     "recall": 0.8131220657276995,
+     "low_hard": 1.0,
+     "recall_hard": 0.7072916666666665,
+     "calls": 22242.345
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.985,
+     "recall": 0.7597652582159625,
+     "low_hard": 0.995,
+     "recall_hard": 0.6477083333333334,
+     "calls": 22496.94
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 66135.975
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 66224.71
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "score": "learned",
+   "partners_first": 209,
+   "partners_further": 44,
+   "pi_first": 0.9056859205776173,
+   "scan": 562,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.003,
+     "recall": 0.9898516746411482,
+     "low_hard": 0.36,
+     "recall_hard": 0.9533068181818182,
+     "calls": 456.303
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.85,
+     "recall": 0.8694736842105263,
+     "low_hard": 0.96,
+     "recall_hard": 0.795340909090909,
+     "calls": 314.415
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.98,
+     "recall": 0.7709808612440193,
+     "low_hard": 0.995,
+     "recall_hard": 0.7153409090909091,
+     "calls": 299.15
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9995454545454545,
+     "low_hard": 0.02,
+     "recall_hard": 0.9981818181818182,
+     "calls": 579.08
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9936842105263156,
+     "low_hard": 0.195,
+     "recall_hard": 0.9793181818181819,
+     "calls": 534.33
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "score": "jaccard",
+   "partners_first": 3239,
+   "partners_further": 714,
+   "pi_first": 0.3780721966205837,
+   "scan": 3910983,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.022,
+     "recall": 0.9810654523000926,
+     "low_hard": 0.334,
+     "recall_hard": 0.9578466386554623,
+     "calls": 165722.22
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.035,
+     "recall": 0.9794118555109601,
+     "low_hard": 0.305,
+     "recall_hard": 0.9614285714285715,
+     "calls": 173966.475
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.21,
+     "recall": 0.9682525470824328,
+     "low_hard": 0.49,
+     "recall_hard": 0.9408473389355743,
+     "calls": 138857.97
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9950200679221982,
+     "low_hard": 0.045,
+     "recall_hard": 0.9909733893557423,
+     "calls": 2720899.28
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.99040444581661,
+     "low_hard": 0.055,
+     "recall_hard": 0.9825840336134454,
+     "calls": 828385.585
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "score": "tfidf",
+   "partners_first": 3244,
+   "partners_further": 718,
+   "pi_first": 0.37770957222328794,
+   "scan": 766650,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.043,
+     "recall": 0.9807691122071517,
+     "low_hard": 0.5915,
+     "recall_hard": 0.9401378830083565,
+     "calls": 37016.3185
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.04,
+     "recall": 0.9791507398273736,
+     "low_hard": 0.635,
+     "recall_hard": 0.9424721448467966,
+     "calls": 50040.375
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.17,
+     "recall": 0.968198212083847,
+     "low_hard": 0.765,
+     "recall_hard": 0.9227367688022283,
+     "calls": 34172.61
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9941491985203453,
+     "low_hard": 0.205,
+     "recall_hard": 0.9825696378830083,
+     "calls": 545775.795
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9906843403205918,
+     "low_hard": 0.215,
+     "recall_hard": 0.9714902506963787,
+     "calls": 216783.81
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "score": "trigram",
+   "partners_first": 3247,
+   "partners_further": 721,
+   "pi_first": 0.3774923312883436,
+   "scan": 5796698,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.0365,
+     "recall": 0.9809270095472743,
+     "low_hard": 0.391,
+     "recall_hard": 0.9552427184466019,
+     "calls": 187403.6635
+    },
+    "SUPG, overall": {
+     "runs": 40,
+     "low": 0.05,
+     "recall": 0.9733600246381275,
+     "low_hard": 0.475,
+     "recall_hard": 0.9520110957004162,
+     "calls": 181976.375
+    },
+    "BARGAIN, overall": {
+     "runs": 40,
+     "low": 0.125,
+     "recall": 0.9702802587003386,
+     "low_hard": 0.375,
+     "recall_hard": 0.9473994452149792,
+     "calls": 181417.4
+    },
+    "SUPG, residual": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9908530951647674,
+     "low_hard": 0.0,
+     "recall_hard": 0.9812760055478502,
+     "calls": 474183.175
+    },
+    "BARGAIN, residual": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9871034801355097,
+     "low_hard": 0.075,
+     "recall_hard": 0.975242718446602,
+     "calls": 759686.5
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "score": "neural",
+   "partners_first": 3216,
+   "partners_further": 713,
+   "pi_first": 0.3797492767598843,
+   "scan": 39658251,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.032,
+     "recall": 0.9811814365671642,
+     "low_hard": 0.1725,
+     "recall_hard": 0.9681493688639551,
+     "calls": 12660338.1525
+    },
+    "SUPG, overall": {
+     "runs": 40,
+     "low": 0.1,
+     "recall": 0.982470460199005,
+     "low_hard": 0.175,
+     "recall_hard": 0.9714235624123422,
+     "calls": 16447443.85
+    },
+    "BARGAIN, overall": {
+     "runs": 40,
+     "low": 0.175,
+     "recall": 0.970918843283582,
+     "low_hard": 0.35,
+     "recall_hard": 0.9516129032258064,
+     "calls": 9560767.725
+    },
+    "SUPG, residual": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9991371268656717,
+     "low_hard": 0.025,
+     "recall_hard": 0.9985974754558204,
+     "calls": 38842339.45
+    },
+    "BARGAIN, residual": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9899253731343285,
+     "low_hard": 0.125,
+     "recall_hard": 0.9838709677419356,
+     "calls": 23264602.925
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "score": "learned",
+   "partners_first": 3202,
+   "partners_further": 696,
+   "pi_first": 0.380777412492748,
+   "scan": 57053,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.034,
+     "recall": 0.9827995003123049,
+     "low_hard": 0.131,
+     "recall_hard": 0.9652320402298851,
+     "calls": 20178.2845
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.165,
+     "recall": 0.9770018738288571,
+     "low_hard": 0.34,
+     "recall_hard": 0.9609626436781609,
+     "calls": 30182.645
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.14,
+     "recall": 0.9685477826358526,
+     "low_hard": 0.465,
+     "recall_hard": 0.9472054597701148,
+     "calls": 19322.73
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.04,
+     "recall": 0.9930996252342286,
+     "low_hard": 0.135,
+     "recall_hard": 0.9885272988505747,
+     "calls": 49653.22
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.988233916302311,
+     "low_hard": 0.095,
+     "recall_hard": 0.9786709770114943,
+     "calls": 32777.28
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "score": "jaccard",
+   "partners_first": 1057,
+   "partners_further": 349,
+   "pi_first": 0.00937207122774133,
+   "scan": 2930,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.024,
+     "recall": 0.9821802270577106,
+     "low_hard": 0.338,
+     "recall_hard": 0.9534598853868195,
+     "calls": 2496.1255
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 3163.75
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 3172.915
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 3164.315
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 3171.925
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "score": "tfidf",
+   "partners_first": 1063,
+   "partners_further": 351,
+   "pi_first": 0.009319664492078284,
+   "scan": 2746,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.033,
+     "recall": 0.9818786453433679,
+     "low_hard": 0.4485,
+     "recall_hard": 0.94597150997151,
+     "calls": 2460.541
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 2961.62
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 2971.71
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 2963.635
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 2971.88
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "score": "trigram",
+   "partners_first": 1080,
+   "partners_further": 368,
+   "pi_first": 0.009174311926605505,
+   "scan": 1585,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.0285,
+     "recall": 0.9820060185185185,
+     "low_hard": 0.411,
+     "recall_hard": 0.9510054347826088,
+     "calls": 1383.371
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 1723.78
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 1726.69
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 1723.385
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 1726.55
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "score": "neural",
+   "partners_first": 1058,
+   "partners_further": 354,
+   "pi_first": 0.009363295880149813,
+   "scan": 21147,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.0345,
+     "recall": 0.9820307183364839,
+     "low_hard": 0.2255,
+     "recall_hard": 0.9661158192090396,
+     "calls": 17396.3985
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 22903.16
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 22927.155
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 22905.45
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 22926.96
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "score": "learned",
+   "partners_first": 1075,
+   "partners_further": 363,
+   "pi_first": 0.009216589861751152,
+   "scan": 5974,
+   "status": "sampled",
+   "rows": {
+    "one cut": {
+     "runs": 2000,
+     "low": 0.028,
+     "recall": 0.9820586046511628,
+     "low_hard": 0.381,
+     "recall_hard": 0.9518429752066117,
+     "calls": 3194.3275
+    },
+    "SUPG, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 6494.06
+    },
+    "BARGAIN, overall": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 6506.71
+    },
+    "SUPG, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 6496.495
+    },
+    "BARGAIN, residual": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "low_hard": 0.0,
+     "recall_hard": 1.0,
+     "calls": 6509.545
+    }
+   }
+  }
+ ]
+}

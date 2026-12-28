@@ -5873,3 +5873,101 @@ macro,value,source
 \NumRCutChecks,nine,q_confirm/engine_check.json
 \NumRSupgChecks,"1,240",z_confirm/supg_check.json
 \NumRSupgInformative,389,z_confirm/supg_check.json
+\NumTwoDaLowMin,78\%,y_confirm/supg.json
+\NumTwoDaLowMax,99\%,z_confirm/methods.json
+\NumQMixedMedianPct,55\%,q_confirm/more.json
+\NumCCScan,.81,q_confirm/more.json
+\NumCCScanMin,.31,q_confirm/more.json
+\NumCCScanMax,.97,q_confirm/more.json
+\NumCCBar,.80,q_confirm/more.json
+\NumCCBarMin,.47,q_confirm/more.json
+\NumCCBarMax,.96,q_confirm/more.json
+\NumCCBest,.86,q_confirm/more.json
+\NumCCBestMin,.66,q_confirm/more.json
+\NumCCBestMax,.96,q_confirm/more.json
+\NumCCListWins,one,q_confirm/more.json
+\NumCCScanPct,81\%,q_confirm/more.json
+\NumCCSettings,seven,q_confirm/more.json
+\NumCCPicked,.81,q_confirm/cuts.json
+\NumNegZero,16,z_confirm/negative_bounds.json
+\NumNegAll,11,z_confirm/negative_bounds.json
+\NumNegAllAb,10,z_confirm/negative_bounds.json
+\NumNegAllWorst,88\%,z_confirm/negative_bounds.json
+\NumNegBothWorst,2.5\%,z_confirm/negative_bounds.json
+\NumNegAbZero,94\%,z_confirm/negative_bounds.json
+\NumStrongCut,.60,q_confirm/more.json
+\NumStrongCases,20,y_confirm/policies.json
+\NumBarBudgetMin,.87,q_confirm/cuts.json
+\NumBarBudgetMax,1.03,q_confirm/cuts.json
+\NumSupgEvery,31,z_confirm/methods.json
+\NumDaFormLow,0\% to 97\%,z_confirm/methods.json
+\NumRefListShort,six,y_confirm/policies.json
+\NumRefEightShort,29,y_confirm/policies.json
+\NumCertEight,20,y_confirm/policies.json
+\NumCertNine,10,y_confirm/policies.json
+\NumBudgetDs,4.4 to 12.5,z_confirm/methods.json
+\NumBudgetAg,2.5 to 2.8,z_confirm/methods.json
+\NumSameDsPartner,696 to 721,q_confirm/same_records.json
+\NumSameDsSupgLow,18\% to 64\%,q_confirm/same_records.json
+\NumSameDsSupgRec,.94 to .97,q_confirm/same_records.json
+\NumSameDsBarLow,35\% to 76\%,q_confirm/same_records.json
+\NumSameDsBarRec,.92 to .95,q_confirm/same_records.json
+\NumSameDsCutLow,13\% to 59\%,q_confirm/same_records.json
+\NumSameDsCutRec,.94 to .97,q_confirm/same_records.json
+\NumSameDsSupgResLow,0\% to 20\%,q_confirm/same_records.json
+\NumSameDsSupgResRec,.98 to 1,q_confirm/same_records.json
+\NumSameDsBarResLow,6\% to 22\%,q_confirm/same_records.json
+\NumSameDsBarResRec,.97 to .98,q_confirm/same_records.json
+\NumSameAgPartner,439 to 479,q_confirm/same_records.json
+\NumSameAgSupgLow,0\% to 15\%,q_confirm/same_records.json
+\NumSameAgSupgRec,.99 to 1,q_confirm/same_records.json
+\NumSameAgBarLow,0\% to 8\%,q_confirm/same_records.json
+\NumSameAgBarRec,.98 to 1,q_confirm/same_records.json
+\NumSameAgCutLow,3\% to 32\%,q_confirm/same_records.json
+\NumSameAgCutRec,.96 to .98,q_confirm/same_records.json
+\NumSameAgSupgResLow,0\% to 9\%,q_confirm/same_records.json
+\NumSameAgSupgResRec,.99 to 1,q_confirm/same_records.json
+\NumSameAgBarResLow,0\% to 6\%,q_confirm/same_records.json
+\NumSameAgBarResRec,.98 to 1,q_confirm/same_records.json
+\NumSameAbPartner,349 to 368,q_confirm/same_records.json
+\NumSameAbSupgLow,0\% to 0\%,q_confirm/same_records.json
+\NumSameAbSupgRec,1 to 1,q_confirm/same_records.json
+\NumSameAbBarLow,0\% to 0\%,q_confirm/same_records.json
+\NumSameAbBarRec,1 to 1,q_confirm/same_records.json
+\NumSameAbCutLow,23\% to 45\%,q_confirm/same_records.json
+\NumSameAbCutRec,.95 to .97,q_confirm/same_records.json
+\NumSameAbSupgResLow,0\% to 0\%,q_confirm/same_records.json
+\NumSameAbSupgResRec,1 to 1,q_confirm/same_records.json
+\NumSameAbBarResLow,0\% to 0\%,q_confirm/same_records.json
+\NumSameAbBarResRec,1 to 1,q_confirm/same_records.json
+\NumSameDaPartner,44 to 48,q_confirm/same_records.json
+\NumSameDaSupgLow,89\% to 100\%,q_confirm/same_records.json
+\NumSameDaSupgRec,.69 to .80,q_confirm/same_records.json
+\NumSameDaBarLow,92\% to 100\%,q_confirm/same_records.json
+\NumSameDaBarRec,.65 to .72,q_confirm/same_records.json
+\NumSameDaCutLow,3\% to 36\%,q_confirm/same_records.json
+\NumSameDaCutRec,.95 to .99,q_confirm/same_records.json
+\NumSameDaSupgResLow,0\% to 2\%,q_confirm/same_records.json
+\NumSameDaSupgResRec,1 to 1,q_confirm/same_records.json
+\NumSameDaBarResLow,0\% to 20\%,q_confirm/same_records.json
+\NumSameDaBarResRec,.98 to 1,q_confirm/same_records.json
+\NumEveryUnsafe,19,q_confirm/every_partner.json
+\NumEveryScan,four,q_confirm/every_partner.json
+\NumEveryShareMax,9\%,q_confirm/every_partner.json
+\NumPriceRes,.55,q_confirm/every_partner.json
+\NumPriceOver,.49,q_confirm/every_partner.json
+\NumPriceRatio,1.13,q_confirm/every_partner.json
+\NumPriceRatioMax,3.7,q_confirm/every_partner.json
+\NumPriceOverUnsafe,25,q_confirm/every_partner.json
+\NumTwoDaRecMin,76\%,z_confirm/methods.json
+\NumTwoDaRecMax,87\%,y_confirm/supg.json
+\NumRareSupgRec,.81 to .87,y_confirm/supg.json
+\NumPriceStrong,1.17,q_confirm/every_partner.json
+\NumFloorCost,2.7 to 4.2,s_confirm/natural.json
+\NumFloorGain,11,s_confirm/natural.json
+\NumFloorAbCost,16\%,s_confirm/natural.json
+\NumFloorAbGain,19,s_confirm/natural.json
+\NumSkDearer,15\%,delivered/scholar_key.json
+\NumHypHalf,.89,n_confirm/judgement.json
+\NumHypMore,.006,v_confirm/judgement.json
+\NumQuantileChange,.017,y_confirm/quantile_check.json

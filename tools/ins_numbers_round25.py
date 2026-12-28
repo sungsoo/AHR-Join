@@ -95,7 +95,7 @@ def figure(o, out, plt, BL, OR, GR):
         for k, face in ((3, "white"), (4, C)):
             v = sorted((z[k] for z in o.keyed if z[0] == c and z[k]), key=lambda q: q[1])
             if v:
-                a.scatter([q[0] + .017 * (i - (len(v) - 1) / 2) for i, q in enumerate(v)], [q[1] for q in v], s=26, facecolor=face, edgecolor=C, linewidth=1, zorder=3)
+                a.scatter([q[0] for q in v], [q[1] for q in v], s=26, facecolor=face, edgecolor=C, linewidth=1, zorder=3)
     a.text(.985, .9565, "window: target met,\nhard records fall short", fontsize=8.6, color="#9a4f12", ha="right", va="center", style="italic"); a.text(.02, .9475, "overall target", fontsize=8.6, color=GR, va="top")
     a.set_xlim(-.02, 1.02); a.set_ylim(.942, 1.002); a.set_xlabel("Share $\\pi$ of matchable records resolved by keys", fontsize=9.2); a.set_ylabel("Overall recall of SUPG", fontsize=9.2)
     b = ax[1]; v = [z for z in o.keyed]; n = len(v); y = np.arange(n)[::-1].astype(float); y += np.array([.8 * (2 - next(i for i, c in enumerate(col) if c == z[0])) for z in v])
@@ -110,5 +110,5 @@ def figure(o, out, plt, BL, OR, GR):
     for c, C in col.items():
         m = [yy for yy, z in zip(y, v) if z[0] == c]; b.text(-46, np.mean(m), next(z[1] for z in v if z[0] == c), rotation=90, fontsize=8.8, color=C, ha="center", va="center")
     from matplotlib.lines import Line2D
-    h = [Line2D([], [], marker="o", ls="", mfc="white", mec="#444444", ms=5, label="first key"), Line2D([], [], marker="o", ls="", mfc="#444444", mec="#444444", ms=5, label="further key"), Line2D([], [], marker="D", ls="", color="#111111", ms=4, label="AHR-Join")]
+    h = [Line2D([], [], marker="o", ls="", mfc="white", mec="#444444", ms=5, label="first key"), Line2D([], [], marker="o", ls="", mfc="#444444", mec="#444444", ms=5, label="further key"), Line2D([], [], marker="D", ls="", color="#111111", ms=4, label="AHR-Join, one cut (both keys)")]
     fig.legend(handles=h, frameon=False, fontsize=8.8, loc="upper center", ncols=3, handletextpad=.2, columnspacing=1.2); fig.subplots_adjust(left=.085, right=.99, top=.91, bottom=.145); fig.savefig(out / "window.pdf", metadata={"CreationDate": None}); plt.close(fig)

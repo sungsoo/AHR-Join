@@ -7,5 +7,9 @@
  "author_confirmation": {
   "date": "2026-12-28",
   "statement": "The author checked experiment 14 and adopted the outcome (reply to the check sheets of experiments 12 to 16: \"확인했고 모두 채택\")."
+ },
+ "author_confirmation_later_computations": {
+  "date": "2026-12-28",
+  "statement": "The author checked the rerun of experiment 14 with the exact quantile (script check_quantile.py, Section S12) and adopted them (reply to the check sheet of the last descriptive computations: \"확인했고 채택\")."
  }
 }

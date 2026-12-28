@@ -23,6 +23,8 @@ import ins_numbers_round25 as r25  # noqa: E402
 import ins_numbers_round26 as r26  # noqa: E402
 import ins_numbers_round27 as r27  # noqa: E402
 import ins_numbers_round28 as r28  # noqa: E402
+import ins_numbers_round31 as r31  # noqa: E402
+import ins_numbers_round32 as r32  # noqa: E402
 
 def effect(e):
     """estimates of one hypothesis: value and interval for one or two cases, otherwise the range over all cases"""
@@ -776,7 +778,7 @@ def build(R):
     if Path(R, 'u_confirm/judgement.json').exists():
         r20.add_all(R, o, T, load, dec, pct, intc, rv, sp)
     if Path(R, 'v_confirm/judgement.json').exists():
-        r23.add_all(R, o, T, load, dec, pct, intc); r24.add_all(R, o, T, load, dec, pct, intc); r25.add_all(R, o, T, load, dec, pct, intc); r26.add_all(R, o, T, load, dec, pct, intc); r27.add_all(R, o, T, load, dec, pct, intc); r28.add_all(R, o, T, load, dec, pct, intc)
+        r23.add_all(R, o, T, load, dec, pct, intc); r24.add_all(R, o, T, load, dec, pct, intc); r25.add_all(R, o, T, load, dec, pct, intc); r26.add_all(R, o, T, load, dec, pct, intc); r27.add_all(R, o, T, load, dec, pct, intc); r28.add_all(R, o, T, load, dec, pct, intc); r31.add_all(R, o, T, load, dec, pct, intc); r32.add_all(R, o, T, load, dec, pct, intc)
     o.fig = W, ARM
     return o, st, ch
 
@@ -808,7 +810,7 @@ def figures(st, ch, out, loss=None):
     fig.tight_layout(rect=(0, 0, 1, .93)); h, lab = ax[0].get_legend_handles_labels()
     fig.legend(h, lab, frameon=False, loc="upper center", ncols=2, fontsize=8.6); fig.savefig(out / "contract_gap.pdf", metadata={"CreationDate": None}); plt.close(fig)
     if loss:
-        r25.figure(loss, out, plt, BL, OR, GR)
+        r25.figure(loss, out, plt, BL, OR, GR); r31.figure(loss, out, plt, BL, OR, GR)
     fig, a = plt.subplots(figsize=(4.6, 2.5))
     for w, c, mk, lab in (("Nat", OR, "s", "Statements (17,100 partners)"), ("A", BL, "o", "Chemistry A (570)"), ("B", "#6aa784", "^", "Chemistry B (330)")):
         n = sorted(W[w][0]["sweep"], key=int); v = np.array([[s["sweep"][k]["ahr"]["cost"] for s in W[w]] for k in n], float)
