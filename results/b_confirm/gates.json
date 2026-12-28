@@ -1,0 +1,8 @@
+{
+ "plan_sha256": "3ac695c5ce061e6492c247d2816dd38005fef6fe54c573b2f976eb21dfbde30c",
+ "code_sha256": "c6dd62698f89b2e696100382398116f81be288a204ca1855dc2d9dcd36e4de4b",
+ "data_sha256": "cab88dd05a2d0aec348fb83e0411d549f0526baa5d8f077454d270bc7448c924",
+ "G1": true,
+ "G2": true,
+ "G4": true
+}

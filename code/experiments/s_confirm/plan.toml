@@ -1,0 +1,171 @@
+# Experiment 10 (REQ-101), asked for by the simulated reviews of round 16. Locked before the new seeds are run.
+[study]
+title = "Scores and keys that ignore tautomers, the fields of the contract, and a sample size that follows the number of partners"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: How much of the loss in chemistry is due to a similarity that reacts to the generated change?",
+  "RQ2: Does the loss return if the key is improved as well?",
+  "RQ3: Does a calibration size that follows the estimated number of partners avoid the cost of Eq. (5) where few queries have a partner, without a cost elsewhere?",
+  "RQ4: Does an overall target lose partners on a natural pair whose exact key is strong and whose ranking was not chosen by us?",
+  "RQ5: How do certificates, recall and calls depend on the goal, the floor and the distance between threshold and floor? (descriptive)",
+]
+synthetic_data = false   # records are real; the differences between the sides are generated, except for the four natural pairs
+
+[seeds]
+values = [1201, 1202, 1203, 1204, 1205, 1206, 1207, 1208, 1209, 1210, 1211, 1212, 1213, 1214, 1215, 1216, 1217, 1218, 1219, 1220]
+full_first = 8
+unit = "seed"
+reason = "Not used before. Pilots on seed 17 were known when this plan was written, so the expected directions of H1 to H4 are not blind. Full file, decidable partners delivered by the overall target against AHR-Join: .937 / .980 (as in the paper), .983 / .990 (skeleton similarity, standard keys); with the skeleton key 18 instead of about 6,020 residual partners were left. Calls of the pattern rule relative to the cheaper other rule: 1.06 (full file), 1.09 (statements), 1.0 (DBLP-Scholar). A first draft of H2 expected that the loss returns with the skeleton key; the pilot behind it had used a key that kept stereochemistry, and the draft was replaced before locking. H5 is blind: before locking we looked at the format of the names and counted the links of the model number (736 of 1,092 queries, 734 correct, 356 residual queries, all with a partner), but computed no score, rank or recall with this key. The full file uses the first 8 seeds. The natural pairs are fixed records: one seed, 2,000 samples."
+
+[stats]
+interval = "t95"
+paired = true
+test = "paired_t"
+alpha = 0.05
+correction = "holm"
+correction_reason = "five hypotheses, H1 to H5"
+
+[budget]
+per_run_minutes = 0.3   # mean over all runs with 12 processes
+total_limit_minutes = 90
+hardware = "MacBook Pro (18 cores, 128 GB)"
+tuning_trials_per_method = 0
+tuning_reason = "No method is tuned. The skeleton similarity and key were fixed as the reviewers described them; every combination is reported."
+tuning_split = "none"
+
+[[datasets]]
+name = "chemistry"
+source = "BindingDB_Kd.csv: workloads A and B (20 seeds, 2 similarities x 3 keys), all 42,212 records (8 seeds, 2 similarities x 2 keys), and all records with the three more plausible generators of experiment 9 (8 seeds, skeleton similarity, 2 keys; descriptive)"
+split = "simple random sample from the residual until n partners are found; the rest is executed"
+leakage_unit = "row"
+license = "terms of BindingDB; not redistributed"
+
+[[datasets]]
+name = "statements"
+source = "WD50K(100), generator of w_confirm: all statements, and 1,000 residual with 4,000 or 9,000 exact queries"
+split = "as for chemistry"
+leakage_unit = "row"
+license = "terms of the WD50K distribution; not redistributed"
+
+[[datasets]]
+name = "natural"
+source = "DBLP-ACM, DBLP-Scholar, Amazon-Google, Abt-Buy as in n_confirm, and Abt-Buy with the model number as exact key (code/model_key.py)"
+split = "as for chemistry, 2,000 samples"
+leakage_unit = "row"
+license = "no licence statement found; not redistributed"
+
+[[methods]]
+name = "ahr"
+role = "proposed"
+source = "AHR-Join, goal .95 on the residual"
+components = ["residual_target", "pattern_sample_size"]
+
+[[methods]]
+name = "slack"
+role = "baseline"
+source = "same sample, test and limits with the residual recall that an overall target of .95 permits (BaS, Lemma 5.1)"
+why = "comparison of the central claim"
+
+[[methods]]
+name = "slack_target"
+role = "ablation"
+removes = "residual_target"
+source = "identical to slack"
+
+[[methods]]
+name = "eq5"
+role = "ablation"
+removes = "pattern_sample_size"
+source = "n = max(100, one per 40 residual queries), the rule of experiments 6 to 9"
+
+[[methods]]
+name = "n100"
+role = "simple_baseline"
+source = "always n = 100"
+why = "simplest rule"
+
+[[metrics]]
+name = "decidable_delivered_recall"
+direction = "higher"
+primary = true
+expected_sd = 0.005
+
+[[metrics]]
+name = "delivered_residual_recall"
+direction = "higher"
+primary = true
+expected_sd = 0.01
+
+[[metrics]]
+name = "oracle_calls"
+direction = "lower"
+primary = true
+expected_sd = 0.05
+
+[[metrics]]
+name = "wrong_certificate_rate"
+direction = "lower"
+primary = true
+expected_sd = 0.01
+
+[[claims]]
+id = "H1"
+claim = "With the skeleton similarity and the standard keys the overall-target policy delivers less than .02 fewer decidable residual partners of the full chemistry file than AHR-Join (n of Eq. 5)"
+metric = "decidable_delivered_recall"
+compare = ["ahr", "slack"]
+datasets = ["chemistry"]
+min_effect = 0.02
+min_effect_reason = "less than half of the loss with the similarity of the paper (.042). This hypothesis speaks against the need for a residual target when the score fits the difference"
+falsify_if = "the upper adjusted limit of the mean difference is .02 or more"
+expected = "Expected (not a result): about .006"
+
+[[claims]]
+id = "H2"
+claim = "With the skeleton key at most 5% of the residual partners that the standard keys leave on the full chemistry file remain, so that this residual needs no certificate"
+metric = "decidable_delivered_recall"
+compare = ["ahr", "slack"]
+datasets = ["chemistry"]
+min_effect = 0.05
+min_effect_reason = "a residual of at most some hundred partners is scanned completely. This hypothesis speaks against the need for the operator in chemistry"
+falsify_if = "the upper adjusted limit of the mean ratio of residual partners (skeleton key / standard keys) exceeds .05"
+expected = "Expected (not a result): about .003"
+
+[[claims]]
+id = "H3"
+claim = "The calls of AHR-Join with the pattern rule are at most 1.25 times those of the cheaper of the two other rules (Eq. 5 and n = 100) on all statements, on the full chemistry file (similarity and keys of the paper) and on DBLP-Scholar"
+metric = "oracle_calls"
+compare = ["ahr", "eq5"]
+datasets = ["statements", "chemistry", "natural"]
+min_effect = 1.25
+min_effect_reason = "a rule that cannot know the better of two choices should cost at most a quarter more than it"
+falsify_if = "the upper adjusted limit of the mean ratio exceeds 1.25 on the statements or the chemistry file, or the ratio of the means exceeds 1.25 on DBLP-Scholar"
+expected = "Expected (not a result): 1.0 to 1.1"
+
+[[claims]]
+id = "H4"
+claim = "With the pattern rule at most 5% of the samples certify a limit whose recall is below .95, on every workload and setting with the goal .95"
+metric = "wrong_certificate_rate"
+compare = ["ahr", "n100"]
+datasets = ["statements", "chemistry", "natural"]
+min_effect = 0.05
+min_effect_reason = "alpha of the contract; the supplement proves the bound, the experiment checks the implementation"
+falsify_if = "the upper adjusted limit of the mean rate exceeds .05 on one of the workloads with 20 or 8 seeds, or the exact binomial upper limit on a natural pair does"
+expected = "Expected (not a result): at most .03"
+
+[[claims]]
+id = "H5"
+claim = "On Abt-Buy with the model number as exact key the overall-target policy delivers at least .02 fewer of the residual partners than AHR-Join (pattern rule)"
+metric = "delivered_residual_recall"
+compare = ["ahr", "slack"]
+datasets = ["natural"]
+min_effect = 0.02
+min_effect_reason = "about seven of 356 partners; DBLP-ACM showed .04"
+falsify_if = "the lower adjusted limit of the mean difference over 2,000 samples in which both policies accept is below .02"
+expected = "Expected (not a result): a loss, because the key resolves two thirds of the queries and product names are ranked poorly; its size is unknown"
+
+[stop_rules]
+rules = [
+  "No verdict is given if a run is missing.",
+  "After a bug fix all affected runs are repeated with the same seeds and the earlier output is kept.",
+  "Seeds and criteria are not changed after looking at results; a change needs a relock with a reason and a note in the paper.",
+]

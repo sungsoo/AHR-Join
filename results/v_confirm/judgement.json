@@ -1,0 +1,300 @@
+{
+ "supported": {
+  "H1": true,
+  "H2": false,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ },
+ "p": {
+  "H1": 0.006899310068993101,
+  "H2": 1.0,
+  "H3": 0.0,
+  "H4": 0.0,
+  "H5": 5.096313798541812e-08
+ },
+ "p_holm": {
+  "H3": 0.0,
+  "H4": 0.0,
+  "H5": 1.5288941395625435e-07,
+  "H1": 0.013798620137986202,
+  "H2": 1.0
+ },
+ "level": {
+  "H3": 0.01,
+  "H4": 0.0125,
+  "H5": 0.016666666666666666,
+  "H1": 0.025,
+  "H2": 0.05
+ },
+ "estimates": {
+  "H1": {
+   "trigram": {
+    "difference": 0.08735161575828831,
+    "first": 0.8284789644012945,
+    "first_after": 0.7411273486430062,
+    "adjusted_ci": [
+     0.054133145244085724,
+     0.12088472676687766
+    ]
+   },
+   "learned": {
+    "difference": 0.09350848310239179,
+    "first": 0.8570219966159053,
+    "first_after": 0.7635135135135135,
+    "adjusted_ci": [
+     0.06180742977143237,
+     0.12575778224561648
+    ]
+   }
+  },
+  "H2": {
+   "trigram": {
+    "mean": 0.005909185803757847,
+    "se": 0.0001666301702692031,
+    "n": 2000,
+    "ci": [
+     0.005582398808691136,
+     0.006235972798824557
+    ],
+    "adjusted_ci": [
+     0.005582398808691136,
+     0.006235972798824557
+    ]
+   },
+   "learned": {
+    "mean": 0.004315315315315299,
+    "se": 0.00020475195746181386,
+    "n": 2000,
+    "ci": [
+     0.003913765723156361,
+     0.0047168649074742375
+    ],
+    "adjusted_ci": [
+     0.003913765723156361,
+     0.0047168649074742375
+    ]
+   }
+  },
+  "H3": {
+   "ratio": {
+    "mean": 0.3839543162463215,
+    "se": 0.001403507487497765,
+    "n": 2000,
+    "ci": [
+     0.38120182554399523,
+     0.38670680694864773
+    ],
+    "adjusted_ci": [
+     0.3803356654954742,
+     0.38757296699716876
+    ]
+   }
+  },
+  "H4": {
+   "recall": {
+    "mean": 0.0,
+    "se": 0.0,
+    "n": 2000,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "adjusted_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "calls": {
+    "mean": 1.0,
+    "se": 0.0,
+    "n": 2000,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "adjusted_ci": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "H5": {
+   "Amazon-Google|name|jaccard": {
+    "count": 13,
+    "rate": 0.0065,
+    "upper": 0.011517649333899703
+   },
+   "Amazon-Google|name|tfidf": {
+    "count": 4,
+    "rate": 0.002,
+    "upper": 0.005417555617032185
+   },
+   "Amazon-Google|name|trigram": {
+    "count": 12,
+    "rate": 0.006,
+    "upper": 0.010874301127266771
+   },
+   "Amazon-Google|name|neural": {
+    "count": 0,
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   },
+   "Amazon-Google|name|learned": {
+    "count": 52,
+    "rate": 0.026,
+    "upper": 0.03466927588190571
+   },
+   "Amazon-Google|rare|jaccard": {
+    "count": 20,
+    "rate": 0.01,
+    "upper": 0.015898650465105007
+   },
+   "Amazon-Google|rare|tfidf": {
+    "count": 25,
+    "rate": 0.0125,
+    "upper": 0.018935806861507563
+   },
+   "Amazon-Google|rare|trigram": {
+    "count": 11,
+    "rate": 0.0055,
+    "upper": 0.01022509154231958
+   },
+   "Amazon-Google|rare|neural": {
+    "count": 0,
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   },
+   "Amazon-Google|rare|learned": {
+    "count": 0,
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   },
+   "DBLP-ACM|name|jaccard": {
+    "count": 17,
+    "rate": 0.0085,
+    "upper": 0.01404346293438741
+   },
+   "DBLP-ACM|name|tfidf": {
+    "count": 5,
+    "rate": 0.0025,
+    "upper": 0.00614672559344825
+   },
+   "DBLP-ACM|name|trigram": {
+    "count": 8,
+    "rate": 0.004,
+    "upper": 0.0082337455419445
+   },
+   "DBLP-ACM|name|neural": {
+    "count": 2,
+    "rate": 0.001,
+    "upper": 0.0038709018425539038
+   },
+   "DBLP-ACM|name|learned": {
+    "count": 12,
+    "rate": 0.006,
+    "upper": 0.010874301127266771
+   },
+   "DBLP-Scholar, second half|name|jaccard": {
+    "count": 0,
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   },
+   "DBLP-Scholar, second half|name|tfidf": {
+    "count": 0,
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   },
+   "DBLP-Scholar, second half|name|trigram": {
+    "count": 0,
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   },
+   "DBLP-Scholar, second half|name|neural": {
+    "count": 41,
+    "rate": 0.0205,
+    "upper": 0.028357689582605417
+   },
+   "DBLP-Scholar, second half|name|learned": {
+    "count": 0,
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   },
+   "DBLP-Scholar, second half|rare|jaccard": {
+    "count": 17,
+    "rate": 0.0085,
+    "upper": 0.01404346293438741
+   },
+   "DBLP-Scholar, second half|rare|tfidf": {
+    "count": 43,
+    "rate": 0.0215,
+    "upper": 0.02951318575743966
+   },
+   "DBLP-Scholar, second half|rare|trigram": {
+    "count": 0,
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   },
+   "DBLP-Scholar, second half|rare|neural": {
+    "count": 23,
+    "rate": 0.0115,
+    "upper": 0.01772809838601678
+   },
+   "DBLP-Scholar, second half|rare|learned": {
+    "count": 18,
+    "rate": 0.009,
+    "upper": 0.014665081651696268
+   },
+   "Abt-Buy|name|jaccard": {
+    "count": 7,
+    "rate": 0.0035,
+    "upper": 0.00755133896666871
+   },
+   "Abt-Buy|name|tfidf": {
+    "count": 2,
+    "rate": 0.001,
+    "upper": 0.0038709018425539038
+   },
+   "Abt-Buy|name|trigram": {
+    "count": 49,
+    "rate": 0.0245,
+    "upper": 0.032957872935235284
+   },
+   "Abt-Buy|name|neural": {
+    "count": 15,
+    "rate": 0.0075,
+    "upper": 0.012789149796034398
+   },
+   "Abt-Buy|name|learned": {
+    "count": 30,
+    "rate": 0.015,
+    "upper": 0.021920730840583328
+   },
+   "Abt-Buy|rare|jaccard": {
+    "count": 0,
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   },
+   "Abt-Buy|rare|tfidf": {
+    "count": 0,
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   },
+   "Abt-Buy|rare|trigram": {
+    "count": 5,
+    "rate": 0.0025,
+    "upper": 0.00614672559344825
+   },
+   "Abt-Buy|rare|neural": {
+    "count": 1,
+    "rate": 0.0005,
+    "upper": 0.003019656838008794
+   },
+   "Abt-Buy|rare|learned": {
+    "count": 0,
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   }
+  }
+ }
+}

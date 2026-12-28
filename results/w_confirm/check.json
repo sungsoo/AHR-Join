@@ -1,0 +1,82 @@
+{
+ "code_sha256": "1a2e64b0a578df053933b2491140f6b2d63c79f644b41a7c206dd4ba20006e01",
+ "data_sha256": {
+  "BindingDB_Kd.csv": "cab88dd05a2d0aec348fb83e0411d549f0526baa5d8f077454d270bc7448c924",
+  "wd50k100_test.txt": "d27ee487fac4f53ba333562603cbd5866d40b876fb3b56e1c00ecb2f9490c565",
+  "wd50k100_train.txt": "383a1c794128fde7c595b53cfdb7b4fd5a13924ad9347f6a06b106bd54abbc60",
+  "wd50k100_valid.txt": "100a7acb06c79d1ed4c195f7f8973131feaeead30e07d5e08e901ab4c740727a"
+ },
+ "all_match": true,
+ "rows": [
+  {
+   "seed": 11,
+   "qualifiers": true,
+   "queries": 6578,
+   "match": true,
+   "differs": []
+  },
+  {
+   "seed": 11,
+   "qualifiers": false,
+   "queries": 6578,
+   "match": true,
+   "differs": []
+  },
+  {
+   "seed": 17,
+   "qualifiers": true,
+   "queries": 6578,
+   "match": true,
+   "differs": []
+  },
+  {
+   "seed": 17,
+   "qualifiers": false,
+   "queries": 6578,
+   "match": true,
+   "differs": []
+  },
+  {
+   "seed": 23,
+   "qualifiers": true,
+   "queries": 6578,
+   "match": true,
+   "differs": []
+  },
+  {
+   "seed": 23,
+   "qualifiers": false,
+   "queries": 6578,
+   "match": true,
+   "differs": []
+  },
+  {
+   "seed": 31,
+   "qualifiers": true,
+   "queries": 6578,
+   "match": true,
+   "differs": []
+  },
+  {
+   "seed": 31,
+   "qualifiers": false,
+   "queries": 6578,
+   "match": true,
+   "differs": []
+  },
+  {
+   "seed": 47,
+   "qualifiers": true,
+   "queries": 6578,
+   "match": true,
+   "differs": []
+  },
+  {
+   "seed": 47,
+   "qualifiers": false,
+   "queries": 6578,
+   "match": true,
+   "differs": []
+  }
+ ]
+}

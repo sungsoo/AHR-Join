@@ -1,0 +1,71 @@
+{
+ "status": "descriptive, after the results",
+ "keys": {
+  "title": {
+   "exact": 1970,
+   "exact_wrong": 5,
+   "exact_share": 0.885341726618705,
+   "partners": 255,
+   "top1": 0.8588235294117647,
+   "goal": 0.6459876543209874,
+   "n": 100,
+   "status": "sampled",
+   "ahr": {
+    "all": 0.9900196078431373,
+    "below": 0.0,
+    "certified_rate": 1.0,
+    "cost": 0.6961457654723128
+   },
+   "slack": {
+    "all": 0.8588235294117648,
+    "below": 1.0,
+    "certified_rate": 1.0,
+    "cost": 0.4986878393051032
+   }
+  },
+  "title, year": {
+   "exact": 2010,
+   "exact_wrong": 3,
+   "exact_share": 0.9037769784172662,
+   "partners": 214,
+   "top1": 0.9112149532710281,
+   "goal": 0.59612676056338,
+   "n": 100,
+   "status": "sampled",
+   "ahr": {
+    "all": 0.991285046728972,
+    "below": 0.006,
+    "certified_rate": 1.0,
+    "cost": 0.739034811903425
+   },
+   "slack": {
+    "all": 0.9112149532710277,
+    "below": 1.0,
+    "certified_rate": 1.0,
+    "cost": 0.5535269511510388
+   }
+  },
+  "title, year, author words": {
+   "exact": 1363,
+   "exact_wrong": 1,
+   "exact_share": 0.6128597122302158,
+   "partners": 861,
+   "top1": 0.9686411149825784,
+   "goal": 0.8767991407089151,
+   "n": 100,
+   "status": "sampled",
+   "ahr": {
+    "all": 0.9863995354239254,
+    "below": 0.0,
+    "certified_rate": 1.0,
+    "cost": 0.5251512105047189
+   },
+   "slack": {
+    "all": 0.9690505226480833,
+    "below": 0.0,
+    "certified_rate": 1.0,
+    "cost": 0.45215716044316784
+   }
+  }
+ }
+}

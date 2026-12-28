@@ -1,0 +1,18 @@
+{
+ "experiment": "n_confirm",
+ "supported": [
+  "H1",
+  "H2"
+ ],
+ "not_supported": [
+  "H3"
+ ],
+ "date": "2026-12-27",
+ "basis": "Adopted by the assistant (Claude) within the review loop that the user delegated. The user approved the download of the data and can reverse the adoption.",
+ "note": "H2 asked for a loss of at least .05 on at least one of four pairs and holds on DBLP-ACM only. natural_loss.json is a description added after the results were seen: 13 of the 19 partners that a limit of one loses share title and year with another DBLP record.",
+ "rerun": "A bug in reading years ('1997.0') was fixed after the first run and all pairs were run again; see code/experiments/n_confirm/plan_changes.md. Verdicts did not change.",
+ "author_confirmation": {
+  "date": "2026-12-27",
+  "statement": "The author checked the results and adopted all of them (reply to the check sheet: \"확인했고 모두 채택\")."
+ }
+}

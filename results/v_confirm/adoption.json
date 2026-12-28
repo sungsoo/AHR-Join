@@ -1,0 +1,11 @@
+{
+ "experiment": "v_confirm",
+ "plan_sha256": "257b20ec23fef4761c8af52475834b2a23b1fea1dc9c2b88773b7c12c2afbc92",
+ "date": "2026-12-28",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "H2 is not supported. sharp.json (overall target with the conversion of BaS) was computed after the verdicts and is descriptive. After the run, analyze_v_confirm.py was corrected so that it can write its verdicts (a numpy type error); the criteria did not change.",
+ "author_confirmation": {
+  "date": "2026-12-28",
+  "statement": "The author checked experiment 12 and adopted the outcome (reply to the check sheets of experiments 12 to 16: \"확인했고 모두 채택\")."
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "plan_sha256": "ff73c6d4a1d7ecd3a95f3bf35cd870a3488da6c0a4b6d394cab607a6d4d44302",
+ "code_sha256": "254610692b722ce4decc9cad2db88e66c9e1519e8d7ee2e000c9b905d1a33e9c",
+ "all_match": true,
+ "rows": [
+  {
+   "workload": "A",
+   "seed": 11,
+   "cases": 5,
+   "match": true,
+   "differs": {}
+  },
+  {
+   "workload": "A",
+   "seed": 17,
+   "cases": 5,
+   "match": true,
+   "differs": {}
+  },
+  {
+   "workload": "A",
+   "seed": 23,
+   "cases": 5,
+   "match": true,
+   "differs": {}
+  },
+  {
+   "workload": "A",
+   "seed": 31,
+   "cases": 5,
+   "match": true,
+   "differs": {}
+  },
+  {
+   "workload": "A",
+   "seed": 47,
+   "cases": 5,
+   "match": true,
+   "differs": {}
+  },
+  {
+   "workload": "B",
+   "seed": 11,
+   "cases": 5,
+   "match": true,
+   "differs": {}
+  },
+  {
+   "workload": "B",
+   "seed": 17,
+   "cases": 5,
+   "match": true,
+   "differs": {}
+  },
+  {
+   "workload": "B",
+   "seed": 23,
+   "cases": 5,
+   "match": true,
+   "differs": {}
+  },
+  {
+   "workload": "B",
+   "seed": 31,
+   "cases": 5,
+   "match": true,
+   "differs": {}
+  },
+  {
+   "workload": "B",
+   "seed": 47,
+   "cases": 5,
+   "match": true,
+   "differs": {}
+  }
+ ]
+}

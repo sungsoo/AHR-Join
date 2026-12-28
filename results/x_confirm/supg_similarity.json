@@ -1,0 +1,145 @@
+{
+ "status": "descriptive, after the verdicts",
+ "goal": 0.95,
+ "samples": 200,
+ "rows": [
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 214,
+   "scan": 1781,
+   "similarity, formulas": {
+    "recall": 0.9030607476635515,
+    "low": 0.635,
+    "overall": 0.9906596127870329,
+    "overall_missed": 0.0,
+    "calls": 860.8,
+    "all_pairs": 0.0
+   },
+   "similarity, public code": {
+    "recall": 0.8738785046728972,
+    "low": 0.76,
+    "overall": 0.9878478162989645,
+    "overall_missed": 0.0,
+    "calls": 855.82,
+    "all_pairs": 0.02
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "trigram",
+   "partners": 214,
+   "scan": 6846,
+   "similarity, formulas": {
+    "recall": 0.8672429906542056,
+    "low": 0.845,
+    "overall": 0.9872084646555606,
+    "overall_missed": 0.0,
+    "calls": 3049.965,
+    "all_pairs": 0.0
+   },
+   "similarity, public code": {
+    "recall": 0.8374065420560748,
+    "low": 0.915,
+    "overall": 0.9843336334984241,
+    "overall_missed": 0.0,
+    "calls": 3025.945,
+    "all_pairs": 0.0
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 479,
+   "scan": 128109,
+   "similarity, formulas": {
+    "recall": 0.9690292275574113,
+    "low": 0.175,
+    "overall": 0.988455252918288,
+    "overall_missed": 0.005,
+    "calls": 33803.295,
+    "all_pairs": 0.0
+   },
+   "similarity, public code": {
+    "recall": 0.9610334029227556,
+    "low": 0.3,
+    "overall": 0.9854747081712063,
+    "overall_missed": 0.005,
+    "calls": 32388.915,
+    "all_pairs": 0.0
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 394,
+   "scan": 2002726,
+   "similarity, formulas": {
+    "recall": 0.8778426395939087,
+    "low": 1.0,
+    "overall": 0.9813232440822662,
+    "overall_missed": 0.0,
+    "calls": 506812.865,
+    "all_pairs": 0.0
+   },
+   "similarity, public code": {
+    "recall": 0.8591243654822336,
+    "low": 1.0,
+    "overall": 0.9784613892122622,
+    "overall_missed": 0.0,
+    "calls": 506731.83,
+    "all_pairs": 0.0
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 399,
+   "scan": 2918525,
+   "similarity, formulas": {
+    "recall": 0.8746491228070176,
+    "low": 1.0,
+    "overall": 0.9806293570875291,
+    "overall_missed": 0.0,
+    "calls": 698334.215,
+    "all_pairs": 0.0
+   },
+   "similarity, public code": {
+    "recall": 0.8673558897243108,
+    "low": 1.0,
+    "overall": 0.9795023237800156,
+    "overall_missed": 0.0,
+    "calls": 698325.51,
+    "all_pairs": 0.0
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 368,
+   "scan": 1978,
+   "similarity, formulas": {
+    "recall": 0.8316304347826088,
+    "low": 0.79,
+    "overall": 0.9431559633027523,
+    "overall_missed": 0.43,
+    "calls": 1900.15,
+    "all_pairs": 0.0
+   },
+   "similarity, public code": {
+    "recall": 1.0,
+    "low": 0.0,
+    "overall": 1.0,
+    "overall_missed": 0.0,
+    "calls": 2241.14,
+    "all_pairs": 1.0
+   }
+  }
+ ]
+}

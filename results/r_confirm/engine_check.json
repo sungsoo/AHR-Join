@@ -1,0 +1,396 @@
+{
+ "all_match": true,
+ "runs": [
+  {
+   "workload": "statements",
+   "seed": 701,
+   "cap": 0,
+   "divisor": 40,
+   "queries": 31246,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 522,
+    "limit": 50,
+    "calls": 192747,
+    "correct": 27080
+   },
+   "engine": {
+    "met": true,
+    "n": 522,
+    "limit": 50,
+    "calls": 192747,
+    "correct": 27080
+   },
+   "seconds": 93.9
+  },
+  {
+   "workload": "A",
+   "seed": 701,
+   "cap": 0,
+   "divisor": 40,
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 14754,
+    "correct": 3092
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 14754,
+    "correct": 3092
+   },
+   "seconds": 29.6
+  },
+  {
+   "workload": "A",
+   "seed": 701,
+   "cap": 0,
+   "divisor": 4,
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 248,
+    "limit": 10,
+    "calls": 28337,
+    "correct": 3097
+   },
+   "engine": {
+    "met": true,
+    "n": 248,
+    "limit": 10,
+    "calls": 28337,
+    "correct": 3097
+   },
+   "seconds": 29.7
+  },
+  {
+   "workload": "A",
+   "seed": 701,
+   "cap": 10,
+   "divisor": 40,
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 14754,
+    "correct": 3092
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 14754,
+    "correct": 3092
+   },
+   "seconds": 29.6
+  },
+  {
+   "workload": "A",
+   "seed": 701,
+   "cap": 5,
+   "divisor": 4,
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": false,
+    "n": 248,
+    "limit": 0,
+    "calls": 25374,
+    "correct": 2790
+   },
+   "engine": {
+    "met": false,
+    "n": 248,
+    "limit": 0,
+    "calls": 25374,
+    "correct": 2790
+   },
+   "seconds": 29.6
+  },
+  {
+   "workload": "A",
+   "seed": 702,
+   "cap": 0,
+   "divisor": 40,
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 16011,
+    "correct": 3084
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 16011,
+    "correct": 3084
+   },
+   "seconds": 29.5
+  },
+  {
+   "workload": "A",
+   "seed": 702,
+   "cap": 0,
+   "divisor": 4,
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 256,
+    "limit": 20,
+    "calls": 32139,
+    "correct": 3096
+   },
+   "engine": {
+    "met": true,
+    "n": 256,
+    "limit": 20,
+    "calls": 32139,
+    "correct": 3096
+   },
+   "seconds": 29.5
+  },
+  {
+   "workload": "A",
+   "seed": 702,
+   "cap": 10,
+   "divisor": 40,
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 16011,
+    "correct": 3084
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 16011,
+    "correct": 3084
+   },
+   "seconds": 29.5
+  },
+  {
+   "workload": "A",
+   "seed": 702,
+   "cap": 5,
+   "divisor": 4,
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": false,
+    "n": 256,
+    "limit": 0,
+    "calls": 26892,
+    "correct": 2769
+   },
+   "engine": {
+    "met": false,
+    "n": 256,
+    "limit": 0,
+    "calls": 26892,
+    "correct": 2769
+   },
+   "seconds": 29.5
+  },
+  {
+   "workload": "B",
+   "seed": 701,
+   "cap": 0,
+   "divisor": 40,
+   "queries": 2400,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calls": 5089,
+    "correct": 2137
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calls": 5089,
+    "correct": 2137
+   },
+   "seconds": 18.1
+  },
+  {
+   "workload": "B",
+   "seed": 701,
+   "cap": 0,
+   "divisor": 4,
+   "queries": 2400,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 152,
+    "limit": 5,
+    "calls": 6558,
+    "correct": 2137
+   },
+   "engine": {
+    "met": true,
+    "n": 152,
+    "limit": 5,
+    "calls": 6558,
+    "correct": 2137
+   },
+   "seconds": 18.1
+  },
+  {
+   "workload": "B",
+   "seed": 701,
+   "cap": 10,
+   "divisor": 40,
+   "queries": 2400,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calls": 5089,
+    "correct": 2137
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calls": 5089,
+    "correct": 2137
+   },
+   "seconds": 18.5
+  },
+  {
+   "workload": "B",
+   "seed": 701,
+   "cap": 5,
+   "divisor": 4,
+   "queries": 2400,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 152,
+    "limit": 5,
+    "calls": 6558,
+    "correct": 2137
+   },
+   "engine": {
+    "met": true,
+    "n": 152,
+    "limit": 5,
+    "calls": 6558,
+    "correct": 2137
+   },
+   "seconds": 18.5
+  },
+  {
+   "workload": "B",
+   "seed": 702,
+   "cap": 0,
+   "divisor": 40,
+   "queries": 2400,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 3,
+    "calls": 5511,
+    "correct": 2126
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 3,
+    "calls": 5511,
+    "correct": 2126
+   },
+   "seconds": 17.8
+  },
+  {
+   "workload": "B",
+   "seed": 702,
+   "cap": 0,
+   "divisor": 4,
+   "queries": 2400,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 153,
+    "limit": 2,
+    "calls": 6712,
+    "correct": 2126
+   },
+   "engine": {
+    "met": true,
+    "n": 153,
+    "limit": 2,
+    "calls": 6712,
+    "correct": 2126
+   },
+   "seconds": 17.8
+  },
+  {
+   "workload": "B",
+   "seed": 702,
+   "cap": 10,
+   "divisor": 40,
+   "queries": 2400,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 3,
+    "calls": 5511,
+    "correct": 2126
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 3,
+    "calls": 5511,
+    "correct": 2126
+   },
+   "seconds": 17.8
+  },
+  {
+   "workload": "B",
+   "seed": 702,
+   "cap": 5,
+   "divisor": 4,
+   "queries": 2400,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 153,
+    "limit": 2,
+    "calls": 6712,
+    "correct": 2126
+   },
+   "engine": {
+    "met": true,
+    "n": 153,
+    "limit": 2,
+    "calls": 6712,
+    "correct": 2126
+   },
+   "seconds": 16.8
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+# Experiment 15, asked for by the simulated editorial screening of round 26 (a result that the known parts do not give; a recent guarantee method run with its own procedure; a fixed label budget; would a better score close the window?).
+# Locked after exploration on the second half of DBLP-Scholar only, and before any run of this program on the other data.
+[study]
+title = "Is the failure on the hard records a property of the overall target, whatever the method, the score and the label budget?"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: Does Proposition 3 give the share of runs in which the selected threshold falls short on the residual, from the number of sampled partners and the share of the keys alone, whatever the score?",
+  "RQ2: Does BARGAIN (public procedure for recall targets) with an overall target leave the hard records short, as SUPG does?",
+  "RQ3: Does a perfect score, an upper bound for every matcher including a language model, remove the failure?",
+  "RQ4: Are the same methods safe when they are aimed at the residual?",
+  "RQ5: Does the effect of the further key on SUPG remain when the label budget is the same for both keys?",
+]
+synthetic_data = "only the perfect score, which places every partner before every other candidate"
+
+[data]
+confirmation = "Amazon-Google, DBLP-ACM, DBLP-Scholar with all queries, Abt-Buy; keys, candidates, floors and similarities of experiment 14"
+cases = "4 pairs x 2 keys x (5 scores + a perfect score); those with at most 100 residual partners are scanned"
+strong_key = "a case with pi >= .60 that is not scanned"
+
+[methods]
+bargain = "BARGAIN with a recall target: public procedure (beta = 0): labels drawn uniformly with replacement from all pairs, thresholds at the sampled partners from the loosest on, fixed-sample betting test at level .05, stop at the first failure, add the sampled partners. Re-implemented from the public code and the paper; without a certified threshold it selects every pair."
+exact_test = "the same with the exact binomial test, for which Proposition 3 holds exactly"
+supg = "as in experiment 14; also with the rank (1/(1+place in the list of the query)) as proxy, with formulas and with public code"
+budgets = "own: mean calibration calls of AHR-Join in the same case; triple; half; fixed: the budget of the first key, used for both keys"
+execution = "as in experiment 14: selected pairs are confirmed in order until the partner is found; labelled partners are delivered"
+
+[exploration]
+used = "DBLP-Scholar, second half (both keys; 6 runs per setting, perfect score, trigrams and Jaccard)"
+seen = "further key: BARGAIN and SUPG (similarity) with the overall target short in 83% to 100% of the runs, also with the perfect score and with three times the labels; SUPG with the rank and the formulas of its paper never; aimed at the residual at most one of six runs short. First key: BARGAIN 0%"
+known_before = "experiment 14 (SUPG with the similarity, own budget) on all pairs; experiment 13: SUPG with the rank on DBLP-ACM (first key: 15%), Amazon-Google (further key: 4%), half of DBLP-Scholar (further key: 0%)"
+not_seen = "BARGAIN, the perfect score, the fixed budget and the rank with all scores on Amazon-Google, DBLP-ACM, Abt-Buy and all of DBLP-Scholar"
+
+[seeds]
+values = [1801]
+number = "200 runs; 40 where a case has more than 5 million candidate pairs"
+
+[[hypotheses]]
+id = "H1"
+statement = "Proposition 3 gives the share of runs in which the threshold of the exact test, overall target, falls short on the residual"
+criterion = "absolute difference between predicted and simulated share: mean at most .04, and at most .12 in every case with 200 runs (budgets own and triple)"
+falsify_if = "either bound is exceeded"
+
+[[hypotheses]]
+id = "H2"
+statement = "BARGAIN with an overall target leaves the hard records short behind strong keys"
+criterion = "with its own budget the user receives less than .95 of the residual partners in more than half of the runs, in at least two thirds of the strong-key cases with the five real scores"
+falsify_if = "fewer cases"
+
+[[hypotheses]]
+id = "H3"
+statement = "A perfect score does not remove the failure"
+criterion = "in every strong-key setting with the perfect score, SUPG (public code) and BARGAIN, overall target, own budget, each fall short on the residual in more than half of the runs"
+falsify_if = "one setting and method with at most half"
+
+[[hypotheses]]
+id = "H4"
+statement = "The cure is the target: the same methods aimed at the residual are safe"
+criterion = "BARGAIN and SUPG (similarity, public code), residual target, own budget, fall short in at most 10% of the runs in every case that is not scanned"
+falsify_if = "one case above 10%"
+
+[[hypotheses]]
+id = "H5"
+statement = "The effect of the further key on SUPG is not an effect of the label budget"
+criterion = "with the budget of the first key for both keys, the share of short runs of SUPG (similarity, public code, overall) rises by at least .20 in at least 6 of the 10 combinations of Amazon-Google and DBLP-Scholar with the five real scores"
+falsify_if = "fewer than 6"
+
+[[hypotheses]]
+id = "H6"
+statement = "AHR-Join needs fewer calls than BARGAIN aimed at the residual"
+criterion = "mean calls of AHR-Join (experiment 14, residual target .95) below those of BARGAIN (residual, own budget) in at least two thirds of the cases that are not scanned, five real scores"
+falsify_if = "fewer cases"
+
+[stopping]
+rule = "one run; no hypothesis is changed after it. Errors in the program are fixed, reported and all cases repeated"

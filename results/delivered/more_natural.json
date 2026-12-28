@@ -1,0 +1,591 @@
+{
+ "part": "natural",
+ "status": "descriptive, asked for in review",
+ "per_seed": [
+  {
+   "pair": "DBLP-ACM",
+   "supg": {
+    "partners": 214,
+    "n": 100,
+    "ahr": {
+     "recall": 0.9928504672897196,
+     "calls": 1299.52,
+     "below": 0.0,
+     "returned": 1.0
+    },
+    "slack": {
+     "recall": 0.9525467289719626,
+     "calls": 969.98,
+     "below": 0.4,
+     "returned": 1.0
+    },
+    "supg_rank": {
+     "recall": 0.9665887850467292,
+     "calls": 1259.085,
+     "below": 0.325,
+     "returned": 1.0
+    },
+    "supg_rank_public": {
+     "recall": 1.0,
+     "calls": 2371.615,
+     "below": 0.0,
+     "returned": 1.0
+    },
+    "supg_partners": 47.665,
+    "scan": 1781.0
+   },
+   "budgets": {
+    "0.25": {
+     "supg_rank": {
+      "recall": 0.9357476635514018,
+      "calls": 586.035,
+      "below": 0.79,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 1936.005,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 13.705
+    },
+    "0.5": {
+     "supg_rank": {
+      "recall": 0.9484579439252336,
+      "calls": 829.61,
+      "below": 0.57,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 2083.815,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 25.9
+    },
+    "2.0": {
+     "supg_rank": {
+      "recall": 0.9794158878504675,
+      "calls": 2000.27,
+      "below": 0.11,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 2930.72,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 85.55
+    },
+    "4.0": {
+     "supg_rank": {
+      "recall": 0.9898598130841123,
+      "calls": 3159.37,
+      "below": 0.01,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 0.9976401869158878,
+      "calls": 3795.5,
+      "below": 0.005,
+      "returned": 1.0
+     },
+     "supg_partners": 135.0
+    },
+    "0.0625": {
+     "supg_rank": {
+      "recall": 0.9220093457943923,
+      "calls": 406.26,
+      "below": 0.885,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 1819.64,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 3.7
+    },
+    "0.125": {
+     "supg_rank": {
+      "recall": 0.9289252336448598,
+      "calls": 455.19,
+      "below": 0.84,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 1858.7,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 6.865
+    }
+   },
+   "small": {
+    "30": {
+     "_n": 30,
+     "_goal": 0.59612676056338,
+     "_partners": {
+      "all": 214
+     },
+     "ahr": {
+      "certified_rate": 0.0,
+      "below_rho": 0.0,
+      "below_got": 0.0
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.9985,
+      "calls": 485.67,
+      "rho_all": 0.9112710280373828,
+      "got_all": 0.9236098130841122,
+      "found_all": 197.6525,
+      "got_overall": 0.991300584532374,
+      "rho_overall": 0.9901133093525177
+     }
+    },
+    "60": {
+     "_n": 60,
+     "_goal": 0.59612676056338,
+     "_partners": {
+      "all": 214
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.022,
+      "below_got": 0.022,
+      "calls": 1169.782,
+      "rho_all": 0.9927429906542057,
+      "got_all": 0.9927429906542057,
+      "found_all": 212.447,
+      "got_overall": 0.9979527877697842,
+      "rho_overall": 0.9979527877697842
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.9495,
+      "calls": 698.505,
+      "rho_all": 0.9112149532710277,
+      "got_all": 0.9361425233644861,
+      "found_all": 200.3345,
+      "got_overall": 0.9925065197841727,
+      "rho_overall": 0.9901079136690645
+     }
+    }
+   },
+   "year": {
+    "partners": 214,
+    "not_first": 15,
+    "_n": 100,
+    "_goal": 0.59612676056338,
+    "_partners": {
+     "all": 214
+    },
+    "ahr": {
+     "certified_rate": 1.0,
+     "below_rho": 0.0,
+     "below_got": 0.0,
+     "calls": 1718.823,
+     "rho_all": 0.9892219626168226,
+     "got_all": 0.9925607476635514,
+     "found_all": 212.408,
+     "got_overall": 0.9979352517985612,
+     "rho_overall": 0.9976139838129499
+    },
+    "slack": {
+     "certified_rate": 1.0,
+     "below_rho": 1.0,
+     "below_got": 0.088,
+     "calls": 1459.6305,
+     "rho_all": 0.929906542056075,
+     "got_all": 0.9629112149532709,
+     "found_all": 206.063,
+     "got_overall": 0.995082284172662,
+     "rho_overall": 0.9919064748201442
+    }
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "supg": {
+    "partners": 3239,
+    "n": 100,
+    "ahr": {
+     "recall": 0.9873942574868788,
+     "calls": 276260.655,
+     "below": 0.0,
+     "returned": 1.0
+    },
+    "slack": {
+     "recall": 0.9873942574868788,
+     "calls": 276260.655,
+     "below": 0.0,
+     "returned": 1.0
+    },
+    "supg_rank": {
+     "recall": 0.9947823402284657,
+     "calls": 520976.92,
+     "below": 0.0,
+     "returned": 1.0
+    },
+    "supg_rank_public": {
+     "recall": 0.9811469589379439,
+     "calls": 310502.74,
+     "below": 0.0,
+     "returned": 1.0
+    },
+    "supg_partners": 420.01,
+    "scan": 3910983.0
+   },
+   "budgets": {
+    "0.25": {
+     "supg_rank": {
+      "recall": 0.9899027477616549,
+      "calls": 204970.335,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 0.9982139549243594,
+      "calls": 3664541.955,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 109.49
+    },
+    "0.5": {
+     "supg_rank": {
+      "recall": 0.9928789749922816,
+      "calls": 355699.92,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 0.9875486261191725,
+      "calls": 819817.605,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 220.07
+    },
+    "2.0": {
+     "supg_rank": {
+      "recall": 0.9964201914171039,
+      "calls": 777287.77,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 0.9793254090768755,
+      "calls": 290551.12,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 790.285
+    },
+    "4.0": {
+     "supg_rank": {
+      "recall": 0.9952377276937325,
+      "calls": 687960.905,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 0.9777276937326335,
+      "calls": 477929.82,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 1381.565
+    },
+    "0.0625": {
+     "supg_rank": {
+      "recall": 0.9835365853658539,
+      "calls": 94036.14,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 3911560.46,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 28.76
+    },
+    "0.125": {
+     "supg_rank": {
+      "recall": 0.9868724915097253,
+      "calls": 144010.85,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 3912133.1,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 56.145
+    }
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "supg": {
+    "partners": 1224,
+    "n": 100,
+    "ahr": {
+     "recall": 0.9839698699992818,
+     "calls": 26051.005494505494,
+     "below": 0.01,
+     "returned": 0.91
+    },
+    "slack": {
+     "recall": 0.9839698699992818,
+     "calls": 26051.005494505494,
+     "below": 0.01,
+     "returned": 0.91
+    },
+    "supg_rank": {
+     "recall": 0.9812132352941175,
+     "calls": 23372.755,
+     "below": 0.05,
+     "returned": 1.0
+    },
+    "supg_rank_public": {
+     "recall": 1.0,
+     "calls": 55737.13,
+     "below": 0.0,
+     "returned": 1.0
+    },
+    "supg_partners": 155.505,
+    "scan": 53994.0
+   },
+   "budgets": {
+    "0.25": {
+     "supg_rank": {
+      "recall": 0.9530923202614379,
+      "calls": 12812.29,
+      "below": 0.45,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 54442.555,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 42.435
+    },
+    "0.5": {
+     "supg_rank": {
+      "recall": 0.9703308823529412,
+      "calls": 17553.84,
+      "below": 0.185,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 54878.36,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 81.19
+    },
+    "2.0": {
+     "supg_rank": {
+      "recall": 0.9890931372549019,
+      "calls": 31384.255,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 0.9928104575163398,
+      "calls": 44941.45,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 292.995
+    },
+    "4.0": {
+     "supg_rank": {
+      "recall": 0.9913480392156861,
+      "calls": 38276.425,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 0.9860049019607843,
+      "calls": 33514.43,
+      "below": 0.005,
+      "returned": 1.0
+     },
+     "supg_partners": 509.58
+    },
+    "0.0625": {
+     "supg_rank": {
+      "recall": 0.8961723856209151,
+      "calls": 7215.935,
+      "below": 0.8,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 54102.465,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 10.195
+    },
+    "0.125": {
+     "supg_rank": {
+      "recall": 0.9361968954248365,
+      "calls": 10221.805,
+      "below": 0.655,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 54218.895,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 21.13
+    }
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "supg": {
+    "partners": 1057,
+    "n": 100,
+    "ahr": {
+     "recall": 0.9843925814379203,
+     "calls": 2595.076923076923,
+     "below": 0.0,
+     "returned": 0.845
+    },
+    "slack": {
+     "recall": 0.9843925814379203,
+     "calls": 2595.076923076923,
+     "below": 0.0,
+     "returned": 0.845
+    },
+    "supg_rank": {
+     "recall": 0.9199858088930936,
+     "calls": 2217.2,
+     "below": 0.57,
+     "returned": 1.0
+    },
+    "supg_rank_public": {
+     "recall": 1.0,
+     "calls": 3139.86,
+     "below": 0.0,
+     "returned": 1.0
+    },
+    "supg_partners": 23.13,
+    "scan": 2930.0
+   },
+   "budgets": {
+    "0.25": {
+     "supg_rank": {
+      "recall": 0.8274219489120153,
+      "calls": 1649.47,
+      "below": 0.835,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 2982.87,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 5.935
+    },
+    "0.5": {
+     "supg_rank": {
+      "recall": 0.8785856196783348,
+      "calls": 1904.09,
+      "below": 0.75,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 3037.89,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 12.14
+    },
+    "2.0": {
+     "supg_rank": {
+      "recall": 0.9469867549668873,
+      "calls": 2608.31,
+      "below": 0.375,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 3358.535,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 47.17
+    },
+    "4.0": {
+     "supg_rank": {
+      "recall": 0.9723368022705771,
+      "calls": 3270.975,
+      "below": 0.12,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 3782.355,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 91.985
+    },
+    "0.0625": {
+     "supg_rank": {
+      "recall": 0.8071144749290444,
+      "calls": 1667.02,
+      "below": 0.735,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 2943.025,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 1.485
+    },
+    "0.125": {
+     "supg_rank": {
+      "recall": 0.7903878902554399,
+      "calls": 1498.27,
+      "below": 0.885,
+      "returned": 1.0
+     },
+     "supg_rank_public": {
+      "recall": 1.0,
+      "calls": 2956.77,
+      "below": 0.0,
+      "returned": 1.0
+     },
+     "supg_partners": 3.17
+    }
+   }
+  }
+ ]
+}

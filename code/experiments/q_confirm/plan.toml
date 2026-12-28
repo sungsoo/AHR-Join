@@ -1,0 +1,65 @@
+# Experiment 16, asked for by the simulated editorial screening of round 27: aimed at the residual, BARGAIN was cheaper than AHR-Join with its list of limits in four of the five main cases. What does our sampling add, and can the contract stop at a finer point?
+# Locked after exploration on the second half of DBLP-Scholar only (runs/q_explore), and before any run of this program on the other data.
+[study]
+title = "One cut through a fixed order instead of a list of verification limits"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: Is the contract safe if it certifies the shortest prefix of a fixed order of all candidate pairs instead of a limit from a list?",
+  "RQ2: What does the finer cut save?",
+  "RQ3: Is it cheaper than BARGAIN on the residual, whatever multiple of the label budget BARGAIN gets, and if BARGAIN uses the same order?",
+]
+synthetic_data = "none"
+
+[data]
+confirmation = "Amazon-Google, DBLP-ACM, DBLP-Scholar with all queries, Abt-Buy; keys, candidates, floors and similarities of experiment 14"
+cases = "4 pairs x 2 keys x 5 scores; those with at most 100 residual partners are scanned"
+
+[methods]
+cut = "same visits, scans and sample size n as AHR-Join; all candidate pairs of the residual above z0 are ordered by score / sqrt(place in the list of the query); the cut lies at the sampled partner that leaves out as many sampled partners as the exact binomial test at level .05 tolerates (at n = 100: one). No list of limits, no threshold theta, no refusal."
+orders = "mixed (the order above, primary), score alone, rank alone"
+list = "AHR-Join as released: limits infinity, 50, 20, 10, 5, 3, 2, 1"
+bargain = "residual target, as in experiment 15, with 1/4, 1/2, 1, 2 and 4 times the mean calibration calls of AHR-Join as label budget and the score as proxy; with the same budget also the mixed order as proxy"
+sharing = "list and cuts use the same samples"
+
+[exploration]
+used = "DBLP-Scholar, second half, both keys, all scores"
+seen = "mixed cut below 5% short runs in all ten cases (largest 5%), cheaper than the list in ten of ten (ratio .47 to .96) and than BARGAIN with its own budget in nine of ten; no multiple of the budget was cheaper in more than two cases. Five other orders were tried; mixed and score alone were best"
+known_before = "experiments 14 and 15 on all pairs: calls of the list and of BARGAIN with budgets 1 and 3"
+not_seen = "every cut, and BARGAIN with budgets 1/4, 1/2, 2, 4 or the mixed order, on Amazon-Google, DBLP-ACM, Abt-Buy and all of DBLP-Scholar"
+
+[seeds]
+values = [1901]
+number = "1,000 samples (100 where a case has more than 5 million candidate pairs); BARGAIN 200 (40)"
+
+[[hypotheses]]
+id = "H1"
+statement = "The cut is safe"
+criterion = "mixed order: the user receives less than .95 of the residual partners in at most 5% of the runs in every case that is not scanned"
+falsify_if = "one case above 5%"
+
+[[hypotheses]]
+id = "H2"
+statement = "The cut is cheaper than the list"
+criterion = "mean calls of the mixed cut below those of the list (certified runs) in at least three quarters of the cases that are not scanned, and median ratio at most .95"
+falsify_if = "fewer cases or a larger median"
+
+[[hypotheses]]
+id = "H3"
+statement = "The cut removes the disadvantage against BARGAIN in the main case"
+criterion = "DBLP-Scholar, further key: mean calls of the mixed cut below those of BARGAIN (residual, score, own budget) for at least 4 of 5 scores"
+falsify_if = "fewer scores"
+
+[[hypotheses]]
+id = "H4"
+statement = "No multiple of the label budget makes BARGAIN on the residual the cheaper method"
+criterion = "for each of the five budgets the mixed cut needs fewer calls in at least two thirds of the cases that are not scanned"
+falsify_if = "one budget with fewer cases"
+
+[[hypotheses]]
+id = "H5"
+statement = "The advantage is not the order alone"
+criterion = "with the mixed order as proxy and its own budget, BARGAIN needs more calls than the mixed cut in at least two thirds of the cases that are not scanned"
+falsify_if = "fewer cases"
+
+[stopping]
+rule = "one run; no hypothesis is changed after it. Errors in the program are fixed, reported and all cases repeated"

@@ -1,0 +1,11 @@
+{
+ "experiment": "y_confirm",
+ "plan_sha256": "e18efe95a547f2c361450dc7624fe3ece3d7a6df7fd84022bfbd3c6a9002ea61",
+ "date": "2026-12-28",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "All five hypotheses are supported. In H3 the failures of the overall target .98 are refusals of 21% to 60% of the runs (the criterion was 20%), those of the threefold sample are higher costs, not shortfalls. On Amazon-Google with the first key the public code of SUPG selects every pair in most runs, which is why it is safe there.",
+ "author_confirmation": {
+  "date": "2026-12-28",
+  "statement": "The author checked experiment 14 and adopted the outcome (reply to the check sheets of experiments 12 to 16: \"확인했고 모두 채택\")."
+ }
+}

@@ -1,0 +1,3847 @@
+{
+ "mode": "confirm",
+ "plan_sha256": "ea84ea06e13e8a68faf61b7e20198996931eb6fbd9a5d78ed479fb3ca359b441",
+ "runner_sha256": "4b11a8bdab48c32af5fde1fbaa142b46e8c5e08873dc21acc225982c0116a508",
+ "per_seed": [
+  {
+   "seed": 1001,
+   "main_key_links": 4948,
+   "natural": {
+    "n": 521,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9249831940843176,
+     "overall0.97": 0.9549899164505906,
+     "overall0.98": 0.969993277633727,
+     "overall0.99": 0.9849966388168635
+    },
+    "partners": 17197,
+    "exact": 10420,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.03,
+     "no_limit": 0.02,
+     "recall": 0.9796170843751816,
+     "decidable": 1.0,
+     "calls": 193680.01
+    },
+    "scan": 525615,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.605,
+     "no_limit": 0.0,
+     "recall": 0.9616406931441525,
+     "decidable": 1.0,
+     "calls": 146071.725
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.095,
+     "recall": 0.9819948246787229,
+     "decidable": 1.0,
+     "calls": 220848.42
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.605,
+     "recall": 0.9920814676978544,
+     "decidable": 1.0,
+     "calls": 391501.11
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.995,
+     "recall": 0.9998985288131651,
+     "decidable": 1.0,
+     "calls": 522053.935
+    },
+    "supg_whole": {
+     "target": 0.9687259038335637,
+     "ahr": {
+      "recall": 0.9805407919986046,
+      "calls": 195706.18,
+      "below": 0.0
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 202459.0,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9940280281444437,
+      "calls": 286412.78,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9897528638716057,
+      "calls": 276018.3,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9937023899517358,
+      "calls": 414807.34,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.565,
+     "recall": 0.9911036585365833,
+     "decidable": 1.0,
+     "calls": 16317.545
+    },
+    "scan": 21268,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.995,
+     "no_limit": 0.0,
+     "recall": 0.8634268292682922,
+     "decidable": 1.0,
+     "calls": 4256.22
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.425,
+     "no_limit": 0.0,
+     "recall": 0.9404390243902441,
+     "decidable": 1.0,
+     "calls": 6645.315
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.045,
+     "no_limit": 0.03,
+     "recall": 0.9713719512195117,
+     "decidable": 1.0,
+     "calls": 9349.335
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.565,
+     "recall": 0.9911036585365833,
+     "decidable": 1.0,
+     "calls": 16317.545
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.565,
+     "recall": 0.9911036585365833,
+     "decidable": 1.0,
+     "calls": 16317.545
+    },
+    "scan": 21268,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7598231707317062,
+     "decidable": 1.0,
+     "calls": 3448.64
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8300304878048779,
+     "decidable": 1.0,
+     "calls": 3856.86
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.94,
+     "no_limit": 0.0,
+     "recall": 0.8968414634146336,
+     "decidable": 1.0,
+     "calls": 4977.36
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.045,
+     "no_limit": 0.03,
+     "recall": 0.9713719512195117,
+     "decidable": 1.0,
+     "calls": 9349.335
+    }
+   },
+   "seconds": 8.9
+  },
+  {
+   "seed": 1002,
+   "main_key_links": 4926,
+   "natural": {
+    "n": 520,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9248098950813359,
+     "overall0.97": 0.9548859370488015,
+     "overall0.98": 0.9699239580325344,
+     "overall0.99": 0.9849619790162671
+    },
+    "partners": 17137,
+    "exact": 10468,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.01,
+     "no_limit": 0.035,
+     "recall": 0.9788008402870985,
+     "decidable": 1.0,
+     "calls": 203350.34
+    },
+    "scan": 536101,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.44,
+     "no_limit": 0.0,
+     "recall": 0.9641664235280395,
+     "decidable": 1.0,
+     "calls": 160388.665
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.145,
+     "recall": 0.9814737118515494,
+     "decidable": 1.0,
+     "calls": 241591.59
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.705,
+     "recall": 0.9935598412791029,
+     "decidable": 1.0,
+     "calls": 433002.005
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 533840.64
+    },
+    "supg_whole": {
+     "target": 0.9688486148476696,
+     "ahr": {
+      "recall": 0.9787920872964929,
+      "calls": 198709.5,
+      "below": 0.0
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 208819.52,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9937585341658399,
+      "calls": 266953.74,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9890809359864621,
+      "calls": 285971.14,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.991769854700356,
+      "calls": 436222.84,
+      "below": 0.04
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.52,
+     "recall": 0.9922621951219512,
+     "decidable": 1.0,
+     "calls": 18957.4
+    },
+    "scan": 26285,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8614695121951206,
+     "decidable": 1.0,
+     "calls": 4962.87
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.41,
+     "no_limit": 0.0,
+     "recall": 0.9416219512195124,
+     "decidable": 1.0,
+     "calls": 7270.985
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.025,
+     "no_limit": 0.015,
+     "recall": 0.9725548780487818,
+     "decidable": 1.0,
+     "calls": 9938.84
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.52,
+     "recall": 0.9922621951219512,
+     "decidable": 1.0,
+     "calls": 18957.4
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.52,
+     "recall": 0.9922621951219512,
+     "decidable": 1.0,
+     "calls": 18957.4
+    },
+    "scan": 26285,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7530365853658527,
+     "decidable": 1.0,
+     "calls": 4125.95
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8297682926829257,
+     "decidable": 1.0,
+     "calls": 4526.52
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.955,
+     "no_limit": 0.0,
+     "recall": 0.8962926829268296,
+     "decidable": 1.0,
+     "calls": 5689.905
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.025,
+     "no_limit": 0.015,
+     "recall": 0.9725548780487818,
+     "decidable": 1.0,
+     "calls": 9938.84
+    }
+   },
+   "seconds": 9.1
+  },
+  {
+   "seed": 1003,
+   "main_key_links": 4928,
+   "natural": {
+    "n": 519,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9246975466332481,
+     "overall0.97": 0.9548185279799488,
+     "overall0.98": 0.9698790186532993,
+     "overall0.99": 0.9849395093266496
+    },
+    "partners": 17169,
+    "exact": 10499,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.06,
+     "recall": 0.9791534160405406,
+     "decidable": 1.0,
+     "calls": 209125.585
+    },
+    "scan": 528385,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.4,
+     "no_limit": 0.0,
+     "recall": 0.964688974314171,
+     "decidable": 1.0,
+     "calls": 160835.23
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.13,
+     "recall": 0.9806721416506516,
+     "decidable": 1.0,
+     "calls": 232741.045
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.765,
+     "recall": 0.9947801269730331,
+     "decidable": 1.0,
+     "calls": 446980.42
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 526343.49
+    },
+    "supg_whole": {
+     "target": 0.9688572465082532,
+     "ahr": {
+      "recall": 0.9793068903255867,
+      "calls": 209786.66,
+      "below": 0.0
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 208076.82,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9955361407187371,
+      "calls": 266011.56,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9904816821014621,
+      "calls": 281962.18,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9943863940823577,
+      "calls": 434037.66,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.83,
+     "recall": 0.9943414634146339,
+     "decidable": 1.0,
+     "calls": 22404.95
+    },
+    "scan": 24928,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8609878048780493,
+     "decidable": 1.0,
+     "calls": 5017.87
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.67,
+     "no_limit": 0.0,
+     "recall": 0.9402317073170731,
+     "decidable": 1.0,
+     "calls": 8328.985
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.145,
+     "no_limit": 0.16,
+     "recall": 0.9714207317073155,
+     "decidable": 1.0,
+     "calls": 12607.595
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.83,
+     "recall": 0.9943414634146339,
+     "decidable": 1.0,
+     "calls": 22404.95
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.83,
+     "recall": 0.9943414634146339,
+     "decidable": 1.0,
+     "calls": 22404.95
+    },
+    "scan": 24928,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7397439024390249,
+     "decidable": 1.0,
+     "calls": 3930.415
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8226402439024383,
+     "decidable": 1.0,
+     "calls": 4432.195
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.995,
+     "no_limit": 0.0,
+     "recall": 0.8945792682926826,
+     "decidable": 1.0,
+     "calls": 5926.255
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.145,
+     "no_limit": 0.16,
+     "recall": 0.9714207317073155,
+     "decidable": 1.0,
+     "calls": 12607.595
+    }
+   },
+   "seconds": 9.2
+  },
+  {
+   "seed": 1004,
+   "main_key_links": 5096,
+   "natural": {
+    "n": 518,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9244791414898245,
+     "overall0.97": 0.9546874848938947,
+     "overall0.98": 0.9697916565959298,
+     "overall0.99": 0.9848958282979648
+    },
+    "partners": 17035,
+    "exact": 10559,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.035,
+     "no_limit": 0.02,
+     "recall": 0.9784352803052545,
+     "decidable": 1.0,
+     "calls": 192992.1
+    },
+    "scan": 524884,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.625,
+     "no_limit": 0.0,
+     "recall": 0.9593748165541526,
+     "decidable": 1.0,
+     "calls": 144451.33
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.01,
+     "no_limit": 0.065,
+     "recall": 0.9801491047842681,
+     "decidable": 1.0,
+     "calls": 209807.57
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.62,
+     "recall": 0.9920029351335492,
+     "decidable": 1.0,
+     "calls": 395563.665
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 522482.05
+    },
+    "supg_whole": {
+     "target": 0.9690374059398742,
+     "ahr": {
+      "recall": 0.9799941297329027,
+      "calls": 202038.44,
+      "below": 0.0
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 200341.86,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9950090989140007,
+      "calls": 278909.76,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9900181978280012,
+      "calls": 273571.48,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9951805107132375,
+      "calls": 445876.04,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.81,
+     "recall": 0.9940731707317069,
+     "decidable": 1.0,
+     "calls": 22514.62
+    },
+    "scan": 25573,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8624390243902436,
+     "decidable": 1.0,
+     "calls": 4775.385
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.67,
+     "no_limit": 0.0,
+     "recall": 0.9348597560975607,
+     "decidable": 1.0,
+     "calls": 6923.11
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.29,
+     "no_limit": 0.11,
+     "recall": 0.9669329268292657,
+     "decidable": 1.0,
+     "calls": 11077.99
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.81,
+     "recall": 0.9940731707317069,
+     "decidable": 1.0,
+     "calls": 22514.62
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.81,
+     "recall": 0.9940731707317069,
+     "decidable": 1.0,
+     "calls": 22514.62
+    },
+    "scan": 25573,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7470121951219518,
+     "decidable": 1.0,
+     "calls": 4061.66
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8315121951219515,
+     "decidable": 1.0,
+     "calls": 4450.78
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.965,
+     "no_limit": 0.0,
+     "recall": 0.8954085365853666,
+     "decidable": 1.0,
+     "calls": 5346.92
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.29,
+     "no_limit": 0.11,
+     "recall": 0.9669329268292657,
+     "decidable": 1.0,
+     "calls": 11077.99
+    }
+   },
+   "seconds": 9.0
+  },
+  {
+   "seed": 1005,
+   "main_key_links": 5105,
+   "natural": {
+    "n": 517,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9243658017041053,
+     "overall0.97": 0.9546194810224632,
+     "overall0.98": 0.9697463206816421,
+     "overall0.99": 0.9848731603408211
+    },
+    "partners": 16984,
+    "exact": 10590,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.06,
+     "recall": 0.9781146961846445,
+     "decidable": 1.0,
+     "calls": 209973.89
+    },
+    "scan": 532343,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.62,
+     "no_limit": 0.0,
+     "recall": 0.9598563353744705,
+     "decidable": 1.0,
+     "calls": 146136.36
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.17,
+     "recall": 0.9811410739519553,
+     "decidable": 1.0,
+     "calls": 248774.705
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.755,
+     "recall": 0.9943858926048047,
+     "decidable": 1.0,
+     "calls": 447371.725
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.995,
+     "recall": 0.9998837140838436,
+     "decidable": 1.0,
+     "calls": 528886.945
+    },
+    "supg_whole": {
+     "target": 0.9690772704100211,
+     "ahr": {
+      "recall": 0.9786669806877061,
+      "calls": 210436.68,
+      "below": 0.0
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 202960.4,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9960562882713141,
+      "calls": 302600.98,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9880640602920394,
+      "calls": 276183.94,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9929533678756477,
+      "calls": 417148.4,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.58,
+     "recall": 0.9910853658536574,
+     "decidable": 1.0,
+     "calls": 21225.37
+    },
+    "scan": 28359,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.862926829268292,
+     "decidable": 1.0,
+     "calls": 5290.5
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.52,
+     "no_limit": 0.0,
+     "recall": 0.9384451219512213,
+     "decidable": 1.0,
+     "calls": 7312.44
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.08,
+     "no_limit": 0.04,
+     "recall": 0.9687195121951214,
+     "decidable": 1.0,
+     "calls": 10563.095
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.58,
+     "recall": 0.9910853658536574,
+     "decidable": 1.0,
+     "calls": 21225.37
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.58,
+     "recall": 0.9910853658536574,
+     "decidable": 1.0,
+     "calls": 21225.37
+    },
+    "scan": 28359,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.762560975609756,
+     "decidable": 1.0,
+     "calls": 4349.435
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8216463414634153,
+     "decidable": 1.0,
+     "calls": 4817.225
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.975,
+     "no_limit": 0.0,
+     "recall": 0.8971646341463413,
+     "decidable": 1.0,
+     "calls": 5935.475
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.08,
+     "no_limit": 0.04,
+     "recall": 0.9687195121951214,
+     "decidable": 1.0,
+     "calls": 10563.095
+    }
+   },
+   "seconds": 8.8
+  },
+  {
+   "seed": 1006,
+   "main_key_links": 4991,
+   "natural": {
+    "n": 521,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9249146921709039,
+     "overall0.97": 0.9549488153025424,
+     "overall0.98": 0.9699658768683616,
+     "overall0.99": 0.9849829384341808
+    },
+    "partners": 17156,
+    "exact": 10439,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.025,
+     "recall": 0.9790461063184884,
+     "decidable": 1.0,
+     "calls": 198346.285
+    },
+    "scan": 537895,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.54,
+     "no_limit": 0.0,
+     "recall": 0.9625681977150852,
+     "decidable": 1.0,
+     "calls": 152405.045
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.095,
+     "recall": 0.981094660760083,
+     "decidable": 1.0,
+     "calls": 223812.555
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.705,
+     "recall": 0.9937858475169028,
+     "decidable": 1.0,
+     "calls": 434032.85
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 535846.405
+    },
+    "supg_whole": {
+     "target": 0.9687879780227776,
+     "ahr": {
+      "recall": 0.9789671252040102,
+      "calls": 196783.92,
+      "below": 0.02
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 207889.66,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.992927255770576,
+      "calls": 252603.76,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9867999533690838,
+      "calls": 264642.12,
+      "below": 0.02
+     },
+     "rank_public": {
+      "recall": 0.9881417579855443,
+      "calls": 359247.24,
+      "below": 0.04
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.58,
+     "recall": 0.9907743902439011,
+     "decidable": 1.0,
+     "calls": 19223.765
+    },
+    "scan": 25630,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8646707317073167,
+     "decidable": 1.0,
+     "calls": 5057.505
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.51,
+     "no_limit": 0.0,
+     "recall": 0.9371768292682938,
+     "decidable": 1.0,
+     "calls": 7060.795
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.065,
+     "no_limit": 0.05,
+     "recall": 0.9684695121951217,
+     "decidable": 1.0,
+     "calls": 10126.46
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.58,
+     "recall": 0.9907743902439011,
+     "decidable": 1.0,
+     "calls": 19223.765
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.58,
+     "recall": 0.9907743902439011,
+     "decidable": 1.0,
+     "calls": 19223.765
+    },
+    "scan": 25630,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7404085365853661,
+     "decidable": 1.0,
+     "calls": 4029.9
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8227195121951234,
+     "decidable": 1.0,
+     "calls": 4580.235
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.955,
+     "no_limit": 0.0,
+     "recall": 0.8975304878048772,
+     "decidable": 1.0,
+     "calls": 5657.995
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.065,
+     "no_limit": 0.05,
+     "recall": 0.9684695121951217,
+     "decidable": 1.0,
+     "calls": 10126.46
+    }
+   },
+   "seconds": 8.8
+  },
+  {
+   "seed": 1007,
+   "main_key_links": 4934,
+   "natural": {
+    "n": 520,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9248135136435824,
+     "overall0.97": 0.9548881081861494,
+     "overall0.98": 0.969925405457433,
+     "overall0.99": 0.9849627027287164
+    },
+    "partners": 17212,
+    "exact": 10467,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.035,
+     "recall": 0.9795953404601443,
+     "decidable": 1.0,
+     "calls": 198857.44
+    },
+    "scan": 532714,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.615,
+     "no_limit": 0.0,
+     "recall": 0.9604011735998138,
+     "decidable": 1.0,
+     "calls": 145122.275
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.11,
+     "recall": 0.9817365791308391,
+     "decidable": 1.0,
+     "calls": 225911.35
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.715,
+     "recall": 0.9941012084592147,
+     "decidable": 1.0,
+     "calls": 433183.995
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.99,
+     "recall": 0.9997902626074832,
+     "decidable": 1.0,
+     "calls": 527410.21
+    },
+    "supg_whole": {
+     "target": 0.9688007540603248,
+     "ahr": {
+      "recall": 0.9786091099233093,
+      "calls": 191655.94,
+      "below": 0.04
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 201714.42,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9946084127353011,
+      "calls": 261005.06,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9903067627236811,
+      "calls": 277056.8,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9955252149663025,
+      "calls": 455173.56,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.54,
+     "recall": 0.9916646341463395,
+     "decidable": 1.0,
+     "calls": 18015.245
+    },
+    "scan": 24437,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.995,
+     "no_limit": 0.0,
+     "recall": 0.862054878048779,
+     "decidable": 1.0,
+     "calls": 4667.21
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.775,
+     "no_limit": 0.0,
+     "recall": 0.9375914634146312,
+     "decidable": 1.0,
+     "calls": 7351.56
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.26,
+     "no_limit": 0.01,
+     "recall": 0.9738963414634146,
+     "decidable": 1.0,
+     "calls": 9982.785
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.54,
+     "recall": 0.9916646341463395,
+     "decidable": 1.0,
+     "calls": 18015.245
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.54,
+     "recall": 0.9916646341463395,
+     "decidable": 1.0,
+     "calls": 18015.245
+    },
+    "scan": 24437,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7410060975609762,
+     "decidable": 1.0,
+     "calls": 3767.725
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8257682926829258,
+     "decidable": 1.0,
+     "calls": 4235.08
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.92,
+     "no_limit": 0.0,
+     "recall": 0.8937317073170717,
+     "decidable": 1.0,
+     "calls": 5406.585
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.26,
+     "no_limit": 0.01,
+     "recall": 0.9738963414634146,
+     "decidable": 1.0,
+     "calls": 9982.785
+    }
+   },
+   "seconds": 8.8
+  },
+  {
+   "seed": 1008,
+   "main_key_links": 4931,
+   "natural": {
+    "n": 522,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9251054650047938,
+     "overall0.97": 0.9550632790028762,
+     "overall0.98": 0.9700421860019175,
+     "overall0.99": 0.9850210930009587
+    },
+    "partners": 17288,
+    "exact": 10386,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.01,
+     "no_limit": 0.025,
+     "recall": 0.9788006131420645,
+     "decidable": 1.0,
+     "calls": 199692.93
+    },
+    "scan": 549877,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.475,
+     "no_limit": 0.0,
+     "recall": 0.9627481490050913,
+     "decidable": 1.0,
+     "calls": 157307.495
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.08,
+     "recall": 0.9802967376214718,
+     "decidable": 1.0,
+     "calls": 219978.295
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.71,
+     "recall": 0.9937375636279505,
+     "decidable": 1.0,
+     "calls": 444425.14
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 547726.48
+    },
+    "supg_whole": {
+     "target": 0.9686345658405602,
+     "ahr": {
+      "recall": 0.979909763998149,
+      "calls": 213038.2,
+      "below": 0.0
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 209565.58,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.994158954187876,
+      "calls": 298043.7,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9879881999074501,
+      "calls": 271191.98,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9921217029153169,
+      "calls": 419857.58,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.57,
+     "recall": 0.9902926829268286,
+     "decidable": 1.0,
+     "calls": 21652.185
+    },
+    "scan": 30215,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8615853658536605,
+     "decidable": 1.0,
+     "calls": 5189.03
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.7,
+     "no_limit": 0.0,
+     "recall": 0.9356585365853684,
+     "decidable": 1.0,
+     "calls": 6943.515
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.085,
+     "no_limit": 0.02,
+     "recall": 0.9687560975609755,
+     "decidable": 1.0,
+     "calls": 9760.36
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.57,
+     "recall": 0.9902926829268286,
+     "decidable": 1.0,
+     "calls": 21652.185
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.57,
+     "recall": 0.9902926829268286,
+     "decidable": 1.0,
+     "calls": 21652.185
+    },
+    "scan": 30215,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7684939024390247,
+     "decidable": 1.0,
+     "calls": 4574.05
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8315609756097566,
+     "decidable": 1.0,
+     "calls": 4878.095
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.995,
+     "no_limit": 0.0,
+     "recall": 0.8918902439024395,
+     "decidable": 1.0,
+     "calls": 5735.41
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.085,
+     "no_limit": 0.02,
+     "recall": 0.9687560975609755,
+     "decidable": 1.0,
+     "calls": 9760.36
+    }
+   },
+   "seconds": 8.9
+  },
+  {
+   "seed": 1009,
+   "main_key_links": 5093,
+   "natural": {
+    "n": 518,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9245775803804189,
+     "overall0.97": 0.9547465482282513,
+     "overall0.98": 0.9698310321521676,
+     "overall0.99": 0.9849155160760837
+    },
+    "partners": 17113,
+    "exact": 10532,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.045,
+     "no_limit": 0.0,
+     "recall": 0.9795482966166079,
+     "decidable": 1.0,
+     "calls": 183047.74
+    },
+    "scan": 517981,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.29,
+     "no_limit": 0.0,
+     "recall": 0.9590308537369252,
+     "decidable": 1.0,
+     "calls": 136959.32
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.015,
+     "recall": 0.9807634546835746,
+     "decidable": 1.0,
+     "calls": 190097.29
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.565,
+     "recall": 0.9916493309180151,
+     "decidable": 1.0,
+     "calls": 372557.005
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.99,
+     "recall": 0.9998054110909834,
+     "decidable": 1.0,
+     "calls": 512707.76
+    },
+    "supg_whole": {
+     "target": 0.9689261330621731,
+     "ahr": {
+      "recall": 0.9813288143516625,
+      "calls": 193396.02,
+      "below": 0.0
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 192769.7,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9948612166189448,
+      "calls": 278271.18,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.989685034768889,
+      "calls": 268294.22,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9913890025127097,
+      "calls": 371769.04,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.65,
+     "recall": 0.9925853658536576,
+     "decidable": 1.0,
+     "calls": 19364.75
+    },
+    "scan": 23971,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.995,
+     "no_limit": 0.0,
+     "recall": 0.8588170731707301,
+     "decidable": 1.0,
+     "calls": 4702.285
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.79,
+     "no_limit": 0.0,
+     "recall": 0.9383597560975596,
+     "decidable": 1.0,
+     "calls": 7496.005
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.305,
+     "no_limit": 0.055,
+     "recall": 0.9702439024390219,
+     "decidable": 1.0,
+     "calls": 10554.915
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.65,
+     "recall": 0.9925853658536576,
+     "decidable": 1.0,
+     "calls": 19364.75
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.65,
+     "recall": 0.9925853658536576,
+     "decidable": 1.0,
+     "calls": 19364.75
+    },
+    "scan": 23971,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7461646341463423,
+     "decidable": 1.0,
+     "calls": 3853.75
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8247621951219501,
+     "decidable": 1.0,
+     "calls": 4251.175
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.91,
+     "no_limit": 0.0,
+     "recall": 0.8913109756097546,
+     "decidable": 1.0,
+     "calls": 5552.68
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.305,
+     "no_limit": 0.055,
+     "recall": 0.9702439024390219,
+     "decidable": 1.0,
+     "calls": 10554.915
+    }
+   },
+   "seconds": 8.7
+  },
+  {
+   "seed": 1010,
+   "main_key_links": 5036,
+   "natural": {
+    "n": 518,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9245411514683153,
+     "overall0.97": 0.9547246908809891,
+     "overall0.98": 0.9698164605873261,
+     "overall0.99": 0.984908230293663
+    },
+    "partners": 17065,
+    "exact": 10542,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.055,
+     "recall": 0.9788244945795483,
+     "decidable": 1.0,
+     "calls": 212565.78
+    },
+    "scan": 552077,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.49,
+     "no_limit": 0.0,
+     "recall": 0.9624805156753579,
+     "decidable": 1.0,
+     "calls": 157984.97
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.125,
+     "recall": 0.9808139466744795,
+     "decidable": 1.0,
+     "calls": 238595.17
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.73,
+     "recall": 0.9940290067389393,
+     "decidable": 1.0,
+     "calls": 454212.51
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 550531.94
+    },
+    "supg_whole": {
+     "target": 0.9689603113972862,
+     "ahr": {
+      "recall": 0.9783662467037796,
+      "calls": 207029.98,
+      "below": 0.02
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 215502.38,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9946498681511866,
+      "calls": 275688.7,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9899912100791092,
+      "calls": 296577.14,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9946569000878992,
+      "calls": 455801.1,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.81,
+     "recall": 0.9942804878048774,
+     "decidable": 1.0,
+     "calls": 26981.28
+    },
+    "scan": 30700,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8618414634146333,
+     "decidable": 1.0,
+     "calls": 5541.65
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.46,
+     "no_limit": 0.0,
+     "recall": 0.9367682926829245,
+     "decidable": 1.0,
+     "calls": 7991.67
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.315,
+     "no_limit": 0.105,
+     "recall": 0.9680548780487783,
+     "decidable": 1.0,
+     "calls": 12561.295
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.81,
+     "recall": 0.9942804878048774,
+     "decidable": 1.0,
+     "calls": 26981.28
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.81,
+     "recall": 0.9942804878048774,
+     "decidable": 1.0,
+     "calls": 26981.28
+    },
+    "scan": 30700,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7385060975609761,
+     "decidable": 1.0,
+     "calls": 4699.49
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8265914634146333,
+     "decidable": 1.0,
+     "calls": 5124.27
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.955,
+     "no_limit": 0.0,
+     "recall": 0.8899207317073164,
+     "decidable": 1.0,
+     "calls": 6132.33
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.315,
+     "no_limit": 0.105,
+     "recall": 0.9680548780487783,
+     "decidable": 1.0,
+     "calls": 12561.295
+    }
+   },
+   "seconds": 8.7
+  },
+  {
+   "seed": 1011,
+   "main_key_links": 5058,
+   "natural": {
+    "n": 519,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9246684989633058,
+     "overall0.97": 0.9548010993779835,
+     "overall0.98": 0.9698673995853223,
+     "overall0.99": 0.9849336997926612
+    },
+    "partners": 17119,
+    "exact": 10507,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.03,
+     "no_limit": 0.075,
+     "recall": 0.9782846544774809,
+     "decidable": 1.0,
+     "calls": 215679.69
+    },
+    "scan": 550211,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.51,
+     "no_limit": 0.0,
+     "recall": 0.961893510134938,
+     "decidable": 1.0,
+     "calls": 154373.83
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.01,
+     "no_limit": 0.14,
+     "recall": 0.9803455225188383,
+     "decidable": 1.0,
+     "calls": 240306.6
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.725,
+     "recall": 0.9937633623459311,
+     "decidable": 1.0,
+     "calls": 449543.31
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 547714.63
+    },
+    "supg_whole": {
+     "target": 0.9688903830777059,
+     "ahr": {
+      "recall": 0.9786961855248554,
+      "calls": 219457.38,
+      "below": 0.02
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 211327.42,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9934049886091478,
+      "calls": 222332.14,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.988162859980139,
+      "calls": 282609.18,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.988467784333197,
+      "calls": 370633.18,
+      "below": 0.02
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.61,
+     "recall": 0.9917256097560968,
+     "decidable": 1.0,
+     "calls": 23861.035
+    },
+    "scan": 31822,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8627134146341459,
+     "decidable": 1.0,
+     "calls": 5563.64
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.655,
+     "no_limit": 0.0,
+     "recall": 0.9363902439024411,
+     "decidable": 1.0,
+     "calls": 7282.74
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.07,
+     "no_limit": 0.045,
+     "recall": 0.9674695121951226,
+     "decidable": 1.0,
+     "calls": 10612.88
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.61,
+     "recall": 0.9917256097560968,
+     "decidable": 1.0,
+     "calls": 23861.035
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.61,
+     "recall": 0.9917256097560968,
+     "decidable": 1.0,
+     "calls": 23861.035
+    },
+    "scan": 31822,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7459512195121957,
+     "decidable": 1.0,
+     "calls": 4677.625
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8239085365853662,
+     "decidable": 1.0,
+     "calls": 5154.53
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.985,
+     "no_limit": 0.0,
+     "recall": 0.8983597560975615,
+     "decidable": 1.0,
+     "calls": 6118.92
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.07,
+     "no_limit": 0.045,
+     "recall": 0.9674695121951226,
+     "decidable": 1.0,
+     "calls": 10612.88
+    }
+   },
+   "seconds": 8.8
+  },
+  {
+   "seed": 1012,
+   "main_key_links": 4915,
+   "natural": {
+    "n": 519,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9246830255989972,
+     "overall0.97": 0.9548098153593984,
+     "overall0.98": 0.9698732102395988,
+     "overall0.99": 0.9849366051197994
+    },
+    "partners": 17106,
+    "exact": 10503,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.04,
+     "recall": 0.9793502279901786,
+     "decidable": 1.0,
+     "calls": 201382.75
+    },
+    "scan": 505589,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.49,
+     "no_limit": 0.0,
+     "recall": 0.962804863790483,
+     "decidable": 1.0,
+     "calls": 154337.29
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.115,
+     "recall": 0.9809391441599434,
+     "decidable": 1.0,
+     "calls": 224966.115
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.67,
+     "recall": 0.9928358470712031,
+     "decidable": 1.0,
+     "calls": 399430.265
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 503188.175
+    },
+    "supg_whole": {
+     "target": 0.968912877548795,
+     "ahr": {
+      "recall": 0.9786788261428739,
+      "calls": 200437.74,
+      "below": 0.02
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 189905.62,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9947410265403951,
+      "calls": 285838.82,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.986771892903075,
+      "calls": 267025.22,
+      "below": 0.02
+     },
+     "rank_public": {
+      "recall": 0.99047936396586,
+      "calls": 373041.36,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.665,
+     "recall": 0.9931402439024385,
+     "decidable": 1.0,
+     "calls": 19162.835
+    },
+    "scan": 23744,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8643902439024387,
+     "decidable": 1.0,
+     "calls": 4852.27
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.7,
+     "no_limit": 0.0,
+     "recall": 0.939804878048779,
+     "decidable": 1.0,
+     "calls": 7318.545
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.27,
+     "no_limit": 0.05,
+     "recall": 0.971810975609753,
+     "decidable": 1.0,
+     "calls": 10311.86
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.665,
+     "recall": 0.9931402439024385,
+     "decidable": 1.0,
+     "calls": 19162.835
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.665,
+     "recall": 0.9931402439024385,
+     "decidable": 1.0,
+     "calls": 19162.835
+    },
+    "scan": 23744,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7338963414634151,
+     "decidable": 1.0,
+     "calls": 3782.325
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8247682926829275,
+     "decidable": 1.0,
+     "calls": 4364.59
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.955,
+     "no_limit": 0.0,
+     "recall": 0.9003048780487812,
+     "decidable": 1.0,
+     "calls": 5534.245
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.27,
+     "no_limit": 0.05,
+     "recall": 0.971810975609753,
+     "decidable": 1.0,
+     "calls": 10311.86
+    }
+   },
+   "seconds": 8.6
+  },
+  {
+   "seed": 1013,
+   "main_key_links": 4871,
+   "natural": {
+    "n": 524,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9254343260786559,
+     "overall0.97": 0.9552605956471936,
+     "overall0.98": 0.9701737304314624,
+     "overall0.99": 0.9850868652157312
+    },
+    "partners": 17192,
+    "exact": 10294,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.055,
+     "recall": 0.9804862726849701,
+     "decidable": 1.0,
+     "calls": 215831.235
+    },
+    "scan": 544057,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.445,
+     "no_limit": 0.0,
+     "recall": 0.9653629595160546,
+     "decidable": 1.0,
+     "calls": 163801.24
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.13,
+     "recall": 0.9821608887854815,
+     "decidable": 1.0,
+     "calls": 242084.08
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.715,
+     "recall": 0.9941027803629596,
+     "decidable": 1.0,
+     "calls": 443831.185
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 542336.09
+    },
+    "supg_whole": {
+     "target": 0.9686013807210433,
+     "ahr": {
+      "recall": 0.9803199162401117,
+      "calls": 211882.62,
+      "below": 0.0
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 208064.12,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9934411354118194,
+      "calls": 240255.54,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9879885993485342,
+      "calls": 271947.22,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.989673103769195,
+      "calls": 353937.44,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.81,
+     "recall": 0.9946768292682923,
+     "decidable": 1.0,
+     "calls": 19702.12
+    },
+    "scan": 21961,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.861719512195121,
+     "decidable": 1.0,
+     "calls": 4486.29
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.82,
+     "no_limit": 0.0,
+     "recall": 0.9385548780487787,
+     "decidable": 1.0,
+     "calls": 7303.655
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.17,
+     "no_limit": 0.165,
+     "recall": 0.9723048780487781,
+     "decidable": 1.0,
+     "calls": 11851.645
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.81,
+     "recall": 0.9946768292682923,
+     "decidable": 1.0,
+     "calls": 19702.12
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.81,
+     "recall": 0.9946768292682923,
+     "decidable": 1.0,
+     "calls": 19702.12
+    },
+    "scan": 21961,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7486951219512199,
+     "decidable": 1.0,
+     "calls": 3588.975
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8285548780487795,
+     "decidable": 1.0,
+     "calls": 4017.065
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.98,
+     "no_limit": 0.0,
+     "recall": 0.8970182926829269,
+     "decidable": 1.0,
+     "calls": 5250.665
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.17,
+     "no_limit": 0.165,
+     "recall": 0.9723048780487781,
+     "decidable": 1.0,
+     "calls": 11851.645
+    }
+   },
+   "seconds": 8.8
+  },
+  {
+   "seed": 1014,
+   "main_key_links": 5058,
+   "natural": {
+    "n": 517,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9243914242849537,
+     "overall0.97": 0.9546348545709722,
+     "overall0.98": 0.9697565697139815,
+     "overall0.99": 0.9848782848569907
+    },
+    "partners": 17080,
+    "exact": 10583,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.01,
+     "no_limit": 0.04,
+     "recall": 0.9794294496487126,
+     "decidable": 1.0,
+     "calls": 202784.18
+    },
+    "scan": 534726,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.51,
+     "no_limit": 0.0,
+     "recall": 0.9621021662763467,
+     "decidable": 1.0,
+     "calls": 153613.825
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.095,
+     "recall": 0.9809045667447315,
+     "decidable": 1.0,
+     "calls": 222315.8
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.67,
+     "recall": 0.9929792154566748,
+     "decidable": 1.0,
+     "calls": 419828.25
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 533202.435
+    },
+    "supg_whole": {
+     "target": 0.9690265486725663,
+     "ahr": {
+      "recall": 0.9782810304449651,
+      "calls": 188104.04,
+      "below": 0.02
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 219642.82,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9933302107728338,
+      "calls": 269027.26,
+      "below": 0.02
+     },
+     "rank_formulas": {
+      "recall": 0.9911861826697891,
+      "calls": 294746.7,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.993940281030445,
+      "calls": 430253.44,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.725,
+     "recall": 0.9932317073170728,
+     "decidable": 1.0,
+     "calls": 21324.51
+    },
+    "scan": 25362,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8636097560975621,
+     "decidable": 1.0,
+     "calls": 5148.64
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.49,
+     "no_limit": 0.0,
+     "recall": 0.938768292682926,
+     "decidable": 1.0,
+     "calls": 7326.715
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.175,
+     "no_limit": 0.055,
+     "recall": 0.9703048780487784,
+     "decidable": 1.0,
+     "calls": 10819.265
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.725,
+     "recall": 0.9932317073170728,
+     "decidable": 1.0,
+     "calls": 21324.51
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.02,
+     "no_limit": 0.725,
+     "recall": 0.9932317073170728,
+     "decidable": 1.0,
+     "calls": 21324.51
+    },
+    "scan": 25362,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7293536585365845,
+     "decidable": 1.0,
+     "calls": 3935.775
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.822969512195122,
+     "decidable": 1.0,
+     "calls": 4586.815
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.95,
+     "no_limit": 0.0,
+     "recall": 0.9024207317073182,
+     "decidable": 1.0,
+     "calls": 5879.795
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.175,
+     "no_limit": 0.055,
+     "recall": 0.9703048780487784,
+     "decidable": 1.0,
+     "calls": 10819.265
+    }
+   },
+   "seconds": 8.6
+  },
+  {
+   "seed": 1015,
+   "main_key_links": 4946,
+   "natural": {
+    "n": 522,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9250695443645083,
+     "overall0.97": 0.955041726618705,
+     "overall0.98": 0.9700278177458034,
+     "overall0.99": 0.9850139088729016
+    },
+    "partners": 17285,
+    "exact": 10396,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.02,
+     "recall": 0.9796511426091993,
+     "decidable": 1.0,
+     "calls": 195199.69
+    },
+    "scan": 520366,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.48,
+     "no_limit": 0.0,
+     "recall": 0.9634986982933181,
+     "decidable": 1.0,
+     "calls": 155243.835
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.065,
+     "recall": 0.9805640728955748,
+     "decidable": 1.0,
+     "calls": 209980.99
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.705,
+     "recall": 0.9938625976280012,
+     "decidable": 1.0,
+     "calls": 421533.17
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 518905.72
+    },
+    "supg_whole": {
+     "target": 0.9686593414563388,
+     "ahr": {
+      "recall": 0.9789042522418282,
+      "calls": 199466.14,
+      "below": 0.04
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 200409.52,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.994366213479896,
+      "calls": 290875.54,
+      "below": 0.02
+     },
+     "rank_formulas": {
+      "recall": 0.9876991611223604,
+      "calls": 265680.8,
+      "below": 0.02
+     },
+     "rank_public": {
+      "recall": 0.9921862886896153,
+      "calls": 418082.14,
+      "below": 0.04
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.405,
+     "recall": 0.9901280487804889,
+     "decidable": 1.0,
+     "calls": 16105.39
+    },
+    "scan": 24834,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.99,
+     "no_limit": 0.0,
+     "recall": 0.862408536585366,
+     "decidable": 1.0,
+     "calls": 4845.65
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.385,
+     "no_limit": 0.0,
+     "recall": 0.94048780487805,
+     "decidable": 1.0,
+     "calls": 7031.085
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.04,
+     "no_limit": 0.015,
+     "recall": 0.9701768292682952,
+     "decidable": 1.0,
+     "calls": 9220.995
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.405,
+     "recall": 0.9901280487804889,
+     "decidable": 1.0,
+     "calls": 16105.39
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.405,
+     "recall": 0.9901280487804889,
+     "decidable": 1.0,
+     "calls": 16105.39
+    },
+    "scan": 24834,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7435060975609759,
+     "decidable": 1.0,
+     "calls": 3805.525
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8287560975609748,
+     "decidable": 1.0,
+     "calls": 4339.02
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.935,
+     "no_limit": 0.0,
+     "recall": 0.8979390243902446,
+     "decidable": 1.0,
+     "calls": 5590.485
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.04,
+     "no_limit": 0.015,
+     "recall": 0.9701768292682952,
+     "decidable": 1.0,
+     "calls": 9220.995
+    }
+   },
+   "seconds": 8.7
+  },
+  {
+   "seed": 1016,
+   "main_key_links": 5025,
+   "natural": {
+    "n": 519,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9246394288746321,
+     "overall0.97": 0.9547836573247793,
+     "overall0.98": 0.9698557715498528,
+     "overall0.99": 0.9849278857749264
+    },
+    "partners": 17108,
+    "exact": 10515,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.025,
+     "recall": 0.9804015665185876,
+     "decidable": 1.0,
+     "calls": 200278.66
+    },
+    "scan": 543882,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.45,
+     "no_limit": 0.0,
+     "recall": 0.9650426700958619,
+     "decidable": 1.0,
+     "calls": 159079.065
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.09,
+     "recall": 0.9816880991349071,
+     "decidable": 1.0,
+     "calls": 222984.74
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.69,
+     "recall": 0.9937073299041385,
+     "decidable": 1.0,
+     "calls": 433187.13
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 541710.21
+    },
+    "supg_whole": {
+     "target": 0.9689137624014246,
+     "ahr": {
+      "recall": 0.9795475800794949,
+      "calls": 196400.04,
+      "below": 0.02
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 206338.28,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9942038812251578,
+      "calls": 287653.98,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9899029693710544,
+      "calls": 287002.76,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9929424830488661,
+      "calls": 428502.3,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.65,
+     "recall": 0.9921341463414624,
+     "decidable": 1.0,
+     "calls": 20485.59
+    },
+    "scan": 25929,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.995,
+     "no_limit": 0.0,
+     "recall": 0.8664146341463411,
+     "decidable": 1.0,
+     "calls": 5045.315
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.395,
+     "no_limit": 0.0,
+     "recall": 0.9391280487804885,
+     "decidable": 1.0,
+     "calls": 7240.07
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.045,
+     "no_limit": 0.04,
+     "recall": 0.9706829268292657,
+     "decidable": 1.0,
+     "calls": 10145.565
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.65,
+     "recall": 0.9921341463414624,
+     "decidable": 1.0,
+     "calls": 20485.59
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.65,
+     "recall": 0.9921341463414624,
+     "decidable": 1.0,
+     "calls": 20485.59
+    },
+    "scan": 25929,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7200304878048776,
+     "decidable": 1.0,
+     "calls": 3985.85
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8253109756097581,
+     "decidable": 1.0,
+     "calls": 4552.355
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.93,
+     "no_limit": 0.0,
+     "recall": 0.8992378048780486,
+     "decidable": 1.0,
+     "calls": 5750.315
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.045,
+     "no_limit": 0.04,
+     "recall": 0.9706829268292657,
+     "decidable": 1.0,
+     "calls": 10145.565
+    }
+   },
+   "seconds": 8.6
+  },
+  {
+   "seed": 1017,
+   "main_key_links": 4980,
+   "natural": {
+    "n": 522,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9250443794079546,
+     "overall0.97": 0.9550266276447728,
+     "overall0.98": 0.9700177517631818,
+     "overall0.99": 0.9850088758815909
+    },
+    "partners": 17173,
+    "exact": 10403,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.045,
+     "recall": 0.9794997961916961,
+     "decidable": 1.0,
+     "calls": 206974.305
+    },
+    "scan": 546391,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.56,
+     "no_limit": 0.0,
+     "recall": 0.9619588889535899,
+     "decidable": 1.0,
+     "calls": 151296.67
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.125,
+     "recall": 0.9813302859139345,
+     "decidable": 1.0,
+     "calls": 235462.315
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.715,
+     "recall": 0.993868572759564,
+     "decidable": 1.0,
+     "calls": 443715.35
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 544423.225
+    },
+    "supg_whole": {
+     "target": 0.9687661416463569,
+     "ahr": {
+      "recall": 0.9784999708845281,
+      "calls": 196574.8,
+      "below": 0.02
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 210154.34,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9954498340418099,
+      "calls": 270296.54,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9916147440750014,
+      "calls": 298151.84,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9948011413265009,
+      "calls": 441385.92,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.525,
+     "recall": 0.9896402439024381,
+     "decidable": 1.0,
+     "calls": 19259.565
+    },
+    "scan": 27246,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8622804878048798,
+     "decidable": 1.0,
+     "calls": 4905.28
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.7,
+     "no_limit": 0.0,
+     "recall": 0.9344451219512215,
+     "decidable": 1.0,
+     "calls": 6659.435
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.11,
+     "no_limit": 0.045,
+     "recall": 0.9674451219512208,
+     "decidable": 1.0,
+     "calls": 9654.975
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.525,
+     "recall": 0.9896402439024381,
+     "decidable": 1.0,
+     "calls": 19259.565
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.525,
+     "recall": 0.9896402439024381,
+     "decidable": 1.0,
+     "calls": 19259.565
+    },
+    "scan": 27246,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7564085365853654,
+     "decidable": 1.0,
+     "calls": 4243.48
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8299390243902449,
+     "decidable": 1.0,
+     "calls": 4588.665
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.99,
+     "no_limit": 0.0,
+     "recall": 0.8925975609756113,
+     "decidable": 1.0,
+     "calls": 5432.3
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.11,
+     "no_limit": 0.045,
+     "recall": 0.9674451219512208,
+     "decidable": 1.0,
+     "calls": 9654.975
+    }
+   },
+   "seconds": 8.7
+  },
+  {
+   "seed": 1018,
+   "main_key_links": 4961,
+   "natural": {
+    "n": 521,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9249579710841058,
+     "overall0.97": 0.9549747826504634,
+     "overall0.98": 0.9699831884336423,
+     "overall0.99": 0.9849915942168211
+    },
+    "partners": 17223,
+    "exact": 10427,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.035,
+     "recall": 0.9792065842187783,
+     "decidable": 1.0,
+     "calls": 201550.23
+    },
+    "scan": 537963,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.555,
+     "no_limit": 0.0,
+     "recall": 0.9613397782035645,
+     "decidable": 1.0,
+     "calls": 150193.515
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.08,
+     "recall": 0.9803094698949092,
+     "decidable": 1.0,
+     "calls": 217479.705
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.665,
+     "recall": 0.9927773906984854,
+     "decidable": 1.0,
+     "calls": 420068.97
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 536132.495
+    },
+    "supg_whole": {
+     "target": 0.9687218509370913,
+     "ahr": {
+      "recall": 0.9795250537072521,
+      "calls": 203643.08,
+      "below": 0.0
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 212550.26,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9949764849329386,
+      "calls": 277931.54,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9904348835859025,
+      "calls": 282943.76,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9938837600882541,
+      "calls": 422413.12,
+      "below": 0.02
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.375,
+     "recall": 0.9906219512195136,
+     "decidable": 1.0,
+     "calls": 17550.875
+    },
+    "scan": 28572,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8622378048780476,
+     "decidable": 1.0,
+     "calls": 5220.05
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.505,
+     "no_limit": 0.0,
+     "recall": 0.9400000000000017,
+     "decidable": 1.0,
+     "calls": 7334.425
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.06,
+     "no_limit": 0.0,
+     "recall": 0.9705487804878061,
+     "decidable": 1.0,
+     "calls": 9486.225
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.375,
+     "recall": 0.9906219512195136,
+     "decidable": 1.0,
+     "calls": 17550.875
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.005,
+     "no_limit": 0.375,
+     "recall": 0.9906219512195136,
+     "decidable": 1.0,
+     "calls": 17550.875
+    },
+    "scan": 28572,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7435792682926836,
+     "decidable": 1.0,
+     "calls": 4409.18
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8283841463414626,
+     "decidable": 1.0,
+     "calls": 4811.78
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.99,
+     "no_limit": 0.0,
+     "recall": 0.8954634146341462,
+     "decidable": 1.0,
+     "calls": 5878.39
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.06,
+     "no_limit": 0.0,
+     "recall": 0.9705487804878061,
+     "decidable": 1.0,
+     "calls": 9486.225
+    }
+   },
+   "seconds": 8.7
+  },
+  {
+   "seed": 1019,
+   "main_key_links": 4945,
+   "natural": {
+    "n": 520,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9248316012317166,
+     "overall0.97": 0.95489896073903,
+     "overall0.98": 0.9699326404926867,
+     "overall0.99": 0.9849663202463433
+    },
+    "partners": 17161,
+    "exact": 10462,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.015,
+     "no_limit": 0.035,
+     "recall": 0.9780138103840096,
+     "decidable": 1.0,
+     "calls": 198867.825
+    },
+    "scan": 519405,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.515,
+     "no_limit": 0.0,
+     "recall": 0.9613696754268399,
+     "decidable": 1.0,
+     "calls": 151837.63
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.01,
+     "no_limit": 0.115,
+     "recall": 0.9799318221548856,
+     "decidable": 1.0,
+     "calls": 225528.16
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.765,
+     "recall": 0.9947066021793606,
+     "decidable": 1.0,
+     "calls": 440264.59
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 517670.01
+    },
+    "supg_whole": {
+     "target": 0.9688276538545374,
+     "ahr": {
+      "recall": 0.9783951984150108,
+      "calls": 207154.76,
+      "below": 0.02
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 194384.24,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9928302546471651,
+      "calls": 278645.88,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.988393450265136,
+      "calls": 278219.52,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9932964279470893,
+      "calls": 415201.8,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.01,
+     "no_limit": 0.74,
+     "recall": 0.9937804878048776,
+     "decidable": 1.0,
+     "calls": 26028.18
+    },
+    "scan": 31172,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.99,
+     "no_limit": 0.0,
+     "recall": 0.8595121951219518,
+     "decidable": 1.0,
+     "calls": 5788.9
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.82,
+     "no_limit": 0.0,
+     "recall": 0.9387073170731689,
+     "decidable": 1.0,
+     "calls": 8718.575
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.155,
+     "no_limit": 0.075,
+     "recall": 0.9737987804878029,
+     "decidable": 1.0,
+     "calls": 12876.305
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.01,
+     "no_limit": 0.74,
+     "recall": 0.9937804878048776,
+     "decidable": 1.0,
+     "calls": 26028.18
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.01,
+     "no_limit": 0.74,
+     "recall": 0.9937804878048776,
+     "decidable": 1.0,
+     "calls": 26028.18
+    },
+    "scan": 31172,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7459756097560982,
+     "decidable": 1.0,
+     "calls": 4562.275
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8214634146341473,
+     "decidable": 1.0,
+     "calls": 5072.665
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.98,
+     "no_limit": 0.0,
+     "recall": 0.8961646341463413,
+     "decidable": 1.0,
+     "calls": 6772.74
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.155,
+     "no_limit": 0.075,
+     "recall": 0.9737987804878029,
+     "decidable": 1.0,
+     "calls": 12876.305
+    }
+   },
+   "seconds": 8.6
+  },
+  {
+   "seed": 1020,
+   "main_key_links": 5039,
+   "natural": {
+    "n": 515,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.9240606620327613,
+     "overall0.97": 0.9544363972196568,
+     "overall0.98": 0.9696242648131045,
+     "overall0.99": 0.9848121324065523
+    },
+    "partners": 16932,
+    "exact": 10673,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.035,
+     "recall": 0.9784880699267658,
+     "decidable": 1.0,
+     "calls": 205329.67
+    },
+    "scan": 539945,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 0.445,
+     "no_limit": 0.0,
+     "recall": 0.9625348452634056,
+     "decidable": 1.0,
+     "calls": 160974.195
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.115,
+     "recall": 0.9802477557287977,
+     "decidable": 1.0,
+     "calls": 232877.5
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.72,
+     "recall": 0.9936992085991018,
+     "decidable": 1.0,
+     "calls": 441561.74
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 1.0,
+     "recall": 1.0,
+     "decidable": 1.0,
+     "calls": 538124.655
+    },
+    "supg_whole": {
+     "target": 0.969230210074871,
+     "ahr": {
+      "recall": 0.977487597448618,
+      "calls": 198454.1,
+      "below": 0.02
+     },
+     "score_formulas": {
+      "recall": 1.0,
+      "calls": 209384.08,
+      "below": 0.0
+     },
+     "score_public": {
+      "recall": 0.9943397117883296,
+      "calls": 316187.1,
+      "below": 0.0
+     },
+     "rank_formulas": {
+      "recall": 0.9890455941412709,
+      "calls": 283919.86,
+      "below": 0.0
+     },
+     "rank_public": {
+      "recall": 0.9952929364516891,
+      "calls": 450163.06,
+      "below": 0.0
+     }
+    }
+   },
+   "pi80": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.7499999999999998,
+     "overall0.97": 0.8499999999999999,
+     "overall0.98": 0.8999999999999999,
+     "overall0.99": 0.95
+    },
+    "partners": 820,
+    "exact": 4000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.8,
+     "recall": 0.9943597560975606,
+     "decidable": 1.0,
+     "calls": 20976.225
+    },
+    "scan": 23534,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8583719512195117,
+     "decidable": 1.0,
+     "calls": 4562.725
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 0.705,
+     "no_limit": 0.0,
+     "recall": 0.9394999999999988,
+     "decidable": 1.0,
+     "calls": 7992.19
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 0.095,
+     "no_limit": 0.165,
+     "recall": 0.9741524390243883,
+     "decidable": 1.0,
+     "calls": 12699.12
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.8,
+     "recall": 0.9943597560975606,
+     "decidable": 1.0,
+     "calls": 20976.225
+    }
+   },
+   "pi90": {
+    "n": 100,
+    "goals": {
+     "residual": 0.95,
+     "overall0.95": 0.49999999999999956,
+     "overall0.97": 0.6999999999999997,
+     "overall0.98": 0.7999999999999998,
+     "overall0.99": 0.8999999999999999
+    },
+    "partners": 820,
+    "exact": 9000,
+    "residual": {
+     "certified_rate": 1.0,
+     "below": 0.0,
+     "no_limit": 0.8,
+     "recall": 0.9943597560975606,
+     "decidable": 1.0,
+     "calls": 20976.225
+    },
+    "scan": 23534,
+    "overall0.95": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.7460548780487812,
+     "decidable": 1.0,
+     "calls": 3758.59
+    },
+    "overall0.97": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.8296036585365846,
+     "decidable": 1.0,
+     "calls": 4174.975
+    },
+    "overall0.98": {
+     "certified_rate": 1.0,
+     "below": 1.0,
+     "no_limit": 0.0,
+     "recall": 0.889939024390242,
+     "decidable": 1.0,
+     "calls": 5354.555
+    },
+    "overall0.99": {
+     "certified_rate": 1.0,
+     "below": 0.095,
+     "no_limit": 0.165,
+     "recall": 0.9741524390243883,
+     "decidable": 1.0,
+     "calls": 12699.12
+    }
+   },
+   "seconds": 8.6
+  }
+ ]
+}

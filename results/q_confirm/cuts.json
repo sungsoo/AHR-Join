@@ -1,0 +1,3906 @@
+{
+ "plan_sha256": "611b1543a3d853fb17788e180cb32de5fe06f90b5224c56302657d1dd74c82b9",
+ "runner_sha256": "81f28cc27a2863a20bd3cb5a036c37abca5df5aece5d8e357e5a6f98565de766",
+ "rows": [
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 1224,
+   "right": 49,
+   "pi": 0.0384917517674784,
+   "scan": 53994,
+   "status": "sampled",
+   "budget": 4417,
+   "pairs": 104964,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 0.912,
+     "low": 0.004,
+     "own_low": 0.004,
+     "recall": 0.9849725160532049,
+     "p05": 0.9671160130718955,
+     "calls": 26902.967105263157
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.033,
+     "own_low": 0.033,
+     "recall": 0.9823406862745099,
+     "p05": 0.9566993464052288,
+     "calls": 20488.126
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9840915032679739,
+     "p05": 0.9714052287581699,
+     "calls": 25287.839
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.008,
+     "own_low": 0.027,
+     "recall": 0.9833872549019608,
+     "p05": 0.9636846405228758,
+     "calls": 23158.469
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 54515.705,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 55035.61,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 56050.615,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.015,
+     "own_low": 0.015,
+     "recall": 0.9874591503267973,
+     "p05": 0.9656454248366013,
+     "calls": 34940.385,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.02,
+     "own_low": 0.035,
+     "recall": 0.9778472222222221,
+     "p05": 0.9574754901960785,
+     "calls": 29194.235,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 56056.06,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 1233,
+   "right": 49,
+   "pi": 0.038221528861154444,
+   "scan": 61170,
+   "status": "sampled",
+   "budget": 5024,
+   "pairs": 117071,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.988353609083536,
+     "p05": 0.9732360097323601,
+     "calls": 22820.389
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.032,
+     "own_low": 0.033,
+     "recall": 0.9822173560421735,
+     "p05": 0.9569748580697486,
+     "calls": 15650.299
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.022,
+     "own_low": 0.028,
+     "recall": 0.9822838605028384,
+     "p05": 0.9578264395782644,
+     "calls": 14696.538
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9842806163828061,
+     "p05": 0.967558799675588,
+     "calls": 20191.38
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 61756.99,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 62343.99,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 63489.78,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.02,
+     "own_low": 0.02,
+     "recall": 0.9866301703163016,
+     "p05": 0.963463098134631,
+     "calls": 24742.435,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.035,
+     "own_low": 0.045,
+     "recall": 0.9783495539334957,
+     "p05": 0.955352798053528,
+     "calls": 24997.9,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 63485.135,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "trigram",
+   "partners": 1236,
+   "right": 49,
+   "pi": 0.03813229571984436,
+   "scan": 127117,
+   "status": "sampled",
+   "budget": 10276,
+   "pairs": 235547,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.007,
+     "own_low": 0.007,
+     "recall": 0.9868754045307444,
+     "p05": 0.9668284789644013,
+     "calls": 27484.921
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.027,
+     "own_low": 0.031,
+     "recall": 0.982212783171521,
+     "p05": 0.9555016181229773,
+     "calls": 18435.167
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.026,
+     "own_low": 0.026,
+     "recall": 0.982470064724919,
+     "p05": 0.9587378640776699,
+     "calls": 18825.707
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.007,
+     "own_low": 0.007,
+     "recall": 0.9847855987055015,
+     "p05": 0.9676375404530745,
+     "calls": 22938.326
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 128289.995,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 129447.59,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9999555016181231,
+     "p05": 1.0,
+     "calls": 131175.09,
+     "all_pairs": 0.995
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.015,
+     "own_low": 0.015,
+     "recall": 0.9883535598705501,
+     "p05": 0.9684466019417476,
+     "calls": 35225.875,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.02,
+     "own_low": 0.035,
+     "recall": 0.9785881877022655,
+     "p05": 0.9586569579288026,
+     "calls": 43421.18,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9999474110032363,
+     "p05": 1.0,
+     "calls": 131168.49,
+     "all_pairs": 0.995
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "neural",
+   "partners": 1129,
+   "right": 49,
+   "pi": 0.04159592529711375,
+   "scan": 918338,
+   "status": "sampled",
+   "budget": 81268,
+   "pairs": 1358681,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 0.976,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9975542333996427,
+     "p05": 0.9973427812223207,
+     "calls": 879282.4385245901
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.028,
+     "own_low": 0.029,
+     "recall": 0.982283436669619,
+     "p05": 0.9574844995571302,
+     "calls": 762671.129
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.03,
+     "own_low": 0.036,
+     "recall": 0.9823507528786536,
+     "p05": 0.9574844995571302,
+     "calls": 752847.485
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.028,
+     "own_low": 0.029,
+     "recall": 0.9823755535872454,
+     "p05": 0.9557130203720107,
+     "calls": 799028.561
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 924258.845,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 930069.755,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9987599645704163,
+     "p05": 0.9902125775022144,
+     "calls": 928952.47,
+     "all_pairs": 0.895
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.035,
+     "recall": 0.9820504871567758,
+     "p05": 0.9547829937998229,
+     "calls": 799211.865,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.03,
+     "recall": 0.9793356953055802,
+     "p05": 0.9610274579273693,
+     "calls": 825356.08,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9983613817537644,
+     "p05": 0.9856953055801594,
+     "calls": 927998.725,
+     "all_pairs": 0.905
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "learned",
+   "partners": 1224,
+   "right": 49,
+   "pi": 0.0384917517674784,
+   "scan": 49745,
+   "status": "sampled",
+   "budget": 4032,
+   "pairs": 54788,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 0.991,
+     "low": 0.006,
+     "own_low": 0.006,
+     "recall": 0.9871795505958858,
+     "p05": 0.9607843137254902,
+     "calls": 17221.94248234107
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.021,
+     "own_low": 0.023,
+     "recall": 0.9821200980392157,
+     "p05": 0.9566993464052288,
+     "calls": 18556.977
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.021,
+     "own_low": 0.022,
+     "recall": 0.982186274509804,
+     "p05": 0.9583333333333334,
+     "calls": 24900.773
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.007,
+     "own_low": 0.007,
+     "recall": 0.9846437908496732,
+     "p05": 0.9616013071895425,
+     "calls": 14581.386
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 49828.575,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 49910.065,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9882598039215686,
+     "p05": 0.9615604575163399,
+     "calls": 33087.785,
+     "all_pairs": 0.095
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.035,
+     "own_low": 0.055,
+     "recall": 0.9788684640522877,
+     "p05": 0.9540441176470589,
+     "calls": 23529.34,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.045,
+     "recall": 0.9776797385620916,
+     "p05": 0.9599673202614379,
+     "calls": 24510.345,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.005,
+     "recall": 0.9905269607843138,
+     "p05": 0.9704248366013072,
+     "calls": 26382.84,
+     "all_pairs": 0.115
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 472,
+   "right": 806,
+   "pi": 0.6306729264475743,
+   "scan": 55955,
+   "status": "sampled",
+   "budget": 11596,
+   "pairs": 76924,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 0.82,
+     "low": 0.011,
+     "own_low": 0.011,
+     "recall": 0.9852470028937577,
+     "p05": 0.9639830508474576,
+     "calls": 37567.39268292683
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.011,
+     "own_low": 0.025,
+     "recall": 0.9844851694915254,
+     "p05": 0.9597457627118644,
+     "calls": 31415.979
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.018,
+     "own_low": 0.018,
+     "recall": 0.9858983050847457,
+     "p05": 0.961864406779661,
+     "calls": 32920.051
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.011,
+     "own_low": 0.011,
+     "recall": 0.9851504237288137,
+     "p05": 0.961864406779661,
+     "calls": 34546.821
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 56868.62,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 57743.89,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9975953389830508,
+     "p05": 0.9850635593220339,
+     "calls": 55755.36,
+     "all_pairs": 0.795
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.02,
+     "own_low": 0.035,
+     "recall": 0.9847033898305085,
+     "p05": 0.9617584745762712,
+     "calls": 38830.465,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.03,
+     "recall": 0.9860275423728814,
+     "p05": 0.9703389830508474,
+     "calls": 46593.565,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.998697033898305,
+     "p05": 0.9914194915254237,
+     "calls": 56094.825,
+     "all_pairs": 0.82
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 476,
+   "right": 806,
+   "pi": 0.6287051482059283,
+   "scan": 61826,
+   "status": "sampled",
+   "budget": 12831,
+   "pairs": 87468,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.004,
+     "own_low": 0.004,
+     "recall": 0.9905882352941177,
+     "p05": 0.9810924369747899,
+     "calls": 35461.452
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.012,
+     "own_low": 0.012,
+     "recall": 0.9854369747899159,
+     "p05": 0.9641806722689076,
+     "calls": 28865.713
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.006,
+     "own_low": 0.006,
+     "recall": 0.98531512605042,
+     "p05": 0.9642857142857143,
+     "calls": 27518.898
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.004,
+     "own_low": 0.004,
+     "recall": 0.9860966386554622,
+     "p05": 0.9684873949579832,
+     "calls": 32802.158
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 62873.38,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 63903.455,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.99765756302521,
+     "p05": 0.9873949579831933,
+     "calls": 60685.395,
+     "all_pairs": 0.81
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.015,
+     "own_low": 0.02,
+     "recall": 0.9839915966386554,
+     "p05": 0.9600840336134454,
+     "calls": 36610.185,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.035,
+     "recall": 0.9854831932773109,
+     "p05": 0.9684873949579832,
+     "calls": 48124.79,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9977100840336135,
+     "p05": 0.9829831932773109,
+     "calls": 60850.93,
+     "all_pairs": 0.835
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 479,
+   "right": 806,
+   "pi": 0.6272373540856031,
+   "scan": 128109,
+   "status": "sampled",
+   "budget": 26336,
+   "pairs": 177817,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.004,
+     "own_low": 0.004,
+     "recall": 0.9890229645093945,
+     "p05": 0.9749478079331941,
+     "calls": 48573.285
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.018,
+     "own_low": 0.023,
+     "recall": 0.9840939457202506,
+     "p05": 0.9603340292275574,
+     "calls": 37854.039
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.015,
+     "own_low": 0.02,
+     "recall": 0.9842400835073069,
+     "p05": 0.9603340292275574,
+     "calls": 36557.3
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.005,
+     "recall": 0.9855219206680583,
+     "p05": 0.964509394572025,
+     "calls": 43078.853
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 130051.62,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 131933.99,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9976409185803757,
+     "p05": 0.9852818371607516,
+     "calls": 113995.25,
+     "all_pairs": 0.74
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.015,
+     "recall": 0.9864613778705638,
+     "p05": 0.9644050104384133,
+     "calls": 58293.19,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.045,
+     "recall": 0.9850521920668058,
+     "p05": 0.9665970772442589,
+     "calls": 87050.3,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.99758872651357,
+     "p05": 0.9873695198329854,
+     "calls": 116863.78,
+     "all_pairs": 0.805
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "neural",
+   "partners": 439,
+   "right": 806,
+   "pi": 0.6473895582329318,
+   "scan": 863917,
+   "status": "sampled",
+   "budget": 196885,
+   "pairs": 1031865,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 0.953,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9962807774035716,
+     "p05": 0.9954441913439636,
+     "calls": 831786.9842602309
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.012,
+     "own_low": 0.018,
+     "recall": 0.9853872437357633,
+     "p05": 0.9612756264236902,
+     "calls": 742380.108
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.017,
+     "own_low": 0.022,
+     "recall": 0.9849954441913441,
+     "p05": 0.9612756264236902,
+     "calls": 722742.049
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.013,
+     "own_low": 0.02,
+     "recall": 0.985492027334852,
+     "p05": 0.9612756264236902,
+     "calls": 771111.599
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 871113.525,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 878068.5,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.005,
+     "recall": 0.992015945330296,
+     "p05": 0.9726651480637813,
+     "calls": 813872.88,
+     "all_pairs": 0.24
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.02,
+     "recall": 0.9847266514806379,
+     "p05": 0.9635535307517085,
+     "calls": 779256.87,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.055,
+     "recall": 0.98624145785877,
+     "p05": 0.9703872437357631,
+     "calls": 838946.88,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9905239179954443,
+     "p05": 0.9657175398633258,
+     "calls": 813023.185,
+     "all_pairs": 0.225
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "learned",
+   "partners": 470,
+   "right": 806,
+   "pi": 0.6316614420062696,
+   "scan": 51378,
+   "status": "sampled",
+   "budget": 10651,
+   "pairs": 49618,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.003,
+     "own_low": 0.003,
+     "recall": 0.9897659574468084,
+     "p05": 0.9744680851063829,
+     "calls": 26803.976
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.024,
+     "own_low": 0.03,
+     "recall": 0.9840765957446809,
+     "p05": 0.9638297872340426,
+     "calls": 28150.041
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.029,
+     "recall": 0.9839978723404256,
+     "p05": 0.9595744680851064,
+     "calls": 34037.11
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.003,
+     "own_low": 0.003,
+     "recall": 0.9861382978723404,
+     "p05": 0.9723404255319149,
+     "calls": 24177.837
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 51491.205,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 51598.59,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.015,
+     "recall": 0.9874361702127661,
+     "p05": 0.9658510638297871,
+     "calls": 37791.975,
+     "all_pairs": 0.005
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.015,
+     "own_low": 0.025,
+     "recall": 0.9839680851063829,
+     "p05": 0.9637234042553191,
+     "calls": 35748.865,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.05,
+     "recall": 0.9861914893617022,
+     "p05": 0.9723404255319149,
+     "calls": 39955.375,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.015,
+     "recall": 0.9879255319148936,
+     "p05": 0.9617021276595744,
+     "calls": 31301.345,
+     "all_pairs": 0.005
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 214,
+   "right": 2007,
+   "pi": 0.9036470058532192,
+   "scan": 1781,
+   "status": "sampled",
+   "budget": 829,
+   "pairs": 11417,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.002,
+     "own_low": 0.01,
+     "recall": 0.9931074766355141,
+     "p05": 0.985981308411215,
+     "calls": 1310.273
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.003,
+     "own_low": 0.007,
+     "recall": 0.9896121495327104,
+     "p05": 0.9719626168224299,
+     "calls": 1068.657
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.007,
+     "recall": 0.9899953271028038,
+     "p05": 0.9719626168224299,
+     "calls": 1035.106
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.002,
+     "own_low": 0.01,
+     "recall": 0.9901962616822432,
+     "p05": 0.9766355140186916,
+     "calls": 1257.479
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 1952.8,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2121.82,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2450.215,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3073.51,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4186.7,
+     "all_pairs": 0.98
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2450.07,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 214,
+   "right": 2007,
+   "pi": 0.9036470058532192,
+   "scan": 1761,
+   "status": "sampled",
+   "budget": 821,
+   "pairs": 8388,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.002,
+     "own_low": 0.002,
+     "recall": 0.991514018691589,
+     "p05": 0.9766355140186916,
+     "calls": 1353.479
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.003,
+     "own_low": 0.007,
+     "recall": 0.9892336448598132,
+     "p05": 0.9672897196261683,
+     "calls": 1068.741
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.002,
+     "own_low": 0.008,
+     "recall": 0.9902056074766356,
+     "p05": 0.9719626168224299,
+     "calls": 1049.471
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.002,
+     "own_low": 0.002,
+     "recall": 0.9895981308411215,
+     "p05": 0.9719626168224299,
+     "calls": 1267.245
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 1919.5,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2073.79,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2372.29,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2925.695,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.005,
+     "recall": 0.993177570093458,
+     "p05": 0.9764018691588786,
+     "calls": 3246.51,
+     "all_pairs": 0.225
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2371.915,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "trigram",
+   "partners": 214,
+   "right": 2007,
+   "pi": 0.9036470058532192,
+   "scan": 6846,
+   "status": "sampled",
+   "budget": 3194,
+   "pairs": 46721,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.009,
+     "own_low": 0.009,
+     "recall": 0.9916682242990655,
+     "p05": 0.9766355140186916,
+     "calls": 3813.588
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.009,
+     "own_low": 0.01,
+     "recall": 0.9895327102803739,
+     "p05": 0.9719626168224299,
+     "calls": 3452.674
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.011,
+     "recall": 0.9891728971962618,
+     "p05": 0.9672897196261683,
+     "calls": 3435.545
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.009,
+     "own_low": 0.009,
+     "recall": 0.9896869158878505,
+     "p05": 0.9719626168224299,
+     "calls": 3676.354
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 7519.52,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 8183.39,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 9474.445,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 11932.985,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9999766355140187,
+     "p05": 1.0,
+     "calls": 16344.07,
+     "all_pairs": 0.995
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 9476.205,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "neural",
+   "partners": 213,
+   "right": 2007,
+   "pi": 0.904054054054054,
+   "scan": 49885,
+   "status": "sampled",
+   "budget": 23383,
+   "pairs": 198634,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 48215.051
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.003,
+     "own_low": 0.009,
+     "recall": 0.9890469483568074,
+     "p05": 0.971830985915493,
+     "calls": 31158.263
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.006,
+     "own_low": 0.01,
+     "recall": 0.9888497652582159,
+     "p05": 0.9671361502347418,
+     "calls": 33809.662
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.002,
+     "own_low": 0.002,
+     "recall": 0.9892112676056338,
+     "p05": 0.9671361502347418,
+     "calls": 31505.598
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 54137.94,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 58271.605,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 66192.72,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 80741.12,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.015,
+     "recall": 0.9902582159624412,
+     "p05": 0.9671361502347418,
+     "calls": 88428.135,
+     "all_pairs": 0.01
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 66204.23,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "learned",
+   "partners": 209,
+   "right": 2007,
+   "pi": 0.9056859205776173,
+   "scan": 562,
+   "status": "sampled",
+   "budget": 268,
+   "pairs": 706,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.007,
+     "own_low": 0.007,
+     "recall": 0.9911626794258372,
+     "p05": 0.9760765550239234,
+     "calls": 502.586
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.007,
+     "own_low": 0.007,
+     "recall": 0.9897511961722487,
+     "p05": 0.9712918660287081,
+     "calls": 455.626
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9905741626794258,
+     "p05": 0.9712918660287081,
+     "calls": 456.131
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.007,
+     "own_low": 0.007,
+     "recall": 0.9900765550239234,
+     "p05": 0.9760765550239234,
+     "calls": 496.045
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 571.04,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 580.58,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.02,
+     "own_low": 0.02,
+     "recall": 0.992511961722488,
+     "p05": 0.966267942583732,
+     "calls": 529.205,
+     "all_pairs": 0.405
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.015,
+     "recall": 0.9902153110047845,
+     "p05": 0.9712918660287081,
+     "calls": 536.08,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.025,
+     "recall": 0.9937320574162678,
+     "p05": 0.9808612440191388,
+     "calls": 620.005,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.015,
+     "own_low": 0.015,
+     "recall": 0.9941866028708134,
+     "p05": 0.9665071770334929,
+     "calls": 542.985,
+     "all_pairs": 0.44
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 48,
+   "right": 2173,
+   "pi": 0.9783881134624043,
+   "scan": 1899,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 48,
+   "right": 2173,
+   "pi": 0.9783881134624043,
+   "scan": 1827,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 48,
+   "right": 2173,
+   "pi": 0.9783881134624043,
+   "scan": 6922,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "neural",
+   "partners": 48,
+   "right": 2173,
+   "pi": 0.9783881134624043,
+   "scan": 47514,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "learned",
+   "partners": 44,
+   "right": 2173,
+   "pi": 0.9801533603969328,
+   "scan": 698,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 3239,
+   "right": 1969,
+   "pi": 0.3780721966205837,
+   "scan": 3910983,
+   "status": "sampled",
+   "budget": 119748,
+   "pairs": 4311801,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9877610373572092,
+     "p05": 0.9802408150663785,
+     "calls": 270913.266
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.022,
+     "own_low": 0.022,
+     "recall": 0.9811040444581661,
+     "p05": 0.9518369867242976,
+     "calls": 160775.852
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.04,
+     "own_low": 0.04,
+     "recall": 0.9813269527631985,
+     "p05": 0.9583204692806422,
+     "calls": 170643.998
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9876684161778327,
+     "p05": 0.9802408150663785,
+     "calls": 250453.442
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3913759.075,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3916505.94,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.045,
+     "own_low": 0.045,
+     "recall": 0.9878357517752393,
+     "p05": 0.9566069774621797,
+     "calls": 700665.275,
+     "all_pairs": 0.095
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.02,
+     "own_low": 0.02,
+     "recall": 0.9791972831120717,
+     "p05": 0.9585828959555418,
+     "calls": 248303.34,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.035,
+     "own_low": 0.05,
+     "recall": 0.9740969435010806,
+     "p05": 0.9548626119172584,
+     "calls": 461041.095,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.025,
+     "recall": 0.9888468663167644,
+     "p05": 0.9638623031799939,
+     "calls": 631875.925,
+     "all_pairs": 0.095
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 3244,
+   "right": 1969,
+   "pi": 0.37770957222328794,
+   "scan": 766650,
+   "status": "sampled",
+   "budget": 23660,
+   "pairs": 899771,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9898261405672011,
+     "p05": 0.9848951911220715,
+     "calls": 106617.7
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.035,
+     "own_low": 0.037,
+     "recall": 0.9802102342786683,
+     "p05": 0.9534525277435265,
+     "calls": 36505.093
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.039,
+     "own_low": 0.04,
+     "recall": 0.9798406288532676,
+     "p05": 0.9537607891491985,
+     "calls": 39453.26
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9898057953144266,
+     "p05": 0.9848951911220715,
+     "calls": 110357.559
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 767523.095,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 768384.505,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.005,
+     "recall": 0.990932490752158,
+     "p05": 0.9703606658446363,
+     "calls": 186115.24,
+     "all_pairs": 0.125
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.035,
+     "own_low": 0.04,
+     "recall": 0.9775955610357583,
+     "p05": 0.956673859432799,
+     "calls": 55910.27,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.035,
+     "own_low": 0.05,
+     "recall": 0.9745252774352652,
+     "p05": 0.9543156596794081,
+     "calls": 96340.17,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.015,
+     "own_low": 0.02,
+     "recall": 0.9899136868064119,
+     "p05": 0.9687731196054254,
+     "calls": 229176.695,
+     "all_pairs": 0.23
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "trigram",
+   "partners": 3247,
+   "right": 1969,
+   "pi": 0.3774923312883436,
+   "scan": 5796698,
+   "status": "sampled",
+   "budget": 178560,
+   "pairs": 6406125,
+   "rows": {
+    "list": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9913058207576225,
+     "p05": 0.9876809362488451,
+     "calls": 287382.68
+    },
+    "cut, mixed": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.05,
+     "own_low": 0.05,
+     "recall": 0.9818786572220511,
+     "p05": 0.9579919926085617,
+     "calls": 187591.94
+    },
+    "cut, score": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.05,
+     "own_low": 0.05,
+     "recall": 0.9811117955035418,
+     "p05": 0.9522482291345857,
+     "calls": 186283.59
+    },
+    "cut, rank": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.991268863566369,
+     "p05": 0.9876809362488451,
+     "calls": 278982.19
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5800918.65,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5805126.475,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.05,
+     "own_low": 0.05,
+     "recall": 0.9871188789651987,
+     "p05": 0.9589005235602094,
+     "calls": 900119.025,
+     "all_pairs": 0.125
+    },
+    "BARGAIN, score, x2": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.025,
+     "recall": 0.9802740991684633,
+     "p05": 0.9605020018478595,
+     "calls": 354574.625,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.025,
+     "recall": 0.9730674468740375,
+     "p05": 0.9550200184785956,
+     "calls": 680735.35,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.025,
+     "recall": 0.9879658145980905,
+     "p05": 0.9574376347397597,
+     "calls": 760064.25,
+     "all_pairs": 0.1
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "neural",
+   "partners": 3216,
+   "right": 1969,
+   "pi": 0.3797492767598843,
+   "scan": 39658251,
+   "status": "sampled",
+   "budget": 1225940,
+   "pairs": 41914543,
+   "rows": {
+    "list": {
+     "runs": 100,
+     "certified": 0.99,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9899743705713855,
+     "p05": 0.9580223880597015,
+     "calls": 27799859.09090909
+    },
+    "cut, mixed": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.02,
+     "own_low": 0.02,
+     "recall": 0.9797450248756219,
+     "p05": 0.954570895522388,
+     "calls": 11515688.17
+    },
+    "cut, score": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.03,
+     "own_low": 0.03,
+     "recall": 0.9795242537313433,
+     "p05": 0.958613184079602,
+     "calls": 12476791.63
+    },
+    "cut, rank": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.05,
+     "own_low": 0.05,
+     "recall": 0.979415422885572,
+     "p05": 0.9552238805970149,
+     "calls": 11497575.0
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 39674473.925,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 39690691.175,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.025,
+     "recall": 0.9874067164179102,
+     "p05": 0.9553327114427861,
+     "calls": 21070617.775,
+     "all_pairs": 0.05
+    },
+    "BARGAIN, score, x2": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9785292288557214,
+     "p05": 0.9606032338308458,
+     "calls": 10967169.025,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.05,
+     "recall": 0.9756685323383085,
+     "p05": 0.9615982587064676,
+     "calls": 10584535.3,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9862562189054727,
+     "p05": 0.9556281094527364,
+     "calls": 19952553.025,
+     "all_pairs": 0.025
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "learned",
+   "partners": 3202,
+   "right": 1969,
+   "pi": 0.380777412492748,
+   "scan": 57053,
+   "status": "sampled",
+   "budget": 1779,
+   "pairs": 57699,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 0.994,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9883463805946232,
+     "p05": 0.976889444097439,
+     "calls": 28656.647887323943
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.03,
+     "own_low": 0.031,
+     "recall": 0.9825968144909432,
+     "p05": 0.9553404122423486,
+     "calls": 20108.779
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.03,
+     "own_low": 0.031,
+     "recall": 0.9836118051217988,
+     "p05": 0.9559650218613367,
+     "calls": 24327.047
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.988806683322923,
+     "p05": 0.9778263585259213,
+     "calls": 27942.487
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 57056.875,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 57060.425,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.025,
+     "recall": 0.98750624609619,
+     "p05": 0.9639756402248595,
+     "calls": 34043.865,
+     "all_pairs": 0.01
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.03,
+     "recall": 0.9789490943160524,
+     "p05": 0.9568238600874454,
+     "calls": 23277.92,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.015,
+     "own_low": 0.025,
+     "recall": 0.9747189256714553,
+     "p05": 0.9593847595252968,
+     "calls": 24088.08,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9877638975640225,
+     "p05": 0.9656464709556527,
+     "calls": 27333.96,
+     "all_pairs": 0.025
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 714,
+   "right": 4495,
+   "pi": 0.8629295450182377,
+   "scan": 3994027,
+   "status": "sampled",
+   "budget": 562459,
+   "pairs": 3974926,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.026,
+     "own_low": 0.026,
+     "recall": 0.9863837535014006,
+     "p05": 0.9761904761904762,
+     "calls": 897874.424
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.019,
+     "own_low": 0.019,
+     "recall": 0.9832661064425771,
+     "p05": 0.9621848739495799,
+     "calls": 726429.918
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.014,
+     "own_low": 0.014,
+     "recall": 0.9836974789915967,
+     "p05": 0.9607843137254902,
+     "calls": 764709.951
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.026,
+     "own_low": 0.026,
+     "recall": 0.9856764705882354,
+     "p05": 0.9761904761904762,
+     "calls": 877128.066
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3997198.825,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4000258.585,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9867857142857145,
+     "p05": 0.9621148459383754,
+     "calls": 942193.115,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.05,
+     "recall": 0.9816946778711485,
+     "p05": 0.9579131652661065,
+     "calls": 1121865.925,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.055,
+     "recall": 0.9830952380952381,
+     "p05": 0.9663165266106443,
+     "calls": 1835007.065,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.03,
+     "recall": 0.9881092436974791,
+     "p05": 0.9649159663865546,
+     "calls": 849503.5,
+     "all_pairs": 0.005
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 718,
+   "right": 4495,
+   "pi": 0.8622674084020717,
+   "scan": 786235,
+   "status": "sampled",
+   "budget": 109077,
+   "pairs": 716193,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9868704735376044,
+     "p05": 0.958217270194986,
+     "calls": 345651.615
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.023,
+     "own_low": 0.025,
+     "recall": 0.9831420612813371,
+     "p05": 0.958217270194986,
+     "calls": 241342.421
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.03,
+     "own_low": 0.035,
+     "recall": 0.98308356545961,
+     "p05": 0.958217270194986,
+     "calls": 250589.696
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9864540389972144,
+     "p05": 0.958217270194986,
+     "calls": 344522.941
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 787735.74,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9999721448467966,
+     "p05": 1.0,
+     "calls": 786527.565,
+     "all_pairs": 0.995
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.025,
+     "recall": 0.9873398328690809,
+     "p05": 0.9637186629526462,
+     "calls": 312138.86,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.015,
+     "recall": 0.9816086350974931,
+     "p05": 0.9623955431754875,
+     "calls": 315755.355,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.045,
+     "recall": 0.9834331476323119,
+     "p05": 0.9678969359331476,
+     "calls": 444709.65,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.03,
+     "recall": 0.9859818941504179,
+     "p05": 0.9637186629526462,
+     "calls": 287076.395,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 721,
+   "right": 4495,
+   "pi": 0.8617714723926381,
+   "scan": 5819557,
+   "status": "sampled",
+   "budget": 813348,
+   "pairs": 5864095,
+   "rows": {
+    "list": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9876005547850208,
+     "p05": 0.9680998613037448,
+     "calls": 1149731.63
+    },
+    "cut, mixed": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9837864077669904,
+     "p05": 0.9625520110957004,
+     "calls": 924867.88
+    },
+    "cut, score": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9839251040221914,
+     "p05": 0.9610957004160888,
+     "calls": 917403.52
+    },
+    "cut, rank": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9872122052704577,
+     "p05": 0.9680998613037448,
+     "calls": 1107494.55
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5824824.725,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5829921.6,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.025,
+     "recall": 0.9832871012482662,
+     "p05": 0.9583217753120666,
+     "calls": 901345.325,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.05,
+     "recall": 0.9828016643550626,
+     "p05": 0.9606796116504854,
+     "calls": 1535972.2,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.025,
+     "recall": 0.9847087378640775,
+     "p05": 0.9735783633841887,
+     "calls": 2609679.2,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9878987517337032,
+     "p05": 0.9704576976421637,
+     "calls": 1332409.4,
+     "all_pairs": 0.075
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "neural",
+   "partners": 713,
+   "right": 4495,
+   "pi": 0.8630952380952381,
+   "scan": 39676211,
+   "status": "sampled",
+   "budget": 5549203,
+   "pairs": 40052098,
+   "rows": {
+    "list": {
+     "runs": 100,
+     "certified": 0.99,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9932282148270927,
+     "p05": 0.9551192145862553,
+     "calls": 34590707.464646466
+    },
+    "cut, mixed": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.06,
+     "own_low": 0.06,
+     "recall": 0.9804067321178119,
+     "p05": 0.9493688639551192,
+     "calls": 19178868.78
+    },
+    "cut, score": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.05,
+     "own_low": 0.05,
+     "recall": 0.9804488078541373,
+     "p05": 0.9520336605890602,
+     "calls": 19496236.14
+    },
+    "cut, rank": {
+     "runs": 100,
+     "certified": 1.0,
+     "low": 0.06,
+     "own_low": 0.06,
+     "recall": 0.9802384291725105,
+     "p05": 0.9492987377279103,
+     "calls": 20559762.33
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 39692402.25,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 39708102.8,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.075,
+     "own_low": 0.075,
+     "recall": 0.9845021037868161,
+     "p05": 0.9424964936886395,
+     "calls": 25404093.575,
+     "all_pairs": 0.025
+    },
+    "BARGAIN, score, x2": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.125,
+     "recall": 0.9809957924263675,
+     "p05": 0.9550490883590463,
+     "calls": 20398580.575,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.075,
+     "recall": 0.9818723702664798,
+     "p05": 0.9647966339410939,
+     "calls": 22951218.35,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 40,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9848877980364656,
+     "p05": 0.9606591865357644,
+     "calls": 23683128.175,
+     "all_pairs": 0.025
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "learned",
+   "partners": 696,
+   "right": 4495,
+   "pi": 0.8659217877094972,
+   "scan": 162632,
+   "status": "sampled",
+   "budget": 22806,
+   "pairs": 52201,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.008,
+     "own_low": 0.008,
+     "recall": 0.9881278735632184,
+     "p05": 0.9813218390804598,
+     "calls": 144937.367
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.021,
+     "own_low": 0.021,
+     "recall": 0.9831867816091954,
+     "p05": 0.9612068965517241,
+     "calls": 136833.159
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.021,
+     "own_low": 0.021,
+     "recall": 0.9851824712643678,
+     "p05": 0.9712643678160919,
+     "calls": 142307.599
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.008,
+     "own_low": 0.008,
+     "recall": 0.9882126436781608,
+     "p05": 0.9813218390804598,
+     "calls": 144008.109
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9943031609195401,
+     "p05": 0.9726293103448276,
+     "calls": 156177.145,
+     "all_pairs": 0.545
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.015,
+     "own_low": 0.025,
+     "recall": 0.9833189655172415,
+     "p05": 0.9597701149425287,
+     "calls": 143585.235,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.055,
+     "recall": 0.9821336206896553,
+     "p05": 0.9611350574712644,
+     "calls": 142265.275,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.055,
+     "recall": 0.985294540229885,
+     "p05": 0.974066091954023,
+     "calls": 148522.655,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.035,
+     "recall": 0.9931537356321839,
+     "p05": 0.9870689655172413,
+     "calls": 156666.7,
+     "all_pairs": 0.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.02,
+     "recall": 0.9830531609195403,
+     "p05": 0.9669540229885057,
+     "calls": 140013.54,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 1057,
+   "right": 10,
+   "pi": 0.00937207122774133,
+   "scan": 2930,
+   "status": "sampled",
+   "budget": 273,
+   "pairs": 35650,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 0.834,
+     "low": 0.001,
+     "own_low": 0.001,
+     "recall": 0.9855922263135566,
+     "p05": 0.9612109744560076,
+     "calls": 2612.7158273381297
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.024,
+     "own_low": 0.03,
+     "recall": 0.9811561021759698,
+     "p05": 0.9555345316934721,
+     "calls": 2482.732
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9841258278145697,
+     "p05": 0.956480605487228,
+     "calls": 2627.196
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.007,
+     "own_low": 0.007,
+     "recall": 0.9827701040681175,
+     "p05": 0.9631031220435194,
+     "calls": 2541.538
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2989.94,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3048.125,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3169.32,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3402.415,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3874.06,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3169.785,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 1063,
+   "right": 10,
+   "pi": 0.009319664492078284,
+   "scan": 2746,
+   "status": "sampled",
+   "budget": 261,
+   "pairs": 34355,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 0.984,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9895381609037165,
+     "p05": 0.9651928504233303,
+     "calls": 2573.121951219512
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.028,
+     "recall": 0.9824506114769521,
+     "p05": 0.9586077140169332,
+     "calls": 2469.953
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.026,
+     "recall": 0.9822342427093134,
+     "p05": 0.9586077140169332,
+     "calls": 2506.643
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.005,
+     "recall": 0.9836246472248353,
+     "p05": 0.9595484477892756,
+     "calls": 2501.241
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2804.445,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2860.95,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2974.28,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3202.87,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3649.315,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2976.67,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "trigram",
+   "partners": 1080,
+   "right": 10,
+   "pi": 0.009174311926605505,
+   "scan": 1585,
+   "status": "sampled",
+   "budget": 145,
+   "pairs": 58952,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.013,
+     "own_low": 0.013,
+     "recall": 0.9874490740740741,
+     "p05": 0.9592592592592593,
+     "calls": 1448.252
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.027,
+     "recall": 0.981850925925926,
+     "p05": 0.9564814814814815,
+     "calls": 1380.701
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.028,
+     "own_low": 0.03,
+     "recall": 0.9814907407407407,
+     "p05": 0.9546296296296296,
+     "calls": 1390.708
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.013,
+     "own_low": 0.013,
+     "recall": 0.9841240740740741,
+     "p05": 0.9592592592592593,
+     "calls": 1414.881
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 1619.91,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 1654.54,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 1725.17,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 1864.145,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2142.2,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 1724.745,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "neural",
+   "partners": 1058,
+   "right": 10,
+   "pi": 0.009363295880149813,
+   "scan": 21147,
+   "status": "sampled",
+   "budget": 2004,
+   "pairs": 319517,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.01,
+     "recall": 0.9984773156899809,
+     "p05": 0.999054820415879,
+     "calls": 20628.357
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.031,
+     "own_low": 0.032,
+     "recall": 0.9820037807183364,
+     "p05": 0.9574196597353497,
+     "calls": 17380.923
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.025,
+     "own_low": 0.027,
+     "recall": 0.9824187145557657,
+     "p05": 0.9593572778827977,
+     "calls": 17358.185
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.034,
+     "own_low": 0.038,
+     "recall": 0.9819706994328923,
+     "p05": 0.9536862003780718,
+     "calls": 17666.789
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 21589.945,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 22042.96,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 22936.81,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 24699.12,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 28178.8,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 22923.235,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "learned",
+   "partners": 1075,
+   "right": 10,
+   "pi": 0.009216589861751152,
+   "scan": 5974,
+   "status": "sampled",
+   "budget": 553,
+   "pairs": 273037,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.008,
+     "own_low": 0.008,
+     "recall": 0.9875423255813953,
+     "p05": 0.9748837209302326,
+     "calls": 4091.18
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.028,
+     "own_low": 0.03,
+     "recall": 0.9812958139534883,
+     "p05": 0.9544186046511628,
+     "calls": 3179.741
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.024,
+     "own_low": 0.025,
+     "recall": 0.9820213953488371,
+     "p05": 0.9572093023255814,
+     "calls": 3438.866
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.024,
+     "own_low": 0.024,
+     "recall": 0.9821637209302324,
+     "p05": 0.9637209302325581,
+     "calls": 3217.774
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6108.465,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6241.5,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6506.67,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 7042.27,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 8109.65,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6506.91,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 349,
+   "right": 722,
+   "pi": 0.6741363211951448,
+   "scan": 3083,
+   "status": "sampled",
+   "budget": 635,
+   "pairs": 14139,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 0.377,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9799578940968133,
+     "p05": 0.9570200573065902,
+     "calls": 2913.023872679045
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.018,
+     "own_low": 0.024,
+     "recall": 0.9853610315186248,
+     "p05": 0.9627507163323782,
+     "calls": 2893.122
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.012,
+     "own_low": 0.018,
+     "recall": 0.9892034383954156,
+     "p05": 0.9654727793696275,
+     "calls": 3008.647
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.008,
+     "own_low": 0.016,
+     "recall": 0.985759312320917,
+     "p05": 0.9656160458452722,
+     "calls": 2920.428
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3201.945,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3320.05,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3553.975,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4009.33,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9996561604584528,
+     "p05": 1.0,
+     "calls": 4869.35,
+     "all_pairs": 0.96
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3553.585,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 351,
+   "right": 722,
+   "pi": 0.6728797763280522,
+   "scan": 2998,
+   "status": "sampled",
+   "budget": 617,
+   "pairs": 13166,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 0.903,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9932923808892802,
+     "p05": 0.9686609686609686,
+     "calls": 2952.9579180509413
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.015,
+     "recall": 0.9866581196581197,
+     "p05": 0.9658119658119658,
+     "calls": 2913.256
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.009,
+     "own_low": 0.011,
+     "recall": 0.9864558404558406,
+     "p05": 0.9686609686609686,
+     "calls": 2933.021
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.012,
+     "own_low": 0.012,
+     "recall": 0.9872934472934474,
+     "p05": 0.9658119658119658,
+     "calls": 2923.931
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3113.765,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3226.295,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3453.695,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3888.985,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.005,
+     "own_low": 0.005,
+     "recall": 0.9989031339031339,
+     "p05": 0.9943019943019943,
+     "calls": 4714.76,
+     "all_pairs": 0.91
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3452.74,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 368,
+   "right": 722,
+   "pi": 0.6623853211009174,
+   "scan": 1978,
+   "status": "sampled",
+   "budget": 308,
+   "pairs": 24154,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.003,
+     "own_low": 0.003,
+     "recall": 0.9935326086956523,
+     "p05": 0.967391304347826,
+     "calls": 1943.187
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.016,
+     "own_low": 0.02,
+     "recall": 0.9858125000000001,
+     "p05": 0.9619565217391305,
+     "calls": 1913.721
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.011,
+     "own_low": 0.016,
+     "recall": 0.9861521739130436,
+     "p05": 0.9646739130434783,
+     "calls": 1909.189
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.003,
+     "own_low": 0.003,
+     "recall": 0.9865978260869566,
+     "p05": 0.9646739130434783,
+     "calls": 1925.814
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2050.21,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2122.09,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2265.55,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2550.785,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3104.635,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2265.0,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "neural",
+   "partners": 354,
+   "right": 722,
+   "pi": 0.671003717472119,
+   "scan": 13531,
+   "status": "sampled",
+   "budget": 3547,
+   "pairs": 109283,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 0.9980225988700564,
+     "p05": 0.9971751412429378,
+     "calls": 13296.197
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.012,
+     "own_low": 0.019,
+     "recall": 0.9857062146892654,
+     "p05": 0.963276836158192,
+     "calls": 12370.6
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.015,
+     "own_low": 0.017,
+     "recall": 0.9857542372881355,
+     "p05": 0.963276836158192,
+     "calls": 12266.403
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.007,
+     "own_low": 0.013,
+     "recall": 0.9857429378531074,
+     "p05": 0.963276836158192,
+     "calls": 12609.892
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 14245.79,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 14966.93,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 16391.635,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 19146.51,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 24467.8,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 16368.575,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "learned",
+   "partners": 363,
+   "right": 722,
+   "pi": 0.6654377880184332,
+   "scan": 5942,
+   "status": "sampled",
+   "budget": 1403,
+   "pairs": 92560,
+   "rows": {
+    "list": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.003,
+     "own_low": 0.011,
+     "recall": 0.9963443526170799,
+     "p05": 0.9972451790633609,
+     "calls": 5839.968
+    },
+    "cut, mixed": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.014,
+     "own_low": 0.02,
+     "recall": 0.9851680440771352,
+     "p05": 0.9614325068870524,
+     "calls": 4483.963
+    },
+    "cut, score": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.008,
+     "own_low": 0.01,
+     "recall": 0.9856363636363638,
+     "p05": 0.9641873278236914,
+     "calls": 4577.343
+    },
+    "cut, rank": {
+     "runs": 1000,
+     "certified": 1.0,
+     "low": 0.01,
+     "own_low": 0.011,
+     "recall": 0.9856253443526172,
+     "p05": 0.9641873278236914,
+     "calls": 4900.724
+    },
+    "BARGAIN, score, x0.25": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6262.525,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x0.5": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6585.06,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 7212.535,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x2": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 8481.14,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, score, x4": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 10951.665,
+     "all_pairs": 1.0
+    },
+    "BARGAIN, mixed, x1": {
+     "runs": 200,
+     "certified": 1.0,
+     "low": 0.0,
+     "own_low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 7224.06,
+     "all_pairs": 1.0
+    }
+   }
+  }
+ ]
+}

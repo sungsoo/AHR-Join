@@ -1,0 +1,20 @@
+{
+ "reruns": "delivered recall for the samples of plans 2, 5, 6 and 7",
+ "used_for": "recall in the tables of the paper",
+ "author_confirmation": {
+  "date": "2026-12-27",
+  "statement": "The author checked the results and adopted all of them (reply to the check sheet: \"확인했고 모두 채택\")."
+ },
+ "added_descriptive_runs": {
+  "files": [
+   "more_natural.json, more_statements.json, more_full.json (wider label budgets and DBLP-Scholar, full chemistry file; the earlier values are unchanged)",
+   "choices.json, choices_scholar.json and choices_acm.json (larger samples, SUPG with the similarity as proxy) and scholar_key.json (the title as a stronger key on DBLP-Scholar)",
+   "../engine_checks/large.json (released engine against the runner on two large workloads)"
+  ],
+  "basis": "Adopted by the assistant (Claude) within the review loop that the user delegated.",
+  "author_confirmation": {
+   "date": "2026-12-27",
+   "statement": "The author checked the results and adopted all of them (reply to the second check sheet: \"확인했고 모두 채택\")."
+  }
+ }
+}

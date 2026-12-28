@@ -1,0 +1,64 @@
+{
+ "supported": {
+  "H1": true,
+  "H2": true,
+  "H3": false
+ },
+ "estimates": {
+  "H1": {
+   "DBLP-ACM": {
+    "rate": 0.01,
+    "upper": 0.015898650465105007
+   },
+   "DBLP-Scholar": {
+    "rate": 0.0,
+    "upper": 0.0020450782531258645
+   },
+   "Amazon-Google": {
+    "rate": 0.0055,
+    "upper": 0.01022509154231958
+   },
+   "Abt-Buy": {
+    "rate": 0.001,
+    "upper": 0.0038709018425539038
+   }
+  },
+  "H2": {
+   "DBLP-ACM": {
+    "difference": 0.07972196261682296,
+    "label": "loss"
+   },
+   "DBLP-Scholar": {
+    "difference": 0.0,
+    "label": "none"
+   },
+   "Amazon-Google": {
+    "difference": 0.0,
+    "label": "none"
+   },
+   "Abt-Buy": {
+    "difference": 0.0,
+    "label": "none"
+   }
+  },
+  "H3": {
+   "DBLP-ACM": {
+    "mean": 0.7339028635597978,
+    "upper": 0.7373607571734235
+   },
+   "DBLP-Scholar": {
+    "mean": 0.31871525348684454,
+    "upper": 0.3190084937957909
+   },
+   "Amazon-Google": {
+    "mean": 0.487326836690453,
+    "upper": 0.49400625763900885
+   },
+   "Abt-Buy": {
+    "mean": 0.8910438836754865,
+    "upper": 0.893152976750234
+   }
+  }
+ },
+ "exhaustive": []
+}

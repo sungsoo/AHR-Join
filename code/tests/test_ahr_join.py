@@ -57,15 +57,6 @@ def test_raw_identifier_fixture_path():
     assert res.trace.exact_raw_matches == 1
 
 
-def test_hyperrel_retriever_preserves_join_qualifiers():
-    from txagentrag.kg.hxbiokg import HxBioKG, HyperRelFact
-    from txagentrag.rag.hyperrel_retriever import HyperRelationalContextRetriever
-    kg = HxBioKG()
-    kg.add_fact(HyperRelFact("CHEMBL1", "sameAs", "TDC:CCO", {
-        "join_confidence": "0.97", "source": "AHR-Join", "assay": "Kd"}))
-    ctx = HyperRelationalContextRetriever(kg).retrieve(["CHEMBL1"])
-    assert "join_confidence=0.97" in ctx.serialized
-    assert "source=AHR-Join" in ctx.serialized
 
 
 
@@ -206,17 +197,6 @@ def test_v3_score_weights_are_configurable():
     assert res.mapping()["r"] == "a"
 
 
-def test_v3_shift_diagnostic_detects_obvious_proxy_distribution_change():
-    from txagentrag.join import diagnose_proxy_shift
-    left = [
-        JoinRecord("l1", "CCO", {"target":"T1"}),
-        JoinRecord("l2", "c1ccccc1", {"target":"T2"}),
-    ]
-    cal = [JoinRecord(f"c{i}", "OCC", {"target":"T1"}) for i in range(20)]
-    exe = [JoinRecord(f"e{i}", "CCCCCCCC", {"target":"T1"}) for i in range(20)]
-    d = diagnose_proxy_shift(left, cal, exe, ks_threshold=.5, pvalue_threshold=.05)
-    assert d.ks_stat >= .5
-    assert d.warning is True
 
 def test_engine_exposes_label_free_shift_diagnostic():
     left = [

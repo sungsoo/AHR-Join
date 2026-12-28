@@ -1,0 +1,2840 @@
+{
+ "status": "descriptive, requested in review",
+ "per_seed": [
+  {
+   "seed": 701,
+   "A": {
+    "facts": {
+     "exact": 3071,
+     "wrong_exact": 12,
+     "exact_calls": 1015,
+     "residual": 474,
+     "partners": 44,
+     "undecidable_share": 0.15909090909090906,
+     "decidable_top1": 0.7567567567567568,
+     "decidable_top3": 0.918918918918919,
+     "undecidable_top1": 0.42857142857142855,
+     "full_calls": 58996,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 55374
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 22140
+      },
+      "20": {
+       "recall": 0.9545454545454546,
+       "calls": 9764
+      },
+      "10": {
+       "recall": 0.9318181818181818,
+       "calls": 5458
+      },
+      "5": {
+       "recall": 0.8863636363636364,
+       "calls": 3287
+      },
+      "3": {
+       "recall": 0.8636363636363636,
+       "calls": 2416
+      },
+      "2": {
+       "recall": 0.8181818181818182,
+       "calls": 1978
+      },
+      "1": {
+       "recall": 0.7045454545454546,
+       "calls": 1535
+      }
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 0.5,
+      "top3": 0.5
+     },
+     "tautomer": {
+      "partners": 41,
+      "undecidable": 4,
+      "top0": 1.0,
+      "top10": 0.9512195121951219,
+      "top3": 0.8780487804878049
+     }
+    }
+   },
+   "seconds": 91.4
+  },
+  {
+   "seed": 702,
+   "A": {
+    "facts": {
+     "exact": 3064,
+     "wrong_exact": 10,
+     "exact_calls": 1016,
+     "residual": 481,
+     "partners": 46,
+     "undecidable_share": 0.08695652173913049,
+     "decidable_top1": 0.8333333333333334,
+     "decidable_top3": 0.9047619047619048,
+     "undecidable_top1": 0.5,
+     "full_calls": 58451,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 54361
+      },
+      "50": {
+       "recall": 0.9782608695652174,
+       "calls": 22308
+      },
+      "20": {
+       "recall": 0.9565217391304348,
+       "calls": 9801
+      },
+      "10": {
+       "recall": 0.9130434782608695,
+       "calls": 5478
+      },
+      "5": {
+       "recall": 0.8913043478260869,
+       "calls": 3294
+      },
+      "3": {
+       "recall": 0.8695652173913043,
+       "calls": 2415
+      },
+      "2": {
+       "recall": 0.8478260869565217,
+       "calls": 1974
+      },
+      "1": {
+       "recall": 0.8043478260869565,
+       "calls": 1531
+      }
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "tautomer": {
+      "partners": 44,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 0.9090909090909091,
+      "top3": 0.8636363636363636
+     }
+    }
+   },
+   "seconds": 90.9
+  },
+  {
+   "seed": 703,
+   "A": {
+    "facts": {
+     "exact": 3053,
+     "wrong_exact": 17,
+     "exact_calls": 1003,
+     "residual": 492,
+     "partners": 37,
+     "undecidable_share": 0.027027027027026973,
+     "decidable_top1": 0.7222222222222222,
+     "decidable_top3": 0.8333333333333334,
+     "undecidable_top1": 0.0,
+     "full_calls": 60637,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 56148
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 23193
+      },
+      "20": {
+       "recall": 1.0,
+       "calls": 10163
+      },
+      "10": {
+       "recall": 0.918918918918919,
+       "calls": 5644
+      },
+      "5": {
+       "recall": 0.8648648648648649,
+       "calls": 3366
+      },
+      "3": {
+       "recall": 0.8108108108108109,
+       "calls": 2445
+      },
+      "2": {
+       "recall": 0.7027027027027027,
+       "calls": 1980
+      },
+      "1": {
+       "recall": 0.7027027027027027,
+       "calls": 1514
+      }
+     }
+    },
+    "families": {
+     "tautomer": {
+      "partners": 37,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 0.918918918918919,
+      "top3": 0.8108108108108109
+     }
+    }
+   },
+   "seconds": 88.4
+  },
+  {
+   "seed": 704,
+   "A": {
+    "facts": {
+     "exact": 3071,
+     "wrong_exact": 11,
+     "exact_calls": 1052,
+     "residual": 474,
+     "partners": 43,
+     "undecidable_share": 0.16279069767441856,
+     "decidable_top1": 0.8611111111111112,
+     "decidable_top3": 0.9722222222222222,
+     "undecidable_top1": 0.14285714285714285,
+     "full_calls": 58508,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 54651
+      },
+      "50": {
+       "recall": 0.9767441860465116,
+       "calls": 22418
+      },
+      "20": {
+       "recall": 0.9534883720930233,
+       "calls": 9807
+      },
+      "10": {
+       "recall": 0.9534883720930233,
+       "calls": 5485
+      },
+      "5": {
+       "recall": 0.9302325581395349,
+       "calls": 3316
+      },
+      "3": {
+       "recall": 0.8837209302325582,
+       "calls": 2446
+      },
+      "2": {
+       "recall": 0.7906976744186046,
+       "calls": 2006
+      },
+      "1": {
+       "recall": 0.7441860465116279,
+       "calls": 1564
+      }
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 3,
+      "undecidable": 3,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.3333333333333333
+     },
+     "tautomer": {
+      "partners": 39,
+      "undecidable": 3,
+      "top0": 1.0,
+      "top10": 0.9487179487179487,
+      "top3": 0.9230769230769231
+     }
+    }
+   },
+   "seconds": 94.0
+  },
+  {
+   "seed": 705,
+   "A": {
+    "facts": {
+     "exact": 3077,
+     "wrong_exact": 11,
+     "exact_calls": 1008,
+     "residual": 468,
+     "partners": 55,
+     "undecidable_share": 0.07272727272727275,
+     "decidable_top1": 0.7647058823529411,
+     "decidable_top3": 0.8627450980392157,
+     "undecidable_top1": 0.25,
+     "full_calls": 56107,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 52512
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 21373
+      },
+      "20": {
+       "recall": 0.9636363636363636,
+       "calls": 9428
+      },
+      "10": {
+       "recall": 0.9272727272727272,
+       "calls": 5296
+      },
+      "5": {
+       "recall": 0.8545454545454545,
+       "calls": 3209
+      },
+      "3": {
+       "recall": 0.8181818181818182,
+       "calls": 2366
+      },
+      "2": {
+       "recall": 0.7818181818181819,
+       "calls": 1942
+      },
+      "1": {
+       "recall": 0.7272727272727273,
+       "calls": 1515
+      }
+     }
+    },
+    "families": {
+     "stereo_loss": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.0
+     },
+     "tautomer": {
+      "partners": 54,
+      "undecidable": 3,
+      "top0": 1.0,
+      "top10": 0.9259259259259259,
+      "top3": 0.8333333333333334
+     }
+    }
+   },
+   "seconds": 92.2
+  },
+  {
+   "seed": 706,
+   "A": {
+    "facts": {
+     "exact": 3089,
+     "wrong_exact": 12,
+     "exact_calls": 1034,
+     "residual": 456,
+     "partners": 49,
+     "undecidable_share": 0.12244897959183676,
+     "decidable_top1": 0.7906976744186046,
+     "decidable_top3": 0.9069767441860465,
+     "undecidable_top1": 0.3333333333333333,
+     "full_calls": 55318,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 51352
+      },
+      "50": {
+       "recall": 0.9795918367346939,
+       "calls": 21189
+      },
+      "20": {
+       "recall": 0.9591836734693877,
+       "calls": 9312
+      },
+      "10": {
+       "recall": 0.9183673469387755,
+       "calls": 5230
+      },
+      "5": {
+       "recall": 0.8979591836734694,
+       "calls": 3176
+      },
+      "3": {
+       "recall": 0.8571428571428571,
+       "calls": 2349
+      },
+      "2": {
+       "recall": 0.8163265306122449,
+       "calls": 1933
+      },
+      "1": {
+       "recall": 0.7346938775510204,
+       "calls": 1513
+      }
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "tautomer": {
+      "partners": 48,
+      "undecidable": 5,
+      "top0": 1.0,
+      "top10": 0.9166666666666666,
+      "top3": 0.8541666666666666
+     }
+    }
+   },
+   "seconds": 90.5
+  },
+  {
+   "seed": 707,
+   "A": {
+    "facts": {
+     "exact": 3065,
+     "wrong_exact": 8,
+     "exact_calls": 1047,
+     "residual": 480,
+     "partners": 42,
+     "undecidable_share": 0.04761904761904767,
+     "decidable_top1": 0.7,
+     "decidable_top3": 0.8,
+     "undecidable_top1": 0.0,
+     "full_calls": 58980,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 55316
+      },
+      "50": {
+       "recall": 0.9761904761904762,
+       "calls": 22547
+      },
+      "20": {
+       "recall": 0.9523809523809523,
+       "calls": 9952
+      },
+      "10": {
+       "recall": 0.9047619047619048,
+       "calls": 5581
+      },
+      "5": {
+       "recall": 0.8333333333333334,
+       "calls": 3363
+      },
+      "3": {
+       "recall": 0.7619047619047619,
+       "calls": 2470
+      },
+      "2": {
+       "recall": 0.7380952380952381,
+       "calls": 2022
+      },
+      "1": {
+       "recall": 0.6666666666666666,
+       "calls": 1570
+      }
+     }
+    },
+    "families": {
+     "stereo_loss": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 0.0,
+      "top3": 0.0
+     },
+     "tautomer": {
+      "partners": 41,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 0.926829268292683,
+      "top3": 0.7804878048780488
+     }
+    }
+   },
+   "seconds": 90.4
+  },
+  {
+   "seed": 708,
+   "A": {
+    "facts": {
+     "exact": 3035,
+     "wrong_exact": 12,
+     "exact_calls": 1014,
+     "residual": 510,
+     "partners": 36,
+     "undecidable_share": 0.02777777777777779,
+     "decidable_top1": 0.8,
+     "decidable_top3": 0.9428571428571428,
+     "undecidable_top1": 0.0,
+     "full_calls": 62900,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 58651
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 24150
+      },
+      "20": {
+       "recall": 1.0,
+       "calls": 10568
+      },
+      "10": {
+       "recall": 0.9722222222222222,
+       "calls": 5845
+      },
+      "5": {
+       "recall": 0.9722222222222222,
+       "calls": 3475
+      },
+      "3": {
+       "recall": 0.9444444444444444,
+       "calls": 2525
+      },
+      "2": {
+       "recall": 0.9444444444444444,
+       "calls": 2050
+      },
+      "1": {
+       "recall": 0.7777777777777778,
+       "calls": 1569
+      }
+     }
+    },
+    "families": {
+     "tautomer": {
+      "partners": 36,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 0.9722222222222222,
+      "top3": 0.9444444444444444
+     }
+    }
+   },
+   "seconds": 93.1
+  },
+  {
+   "seed": 701,
+   "B": {
+    "facts": {
+     "exact": 2123,
+     "wrong_exact": 2,
+     "exact_calls": 668,
+     "residual": 277,
+     "partners": 18,
+     "undecidable_share": 0.05555555555555558,
+     "decidable_top1": 0.9411764705882353,
+     "decidable_top3": 1.0,
+     "undecidable_top1": 0.0,
+     "full_calls": 11501,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 10401
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 10244
+      },
+      "20": {
+       "recall": 1.0,
+       "calls": 5742
+      },
+      "10": {
+       "recall": 1.0,
+       "calls": 3272
+      },
+      "5": {
+       "recall": 1.0,
+       "calls": 1990
+      },
+      "3": {
+       "recall": 1.0,
+       "calls": 1475
+      },
+      "2": {
+       "recall": 1.0,
+       "calls": 1216
+      },
+      "1": {
+       "recall": 0.8888888888888888,
+       "calls": 955
+      }
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "tautomer": {
+      "partners": 17,
+      "undecidable": 0,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     }
+    }
+   },
+   "seconds": 27.2
+  },
+  {
+   "seed": 702,
+   "B": {
+    "facts": {
+     "exact": 2118,
+     "wrong_exact": 0,
+     "exact_calls": 613,
+     "residual": 282,
+     "partners": 14,
+     "undecidable_share": 0.0714285714285714,
+     "decidable_top1": 0.8461538461538461,
+     "decidable_top3": 1.0,
+     "undecidable_top1": 1.0,
+     "full_calls": 11576,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 10488
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 10327
+      },
+      "20": {
+       "recall": 1.0,
+       "calls": 5824
+      },
+      "10": {
+       "recall": 1.0,
+       "calls": 3295
+      },
+      "5": {
+       "recall": 1.0,
+       "calls": 1975
+      },
+      "3": {
+       "recall": 1.0,
+       "calls": 1443
+      },
+      "2": {
+       "recall": 1.0,
+       "calls": 1176
+      },
+      "1": {
+       "recall": 0.8571428571428571,
+       "calls": 906
+      }
+     }
+    },
+    "families": {
+     "tautomer": {
+      "partners": 14,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     }
+    }
+   },
+   "seconds": 26.3
+  },
+  {
+   "seed": 703,
+   "B": {
+    "facts": {
+     "exact": 2100,
+     "wrong_exact": 3,
+     "exact_calls": 620,
+     "residual": 300,
+     "partners": 13,
+     "undecidable_share": 0.0,
+     "decidable_top1": 1.0,
+     "decidable_top3": 1.0,
+     "undecidable_top1": null,
+     "full_calls": 12354,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 11204
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 11057
+      },
+      "20": {
+       "recall": 1.0,
+       "calls": 6171
+      },
+      "10": {
+       "recall": 1.0,
+       "calls": 3483
+      },
+      "5": {
+       "recall": 1.0,
+       "calls": 2077
+      },
+      "3": {
+       "recall": 1.0,
+       "calls": 1506
+      },
+      "2": {
+       "recall": 1.0,
+       "calls": 1219
+      },
+      "1": {
+       "recall": 1.0,
+       "calls": 932
+      }
+     }
+    },
+    "families": {
+     "tautomer": {
+      "partners": 13,
+      "undecidable": 0,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     }
+    }
+   },
+   "seconds": 26.4
+  },
+  {
+   "seed": 704,
+   "B": {
+    "facts": {
+     "exact": 2061,
+     "wrong_exact": 1,
+     "exact_calls": 610,
+     "residual": 339,
+     "partners": 14,
+     "undecidable_share": 0.0714285714285714,
+     "decidable_top1": 1.0,
+     "decidable_top3": 1.0,
+     "undecidable_top1": 0.0,
+     "full_calls": 13877,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 12614
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 12501
+      },
+      "20": {
+       "recall": 1.0,
+       "calls": 6973
+      },
+      "10": {
+       "recall": 1.0,
+       "calls": 3861
+      },
+      "5": {
+       "recall": 1.0,
+       "calls": 2260
+      },
+      "3": {
+       "recall": 0.9285714285714286,
+       "calls": 1612
+      },
+      "2": {
+       "recall": 0.9285714285714286,
+       "calls": 1287
+      },
+      "1": {
+       "recall": 0.9285714285714286,
+       "calls": 961
+      }
+     }
+    },
+    "families": {
+     "tautomer": {
+      "partners": 14,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.9285714285714286
+     }
+    }
+   },
+   "seconds": 27.6
+  },
+  {
+   "seed": 705,
+   "B": {
+    "facts": {
+     "exact": 2091,
+     "wrong_exact": 3,
+     "exact_calls": 607,
+     "residual": 309,
+     "partners": 9,
+     "undecidable_share": 0.0,
+     "decidable_top1": 0.8888888888888888,
+     "decidable_top3": 1.0,
+     "undecidable_top1": null,
+     "full_calls": 12603,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 11356
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 11205
+      },
+      "20": {
+       "recall": 1.0,
+       "calls": 6330
+      },
+      "10": {
+       "recall": 1.0,
+       "calls": 3595
+      },
+      "5": {
+       "recall": 1.0,
+       "calls": 2118
+      },
+      "3": {
+       "recall": 1.0,
+       "calls": 1520
+      },
+      "2": {
+       "recall": 1.0,
+       "calls": 1221
+      },
+      "1": {
+       "recall": 0.8888888888888888,
+       "calls": 920
+      }
+     }
+    },
+    "families": {
+     "tautomer": {
+      "partners": 9,
+      "undecidable": 0,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     }
+    }
+   },
+   "seconds": 27.3
+  },
+  {
+   "seed": 706,
+   "B": {
+    "facts": {
+     "exact": 2085,
+     "wrong_exact": 1,
+     "exact_calls": 575,
+     "residual": 315,
+     "partners": 7,
+     "undecidable_share": 0.0,
+     "decidable_top1": 1.0,
+     "decidable_top3": 1.0,
+     "undecidable_top1": null,
+     "full_calls": 13022,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 11751
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 11624
+      },
+      "20": {
+       "recall": 1.0,
+       "calls": 6500
+      },
+      "10": {
+       "recall": 1.0,
+       "calls": 3634
+      },
+      "5": {
+       "recall": 1.0,
+       "calls": 2134
+      },
+      "3": {
+       "recall": 1.0,
+       "calls": 1521
+      },
+      "2": {
+       "recall": 1.0,
+       "calls": 1214
+      },
+      "1": {
+       "recall": 1.0,
+       "calls": 906
+      }
+     }
+    },
+    "families": {
+     "tautomer": {
+      "partners": 7,
+      "undecidable": 0,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     }
+    }
+   },
+   "seconds": 26.9
+  },
+  {
+   "seed": 707,
+   "B": {
+    "facts": {
+     "exact": 2094,
+     "wrong_exact": 2,
+     "exact_calls": 576,
+     "residual": 306,
+     "partners": 12,
+     "undecidable_share": 0.0,
+     "decidable_top1": 1.0,
+     "decidable_top3": 1.0,
+     "undecidable_top1": null,
+     "full_calls": 12555,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 11341
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 11211
+      },
+      "20": {
+       "recall": 1.0,
+       "calls": 6225
+      },
+      "10": {
+       "recall": 1.0,
+       "calls": 3509
+      },
+      "5": {
+       "recall": 1.0,
+       "calls": 2066
+      },
+      "3": {
+       "recall": 1.0,
+       "calls": 1480
+      },
+      "2": {
+       "recall": 1.0,
+       "calls": 1187
+      },
+      "1": {
+       "recall": 1.0,
+       "calls": 893
+      }
+     }
+    },
+    "families": {
+     "tautomer": {
+      "partners": 12,
+      "undecidable": 0,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     }
+    }
+   },
+   "seconds": 24.1
+  },
+  {
+   "seed": 708,
+   "B": {
+    "facts": {
+     "exact": 2079,
+     "wrong_exact": 1,
+     "exact_calls": 594,
+     "residual": 321,
+     "partners": 14,
+     "undecidable_share": 0.0,
+     "decidable_top1": 1.0,
+     "decidable_top3": 1.0,
+     "undecidable_top1": null,
+     "full_calls": 12952,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 11756
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 11622
+      },
+      "20": {
+       "recall": 1.0,
+       "calls": 6579
+      },
+      "10": {
+       "recall": 1.0,
+       "calls": 3671
+      },
+      "5": {
+       "recall": 1.0,
+       "calls": 2148
+      },
+      "3": {
+       "recall": 1.0,
+       "calls": 1536
+      },
+      "2": {
+       "recall": 1.0,
+       "calls": 1229
+      },
+      "1": {
+       "recall": 1.0,
+       "calls": 922
+      }
+     }
+    },
+    "families": {
+     "tautomer": {
+      "partners": 14,
+      "undecidable": 0,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     }
+    }
+   },
+   "seconds": 26.2
+  },
+  {
+   "seed": 701,
+   "all": {
+    "facts": {
+     "exact": 36766,
+     "wrong_exact": 49,
+     "exact_calls": 10566,
+     "residual": 5446,
+     "partners": 292,
+     "undecidable_share": 0.07191780821917804,
+     "decidable_top1": 0.9077490774907749,
+     "decidable_top3": 0.966789667896679,
+     "undecidable_top1": 0.19047619047619047,
+     "full_calls": 338178,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 304546
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 212554
+      },
+      "20": {
+       "recall": 0.9931506849315068,
+       "calls": 107265
+      },
+      "10": {
+       "recall": 0.9794520547945206,
+       "calls": 60885
+      },
+      "5": {
+       "recall": 0.952054794520548,
+       "calls": 36422
+      },
+      "3": {
+       "recall": 0.9315068493150684,
+       "calls": 26391
+      },
+      "2": {
+       "recall": 0.9041095890410958,
+       "calls": 21308
+      },
+      "1": {
+       "recall": 0.8561643835616438,
+       "calls": 16179
+      }
+     }
+    },
+    "n100": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "5": 6,
+       "10": 68,
+       "20": 107,
+       "50": 19
+      },
+      "all": 0.9879109589041096,
+      "decidable": 0.9903690036900369,
+      "undecidable": 0.9561904761904763,
+      "overall": 0.9987441973442728,
+      "cost": 0.5379609259029269,
+      "calibration": 113086.845,
+      "execution": 68839.705,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9879109589041096,
+       "decidable": 0.9903690036900369,
+       "undecidable": 0.9561904761904763,
+       "overall": 0.9987441973442728,
+       "cost": 0.5379609259029269,
+       "calibration": 113086.845,
+       "execution": 68839.705
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8561643835616438,
+      "decidable": 0.907749077490775,
+      "undecidable": 0.19047619047619047,
+      "overall": 0.9977059268055706,
+      "cost": 0.37652113679778104,
+      "calibration": 113086.845,
+      "execution": 14244.32,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8561643835616438,
+       "decidable": 0.907749077490775,
+       "undecidable": 0.19047619047619047,
+       "overall": 0.9977059268055706,
+       "cost": 0.37652113679778104,
+       "calibration": 113086.845,
+       "execution": 14244.32
+      },
+      "refused_calls": null
+     },
+     "_n": 100,
+     "_goal": 0.6124495042232828
+    },
+    "rule": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "5": 1,
+       "10": 70,
+       "20": 129
+      },
+      "all": 0.9881506849315069,
+      "decidable": 0.9899630996309964,
+      "undecidable": 0.9647619047619048,
+      "overall": 0.9987460865810212,
+      "cost": 0.606806711258568,
+      "calibration": 151689.585,
+      "execution": 53519.095,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9881506849315069,
+       "decidable": 0.9899630996309964,
+       "undecidable": 0.9647619047619048,
+       "overall": 0.9987460865810212,
+       "cost": 0.606806711258568,
+       "calibration": 151689.585,
+       "execution": 53519.095
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8561643835616438,
+      "decidable": 0.907749077490775,
+      "undecidable": 0.19047619047619047,
+      "overall": 0.9977059268055706,
+      "cost": 0.48870132001490346,
+      "calibration": 151689.585,
+      "execution": 13578.45,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8561643835616438,
+       "decidable": 0.907749077490775,
+       "undecidable": 0.19047619047619047,
+       "overall": 0.9977059268055706,
+       "cost": 0.48870132001490346,
+       "calibration": 151689.585,
+       "execution": 13578.45
+      },
+      "refused_calls": null
+     },
+     "_n": 137,
+     "_goal": 0.6124495042232828
+    },
+    "families": {
+     "charge": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 5,
+      "undecidable": 5,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.4
+     },
+     "tautomer": {
+      "partners": 285,
+      "undecidable": 14,
+      "top0": 1.0,
+      "top10": 0.9789473684210527,
+      "top3": 0.9403508771929825
+     }
+    }
+   },
+   "seconds": 746.5
+  },
+  {
+   "seed": 702,
+   "all": {
+    "facts": {
+     "exact": 36736,
+     "wrong_exact": 38,
+     "exact_calls": 10414,
+     "residual": 5476,
+     "partners": 284,
+     "undecidable_share": 0.073943661971831,
+     "decidable_top1": 0.9011406844106464,
+     "decidable_top3": 0.9581749049429658,
+     "undecidable_top1": 0.5238095238095238,
+     "full_calls": 334994,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 301831
+      },
+      "50": {
+       "recall": 0.9964788732394366,
+       "calls": 215208
+      },
+      "20": {
+       "recall": 0.9964788732394366,
+       "calls": 108060
+      },
+      "10": {
+       "recall": 0.9859154929577465,
+       "calls": 61109
+      },
+      "5": {
+       "recall": 0.954225352112676,
+       "calls": 36426
+      },
+      "3": {
+       "recall": 0.9436619718309859,
+       "calls": 26309
+      },
+      "2": {
+       "recall": 0.9225352112676056,
+       "calls": 21196
+      },
+      "1": {
+       "recall": 0.8732394366197183,
+       "calls": 16041
+      }
+     }
+    },
+    "n100": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.005,
+      "limits": {
+       "3": 1,
+       "5": 6,
+       "10": 86,
+       "20": 107
+      },
+      "all": 0.9904049295774646,
+      "decidable": 0.9934600760456275,
+      "undecidable": 0.9521428571428572,
+      "overall": 0.9990618414653912,
+      "cost": 0.5173505943390031,
+      "calibration": 114419.53,
+      "execution": 58889.815,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9904049295774646,
+       "decidable": 0.9934600760456275,
+       "undecidable": 0.9521428571428572,
+       "overall": 0.9990618414653912,
+       "cost": 0.5173505943390031,
+       "calibration": 114419.53,
+       "execution": 58889.815
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8732394366197181,
+      "decidable": 0.9011406844106467,
+      "undecidable": 0.5238095238095238,
+      "overall": 0.9981628572972387,
+      "cost": 0.38351718239729665,
+      "calibration": 114419.53,
+      "execution": 14056.425,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8732394366197181,
+       "decidable": 0.9011406844106467,
+       "undecidable": 0.5238095238095238,
+       "overall": 0.9981628572972387,
+       "cost": 0.38351718239729665,
+       "calibration": 114419.53,
+       "execution": 14056.425
+      },
+      "refused_calls": null
+     },
+     "_n": 100,
+     "_goal": 0.6145726807888967
+    },
+    "rule": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "5": 3,
+       "10": 133,
+       "20": 64
+      },
+      "all": 0.9888204225352111,
+      "decidable": 0.9932129277566542,
+      "undecidable": 0.933809523809524,
+      "overall": 0.9990496839033878,
+      "cost": 0.5954665605951152,
+      "calibration": 154969.65,
+      "execution": 44508.075,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9888204225352111,
+       "decidable": 0.9932129277566542,
+       "undecidable": 0.933809523809524,
+       "overall": 0.9990496839033878,
+       "cost": 0.5954665605951152,
+       "calibration": 154969.65,
+       "execution": 44508.075
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8732394366197181,
+      "decidable": 0.9011406844106467,
+      "undecidable": 0.5238095238095238,
+      "overall": 0.9981628572972387,
+      "cost": 0.5024651187782467,
+      "calibration": 154969.65,
+      "execution": 13353.15,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8732394366197181,
+       "decidable": 0.9011406844106467,
+       "undecidable": 0.5238095238095238,
+       "overall": 0.9981628572972387,
+       "cost": 0.5024651187782467,
+       "calibration": 154969.65,
+       "execution": 13353.15
+      },
+      "refused_calls": null
+     },
+     "_n": 137,
+     "_goal": 0.6145726807888967
+    },
+    "families": {
+     "charge": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "salt": {
+      "partners": 1,
+      "undecidable": 0,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 3,
+      "undecidable": 3,
+      "top0": 1.0,
+      "top10": 0.6666666666666666,
+      "top3": 0.3333333333333333
+     },
+     "tautomer": {
+      "partners": 278,
+      "undecidable": 16,
+      "top0": 1.0,
+      "top10": 0.9892086330935251,
+      "top3": 0.9496402877697842
+     }
+    }
+   },
+   "seconds": 761.1
+  },
+  {
+   "seed": 703,
+   "all": {
+    "facts": {
+     "exact": 36967,
+     "wrong_exact": 40,
+     "exact_calls": 10528,
+     "residual": 5245,
+     "partners": 274,
+     "undecidable_share": 0.09124087591240881,
+     "decidable_top1": 0.9357429718875502,
+     "decidable_top3": 0.9759036144578314,
+     "undecidable_top1": 0.36,
+     "full_calls": 329594,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 297812
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 206749
+      },
+      "20": {
+       "recall": 0.9927007299270073,
+       "calls": 103746
+      },
+      "10": {
+       "recall": 0.9854014598540146,
+       "calls": 58987
+      },
+      "5": {
+       "recall": 0.9744525547445255,
+       "calls": 35442
+      },
+      "3": {
+       "recall": 0.9306569343065694,
+       "calls": 25756
+      },
+      "2": {
+       "recall": 0.9124087591240876,
+       "calls": 20855
+      },
+      "1": {
+       "recall": 0.8832116788321168,
+       "calls": 15924
+      }
+     }
+    },
+    "n100": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "5": 50,
+       "10": 59,
+       "20": 63,
+       "50": 28
+      },
+      "all": 0.9870072992700729,
+      "decidable": 0.9911646586345381,
+      "undecidable": 0.9456000000000002,
+      "overall": 0.9990449332581313,
+      "cost": 0.5359058569027348,
+      "calibration": 117136.4,
+      "execution": 59494.955,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9870072992700729,
+       "decidable": 0.9911646586345381,
+       "undecidable": 0.9456000000000002,
+       "overall": 0.9990449332581313,
+       "cost": 0.5359058569027348,
+       "calibration": 117136.4,
+       "execution": 59494.955
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8832116788321167,
+      "decidable": 0.93574297188755,
+      "undecidable": 0.36,
+      "overall": 0.9982810947277955,
+      "cost": 0.39770276461343346,
+      "calibration": 117136.4,
+      "execution": 13944.045,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8832116788321167,
+       "decidable": 0.93574297188755,
+       "undecidable": 0.36,
+       "overall": 0.9982810947277955,
+       "cost": 0.39770276461343346,
+       "calibration": 117136.4,
+       "execution": 13944.045
+      },
+      "refused_calls": null
+     },
+     "_n": 100,
+     "_goal": 0.5975977121067679
+    },
+    "rule": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "5": 45,
+       "10": 98,
+       "20": 57
+      },
+      "all": 0.9850182481751824,
+      "decidable": 0.9893373493975903,
+      "undecidable": 0.9420000000000002,
+      "overall": 0.9990302957054227,
+      "cost": 0.5835439055322609,
+      "calibration": 152728.97,
+      "execution": 39603.6,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9850182481751824,
+       "decidable": 0.9893373493975903,
+       "undecidable": 0.9420000000000002,
+       "overall": 0.9990302957054227,
+       "cost": 0.5835439055322609,
+       "calibration": 152728.97,
+       "execution": 39603.6
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8832116788321167,
+      "decidable": 0.93574297188755,
+      "undecidable": 0.36,
+      "overall": 0.9982810947277955,
+      "cost": 0.5038578220477316,
+      "calibration": 152728.97,
+      "execution": 13339.545,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8832116788321167,
+       "decidable": 0.93574297188755,
+       "undecidable": 0.36,
+       "overall": 0.9982810947277955,
+       "cost": 0.5038578220477316,
+       "calibration": 152728.97,
+       "execution": 13339.545
+      },
+      "refused_calls": null
+     },
+     "_n": 132,
+     "_goal": 0.5975977121067679
+    },
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 5,
+      "undecidable": 5,
+      "top0": 1.0,
+      "top10": 0.8,
+      "top3": 0.2
+     },
+     "tautomer": {
+      "partners": 268,
+      "undecidable": 19,
+      "top0": 1.0,
+      "top10": 0.9888059701492538,
+      "top3": 0.9440298507462687
+     }
+    }
+   },
+   "seconds": 732.2
+  },
+  {
+   "seed": 704,
+   "all": {
+    "facts": {
+     "exact": 36749,
+     "wrong_exact": 49,
+     "exact_calls": 10476,
+     "residual": 5463,
+     "partners": 291,
+     "undecidable_share": 0.08247422680412375,
+     "decidable_top1": 0.8838951310861424,
+     "decidable_top3": 0.9550561797752809,
+     "undecidable_top1": 0.2916666666666667,
+     "full_calls": 330445,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 297984
+      },
+      "50": {
+       "recall": 0.9896907216494846,
+       "calls": 214367
+      },
+      "20": {
+       "recall": 0.979381443298969,
+       "calls": 107883
+      },
+      "10": {
+       "recall": 0.979381443298969,
+       "calls": 61046
+      },
+      "5": {
+       "recall": 0.9553264604810997,
+       "calls": 36437
+      },
+      "3": {
+       "recall": 0.9243986254295533,
+       "calls": 26358
+      },
+      "2": {
+       "recall": 0.8900343642611683,
+       "calls": 21255
+      },
+      "1": {
+       "recall": 0.8350515463917526,
+       "calls": 16102
+      }
+     }
+    },
+    "n100": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "0": 53,
+       "5": 8,
+       "10": 59,
+       "50": 80
+      },
+      "all": 0.9880068728522338,
+      "decidable": 0.9938389513108615,
+      "undecidable": 0.923125,
+      "overall": 0.9988795268573278,
+      "cost": 0.7089458760156758,
+      "calibration": 109347.18,
+      "execution": 124920.44,
+      "unlimited": {
+       "all": 1.0,
+       "decidable": 1.0,
+       "undecidable": 1.0,
+       "overall": 0.9989737773096765,
+       "cost": 0.9352444973430625,
+       "calibration": 108815.8679245283,
+       "execution": 200231.0
+      },
+      "finite": {
+       "all": 0.9836828202071207,
+       "decidable": 0.991617620831104,
+       "undecidable": 0.8954081632653061,
+       "overall": 0.9988455454017194,
+       "cost": 0.6273552166255295,
+       "calibration": 109538.74149659864,
+       "execution": 97767.6530612245
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8350515463917526,
+      "decidable": 0.8838951310861424,
+      "undecidable": 0.29166666666666663,
+      "overall": 0.9976774960166354,
+      "cost": 0.37382302652483773,
+      "calibration": 109347.18,
+      "execution": 14180.77,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8350515463917526,
+       "decidable": 0.8838951310861424,
+       "undecidable": 0.29166666666666663,
+       "overall": 0.9976774960166354,
+       "cost": 0.37382302652483773,
+       "calibration": 109347.18,
+       "execution": 14180.77
+      },
+      "refused_calls": null
+     },
+     "_n": 100,
+     "_goal": 0.6136555006406732
+    },
+    "rule": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "0": 19,
+       "5": 3,
+       "10": 80,
+       "50": 98
+      },
+      "all": 0.9860309278350516,
+      "decidable": 0.9931647940074907,
+      "undecidable": 0.9066666666666666,
+      "overall": 0.9988639984876718,
+      "cost": 0.72323648413503,
+      "calibration": 150791.59,
+      "execution": 88198.29,
+      "unlimited": {
+       "all": 1.0,
+       "decidable": 1.0,
+       "undecidable": 1.0,
+       "overall": 0.9989737773096762,
+       "cost": 0.9486518578217095,
+       "calibration": 152645.42105263157,
+       "execution": 160831.84210526315
+      },
+      "finite": {
+       "all": 0.9845645611437033,
+       "decidable": 0.9924472861961223,
+       "undecidable": 0.8968692449355433,
+       "overall": 0.9988524747439254,
+       "cost": 0.6995740968419532,
+       "calibration": 150596.98895027625,
+       "execution": 80573.77348066299
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8350515463917526,
+      "decidable": 0.8838951310861424,
+      "undecidable": 0.29166666666666663,
+      "overall": 0.9976774960166354,
+      "cost": 0.49705135499099695,
+      "calibration": 150791.59,
+      "execution": 13456.545,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8350515463917526,
+       "decidable": 0.8838951310861424,
+       "undecidable": 0.29166666666666663,
+       "overall": 0.9976774960166354,
+       "cost": 0.49705135499099695,
+       "calibration": 150791.59,
+       "execution": 13456.545
+      },
+      "refused_calls": null
+     },
+     "_n": 137,
+     "_goal": 0.6136555006406732
+    },
+    "families": {
+     "charge": {
+      "partners": 3,
+      "undecidable": 3,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 4,
+      "undecidable": 4,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.25
+     },
+     "tautomer": {
+      "partners": 284,
+      "undecidable": 17,
+      "top0": 1.0,
+      "top10": 0.9788732394366197,
+      "top3": 0.9330985915492958
+     }
+    }
+   },
+   "seconds": 728.6
+  },
+  {
+   "seed": 705,
+   "all": {
+    "facts": {
+     "exact": 36942,
+     "wrong_exact": 32,
+     "exact_calls": 10558,
+     "residual": 5270,
+     "partners": 264,
+     "undecidable_share": 0.05303030303030298,
+     "decidable_top1": 0.888,
+     "decidable_top3": 0.952,
+     "undecidable_top1": 0.35714285714285715,
+     "full_calls": 330861,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 298083
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 208076
+      },
+      "20": {
+       "recall": 0.9962121212121212,
+       "calls": 104389
+      },
+      "10": {
+       "recall": 0.9886363636363636,
+       "calls": 59316
+      },
+      "5": {
+       "recall": 0.9696969696969697,
+       "calls": 35581
+      },
+      "3": {
+       "recall": 0.9318181818181818,
+       "calls": 25848
+      },
+      "2": {
+       "recall": 0.9166666666666666,
+       "calls": 20925
+      },
+      "1": {
+       "recall": 0.8598484848484849,
+       "calls": 15957
+      }
+     }
+    },
+    "n100": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "5": 23,
+       "10": 111,
+       "20": 66
+      },
+      "all": 0.9889583333333333,
+      "decidable": 0.9919400000000002,
+      "undecidable": 0.9357142857142858,
+      "overall": 0.9992495766015216,
+      "cost": 0.5117429373664469,
+      "calibration": 120758.82,
+      "execution": 48556.96,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9889583333333333,
+       "decidable": 0.9919400000000002,
+       "undecidable": 0.9357142857142858,
+       "overall": 0.9992495766015216,
+       "cost": 0.5117429373664469,
+       "calibration": 120758.82,
+       "execution": 48556.96
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8598484848484845,
+      "decidable": 0.8880000000000001,
+      "undecidable": 0.3571428571428571,
+      "overall": 0.9983332885292614,
+      "cost": 0.40705578777794904,
+      "calibration": 120758.82,
+      "execution": 13920.065,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8598484848484845,
+       "decidable": 0.8880000000000001,
+       "undecidable": 0.3571428571428571,
+       "overall": 0.9983332885292614,
+       "cost": 0.40705578777794904,
+       "calibration": 120758.82,
+       "execution": 13920.065
+      },
+      "refused_calls": null
+     },
+     "_n": 100,
+     "_goal": 0.5995066413662236
+    },
+    "rule": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "5": 24,
+       "10": 143,
+       "20": 33
+      },
+      "all": 0.9876136363636363,
+      "decidable": 0.9912200000000001,
+      "undecidable": 0.9232142857142859,
+      "overall": 0.9992400333342295,
+      "cost": 0.5925101175418076,
+      "calibration": 158609.76,
+      "execution": 37428.73,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9876136363636363,
+       "decidable": 0.9912200000000001,
+       "undecidable": 0.9232142857142859,
+       "overall": 0.9992400333342295,
+       "cost": 0.5925101175418076,
+       "calibration": 158609.76,
+       "execution": 37428.73
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8598484848484845,
+      "decidable": 0.8880000000000001,
+      "undecidable": 0.3571428571428571,
+      "overall": 0.9983332885292614,
+      "cost": 0.5195311777453372,
+      "calibration": 158609.76,
+      "execution": 13282.845,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8598484848484845,
+       "decidable": 0.8880000000000001,
+       "undecidable": 0.3571428571428571,
+       "overall": 0.9983332885292614,
+       "cost": 0.5195311777453372,
+       "calibration": 158609.76,
+       "execution": 13282.845
+      },
+      "refused_calls": null
+     },
+     "_n": 132,
+     "_goal": 0.5995066413662236
+    },
+    "families": {
+     "charge": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 4,
+      "undecidable": 4,
+      "top0": 1.0,
+      "top10": 0.75,
+      "top3": 0.0
+     },
+     "tautomer": {
+      "partners": 258,
+      "undecidable": 8,
+      "top0": 1.0,
+      "top10": 0.9922480620155039,
+      "top3": 0.9457364341085271
+     }
+    }
+   },
+   "seconds": 749.6
+  },
+  {
+   "seed": 706,
+   "all": {
+    "facts": {
+     "exact": 36792,
+     "wrong_exact": 38,
+     "exact_calls": 10652,
+     "residual": 5420,
+     "partners": 276,
+     "undecidable_share": 0.07608695652173914,
+     "decidable_top1": 0.9098039215686274,
+     "decidable_top3": 0.9490196078431372,
+     "undecidable_top1": 0.42857142857142855,
+     "full_calls": 334855,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 301842
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 215276
+      },
+      "20": {
+       "recall": 0.9891304347826086,
+       "calls": 107799
+      },
+      "10": {
+       "recall": 0.9782608695652174,
+       "calls": 61016
+      },
+      "5": {
+       "recall": 0.9528985507246377,
+       "calls": 36467
+      },
+      "3": {
+       "recall": 0.9202898550724637,
+       "calls": 26423
+      },
+      "2": {
+       "recall": 0.9021739130434783,
+       "calls": 21356
+      },
+      "1": {
+       "recall": 0.8731884057971014,
+       "calls": 16245
+      }
+     }
+    },
+    "n100": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "5": 2,
+       "10": 61,
+       "20": 72,
+       "50": 65
+      },
+      "all": 0.9889855072463769,
+      "decidable": 0.9932352941176471,
+      "undecidable": 0.9373809523809524,
+      "overall": 0.9991354326884158,
+      "cost": 0.6042020725388602,
+      "calibration": 116652.785,
+      "execution": 85667.3,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9889855072463769,
+       "decidable": 0.9932352941176471,
+       "undecidable": 0.9373809523809524,
+       "overall": 0.9991354326884158,
+       "cost": 0.6042020725388602,
+       "calibration": 116652.785,
+       "execution": 85667.3
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8731884057971014,
+      "decidable": 0.9098039215686277,
+      "undecidable": 0.42857142857142855,
+      "overall": 0.9982730240967109,
+      "cost": 0.3908720043003687,
+      "calibration": 116652.785,
+      "execution": 14232.66,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8731884057971014,
+       "decidable": 0.9098039215686277,
+       "undecidable": 0.42857142857142855,
+       "overall": 0.9982730240967109,
+       "cost": 0.3908720043003687,
+       "calibration": 116652.785,
+       "execution": 14232.66
+      },
+      "refused_calls": null
+     },
+     "_n": 100,
+     "_goal": 0.6105904059040587
+    },
+    "rule": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "5": 5,
+       "10": 76,
+       "20": 92,
+       "50": 27
+      },
+      "all": 0.9855615942028985,
+      "decidable": 0.9910392156862744,
+      "undecidable": 0.919047619047619,
+      "overall": 0.9991099328098438,
+      "cost": 0.6491624135819981,
+      "calibration": 160082.54,
+      "execution": 57292.74,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9855615942028985,
+       "decidable": 0.9910392156862744,
+       "undecidable": 0.919047619047619,
+       "overall": 0.9991099328098438,
+       "cost": 0.6491624135819981,
+       "calibration": 160082.54,
+       "execution": 57292.74
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8731884057971014,
+      "decidable": 0.9098039215686277,
+      "undecidable": 0.42857142857142855,
+      "overall": 0.9982730240967109,
+      "cost": 0.518334756835048,
+      "calibration": 160082.54,
+      "execution": 13484.445,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8731884057971014,
+       "decidable": 0.9098039215686277,
+       "undecidable": 0.42857142857142855,
+       "overall": 0.9982730240967109,
+       "cost": 0.518334756835048,
+       "calibration": 160082.54,
+       "execution": 13484.445
+      },
+      "refused_calls": null
+     },
+     "_n": 136,
+     "_goal": 0.6105904059040587
+    },
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 6,
+      "undecidable": 6,
+      "top0": 1.0,
+      "top10": 0.8333333333333334,
+      "top3": 0.5
+     },
+     "tautomer": {
+      "partners": 269,
+      "undecidable": 14,
+      "top0": 1.0,
+      "top10": 0.9814126394052045,
+      "top3": 0.929368029739777
+     }
+    }
+   },
+   "seconds": 746.6
+  },
+  {
+   "seed": 707,
+   "all": {
+    "facts": {
+     "exact": 36831,
+     "wrong_exact": 31,
+     "exact_calls": 10529,
+     "residual": 5381,
+     "partners": 253,
+     "undecidable_share": 0.06324110671936756,
+     "decidable_top1": 0.9324894514767933,
+     "decidable_top3": 0.9789029535864979,
+     "undecidable_top1": 0.4375,
+     "full_calls": 334814,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 302256
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 213178
+      },
+      "20": {
+       "recall": 0.9960474308300395,
+       "calls": 107235
+      },
+      "10": {
+       "recall": 0.9841897233201581,
+       "calls": 60661
+      },
+      "5": {
+       "recall": 0.9644268774703557,
+       "calls": 36222
+      },
+      "3": {
+       "recall": 0.9565217391304348,
+       "calls": 26236
+      },
+      "2": {
+       "recall": 0.9446640316205533,
+       "calls": 21187
+      },
+      "1": {
+       "recall": 0.9011857707509882,
+       "calls": 16098
+      }
+     }
+    },
+    "n100": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.005,
+      "limits": {
+       "2": 1,
+       "3": 2,
+       "5": 8,
+       "10": 76,
+       "20": 113
+      },
+      "all": 0.9896245059288538,
+      "decidable": 0.9949789029535865,
+      "undecidable": 0.9103125,
+      "overall": 0.9992549490263769,
+      "cost": 0.549025548513503,
+      "calibration": 127879.235,
+      "execution": 55942.205,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9896245059288538,
+       "decidable": 0.9949789029535865,
+       "undecidable": 0.9103125,
+       "overall": 0.9992549490263769,
+       "cost": 0.549025548513503,
+       "calibration": 127879.235,
+       "execution": 55942.205
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.9011857707509882,
+      "decidable": 0.9324894514767935,
+      "undecidable": 0.4375,
+      "overall": 0.998651491450456,
+      "cost": 0.4234572479048069,
+      "calibration": 127879.235,
+      "execution": 13900.18,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9011857707509882,
+       "decidable": 0.9324894514767935,
+       "undecidable": 0.4375,
+       "overall": 0.998651491450456,
+       "cost": 0.4234572479048069,
+       "calibration": 127879.235,
+       "execution": 13900.18
+      },
+      "refused_calls": null
+     },
+     "_n": 100,
+     "_goal": 0.6077680728489125
+    },
+    "rule": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "3": 1,
+       "5": 7,
+       "10": 120,
+       "20": 72
+      },
+      "all": 0.9876284584980237,
+      "decidable": 0.995253164556962,
+      "undecidable": 0.8746875,
+      "overall": 0.9992413290900265,
+      "cost": 0.6403831829015513,
+      "calibration": 173148.505,
+      "execution": 41260.75,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9876284584980237,
+       "decidable": 0.995253164556962,
+       "undecidable": 0.8746875,
+       "overall": 0.9992413290900265,
+       "cost": 0.6403831829015513,
+       "calibration": 173148.505,
+       "execution": 41260.75
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.9011857707509882,
+      "decidable": 0.9324894514767935,
+      "undecidable": 0.4375,
+      "overall": 0.998651491450456,
+      "cost": 0.5563542593798347,
+      "calibration": 173148.505,
+      "execution": 13126.69,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9011857707509882,
+       "decidable": 0.9324894514767935,
+       "undecidable": 0.4375,
+       "overall": 0.998651491450456,
+       "cost": 0.5563542593798347,
+       "calibration": 173148.505,
+       "execution": 13126.69
+      },
+      "refused_calls": null
+     },
+     "_n": 135,
+     "_goal": 0.6077680728489125
+    },
+    "families": {
+     "charge": {
+      "partners": 5,
+      "undecidable": 5,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 4,
+      "undecidable": 4,
+      "top0": 1.0,
+      "top10": 0.75,
+      "top3": 0.25
+     },
+     "tautomer": {
+      "partners": 244,
+      "undecidable": 7,
+      "top0": 1.0,
+      "top10": 0.9877049180327869,
+      "top3": 0.9672131147540983
+     }
+    }
+   },
+   "seconds": 742.9
+  },
+  {
+   "seed": 708,
+   "all": {
+    "facts": {
+     "exact": 36874,
+     "wrong_exact": 41,
+     "exact_calls": 10497,
+     "residual": 5338,
+     "partners": 264,
+     "undecidable_share": 0.09848484848484851,
+     "decidable_top1": 0.907563025210084,
+     "decidable_top3": 0.9705882352941176,
+     "undecidable_top1": 0.4230769230769231,
+     "full_calls": 335225,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 302007
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 211799
+      },
+      "20": {
+       "recall": 0.9924242424242424,
+       "calls": 106092
+      },
+      "10": {
+       "recall": 0.9886363636363636,
+       "calls": 60122
+      },
+      "5": {
+       "recall": 0.9696969696969697,
+       "calls": 35944
+      },
+      "3": {
+       "recall": 0.9356060606060606,
+       "calls": 26060
+      },
+      "2": {
+       "recall": 0.9090909090909091,
+       "calls": 21054
+      },
+      "1": {
+       "recall": 0.8598484848484849,
+       "calls": 16004
+      }
+     }
+    },
+    "n100": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.01,
+      "limits": {
+       "3": 2,
+       "5": 26,
+       "10": 102,
+       "20": 34,
+       "50": 36
+      },
+      "all": 0.9883333333333333,
+      "decidable": 0.9925210084033614,
+      "undecidable": 0.95,
+      "overall": 0.9988668677294271,
+      "cost": 0.5502444030129019,
+      "calibration": 123618.14,
+      "execution": 60837.54,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9883333333333333,
+       "decidable": 0.9925210084033614,
+       "undecidable": 0.95,
+       "overall": 0.9988668677294271,
+       "cost": 0.5502444030129019,
+       "calibration": 123618.14,
+       "execution": 60837.54
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8598484848484845,
+      "decidable": 0.9075630252100843,
+      "undecidable": 0.4230769230769231,
+      "overall": 0.9979534683326149,
+      "cost": 0.4102526810351257,
+      "calibration": 123618.14,
+      "execution": 13908.815,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8598484848484845,
+       "decidable": 0.9075630252100843,
+       "undecidable": 0.4230769230769231,
+       "overall": 0.9979534683326149,
+       "cost": 0.4102526810351257,
+       "calibration": 123618.14,
+       "execution": 13908.815
+      },
+      "refused_calls": null
+     },
+     "_n": 100,
+     "_goal": 0.6046084675908576
+    },
+    "rule": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "below": 0.0,
+      "limits": {
+       "5": 27,
+       "10": 153,
+       "20": 20
+      },
+      "all": 0.9864583333333331,
+      "decidable": 0.9908823529411765,
+      "undecidable": 0.9459615384615384,
+      "overall": 0.9988535383455408,
+      "cost": 0.5976601983742262,
+      "calibration": 164693.355,
+      "execution": 35657.285,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.9864583333333331,
+       "decidable": 0.9908823529411765,
+       "undecidable": 0.9459615384615384,
+       "overall": 0.9988535383455408,
+       "cost": 0.5976601983742262,
+       "calibration": 164693.355,
+       "execution": 35657.285
+      },
+      "refused_calls": null
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below": 1.0,
+      "limits": {
+       "1": 200
+      },
+      "all": 0.8598484848484845,
+      "decidable": 0.9075630252100843,
+      "undecidable": 0.4230769230769231,
+      "overall": 0.9979534683326149,
+      "cost": 0.5307109105824446,
+      "calibration": 164693.355,
+      "execution": 13214.21,
+      "unlimited": {
+       "all": null,
+       "decidable": null,
+       "undecidable": null,
+       "overall": null,
+       "cost": null,
+       "calibration": null,
+       "execution": null
+      },
+      "finite": {
+       "all": 0.8598484848484845,
+       "decidable": 0.9075630252100843,
+       "undecidable": 0.4230769230769231,
+       "overall": 0.9979534683326149,
+       "cost": 0.5307109105824446,
+       "calibration": 164693.355,
+       "execution": 13214.21
+      },
+      "refused_calls": null
+     },
+     "_n": 134,
+     "_goal": 0.6046084675908576
+    },
+    "families": {
+     "charge": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 5,
+      "undecidable": 5,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.6
+     },
+     "tautomer": {
+      "partners": 257,
+      "undecidable": 19,
+      "top0": 1.0,
+      "top10": 0.9883268482490273,
+      "top3": 0.9416342412451362
+     }
+    }
+   },
+   "seconds": 746.8
+  }
+ ],
+ "seconds": 961
+}

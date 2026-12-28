@@ -1,0 +1,564 @@
+{
+ "samples": 1240,
+ "same": 1240,
+ "rows": [
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "jaccard",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "jaccard",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "tfidf",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "tfidf",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "trigram",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "trigram",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "neural",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "neural",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "learned",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 14
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "learned",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 15
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "jaccard",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "jaccard",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "tfidf",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "tfidf",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "trigram",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "trigram",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "neural",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "neural",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "learned",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "learned",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 18
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "jaccard",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "jaccard",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "tfidf",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "tfidf",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "trigram",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "trigram",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "neural",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "neural",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "learned",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "learned",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 19
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "jaccard",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "jaccard",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 13
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "tfidf",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "tfidf",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 14
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "learned",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 4
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "learned",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 15
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "jaccard",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "jaccard",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 12
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "tfidf",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "tfidf",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 7
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "learned",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "learned",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 0
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "jaccard",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "jaccard",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "tfidf",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "tfidf",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "trigram",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "trigram",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "neural",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "neural",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "learned",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "learned",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "jaccard",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "jaccard",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "tfidf",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "tfidf",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "trigram",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "trigram",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "neural",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "neural",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "learned",
+   "scope": "overall",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "learned",
+   "scope": "residual",
+   "samples": 20,
+   "same": 20,
+   "selects_all": 20
+  }
+ ]
+}

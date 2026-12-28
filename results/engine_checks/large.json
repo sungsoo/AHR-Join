@@ -1,0 +1,57 @@
+{
+ "all_match": true,
+ "runs": [
+  {
+   "workload": "all",
+   "seed": 701,
+   "cap": 0,
+   "divisor": 40,
+   "queries": 42212,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 282,
+    "limit": 2,
+    "calls": 36995,
+    "correct": 36798
+   },
+   "engine": {
+    "met": true,
+    "n": 282,
+    "limit": 2,
+    "calls": 36995,
+    "correct": 36798
+   },
+   "seconds": 468.1,
+   "join_seconds": 40.1,
+   "peak_memory_gb": 0.33
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "seed": 17,
+   "cap": 0,
+   "divisor": 1000000,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 1,
+    "calibration": 102577,
+    "execution": 53848,
+    "exact": 1989,
+    "correct": 5145
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 1,
+    "calibration": 102577,
+    "execution": 53848,
+    "exact": 1989,
+    "correct": 5145
+   },
+   "join_seconds": 294.3,
+   "peak_memory_gb": 0.58
+  }
+ ]
+}

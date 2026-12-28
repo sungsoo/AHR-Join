@@ -1,0 +1,115 @@
+{
+ "cases": 35,
+ "H1": {
+  "supported": false,
+  "largest": 0.06,
+  "where": "DBLP-Scholar, rare, neural"
+ },
+ "H2": {
+  "supported": true,
+  "cheaper": 33,
+  "median": 0.8140025681971511,
+  "ratio": {
+   "Amazon-Google, name, jaccard": 0.7615563710811589,
+   "Amazon-Google, name, tfidf": 0.6858033401621682,
+   "Amazon-Google, name, trigram": 0.6707374927510252,
+   "Amazon-Google, name, neural": 0.8673790076823774,
+   "Amazon-Google, name, learned": 1.0775193924278774,
+   "Amazon-Google, rare, jaccard": 0.8362565713610876,
+   "Amazon-Google, rare, tfidf": 0.8140025681971511,
+   "Amazon-Google, rare, trigram": 0.7793180757694275,
+   "Amazon-Google, rare, neural": 0.8925122922670556,
+   "Amazon-Google, rare, learned": 1.0502188555906782,
+   "DBLP-ACM, name, jaccard": 0.8155987340042876,
+   "DBLP-ACM, name, tfidf": 0.7896251068542622,
+   "DBLP-ACM, name, trigram": 0.9053610405738637,
+   "DBLP-ACM, name, neural": 0.6462351973868077,
+   "DBLP-ACM, name, learned": 0.9065632548459367,
+   "DBLP-Scholar, name, jaccard": 0.5934587640311421,
+   "DBLP-Scholar, name, tfidf": 0.34239242639824347,
+   "DBLP-Scholar, name, trigram": 0.6527600758681769,
+   "DBLP-Scholar, name, neural": 0.4142354870340252,
+   "DBLP-Scholar, name, learned": 0.7017142786227614,
+   "DBLP-Scholar, rare, jaccard": 0.8090551402096736,
+   "DBLP-Scholar, rare, tfidf": 0.6982244853680201,
+   "DBLP-Scholar, rare, trigram": 0.8044206629333144,
+   "DBLP-Scholar, rare, neural": 0.554451475142618,
+   "DBLP-Scholar, rare, learned": 0.9440847576594931,
+   "Abt-Buy, name, jaccard": 0.9502495349941831,
+   "Abt-Buy, name, tfidf": 0.9599051451212346,
+   "Abt-Buy, name, trigram": 0.9533568743561204,
+   "Abt-Buy, name, neural": 0.8425742777284686,
+   "Abt-Buy, name, learned": 0.7772185530824848,
+   "Abt-Buy, rare, jaccard": 0.9931679678749966,
+   "Abt-Buy, rare, tfidf": 0.9865552035779954,
+   "Abt-Buy, rare, trigram": 0.9848362509629799,
+   "Abt-Buy, rare, neural": 0.9303863352806822,
+   "Abt-Buy, rare, learned": 0.7678060907183053
+  }
+ },
+ "H3": {
+  "supported": true,
+  "ratio": {
+   "jaccard": 0.7709989665972034,
+   "tfidf": 0.7731892818471882,
+   "trigram": 1.0260971620394215,
+   "neural": 0.7549519026679149,
+   "learned": 0.9618169929380168
+  }
+ },
+ "H4": {
+  "supported": true,
+  "cheaper": {
+   "0.25": 35,
+   "0.5": 35,
+   "1": 34,
+   "2": 34,
+   "4": 34
+  }
+ },
+ "H5": {
+  "supported": true,
+  "cheaper": 35
+ },
+ "descriptive": {
+  "cheaper than the best budget of BARGAIN in hindsight": 33,
+  "ratio to it": {
+   "Amazon-Google, name, jaccard": 0.7017867054916835,
+   "Amazon-Google, name, tfidf": 0.6325286496660495,
+   "Amazon-Google, name, trigram": 0.5233416345229182,
+   "Amazon-Google, name, neural": 0.9542790371361666,
+   "Amazon-Google, name, learned": 0.7886739279554802,
+   "Amazon-Google, rare, jaccard": 0.8090549263316832,
+   "Amazon-Google, rare, tfidf": 0.7884612710916375,
+   "Amazon-Google, rare, trigram": 0.649373262983206,
+   "Amazon-Google, rare, neural": 0.9526770139350841,
+   "Amazon-Google, rare, learned": 0.7874387340688999,
+   "DBLP-ACM, name, jaccard": 0.5472434453092995,
+   "DBLP-ACM, name, tfidf": 0.5567809325345142,
+   "DBLP-ACM, name, trigram": 0.45916148903121473,
+   "DBLP-ACM, name, neural": 0.575534698956037,
+   "DBLP-ACM, name, learned": 0.8609631428274486,
+   "DBLP-Scholar, name, jaccard": 0.6474977420762846,
+   "DBLP-Scholar, name, tfidf": 0.6529228529928401,
+   "DBLP-Scholar, name, trigram": 0.5290619428843787,
+   "DBLP-Scholar, name, neural": 1.0879729571122503,
+   "DBLP-Scholar, name, learned": 0.8638563497082213,
+   "DBLP-Scholar, rare, jaccard": 0.7709989665972034,
+   "DBLP-Scholar, rare, tfidf": 0.7731892818471882,
+   "DBLP-Scholar, rare, trigram": 1.0260971620394215,
+   "DBLP-Scholar, rare, neural": 0.9402060456846273,
+   "DBLP-Scholar, rare, learned": 0.9618169929380168,
+   "Abt-Buy, name, jaccard": 0.830361813280534,
+   "Abt-Buy, name, tfidf": 0.8807279158621402,
+   "Abt-Buy, name, trigram": 0.8523319196745498,
+   "Abt-Buy, name, neural": 0.8050471179986795,
+   "Abt-Buy, name, learned": 0.5205466512454439,
+   "Abt-Buy, rare, jaccard": 0.9035514351433268,
+   "Abt-Buy, rare, tfidf": 0.9356056092865068,
+   "Abt-Buy, rare, trigram": 0.9334268196916413,
+   "Abt-Buy, rare, neural": 0.8683688303702357,
+   "Abt-Buy, rare, learned": 0.7159992175679938
+  },
+  "median ratio to it": 0.7886739279554802
+ }
+}

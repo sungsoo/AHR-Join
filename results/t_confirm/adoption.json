@@ -1,0 +1,18 @@
+{
+ "experiment": "t_confirm",
+ "supported": [
+  "H1",
+  "H3"
+ ],
+ "not_supported": [
+  "H2"
+ ],
+ "date": "2026-12-27",
+ "basis": "Adopted by the assistant (Claude) within the review loop that the user delegated.",
+ "note": "The expected directions were known from a reviewer's run on seed 701 and pilots on seed 17. The plan was written at 14:20. The pilot on the chemistry file (seed 17) finished at 14:25:07, 41 seconds before the lock, and already suggested that H2 would fail; the plan was locked as written.",
+ "correction": "The 40 runs on workload A were repeated on 2026-12-27 after a loader error (see code/experiments/t_confirm/plan_changes.md); the runs behind H1 to H3 are identical.",
+ "author_confirmation": {
+  "date": "2026-12-27",
+  "statement": "The author checked the results and adopted all of them (reply to the second check sheet: \"확인했고 모두 채택\")."
+ }
+}

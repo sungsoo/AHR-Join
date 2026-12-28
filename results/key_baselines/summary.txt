@@ -1,0 +1,12 @@
+top3_standard            recall 0.9858 taut 0.936 prec 0.9969 wrong 9.6 unm 2.6/421 calls 2514 {'none'} {3}
+exhaustive_standard      recall 0.9976 taut 0.998 prec 0.9969 wrong 9.6 unm 2.6/421 calls 53554 {'none'} {0}
+ahr_standard             recall 0.9963 taut 0.992 prec 0.9969 wrong 9.6 unm 2.6/421 calls 19818 {'certified'} {50, 10, 20}
+top3_tautomer            recall 0.9954 taut 0.988 prec 0.9969 wrong 9.6 unm 2.6/421 calls 2390 {'none'} {3}
+exhaustive_tautomer      recall 0.9978 taut 0.999 prec 0.9969 wrong 9.6 unm 2.6/421 calls 53273 {'none'} {0}
+ahr_tautomer             recall 0.9978 taut 0.999 prec 0.9969 wrong 9.6 unm 2.6/421 calls 58058 {'exhaustive'} {0, 50}
+raw                      recall 0.0017 taut 0.000 prec 0.4040 wrong 8.4 unm 1.6/421 calls 0 {None} {None}
+inchikey                 recall 0.6662 taut 0.000 prec 0.9954 wrong 9.6 unm 2.6/421 calls 0 {None} {None}
+connectivity             recall 0.7964 taut 0.000 prec 0.9901 wrong 24.8 unm 17.6/421 calls 0 {None} {None}
+connectivity_verified    recall 0.8131 taut 0.000 prec 1.0000 wrong 0.0 unm 0.0/421 calls 2613 {None} {None}
+tautomer                 recall 0.9590 taut 0.870 prec 0.9900 wrong 30.4 unm 23.2/421 calls 0 {None} {None}
+tautomer_verified        recall 0.9848 taut 0.918 prec 1.0000 wrong 0.0 unm 0.0/421 calls 3173 {None} {None}

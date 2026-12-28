@@ -1,0 +1,17 @@
+{
+ "experiment": "r_confirm",
+ "supported": [
+  "H1",
+  "H2",
+  "H3",
+  "H4"
+ ],
+ "not_supported": [],
+ "date": "2026-12-27",
+ "basis": "Adopted by the assistant (Claude) within the review loop that the user delegated. The user can reverse it.",
+ "note": "A pilot on old seeds and the w_confirm results were known when the plan was locked. H1 on B: mean .055, adjusted interval [.0497, .0607], so a difference slightly below .05 is not excluded.",
+ "author_confirmation": {
+  "date": "2026-12-27",
+  "statement": "The author checked the results and adopted all of them (reply to the check sheet: \"확인했고 모두 채택\")."
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "sha256": "eaf49532cc6f2e73fda0d7dc547c909b7db110ca65290b37b7da3c95285a1083",
+ "locked_at": "2026-12-27T08:29:59",
+ "plan": {
+  "study": {
+   "title": "화학 밖 진술 조인과 강한 식별 키에서 본 잔여 계약",
+   "venue": "Information Sciences (Elsevier)",
+   "research_questions": [
+    "RQ1: 한정자가 실제로 다양한 진술 조인에서도 여유 배분은 잔여의 최종 재현율을 낮추는가",
+    "RQ2: 인증이 틀리는 비율은 5% 이하인가",
+    "RQ3: 큰 잔여에서 비용은 블록 내 전수 확인의 절반 이하인가",
+    "RQ4: 한정자는 조인의 재현율에 실제로 기여하는가",
+    "RQ5: 식별 키가 강하면 잔여를 하나도 찾지 않아도 전체 재현율 목표가 채워지는가"
+   ],
+   "synthetic_data": false
+  },
+  "seeds": {
+   "values": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    520
+   ],
+   "chemistry_first": 12,
+   "unit": "seed",
+   "reason": "앞선 실험에 쓰지 않은 시드. 화학은 앞 12개만 쓴다(시드당 두 번의 전체 점수 계산). 시드마다 보정 표본을 200번 다시 뽑은 평균이 관측치 1개다. 예전 시드 17, 23으로 잔여 크기와 실행 시간만 확인했다."
+  },
+  "stats": {
+   "interval": "t95",
+   "paired": true,
+   "test": "paired_t",
+   "alpha": 0.05,
+   "correction": "holm",
+   "correction_reason": "H1~H5 다섯 판정"
+  },
+  "budget": {
+   "per_run_minutes": 0.15,
+   "total_limit_minutes": 60,
+   "hardware": "MacBook Pro(18코어, 128GB)",
+   "tuning_trials_per_method": 0,
+   "tuning_reason": "어떤 방법도 조정하지 않는다.",
+   "tuning_split": "none"
+  },
+  "datasets": [
+   {
+    "name": "statements",
+    "source": "WD50K(100) 진술 31,246개(train, valid, test를 합쳐 중복 제거). 블록 = 관계, 유사도 = 토큰 Jaccard. 변형 5종 균등, 짝 없는 쿼리 비율 .12. natural은 전체, pi00/50/80/90은 잔여 1,000개(짝 있음 820, 없음 180)를 고정하고 정확 식별을 0/1,000/4,000/9,000개 넣은 것",
+    "split": "잔여에서 짝이 있는 100개가 모일 때까지 비복원 무작위 추출해 보정, 나머지는 실행",
+    "leakage_unit": "row",
+    "license": "WD50K 배포 조건을 따름(재배포하지 않음)"
+   },
+   {
+    "name": "chemistry",
+    "source": "BindingDB_Kd.csv 전체 행과 전체 표적, build_mixed 비율 .12. standard_keys = InChIKey와 연결 키, tautomer_key = 여기에 RDKit 호변이성질체 표준형 키를 더한 것. 호변이성질체 변형도 RDKit이 만들었으므로 이 키에 유리하다",
+    "split": "statements와 같음",
+    "leakage_unit": "row",
+    "license": "BindingDB 조건을 따름(재배포하지 않음)"
+   }
+  ],
+  "methods": [
+   {
+    "name": "ahr",
+    "role": "proposed",
+    "source": "본 연구: 잔여만의 최종 재현율(점수 .11 이상이고 순위 K 이내) .95를 인증. K는 무제한, 50, 20, 10, 5, 3, 2, 1 순서로 검정. 무제한에서 실패하면 거부",
+    "components": [
+     "residual_target",
+     "qualifiers",
+     "calibration"
+    ]
+   },
+   {
+    "name": "slack",
+    "role": "baseline",
+    "source": "같은 절차에서 목표만 BaS(arXiv 2603.16153v1) 보조정리 5.1의 환산 목표로 바꿈. BaS 전체의 재현은 아님",
+    "why": "중심 주장의 비교 대상"
+   },
+   {
+    "name": "bargain",
+    "role": "baseline",
+    "source": "같은 성공 정의와 순서에 BARGAIN(arXiv 2509.02896v2) 보조정리 B.1의 검정. 자체 구현",
+    "why": "다른 하한 방식. 판정하지 않고 보고한다"
+   },
+   {
+    "name": "slack_target_ablation",
+    "role": "ablation",
+    "removes": "residual_target",
+    "source": "slack과 같음(잔여 목표를 전체 목표로 되돌린 것)"
+   },
+   {
+    "name": "no_qualifiers",
+    "role": "ablation",
+    "removes": "qualifiers",
+    "source": "식별 키와 유사도에서 한정자를 뺀 같은 연산자"
+   },
+   {
+    "name": "fixed_k",
+    "role": "ablation",
+    "removes": "calibration",
+    "source": "보정 없이 K = 3 또는 무제한으로 확인만 함"
+   },
+   {
+    "name": "exact_only",
+    "role": "simple_baseline",
+    "source": "정확 식별만 하고 잔여는 내보내지 않음",
+    "why": "전체 목표가 잔여를 보지 않고도 채워지는지 보는 기준"
+   },
+   {
+    "name": "full_verify",
+    "role": "simple_baseline",
+    "source": "블록 안에서 점수 .10 이상인 후보를 유사도 순으로 참 대응이 나올 때까지 모두 확인. 비용의 기준",
+    "why": "블록 안에서 할 수 있는 가장 단순한 방법"
+   }
+  ],
+  "metrics": [
+   {
+    "name": "final_residual_recall",
+    "direction": "higher",
+    "primary": true,
+    "expected_sd": 0.02
+   },
+   {
+    "name": "violation_rate",
+    "direction": "lower",
+    "primary": true,
+    "expected_sd": 0.02
+   },
+   {
+    "name": "cost_ratio",
+    "direction": "lower",
+    "primary": false,
+    "expected_sd": 0.05
+   },
+   {
+    "name": "recall_at_3",
+    "direction": "higher",
+    "primary": false,
+    "expected_sd": 0.005
+   },
+   {
+    "name": "overall_final_recall",
+    "direction": "higher",
+    "primary": false,
+    "expected_sd": 0.005
+   }
+  ],
+  "claims": [
+   {
+    "id": "H1",
+    "claim": "정확 비율이 .8인 진술 조인에서 여유 배분은 잔여의 최종 재현율이 .05 이상 낮다",
+    "metric": "final_residual_recall",
+    "compare": [
+     "ahr",
+     "slack"
+    ],
+    "datasets": [
+     "statements"
+    ],
+    "min_effect": 0.05,
+    "min_effect_reason": "앞선 두 확인 실험과 같은 기준",
+    "falsify_if": "pi80의 평균 차이가 .05 미만이거나 보정한 구간이 0을 포함하면 지지되지 않음. natural과 다른 정확 비율은 판정 없이 모두 보고",
+    "expected": "기대(결과 아님): 방향은 목표의 산수에서 따라오며, 크기는 모른다."
+   },
+   {
+    "id": "H2",
+    "claim": "인증했는데 잔여의 최종 재현율이 .95에 못 미치는 비율은 5% 이하다",
+    "metric": "violation_rate",
+    "compare": [
+     "ahr",
+     "full_verify"
+    ],
+    "datasets": [
+     "statements",
+     "chemistry"
+    ],
+    "min_effect": 0.05,
+    "min_effect_reason": "계약이 약속한 유의수준",
+    "falsify_if": "natural, pi80, 화학의 두 작업 가운데 하나라도 시드 평균의 보정한 구간 상한이 .05를 넘으면 지지되지 않음(거부는 위반으로 세지 않되 거부율을 함께 보고)",
+    "expected": "기대(결과 아님): 명제에 따르면 5% 이하"
+   },
+   {
+    "id": "H3",
+    "claim": "전체 진술 조인에서 보정까지 합친 확인 호출은 블록 내 전수 확인의 절반 이하다",
+    "metric": "cost_ratio",
+    "compare": [
+     "ahr",
+     "full_verify"
+    ],
+    "datasets": [
+     "statements"
+    ],
+    "min_effect": 0.5,
+    "min_effect_reason": "앞선 확인 실험과 같은 기준",
+    "falsify_if": "natural의 보정한 구간 상한이 .50을 넘으면 지지되지 않음. 화학과 배치 크기별 비는 판정 없이 보고",
+    "expected": "기대(결과 아님): 정하지 않음"
+   },
+   {
+    "id": "H4",
+    "claim": "한정자를 쓰면 상위 3개만 확인할 때의 재현율이 .02 이상 높다",
+    "metric": "recall_at_3",
+    "compare": [
+     "ahr",
+     "no_qualifiers"
+    ],
+    "datasets": [
+     "statements"
+    ],
+    "min_effect": 0.02,
+    "min_effect_reason": "앞선 실험의 동등 범위",
+    "falsify_if": "natural의 평균 차이가 .02 미만이거나 보정한 구간이 0을 포함하면 지지되지 않음",
+    "expected": "기대(결과 아님): 정하지 않음"
+   },
+   {
+    "id": "H5",
+    "claim": "호변이성질체 키까지 쓰면 잔여를 하나도 내보내지 않아도 전체 재현율이 .95를 넘는다",
+    "metric": "overall_final_recall",
+    "compare": [
+     "exact_only",
+     "ahr"
+    ],
+    "datasets": [
+     "chemistry"
+    ],
+    "min_effect": 0.95,
+    "min_effect_reason": "전체 재현율 목표값",
+    "falsify_if": "tautomer_key 작업에서 exact_only의 전체 재현율의 보정한 구간 하한이 .95 이하면 지지되지 않음",
+    "expected": "기대(결과 아님): 더 작은 표본의 예전 시드에서 .98대였으므로 지지될 것으로 본다. 확인용 판정이다."
+   }
+  ],
+  "stop_rules": {
+   "rules": [
+    "엔진 대조가 하나라도 어긋나면 판정하지 않는다.",
+    "버그를 고치면 영향받는 실행 전부를 같은 시드로 다시 돌리고 고치기 전 결과도 보관한다.",
+    "중간 결과를 보고 시드나 기준을 바꾸지 않는다. 바꾸면 relock --reason으로 남기고 원고 한계에 쓴다."
+   ]
+  }
+ }
+}

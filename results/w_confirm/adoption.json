@@ -1,0 +1,19 @@
+{
+ "experiment": "w_confirm",
+ "supported": [
+  "H1",
+  "H2",
+  "H4",
+  "H5"
+ ],
+ "not_supported": [
+  "H3"
+ ],
+ "date": "2026-12-27",
+ "basis": "사용자가 '묻지말고 계속 진행'으로 리뷰 반영을 맡긴 범위 안에서 작업자(Claude)가 채택했다. 사용자가 되돌릴 수 있다. 지지되지 않은 H3도 원고에 그대로 쓴다.",
+ "check": "H1, H4, H5의 평균을 결과 파일에서 따로 계산해 판정값과 같음을 확인했다.",
+ "author_confirmation": {
+  "date": "2026-12-27",
+  "statement": "The author checked the results and adopted all of them (reply to the check sheet: \"확인했고 모두 채택\")."
+ }
+}

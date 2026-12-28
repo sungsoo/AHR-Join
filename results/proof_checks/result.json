@@ -1,0 +1,52 @@
+{
+ "alpha": 0.05,
+ "condition": {
+  "0.8": {
+   "n_checked": 19987,
+   "violations": 0
+  },
+  "0.9": {
+   "n_checked": 19972,
+   "violations": 0
+  },
+  "0.95": {
+   "n_checked": 19942,
+   "violations": 0
+  },
+  "0.99": {
+   "n_checked": 19702,
+   "violations": 0
+  }
+ },
+ "worst": {
+  "60": {
+   "c": 0,
+   "max_probability": 0.0460467587274853,
+   "at_population": 192579
+  },
+  "100": {
+   "c": 1,
+   "max_probability": 0.03704720221125437,
+   "at_population": 198118
+  },
+  "150": {
+   "c": 2,
+   "max_probability": 0.018122737982961344,
+   "at_population": 198118
+  },
+  "200": {
+   "c": 4,
+   "max_probability": 0.026391101778709024,
+   "at_population": 198118
+  },
+  "400": {
+   "c": 12,
+   "max_probability": 0.03536767328195898,
+   "at_population": 198118
+  }
+ },
+ "tail": {
+  "combinations": 2447093,
+  "violations": 0
+ }
+}

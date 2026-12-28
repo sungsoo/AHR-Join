@@ -1,0 +1,11 @@
+{
+ "experiment": "q_confirm",
+ "plan_sha256": "611b1543a3d853fb17788e180cb32de5fe06f90b5224c56302657d1dd74c82b9",
+ "date": "2026-12-28",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "H2 to H5 are supported, H1 is not: in one of the four cases with only 100 runs (DBLP-Scholar, further key, embedding) 6 runs fell short, one more than allowed. The exact probability of Proposition 4 is 2.7% there; 2,000 further samples made after the verdict (more.json, seed 1902) gave 2.5%. Before the first locked run a typing error in the description of the exploration (.45 instead of .47) was corrected and the plan locked again.",
+ "author_confirmation": {
+  "date": "2026-12-28",
+  "statement": "The author checked experiment 16, with its first hypothesis not supported, and the later descriptive runs (2,000 further samples per case, oracle errors, engine check) and adopted the outcome (reply to the check sheets of experiments 12 to 16: \"확인했고 모두 채택\")."
+ }
+}

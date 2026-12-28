@@ -1,0 +1,1666 @@
+{
+ "status": "descriptive, asked for in review",
+ "n": 100,
+ "reps": 200,
+ "per_seed": {
+  "statements": [
+   {
+    "mean_block": 110.58856238914721,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9916690919674039,
+      "below": 0.025,
+      "wrong_links": 0.0,
+      "no_limit": 0.66,
+      "calls": 431300.635,
+      "limits": {
+       "0": 132,
+       "20": 5,
+       "50": 63
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9928029685681026,
+      "below": 0.005,
+      "wrong_links": 0.02446776995653315,
+      "no_limit": 0.91,
+      "calls": 447187.1,
+      "limits": {
+       "0": 182,
+       "20": 1,
+       "50": 17
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9574220023282888,
+      "below": 0.025,
+      "wrong_links": 0.11404333373467672,
+      "no_limit": 0.955,
+      "calls": 228570.71,
+      "limits": {
+       "0": 191,
+       "50": 9
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.862413562281723,
+      "below": 1.0,
+      "wrong_links": 0.22789095614054425,
+      "no_limit": 0.225,
+      "calls": 103124.75,
+      "limits": {
+       "0": 45,
+       "20": 3,
+       "50": 152
+      }
+     }
+    ]
+   },
+   {
+    "mean_block": 112.19034022165224,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9922649497265832,
+      "below": 0.02,
+      "wrong_links": 0.0,
+      "no_limit": 0.68,
+      "calls": 406432.87,
+      "limits": {
+       "0": 136,
+       "20": 4,
+       "50": 60
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9930725583583231,
+      "below": 0.0,
+      "wrong_links": 0.023004267909574896,
+      "no_limit": 0.91,
+      "calls": 415956.545,
+      "limits": {
+       "0": 182,
+       "50": 18
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9579908273064032,
+      "below": 0.02,
+      "wrong_links": 0.11219150148989965,
+      "no_limit": 0.97,
+      "calls": 222888.28,
+      "limits": {
+       "0": 194,
+       "50": 6
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.8641970953136944,
+      "below": 1.0,
+      "wrong_links": 0.22659140863645674,
+      "no_limit": 0.205,
+      "calls": 101649.375,
+      "limits": {
+       "0": 41,
+       "20": 4,
+       "50": 155
+      }
+     }
+    ]
+   },
+   {
+    "mean_block": 107.82723469731211,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9905086372360844,
+      "below": 0.04,
+      "wrong_links": 0.0,
+      "no_limit": 0.59,
+      "calls": 384618.065,
+      "limits": {
+       "0": 118,
+       "20": 8,
+       "50": 74
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9916288605827952,
+      "below": 0.01,
+      "wrong_links": 0.022085820814323757,
+      "no_limit": 0.83,
+      "calls": 402413.04,
+      "limits": {
+       "0": 166,
+       "20": 2,
+       "50": 32
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9593750363520037,
+      "below": 0.0,
+      "wrong_links": 0.10999172066646923,
+      "no_limit": 0.96,
+      "calls": 220410.095,
+      "limits": {
+       "0": 192,
+       "50": 8
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.8671497120921304,
+      "below": 1.0,
+      "wrong_links": 0.2210190067498985,
+      "no_limit": 0.205,
+      "calls": 100179.215,
+      "limits": {
+       "0": 41,
+       "20": 7,
+       "50": 152
+      }
+     }
+    ]
+   },
+   {
+    "mean_block": 112.01262626262626,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9914462101967271,
+      "below": 0.025,
+      "wrong_links": 0.0,
+      "no_limit": 0.655,
+      "calls": 418404.315,
+      "limits": {
+       "0": 131,
+       "20": 5,
+       "50": 64
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9920298930702428,
+      "below": 0.005,
+      "wrong_links": 0.02371910252609747,
+      "no_limit": 0.875,
+      "calls": 425917.14,
+      "limits": {
+       "0": 175,
+       "20": 1,
+       "50": 24
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.957446387428369,
+      "below": 0.045,
+      "wrong_links": 0.11360124189043468,
+      "no_limit": 0.945,
+      "calls": 224792.79,
+      "limits": {
+       "0": 189,
+       "50": 11
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.8638187511076978,
+      "below": 1.0,
+      "wrong_links": 0.2280360217761022,
+      "no_limit": 0.205,
+      "calls": 101583.75,
+      "limits": {
+       "0": 41,
+       "20": 2,
+       "50": 157
+      }
+     }
+    ]
+   },
+   {
+    "mean_block": 110.50159835870032,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9910409309326695,
+      "below": 0.035,
+      "wrong_links": 0.0,
+      "no_limit": 0.65,
+      "calls": 418865.355,
+      "limits": {
+       "0": 130,
+       "20": 7,
+       "50": 63
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9923525154865976,
+      "below": 0.0,
+      "wrong_links": 0.023419574472847326,
+      "no_limit": 0.88,
+      "calls": 429721.615,
+      "limits": {
+       "0": 176,
+       "50": 24
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9572491750130261,
+      "below": 0.03,
+      "wrong_links": 0.11209976079635542,
+      "no_limit": 0.95,
+      "calls": 225925.59,
+      "limits": {
+       "0": 190,
+       "50": 10
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.8625968274185144,
+      "below": 1.0,
+      "wrong_links": 0.22653590390689574,
+      "no_limit": 0.255,
+      "calls": 102961.28,
+      "limits": {
+       "0": 51,
+       "20": 5,
+       "50": 144
+      }
+     }
+    ]
+   },
+   {
+    "mean_block": 108.95296661061734,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9906387434554973,
+      "below": 0.02,
+      "wrong_links": 0.0,
+      "no_limit": 0.615,
+      "calls": 393345.425,
+      "limits": {
+       "0": 123,
+       "20": 4,
+       "50": 73
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9912399650959861,
+      "below": 0.01,
+      "wrong_links": 0.022334832893255517,
+      "no_limit": 0.845,
+      "calls": 405338.525,
+      "limits": {
+       "0": 169,
+       "20": 2,
+       "50": 29
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9574237929028504,
+      "below": 0.03,
+      "wrong_links": 0.11196539668797609,
+      "no_limit": 0.965,
+      "calls": 224358.73,
+      "limits": {
+       "0": 193,
+       "50": 7
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.8625456660849332,
+      "below": 1.0,
+      "wrong_links": 0.22625187328836752,
+      "no_limit": 0.16,
+      "calls": 102271.275,
+      "limits": {
+       "0": 32,
+       "20": 4,
+       "50": 164
+      }
+     }
+    ]
+   },
+   {
+    "mean_block": 109.51582671894425,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9916324227341127,
+      "below": 0.015,
+      "wrong_links": 0.0,
+      "no_limit": 0.67,
+      "calls": 414915.405,
+      "limits": {
+       "0": 134,
+       "20": 3,
+       "50": 63
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9920039935177682,
+      "below": 0.005,
+      "wrong_links": 0.02285924783400609,
+      "no_limit": 0.89,
+      "calls": 420726.76,
+      "limits": {
+       "0": 178,
+       "20": 1,
+       "50": 21
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9560061928463942,
+      "below": 0.045,
+      "wrong_links": 0.11148939799653482,
+      "no_limit": 0.955,
+      "calls": 224389.975,
+      "limits": {
+       "0": 191,
+       "50": 9
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.8605466489176987,
+      "below": 1.0,
+      "wrong_links": 0.22638998277202613,
+      "no_limit": 0.185,
+      "calls": 102524.785,
+      "limits": {
+       "0": 37,
+       "20": 4,
+       "50": 159
+      }
+     }
+    ]
+   },
+   {
+    "mean_block": 110.20853993164204,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9918093841642229,
+      "below": 0.035,
+      "wrong_links": 0.0,
+      "no_limit": 0.645,
+      "calls": 408394.87,
+      "limits": {
+       "0": 129,
+       "20": 7,
+       "50": 64
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9921046920821115,
+      "below": 0.0,
+      "wrong_links": 0.02271484796907163,
+      "no_limit": 0.84,
+      "calls": 411336.96,
+      "limits": {
+       "0": 168,
+       "50": 32
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9589862170087976,
+      "below": 0.01,
+      "wrong_links": 0.11259852104078348,
+      "no_limit": 0.935,
+      "calls": 224484.625,
+      "limits": {
+       "0": 187,
+       "50": 13
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.8661847507331379,
+      "below": 1.0,
+      "wrong_links": 0.22719257514520186,
+      "no_limit": 0.18,
+      "calls": 102558.015,
+      "limits": {
+       "0": 36,
+       "20": 4,
+       "50": 160
+      }
+     }
+    ]
+   }
+  ],
+  "A": [
+   {
+    "mean_block": 130.48839556004037,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.988794642857143,
+      "below": 0.0,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 19154.07,
+      "limits": {
+       "5": 6,
+       "10": 72,
+       "20": 89,
+       "50": 33
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9980892857142857,
+      "below": 0.0,
+      "wrong_links": 0.08707258945595509,
+      "no_limit": 0.975,
+      "calls": 54825.845,
+      "limits": {
+       "0": 195,
+       "50": 5
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9827678571428571,
+      "below": 0.0,
+      "wrong_links": 0.36657490696733885,
+      "no_limit": 1.0,
+      "calls": 33029.425,
+      "limits": {
+       "0": 200
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9193928571428571,
+      "below": 0.995,
+      "wrong_links": 0.4752176333961032,
+      "no_limit": 0.84,
+      "calls": 10323.355,
+      "limits": {
+       "0": 168,
+       "50": 32
+      }
+     }
+    ],
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 0.5,
+      "top3": 0.5
+     },
+     "tautomer": {
+      "partners": 557,
+      "undecidable": 28,
+      "top0": 1.0,
+      "top10": 0.9820466786355476,
+      "top3": 0.9120287253141831
+     }
+    }
+   },
+   {
+    "mean_block": 128.81409001956948,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9871331058020479,
+      "below": 0.02,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 20170.6,
+      "limits": {
+       "3": 1,
+       "5": 10,
+       "10": 41,
+       "20": 96,
+       "50": 52
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9979863481228669,
+      "below": 0.0,
+      "wrong_links": 0.08316529200953628,
+      "no_limit": 0.965,
+      "calls": 54129.025,
+      "limits": {
+       "0": 193,
+       "50": 7
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9815529010238909,
+      "below": 0.0,
+      "wrong_links": 0.35618973287151234,
+      "no_limit": 1.0,
+      "calls": 33091.18,
+      "limits": {
+       "0": 200
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9178668941979522,
+      "below": 1.0,
+      "wrong_links": 0.4681454935158431,
+      "no_limit": 0.895,
+      "calls": 10517.035,
+      "limits": {
+       "0": 179,
+       "50": 21
+      }
+     }
+    ],
+    "families": {
+     "charge": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "tautomer": {
+      "partners": 584,
+      "undecidable": 27,
+      "top0": 1.0,
+      "top10": 0.9726027397260274,
+      "top3": 0.922945205479452
+     }
+    }
+   },
+   {
+    "mean_block": 129.29032258064515,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9887830687830688,
+      "below": 0.005,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 19676.655,
+      "limits": {
+       "3": 1,
+       "5": 9,
+       "10": 60,
+       "20": 101,
+       "50": 29
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9981834215167547,
+      "below": 0.0,
+      "wrong_links": 0.0894784727317057,
+      "no_limit": 0.975,
+      "calls": 56372.865,
+      "limits": {
+       "0": 195,
+       "20": 1,
+       "50": 4
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9820987654320987,
+      "below": 0.0,
+      "wrong_links": 0.37367407411687,
+      "no_limit": 1.0,
+      "calls": 34179.73,
+      "limits": {
+       "0": 200
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9185978835978835,
+      "below": 1.0,
+      "wrong_links": 0.48553131780137404,
+      "no_limit": 0.875,
+      "calls": 10869.265,
+      "limits": {
+       "0": 175,
+       "50": 25
+      }
+     }
+    ],
+    "families": {
+     "tautomer": {
+      "partners": 567,
+      "undecidable": 29,
+      "top0": 1.0,
+      "top10": 0.9788359788359788,
+      "top3": 0.9241622574955908
+     }
+    }
+   },
+   {
+    "mean_block": 129.95928500496524,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9894434782608695,
+      "below": 0.0,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 19750.53,
+      "limits": {
+       "5": 5,
+       "10": 61,
+       "20": 87,
+       "50": 47
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9981217391304349,
+      "below": 0.0,
+      "wrong_links": 0.08547868617280253,
+      "no_limit": 0.98,
+      "calls": 54522.68,
+      "limits": {
+       "0": 196,
+       "50": 4
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9818695652173912,
+      "below": 0.0,
+      "wrong_links": 0.3617284177676773,
+      "no_limit": 1.0,
+      "calls": 33049.605,
+      "limits": {
+       "0": 200
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9199739130434782,
+      "below": 1.0,
+      "wrong_links": 0.47011587658543974,
+      "no_limit": 0.845,
+      "calls": 10442.695,
+      "limits": {
+       "0": 169,
+       "50": 31
+      }
+     }
+    ],
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 3,
+      "undecidable": 3,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.3333333333333333
+     },
+     "tautomer": {
+      "partners": 571,
+      "undecidable": 27,
+      "top0": 1.0,
+      "top10": 0.978984238178634,
+      "top3": 0.9316987740805605
+     }
+    }
+   },
+   {
+    "mean_block": 130.53187250996015,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9888917089678512,
+      "below": 0.0,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 17632.76,
+      "limits": {
+       "5": 11,
+       "10": 68,
+       "20": 95,
+       "50": 26
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9983840947546532,
+      "below": 0.0,
+      "wrong_links": 0.07873701447530138,
+      "no_limit": 0.95,
+      "calls": 51454.235,
+      "limits": {
+       "0": 190,
+       "50": 10
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9819796954314721,
+      "below": 0.0,
+      "wrong_links": 0.3448689946225519,
+      "no_limit": 1.0,
+      "calls": 31475.84,
+      "limits": {
+       "0": 200
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9203637901861252,
+      "below": 1.0,
+      "wrong_links": 0.452516493040206,
+      "no_limit": 0.82,
+      "calls": 10030.75,
+      "limits": {
+       "0": 164,
+       "50": 36
+      }
+     }
+    ],
+    "families": {
+     "stereo_loss": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.0
+     },
+     "tautomer": {
+      "partners": 590,
+      "undecidable": 33,
+      "top0": 1.0,
+      "top10": 0.9813559322033898,
+      "top3": 0.9186440677966101
+     }
+    }
+   },
+   {
+    "mean_block": 131.33870967741936,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9901282051282052,
+      "below": 0.01,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 18026.975,
+      "limits": {
+       "5": 2,
+       "10": 64,
+       "20": 103,
+       "50": 31
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9981452991452991,
+      "below": 0.0,
+      "wrong_links": 0.07912630122753232,
+      "no_limit": 0.985,
+      "calls": 51800.175,
+      "limits": {
+       "0": 197,
+       "50": 3
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9821282051282051,
+      "below": 0.0,
+      "wrong_links": 0.3434611465604198,
+      "no_limit": 1.0,
+      "calls": 31192.17,
+      "limits": {
+       "0": 200
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9164102564102566,
+      "below": 1.0,
+      "wrong_links": 0.4544934309639194,
+      "no_limit": 0.82,
+      "calls": 9993.455,
+      "limits": {
+       "0": 164,
+       "50": 36
+      }
+     }
+    ],
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "tautomer": {
+      "partners": 584,
+      "undecidable": 31,
+      "top0": 1.0,
+      "top10": 0.9794520547945206,
+      "top3": 0.9126712328767124
+     }
+    }
+   },
+   {
+    "mean_block": 127.86073500967117,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.989219798657718,
+      "below": 0.01,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 20734.45,
+      "limits": {
+       "5": 2,
+       "10": 49,
+       "20": 91,
+       "50": 58
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9979949664429529,
+      "below": 0.0,
+      "wrong_links": 0.08349034493516802,
+      "no_limit": 0.975,
+      "calls": 54871.195,
+      "limits": {
+       "0": 195,
+       "50": 5
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.980998322147651,
+      "below": 0.0,
+      "wrong_links": 0.35546229900104565,
+      "no_limit": 1.0,
+      "calls": 33271.32,
+      "limits": {
+       "0": 200
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9143708053691274,
+      "below": 1.0,
+      "wrong_links": 0.46736600121699096,
+      "no_limit": 0.84,
+      "calls": 10619.06,
+      "limits": {
+       "0": 168,
+       "50": 32
+      }
+     }
+    ],
+    "families": {
+     "stereo_loss": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 0.0,
+      "top3": 0.0
+     },
+     "tautomer": {
+      "partners": 595,
+      "undecidable": 26,
+      "top0": 1.0,
+      "top10": 0.9764705882352941,
+      "top3": 0.9142857142857143
+     }
+    }
+   },
+   {
+    "mean_block": 126.69839773798303,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9895911413969336,
+      "below": 0.005,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 17623.98,
+      "limits": {
+       "3": 1,
+       "5": 14,
+       "10": 93,
+       "20": 87,
+       "50": 5
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9982027257240205,
+      "below": 0.0,
+      "wrong_links": 0.08872796367948604,
+      "no_limit": 0.975,
+      "calls": 58512.575,
+      "limits": {
+       "0": 195,
+       "50": 5
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9834667802385009,
+      "below": 0.0,
+      "wrong_links": 0.37288909054668223,
+      "no_limit": 1.0,
+      "calls": 35634.1,
+      "limits": {
+       "0": 200
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9238074957410564,
+      "below": 1.0,
+      "wrong_links": 0.48299104903552775,
+      "no_limit": 0.805,
+      "calls": 11210.24,
+      "limits": {
+       "0": 161,
+       "50": 39
+      }
+     }
+    ],
+    "families": {
+     "tautomer": {
+      "partners": 587,
+      "undecidable": 17,
+      "top0": 1.0,
+      "top10": 0.9846678023850085,
+      "top3": 0.9335604770017035
+     }
+    }
+   }
+  ],
+  "B": [
+   {
+    "mean_block": 40.366336633663366,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9910518731988472,
+      "below": 0.01,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 4911.705,
+      "limits": {
+       "2": 2,
+       "3": 37,
+       "5": 119,
+       "10": 42
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9979394812680116,
+      "below": 0.0,
+      "wrong_links": 0.022684188087356328,
+      "no_limit": 0.0,
+      "calls": 8847.27,
+      "limits": {
+       "3": 2,
+       "5": 19,
+       "10": 43,
+       "20": 26,
+       "50": 110
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9874351585014409,
+      "below": 0.0,
+      "wrong_links": 0.20591625646795386,
+      "no_limit": 0.03,
+      "calls": 9567.83,
+      "limits": {
+       "0": 6,
+       "50": 194
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9394956772334294,
+      "below": 0.745,
+      "wrong_links": 0.42473185133469005,
+      "no_limit": 0.0,
+      "calls": 5498.65,
+      "limits": {
+       "50": 200
+      }
+     }
+    ],
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "tautomer": {
+      "partners": 346,
+      "undecidable": 11,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.9739884393063584
+     }
+    }
+   },
+   {
+    "mean_block": 39.61702127659574,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9887172011661808,
+      "below": 0.005,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 4764.405,
+      "limits": {
+       "1": 1,
+       "2": 45,
+       "3": 27,
+       "5": 90,
+       "10": 37
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9965597667638483,
+      "below": 0.0,
+      "wrong_links": 0.022390562944440147,
+      "no_limit": 0.0,
+      "calls": 8679.005,
+      "limits": {
+       "2": 8,
+       "3": 5,
+       "5": 13,
+       "10": 25,
+       "20": 52,
+       "50": 97
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9882069970845478,
+      "below": 0.0,
+      "wrong_links": 0.20889135448188512,
+      "no_limit": 0.02,
+      "calls": 9621.185,
+      "limits": {
+       "0": 4,
+       "50": 196
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9431924198250727,
+      "below": 0.65,
+      "wrong_links": 0.4303569916150471,
+      "no_limit": 0.0,
+      "calls": 5523.755,
+      "limits": {
+       "50": 200
+      }
+     }
+    ],
+    "families": {
+     "tautomer": {
+      "partners": 343,
+      "undecidable": 9,
+      "top0": 1.0,
+      "top10": 0.9970845481049563,
+      "top3": 0.9795918367346939
+     }
+    }
+   },
+   {
+    "mean_block": 40.267716535433074,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9888505747126436,
+      "below": 0.01,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 5701.715,
+      "limits": {
+       "1": 2,
+       "2": 36,
+       "3": 8,
+       "5": 63,
+       "10": 58,
+       "20": 33
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.996867816091954,
+      "below": 0.0,
+      "wrong_links": 0.023748109172526042,
+      "no_limit": 0.0,
+      "calls": 9384.78,
+      "limits": {
+       "2": 3,
+       "5": 9,
+       "10": 25,
+       "20": 71,
+       "50": 92
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.988405172413793,
+      "below": 0.0,
+      "wrong_links": 0.21991745320063902,
+      "no_limit": 0.025,
+      "calls": 10247.86,
+      "limits": {
+       "0": 5,
+       "50": 195
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9404454022988505,
+      "below": 0.77,
+      "wrong_links": 0.44574385179206766,
+      "no_limit": 0.005,
+      "calls": 5849.615,
+      "limits": {
+       "0": 1,
+       "50": 199
+      }
+     }
+    ],
+    "families": {
+     "tautomer": {
+      "partners": 348,
+      "undecidable": 6,
+      "top0": 1.0,
+      "top10": 0.9913793103448276,
+      "top3": 0.9770114942528736
+     }
+    }
+   },
+   {
+    "mean_block": 39.12089552238806,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9913662790697676,
+      "below": 0.0,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 5063.085,
+      "limits": {
+       "1": 14,
+       "2": 114,
+       "3": 72
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9982703488372092,
+      "below": 0.0,
+      "wrong_links": 0.02911729572480451,
+      "no_limit": 0.0,
+      "calls": 10653.605,
+      "limits": {
+       "1": 2,
+       "2": 7,
+       "3": 8,
+       "5": 14,
+       "10": 10,
+       "20": 51,
+       "50": 108
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9896511627906978,
+      "below": 0.0,
+      "wrong_links": 0.24200492086903325,
+      "no_limit": 0.02,
+      "calls": 11510.77,
+      "limits": {
+       "0": 4,
+       "50": 196
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9479651162790698,
+      "below": 0.57,
+      "wrong_links": 0.4740403124153987,
+      "no_limit": 0.01,
+      "calls": 6494.745,
+      "limits": {
+       "0": 2,
+       "50": 198
+      }
+     }
+    ],
+    "families": {
+     "tautomer": {
+      "partners": 344,
+      "undecidable": 5,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.997093023255814
+     }
+    }
+   },
+   {
+    "mean_block": 38.93471337579618,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9903810975609757,
+      "below": 0.0,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 4929.225,
+      "limits": {
+       "2": 66,
+       "3": 92,
+       "5": 42
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9978353658536585,
+      "below": 0.0,
+      "wrong_links": 0.024792719436464074,
+      "no_limit": 0.005,
+      "calls": 9149.225,
+      "limits": {
+       "0": 1,
+       "2": 3,
+       "3": 9,
+       "5": 17,
+       "10": 33,
+       "20": 52,
+       "50": 85
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9895579268292682,
+      "below": 0.0,
+      "wrong_links": 0.23286485588744046,
+      "no_limit": 0.025,
+      "calls": 10466.975,
+      "limits": {
+       "0": 5,
+       "50": 195
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.944481707317073,
+      "below": 0.66,
+      "wrong_links": 0.46418638822658836,
+      "no_limit": 0.01,
+      "calls": 5977.275,
+      "limits": {
+       "0": 2,
+       "50": 198
+      }
+     }
+    ],
+    "families": {
+     "tautomer": {
+      "partners": 328,
+      "undecidable": 6,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.9908536585365854
+     }
+    }
+   },
+   {
+    "mean_block": 39.099673202614376,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9892434210526315,
+      "below": 0.0,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 5766.63,
+      "limits": {
+       "2": 13,
+       "3": 66,
+       "5": 82,
+       "10": 39
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9982894736842105,
+      "below": 0.0,
+      "wrong_links": 0.032490139379847995,
+      "no_limit": 0.0,
+      "calls": 10680.325,
+      "limits": {
+       "3": 2,
+       "5": 7,
+       "10": 22,
+       "20": 50,
+       "50": 119
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.987549342105263,
+      "below": 0.0,
+      "wrong_links": 0.2525434743685446,
+      "no_limit": 0.01,
+      "calls": 10819.915,
+      "limits": {
+       "0": 2,
+       "50": 198
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.942138157894737,
+      "below": 0.685,
+      "wrong_links": 0.4905191594740448,
+      "no_limit": 0.0,
+      "calls": 6103.155,
+      "limits": {
+       "50": 200
+      }
+     }
+    ],
+    "families": {
+     "tautomer": {
+      "partners": 304,
+      "undecidable": 6,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.9802631578947368
+     }
+    }
+   },
+   {
+    "mean_block": 38.48067226890756,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9902325581395348,
+      "below": 0.0,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 6208.495,
+      "limits": {
+       "2": 40,
+       "3": 43,
+       "10": 93,
+       "20": 24
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9978405315614619,
+      "below": 0.0,
+      "wrong_links": 0.03275987926280146,
+      "no_limit": 0.0,
+      "calls": 10477.23,
+      "limits": {
+       "2": 1,
+       "3": 3,
+       "10": 19,
+       "20": 54,
+       "50": 123
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9876910299003322,
+      "below": 0.0,
+      "wrong_links": 0.24807903224579037,
+      "no_limit": 0.02,
+      "calls": 10455.87,
+      "limits": {
+       "0": 4,
+       "50": 196
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9422757475083057,
+      "below": 0.685,
+      "wrong_links": 0.48267706882635897,
+      "no_limit": 0.01,
+      "calls": 5883.75,
+      "limits": {
+       "0": 2,
+       "50": 198
+      }
+     }
+    ],
+    "families": {
+     "tautomer": {
+      "partners": 301,
+      "undecidable": 8,
+      "top0": 1.0,
+      "top10": 0.9933554817275747,
+      "top3": 0.9833887043189369
+     }
+    }
+   },
+   {
+    "mean_block": 39.12519561815336,
+    "rows": [
+     {
+      "error": 0.0,
+      "certified_rate": 1.0,
+      "recall": 0.9892469879518073,
+      "below": 0.0,
+      "wrong_links": 0.0,
+      "no_limit": 0.0,
+      "calls": 6120.04,
+      "limits": {
+       "2": 5,
+       "3": 17,
+       "5": 87,
+       "10": 69,
+       "20": 22
+      }
+     },
+     {
+      "error": 0.001,
+      "certified_rate": 1.0,
+      "recall": 0.9975903614457832,
+      "below": 0.0,
+      "wrong_links": 0.02922637606261933,
+      "no_limit": 0.005,
+      "calls": 10411.445,
+      "limits": {
+       "0": 1,
+       "3": 2,
+       "5": 6,
+       "10": 20,
+       "20": 63,
+       "50": 108
+      }
+     },
+     {
+      "error": 0.01,
+      "certified_rate": 1.0,
+      "recall": 0.9874698795180723,
+      "below": 0.0,
+      "wrong_links": 0.23887387568548837,
+      "no_limit": 0.02,
+      "calls": 10787.24,
+      "limits": {
+       "0": 4,
+       "50": 196
+      }
+     },
+     {
+      "error": 0.05,
+      "certified_rate": 1.0,
+      "recall": 0.9387198795180722,
+      "below": 0.83,
+      "wrong_links": 0.4719990115156944,
+      "no_limit": 0.01,
+      "calls": 6162.655,
+      "limits": {
+       "0": 2,
+       "50": 198
+      }
+     }
+    ],
+    "families": {
+     "tautomer": {
+      "partners": 332,
+      "undecidable": 11,
+      "top0": 1.0,
+      "top10": 0.9939759036144579,
+      "top3": 0.9668674698795181
+     }
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "sha256": "ea84ea06e13e8a68faf61b7e20198996931eb6fbd9a5d78ed479fb3ca359b441",
+ "locked_at": "2026-12-27T14:17:50",
+ "plan": {
+  "study": {
+   "title": "A higher overall target instead of a target on the residual",
+   "venue": "Information Sciences (Elsevier)",
+   "research_questions": [
+    "RQ1: Can a user get the recall of a residual target by simply requesting a higher overall target?",
+    "RQ2: What does an existing method cost on the whole result if the overall target is converted with the true numbers of partners?"
+   ],
+   "synthetic_data": false
+  },
+  "seeds": {
+   "values": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020
+   ],
+   "full_first": 8,
+   "unit": "seed",
+   "reason": "Not used before. The mean over the calibration samples of a seed is one observation. A pilot on the old seeds 17, 29 and 43 and a reviewer's run of SUPG on the seeds 301 to 308 were known when this plan was written: the expected directions are not blind."
+  },
+  "stats": {
+   "interval": "t95",
+   "paired": true,
+   "test": "paired_t",
+   "alpha": 0.05,
+   "correction": "holm",
+   "correction_reason": "three hypotheses, H1 to H3"
+  },
+  "budget": {
+   "per_run_minutes": 0.2,
+   "total_limit_minutes": 60,
+   "hardware": "MacBook Pro (18 cores, 128 GB)",
+   "tuning_trials_per_method": 0,
+   "tuning_reason": "No method is tuned. The overall targets .95, .97, .98 and .99 are all reported.",
+   "tuning_split": "none"
+  },
+  "datasets": [
+   {
+    "name": "statements",
+    "source": "WD50K(100), generator of w_confirm. natural = all; pi80 and pi90 = residual of 1,000 with 4,000 or 9,000 exact queries added, as in r_confirm.",
+    "split": "simple random sample from the residual until n = max(100, ceil(residual/40)) partners are found; the rest is executed",
+    "leakage_unit": "row",
+    "license": "terms of the WD50K distribution; not redistributed"
+   },
+   {
+    "name": "chemistry",
+    "source": "BindingDB_Kd.csv, workloads A and B, and all records (first 8 seeds, descriptive), standard keys, as in r_confirm",
+    "split": "as for statements",
+    "leakage_unit": "row",
+    "license": "terms of BindingDB; not redistributed"
+   },
+   {
+    "name": "natural_pairs",
+    "source": "DBLP-ACM, DBLP-Scholar, Amazon-Google, Abt-Buy as in n_confirm; fixed records, 2,000 samples, descriptive",
+    "split": "as for statements",
+    "leakage_unit": "row",
+    "license": "no terms found; not redistributed"
+   }
+  ],
+  "methods": [
+   {
+    "name": "residual",
+    "role": "proposed",
+    "source": "AHR-Join, target .95 on the residual",
+    "components": [
+     "residual_target"
+    ]
+   },
+   {
+    "name": "overall98",
+    "role": "simple_baseline",
+    "source": "same sample, test and limits with the residual recall that an overall target of .98 permits",
+    "why": "the obvious alternative: ask for more overall. Targets .95, .97 and .99 are run and reported as well."
+   },
+   {
+    "name": "overall99",
+    "role": "ablation",
+    "removes": "residual_target",
+    "source": "as overall98 with an overall target of .99"
+   },
+   {
+    "name": "supg_whole",
+    "role": "baseline",
+    "source": "SUPG (PVLDB 2020), formulas of the paper, similarity as proxy, on exact links and residual pairs together, labels = calibration calls of AHR-Join, target converted with the true numbers of partners. The public-code conventions and the rank proxy are run and reported as well.",
+    "why": "published method with a recall guarantee; the conversion favours it because no user knows the numbers"
+   }
+  ],
+  "metrics": [
+   {
+    "name": "delivered_residual_recall",
+    "direction": "higher",
+    "primary": true,
+    "expected_sd": 0.01
+   },
+   {
+    "name": "calls_relative_to_ahr",
+    "direction": "lower",
+    "primary": true,
+    "expected_sd": 0.1
+   }
+  ],
+  "claims": [
+   {
+    "id": "H1",
+    "claim": "Where keys resolve little (all statements), an overall target of .99 costs at least 1.25 times the calls of AHR-Join",
+    "metric": "calls_relative_to_ahr",
+    "compare": [
+     "residual",
+     "overall99"
+    ],
+    "datasets": [
+     "statements"
+    ],
+    "min_effect": 1.25,
+    "min_effect_reason": "a quarter more calls is a cost that a user would notice",
+    "falsify_if": "the lower adjusted limit of the mean ratio in natural is below 1.25",
+    "expected": "Expected (not a result): about 2.5"
+   },
+   {
+    "id": "H2",
+    "claim": "Where keys resolve much (statements with 9,000 exact queries), an overall target of .98 delivers at least .05 less residual recall than AHR-Join",
+    "metric": "delivered_residual_recall",
+    "compare": [
+     "residual",
+     "overall98"
+    ],
+    "datasets": [
+     "statements"
+    ],
+    "min_effect": 0.05,
+    "min_effect_reason": "criterion of the earlier plans",
+    "falsify_if": "the lower adjusted limit of the mean difference in pi90 is below .05",
+    "expected": "Expected (not a result): about .10, all of it among undecidable queries"
+   },
+   {
+    "id": "H3",
+    "claim": "On chemistry A and B, SUPG on the whole result with the converted target costs at least 1.25 times the calls of AHR-Join",
+    "metric": "calls_relative_to_ahr",
+    "compare": [
+     "residual",
+     "supg_whole"
+    ],
+    "datasets": [
+     "chemistry"
+    ],
+    "min_effect": 1.25,
+    "min_effect_reason": "as for H1",
+    "falsify_if": "the lower adjusted limit of the mean ratio is below 1.25 on A or on B",
+    "expected": "Expected (not a result): about 1.8 on A and 1.4 on B; with the rank proxy about 1, which is reported as well"
+   }
+  ],
+  "stop_rules": {
+   "rules": [
+    "No verdict is given if a run is missing.",
+    "After a bug fix all affected runs are repeated with the same seeds and the earlier output is kept.",
+    "Seeds and criteria are not changed after looking at results; a change needs a relock with a reason and a note in the paper."
+   ]
+  }
+ }
+}

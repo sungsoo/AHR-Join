@@ -1,0 +1,2916 @@
+{
+ "code_sha256": "1a2e64b0a578df053933b2491140f6b2d63c79f644b41a7c206dd4ba20006e01",
+ "data_sha256": {
+  "BindingDB_Kd.csv": "cab88dd05a2d0aec348fb83e0411d549f0526baa5d8f077454d270bc7448c924",
+  "wd50k100_test.txt": "d27ee487fac4f53ba333562603cbd5866d40b876fb3b56e1c00ecb2f9490c565",
+  "wd50k100_train.txt": "383a1c794128fde7c595b53cfdb7b4fd5a13924ad9347f6a06b106bd54abbc60",
+  "wd50k100_valid.txt": "100a7acb06c79d1ed4c195f7f8973131feaeead30e07d5e08e901ab4c740727a"
+ },
+ "plan_sha256": "eaf49532cc6f2e73fda0d7dc547c909b7db110ca65290b37b7da3c95285a1083",
+ "per_seed": [
+  {
+   "seed": 501,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 20,
+       "3": 55,
+       "5": 75,
+       "10": 46,
+       "20": 3,
+       "50": 1
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9863918737407655,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9862756147540983,
+      "overall_final_recall": 0.9964833896849674,
+      "precision": 0.9986553660993991,
+      "calibration_calls": 5251.645,
+      "execution_calls": 38643.775,
+      "total_calls": 43895.42,
+      "cost_ratio": 0.13490509558055197
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.975,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 195,
+       "2": 5
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9273757555406311,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9273685109289618,
+      "overall_final_recall": 0.9870511994847851,
+      "precision": 0.9986425370837385,
+      "calibration_calls": 5251.645,
+      "execution_calls": 15742.895,
+      "total_calls": 20994.54,
+      "cost_ratio": 0.06452314217222939
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 9,
+       "3": 26,
+       "5": 54,
+       "10": 77,
+       "20": 13,
+       "50": 21
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9920928475486903,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9919842896174863,
+      "overall_final_recall": 0.9973945419417163,
+      "precision": 0.9986565937883529,
+      "calibration_calls": 5251.645,
+      "execution_calls": 64774.72,
+      "total_calls": 70026.365,
+      "cost_ratio": 0.21521410350974243
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.0590161182001343,
+       "cost_increase": 1.0977989327731945
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.005700973807924782,
+       "cost_increase": -0.2288687865735325
+      }
+     },
+     "_slack_goal": 0.8064024949550539,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9986582944238717,
+       "precision": 0.9986582944238717,
+       "calibration_calls": 0,
+       "execution_calls": 293358,
+       "total_calls": 293358,
+       "cost_ratio": 0.9015858380969943
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9783411685695097,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9783411685695097,
+       "overall_final_recall": 0.9951966940374605,
+       "precision": 0.9986536338422597,
+       "calibration_calls": 0,
+       "execution_calls": 26215,
+       "total_calls": 26215,
+       "cost_ratio": 0.08056733665252935
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.8388343261954597,
+      "calls": 4756
+     },
+     "_sizes": {
+      "exact": 31310,
+      "residual": 10902,
+      "residual_true": 5956,
+      "below_floor": 6,
+      "full_calls": 325380
+     },
+     "_seconds": 374.8
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "5": 38,
+       "10": 162
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9924647887323943,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.991304347826087,
+      "overall_final_recall": 0.9986813717597811,
+      "precision": 0.9986583253807947,
+      "calibration_calls": 110373.95,
+      "execution_calls": 39094.22,
+      "total_calls": 149468.17,
+      "cost_ratio": 0.4607370588543545
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.8943661971830985,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.8946739130434781,
+      "overall_final_recall": 0.9979337734127626,
+      "precision": 0.9986573216251778,
+      "calibration_calls": 110373.95,
+      "execution_calls": 14027.1,
+      "total_calls": 124401.05,
+      "cost_ratio": 0.38346742249800414
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "3": 1,
+       "5": 18,
+       "10": 119,
+       "20": 62
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9954049295774646,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.99375,
+      "overall_final_recall": 0.9987037782429025,
+      "precision": 0.9986583554425628,
+      "calibration_calls": 110373.95,
+      "execution_calls": 49608.135,
+      "total_calls": 159982.085,
+      "cost_ratio": 0.49314630206743915
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.09809859154929576,
+       "cost_increase": 0.20408238088491842
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.002940140845070418,
+       "cost_increase": -0.059303051123027035
+      }
+     },
+     "_slack_goal": 0.5962119762770228,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9987387967584394,
+       "precision": 0.9986584024256084,
+       "calibration_calls": 0,
+       "execution_calls": 292409,
+       "total_calls": 292409,
+       "cost_ratio": 0.9013535299357913
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9436619718309859,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9436619718309859,
+       "overall_final_recall": 0.9983094509740782,
+       "precision": 0.9986578262153384,
+       "calibration_calls": 0,
+       "execution_calls": 25731,
+       "total_calls": 25731,
+       "cost_ratio": 0.07931605278489323
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.9911179090860301,
+      "calls": 10531
+     },
+     "_sizes": {
+      "exact": 36985,
+      "residual": 5227,
+      "residual_true": 284,
+      "below_floor": 3,
+      "full_calls": 324411
+     },
+     "_seconds": 968.1
+    }
+   }
+  },
+  {
+   "seed": 502,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.015,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 3,
+       "2": 24,
+       "3": 48,
+       "5": 79,
+       "10": 34,
+       "20": 9,
+       "50": 3
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.985332220367279,
+      "survival": 0.9996661101836394,
+      "heldout_final_residual_recall": 0.985209677419355,
+      "overall_final_recall": 0.9965604067468322,
+      "precision": 0.9988136644329579,
+      "calibration_calls": 5348.535,
+      "execution_calls": 41028.68,
+      "total_calls": 46377.215,
+      "cost_ratio": 0.142073562253585
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.98,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 196,
+       "2": 4
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9292988313856426,
+      "survival": 0.9996661101836394,
+      "heldout_final_residual_recall": 0.9293030560271647,
+      "overall_final_recall": 0.987531272697926,
+      "precision": 0.9988028342298949,
+      "calibration_calls": 5348.535,
+      "execution_calls": 15777.875,
+      "total_calls": 21126.41,
+      "cost_ratio": 0.064719374079055
+     },
+     "bargain": {
+      "certified_rate": 0.96,
+      "certified_final_below": 0.015,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "0": 6,
+       "1": 3,
+       "2": 8,
+       "3": 29,
+       "5": 49,
+       "10": 54,
+       "20": 38,
+       "50": 5
+      },
+      "threshold": 0.11000000000000003,
+      "final_residual_recall": 0.990607609905398,
+      "survival": 0.9996661101836394,
+      "heldout_final_residual_recall": 0.9904835172608942,
+      "overall_final_recall": 0.9974104748966542,
+      "precision": 0.9988146746507011,
+      "calibration_calls": 5355.078125,
+      "execution_calls": 65951.54166666667,
+      "total_calls": 71306.61979166667,
+      "cost_ratio": 0.21844316192906518
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.05603338898163608,
+       "cost_increase": 1.1885888422664053
+      },
+      "bargain": {
+       "both_certified": 0.96,
+       "diff": -0.005741339732888144,
+       "cost_increase": -0.24730926470721196
+      }
+     },
+     "_slack_goal": 0.8085623582766438,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 0.9996661101836394,
+       "survival": 0.9996661101836394,
+       "heldout_final_residual_recall": 0.9996661101836394,
+       "overall_final_recall": 0.998870147687838,
+       "precision": 0.9988164088769335,
+       "calibration_calls": 0,
+       "execution_calls": 294261,
+       "total_calls": 294261,
+       "cost_ratio": 0.9014493108804005
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9791318864774624,
+       "survival": 0.9996661101836394,
+       "heldout_final_residual_recall": 0.9791318864774624,
+       "overall_final_recall": 0.9955612944879348,
+       "precision": 0.9988124797581777,
+       "calibration_calls": 0,
+       "execution_calls": 26378,
+       "total_calls": 26378,
+       "cost_ratio": 0.08080727626971702
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.8377854894681623,
+      "calls": 4723
+     },
+     "_sizes": {
+      "exact": 31187,
+      "residual": 11025,
+      "residual_true": 5990,
+      "below_floor": 4,
+      "full_calls": 326431
+     },
+     "_seconds": 372.4
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "3": 4,
+       "5": 38,
+       "10": 68,
+       "20": 90
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9872180451127819,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9840662650602411,
+      "overall_final_recall": 0.99894009092621,
+      "precision": 0.998816491644875,
+      "calibration_calls": 116416.475,
+      "execution_calls": 51082.96,
+      "total_calls": 167499.435,
+      "cost_ratio": 0.5146354678743487
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.8721804511278196,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.8714759036144579,
+      "overall_final_recall": 0.9981169128130634,
+      "precision": 0.9988155167308258,
+      "calibration_calls": 116416.475,
+      "execution_calls": 13985.91,
+      "total_calls": 130402.385,
+      "cost_ratio": 0.40065623156523444
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "0": 56,
+       "3": 2,
+       "5": 8,
+       "10": 37,
+       "20": 97
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9938533834586465,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9911746987951809,
+      "overall_final_recall": 0.9989875716245662,
+      "precision": 0.9988165478312832,
+      "calibration_calls": 116416.475,
+      "execution_calls": 95902.365,
+      "total_calls": 212318.84,
+      "cost_ratio": 0.6523413381181791
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.11503759398496242,
+       "cost_increase": 0.2865163576413621
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.0066353383458646565,
+       "cost_increase": -0.16593175249836256
+      }
+     },
+     "_slack_goal": 0.6015480460638094,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.999031555161004,
+       "precision": 0.9988165998762809,
+       "calibration_calls": 0,
+       "execution_calls": 293343,
+       "total_calls": 293343,
+       "cost_ratio": 0.9012849031560318
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9511278195488722,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9511278195488722,
+       "overall_final_recall": 0.9986818389691443,
+       "precision": 0.9988161859664227,
+       "calibration_calls": 0,
+       "execution_calls": 25944,
+       "total_calls": 25944,
+       "cost_ratio": 0.07971192606430046
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.9918758238506443,
+      "calls": 10552
+     },
+     "_sizes": {
+      "exact": 36915,
+      "residual": 5297,
+      "residual_true": 266,
+      "below_floor": 0,
+      "full_calls": 325472
+     },
+     "_seconds": 989.6
+    }
+   }
+  },
+  {
+   "seed": 503,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.015,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 3,
+       "2": 24,
+       "3": 52,
+       "5": 75,
+       "10": 34,
+       "20": 9,
+       "50": 3
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9856858995676754,
+      "survival": 0.9996674426338542,
+      "heldout_final_residual_recall": 0.9855579979709165,
+      "overall_final_recall": 0.9968500134517083,
+      "precision": 0.9991371119437222,
+      "calibration_calls": 5198.185,
+      "execution_calls": 40996.5,
+      "total_calls": 46194.685,
+      "cost_ratio": 0.14143683598175194
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.985,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 197,
+       "2": 3
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9305254406385101,
+      "survival": 0.9996674426338542,
+      "heldout_final_residual_recall": 0.9305309435238418,
+      "overall_final_recall": 0.9879252085014801,
+      "precision": 0.9991293266149052,
+      "calibration_calls": 5198.185,
+      "execution_calls": 15848.265,
+      "total_calls": 21046.45,
+      "cost_ratio": 0.06443908637212578
+     },
+     "bargain": {
+      "certified_rate": 0.955,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "0": 5,
+       "1": 1,
+       "2": 14,
+       "3": 33,
+       "5": 52,
+       "10": 56,
+       "20": 18,
+       "50": 12
+      },
+      "threshold": 0.10999999999999999,
+      "final_residual_recall": 0.9901738874563193,
+      "survival": 0.9996674426338541,
+      "heldout_final_residual_recall": 0.990043149010158,
+      "overall_final_recall": 0.997576157093417,
+      "precision": 0.9991377404142152,
+      "calibration_calls": 5183.115183246074,
+      "execution_calls": 63848.759162303664,
+      "total_calls": 69031.87434554973,
+      "cost_ratio": 0.21135872859235705
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.05516045892916523,
+       "cost_increase": 1.1931662084683783
+      },
+      "bargain": {
+       "both_certified": 0.955,
+       "diff": -0.004767235960768681,
+       "cost_increase": -0.2017383579261811
+      }
+     },
+     "_slack_goal": 0.8090818634102215,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 0.9996674426338543,
+       "survival": 0.9996674426338543,
+       "heldout_final_residual_recall": 0.9996674426338543,
+       "overall_final_recall": 0.9991121872477805,
+       "precision": 0.9991390675024886,
+       "calibration_calls": 0,
+       "execution_calls": 293831,
+       "total_calls": 293831,
+       "cost_ratio": 0.8996387128379413
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9790488859328235,
+       "survival": 0.9996674426338543,
+       "heldout_final_residual_recall": 0.9790488859328235,
+       "overall_final_recall": 0.9957761635727738,
+       "precision": 0.9991361857200702,
+       "calibration_calls": 0,
+       "execution_calls": 26503,
+       "total_calls": 26503,
+       "cost_ratio": 0.08114570894951165
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.8373688458434221,
+      "calls": 4764
+     },
+     "_sizes": {
+      "exact": 31157,
+      "residual": 11055,
+      "residual_true": 6014,
+      "below_floor": 2,
+      "full_calls": 326610
+     },
+     "_seconds": 375.8
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 1,
+       "3": 20,
+       "5": 33,
+       "10": 119,
+       "20": 27
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9874409448818898,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9842207792207793,
+      "overall_final_recall": 0.9991070755986009,
+      "precision": 0.9991390630979455,
+      "calibration_calls": 122510.045,
+      "execution_calls": 39812.34,
+      "total_calls": 162322.385,
+      "cost_ratio": 0.498445864820962
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.8858267716535431,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.8852272727272725,
+      "overall_final_recall": 0.9984126984126985,
+      "precision": 0.9991384648520583,
+      "calibration_calls": 122510.045,
+      "execution_calls": 13965.29,
+      "total_calls": 136475.335,
+      "cost_ratio": 0.4190769275648919
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "0": 56,
+       "3": 9,
+       "5": 15,
+       "10": 82,
+       "20": 38
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9928346456692912,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9894480519480521,
+      "overall_final_recall": 0.9991439332795263,
+      "precision": 0.9991390948309931,
+      "calibration_calls": 122510.045,
+      "execution_calls": 83795.135,
+      "total_calls": 206305.18,
+      "cost_ratio": 0.6335045154871537
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.10161417322834648,
+       "cost_increase": 0.1909982060087772
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.005393700787401572,
+       "cost_increase": -0.15860927794463728
+      }
+     },
+     "_slack_goal": 0.6013222516055909,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9991928974979822,
+       "precision": 0.9991391369848273,
+       "calibration_calls": 0,
+       "execution_calls": 292907,
+       "total_calls": 292907,
+       "cost_ratio": 0.8994340671319824
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.968503937007874,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.968503937007874,
+       "overall_final_recall": 0.9989776701641109,
+       "precision": 0.9991389516736627,
+       "calibration_calls": 0,
+       "execution_calls": 26062,
+       "total_calls": 26062,
+       "cost_ratio": 0.08002898755439004
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.9923594296475653,
+      "calls": 10630
+     },
+     "_sizes": {
+      "exact": 36918,
+      "residual": 5294,
+      "residual_true": 254,
+      "below_floor": 1,
+      "full_calls": 325657
+     },
+     "_seconds": 982.3
+    }
+   }
+  },
+  {
+   "seed": 504,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 19,
+       "3": 54,
+       "5": 79,
+       "10": 43,
+       "20": 5
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9869473950429943,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9868273023495112,
+      "overall_final_recall": 0.9968954432967504,
+      "precision": 0.9988949229361535,
+      "calibration_calls": 5580.325,
+      "execution_calls": 38570.79,
+      "total_calls": 44151.115,
+      "cost_ratio": 0.13287642353252757
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.97,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 194,
+       "2": 6
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9258118361153265,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9258094666438004,
+      "overall_final_recall": 0.9871419733161182,
+      "precision": 0.998884018104367,
+      "calibration_calls": 5580.325,
+      "execution_calls": 15842.99,
+      "total_calls": 21423.315,
+      "cost_ratio": 0.06447523414551933
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 9,
+       "3": 33,
+       "5": 56,
+       "10": 74,
+       "20": 14,
+       "50": 14
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9915933232169953,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9914765906362546,
+      "overall_final_recall": 0.9976366472993328,
+      "precision": 0.9988957436389626,
+      "calibration_calls": 5580.325,
+      "execution_calls": 59035.11,
+      "total_calls": 64615.435,
+      "cost_ratio": 0.1944654830981846
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.06113555892766819,
+       "cost_increase": 1.066362085737604
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.004645928174001003,
+       "cost_increase": -0.19002613363559043
+      }
+     },
+     "_slack_goal": 0.8074972637723457,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9989778351624704,
+       "precision": 0.9988972269291805,
+       "calibration_calls": 0,
+       "execution_calls": 299836,
+       "total_calls": 299836,
+       "cost_ratio": 0.902381181682477
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9787556904400607,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9787556904400607,
+       "overall_final_recall": 0.9955885517538197,
+       "precision": 0.9988934769114511,
+       "calibration_calls": 0,
+       "execution_calls": 26419,
+       "total_calls": 26419,
+       "cost_ratio": 0.07951016035055618
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.839439423283839,
+      "calls": 4781
+     },
+     "_sizes": {
+      "exact": 31248,
+      "residual": 10964,
+      "residual_true": 5931,
+      "below_floor": 5,
+      "full_calls": 332272
+     },
+     "_seconds": 373.7
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 1,
+       "3": 4,
+       "5": 57,
+       "10": 117,
+       "20": 21
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9890443686006826,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9867357512953367,
+      "overall_final_recall": 0.9989721863567893,
+      "precision": 0.9988972206948747,
+      "calibration_calls": 108851.06,
+      "execution_calls": 40997.25,
+      "total_calls": 149848.31,
+      "cost_ratio": 0.45229579301310574
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9078498293515358,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9095077720207252,
+      "overall_final_recall": 0.9983322573703467,
+      "precision": 0.9988965146009962,
+      "calibration_calls": 108851.06,
+      "execution_calls": 14116.4,
+      "total_calls": 122967.46,
+      "cost_ratio": 0.3711597737439105
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 1,
+       "3": 5,
+       "5": 24,
+       "10": 87,
+       "20": 83
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9932423208191126,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9911398963730569,
+      "overall_final_recall": 0.9990052722186357,
+      "precision": 0.9988972571768838,
+      "calibration_calls": 108851.06,
+      "execution_calls": 52717.3,
+      "total_calls": 161568.36,
+      "cost_ratio": 0.4876710956034603
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.0811945392491468,
+       "cost_increase": 0.22078073506343843
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.004197952218430028,
+       "cost_increase": -0.06535368251854176
+      }
+     },
+     "_slack_goal": 0.6034942701484122,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9990585323864859,
+       "precision": 0.9988973159055456,
+       "calibration_calls": 0,
+       "execution_calls": 298891,
+       "total_calls": 298891,
+       "cost_ratio": 0.9021599367352237
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9590443686006825,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9590443686006825,
+       "overall_final_recall": 0.9987357434904239,
+       "precision": 0.998896959913909,
+       "calibration_calls": 0,
+       "execution_calls": 25908,
+       "total_calls": 25908,
+       "cost_ratio": 0.07819961002819147
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.9911771035076393,
+      "calls": 10500
+     },
+     "_sizes": {
+      "exact": 36889,
+      "residual": 5323,
+      "residual_true": 293,
+      "below_floor": 2,
+      "full_calls": 331306
+     },
+     "_seconds": 986.2
+    }
+   }
+  },
+  {
+   "seed": 505,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 30,
+       "3": 42,
+       "5": 91,
+       "10": 26,
+       "20": 9,
+       "50": 2
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9859709467356821,
+      "survival": 0.9998330272165638,
+      "heldout_final_residual_recall": 0.9858515877058923,
+      "overall_final_recall": 0.9967668767846558,
+      "precision": 0.998974078334346,
+      "calibration_calls": 5567.845,
+      "execution_calls": 39767.075,
+      "total_calls": 45334.92,
+      "cost_ratio": 0.13538146374093674
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.965,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 193,
+       "2": 7
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9294640173651691,
+      "survival": 0.9998330272165638,
+      "heldout_final_residual_recall": 0.9294914246901002,
+      "overall_final_recall": 0.9876504498680029,
+      "precision": 0.9989646204626521,
+      "calibration_calls": 5567.845,
+      "execution_calls": 15971.765,
+      "total_calls": 21539.61,
+      "cost_ratio": 0.06432268834286943
+     },
+     "bargain": {
+      "certified_rate": 0.98,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "0": 2,
+       "1": 1,
+       "2": 14,
+       "3": 22,
+       "5": 62,
+       "10": 44,
+       "20": 24,
+       "50": 27
+      },
+      "threshold": 0.11000000000000001,
+      "final_residual_recall": 0.991053325654857,
+      "survival": 0.9998330272165638,
+      "heldout_final_residual_recall": 0.9909360585803347,
+      "overall_final_recall": 0.997586831726387,
+      "precision": 0.9989749209158593,
+      "calibration_calls": 5559.071428571428,
+      "execution_calls": 74206.49489795919,
+      "total_calls": 79765.5663265306,
+      "cost_ratio": 0.23820002605961338
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.056506929370512625,
+       "cost_increase": 1.0934679401379228
+      },
+      "bargain": {
+       "both_certified": 0.98,
+       "diff": -0.005159970149355456,
+       "cost_increase": -0.24419184580325817
+      }
+     },
+     "_slack_goal": 0.8094610454094067,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 0.9998330272165638,
+       "survival": 0.9998330272165638,
+       "heldout_final_residual_recall": 0.9998330272165638,
+       "overall_final_recall": 0.9990032864608588,
+       "precision": 0.9989763758316946,
+       "calibration_calls": 0,
+       "execution_calls": 301543,
+       "total_calls": 301543,
+       "cost_ratio": 0.9004831754601813
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9791284020704625,
+       "survival": 0.9998330272165638,
+       "heldout_final_residual_recall": 0.9791284020704625,
+       "overall_final_recall": 0.9956629491945477,
+       "precision": 0.9989729452147356,
+       "calibration_calls": 0,
+       "execution_calls": 26619,
+       "total_calls": 26619,
+       "cost_ratio": 0.07949102332859515
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.8376973223425462,
+      "calls": 4784
+     },
+     "_sizes": {
+      "exact": 31135,
+      "residual": 11077,
+      "residual_true": 5989,
+      "below_floor": 4,
+      "full_calls": 334868
+     },
+     "_seconds": 374.1
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.01,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 2,
+       "3": 9,
+       "5": 78,
+       "10": 23,
+       "20": 65,
+       "50": 23
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9871006944444446,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9841489361702128,
+      "overall_final_recall": 0.9990109638489306,
+      "precision": 0.9989763836849131,
+      "calibration_calls": 111844.91,
+      "execution_calls": 56710.61,
+      "total_calls": 168555.52,
+      "cost_ratio": 0.5048764283895703
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.8854166666666665,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.8841489361702126,
+      "overall_final_recall": 0.9982220785518018,
+      "precision": 0.9989755755647813,
+      "calibration_calls": 111844.91,
+      "execution_calls": 14180.185,
+      "total_calls": 126025.095,
+      "cost_ratio": 0.3774845217235027
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.01,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 2,
+       "3": 4,
+       "5": 34,
+       "10": 16,
+       "20": 55,
+       "50": 89
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9927083333333333,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.990026595744681,
+      "overall_final_recall": 0.9990544690480039,
+      "precision": 0.9989764282139874,
+      "calibration_calls": 111844.91,
+      "execution_calls": 92093.875,
+      "total_calls": 203938.785,
+      "cost_ratio": 0.6108603585388866
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.1016840277777778,
+       "cost_increase": 0.33884846559824333
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.005607638888888896,
+       "cost_increase": -0.14752567024428292
+      }
+     },
+     "_slack_goal": 0.6071840684906008,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9991110392759011,
+       "precision": 0.9989764861152262,
+       "calibration_calls": 0,
+       "execution_calls": 300558,
+       "total_calls": 300558,
+       "cost_ratio": 0.9002650851417532
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9618055555555556,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9618055555555556,
+       "overall_final_recall": 0.9988147190345348,
+       "precision": 0.9989761827783167,
+       "calibration_calls": 0,
+       "execution_calls": 26146,
+       "total_calls": 26146,
+       "cost_ratio": 0.07831543634212458
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.991352836592856,
+      "calls": 10571
+     },
+     "_sizes": {
+      "exact": 36839,
+      "residual": 5373,
+      "residual_true": 288,
+      "below_floor": 1,
+      "full_calls": 333855
+     },
+     "_seconds": 986.9
+    }
+   }
+  },
+  {
+   "seed": 506,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 1,
+       "2": 20,
+       "3": 52,
+       "5": 83,
+       "10": 40,
+       "20": 2,
+       "50": 2
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9860958222811672,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9859718476062036,
+      "overall_final_recall": 0.9967712654204601,
+      "precision": 0.9988393751718067,
+      "calibration_calls": 5478.515,
+      "execution_calls": 39224.01,
+      "total_calls": 44702.525,
+      "cost_ratio": 0.13433581154381294
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.985,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 197,
+       "2": 3
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.928404343501326,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9284305461901551,
+      "overall_final_recall": 0.9873979152076712,
+      "precision": 0.9988283735505787,
+      "calibration_calls": 5478.515,
+      "execution_calls": 15847.2,
+      "total_calls": 21325.715,
+      "cost_ratio": 0.06408602716014508
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "0": 3,
+       "2": 12,
+       "3": 38,
+       "5": 59,
+       "10": 53,
+       "20": 15,
+       "50": 20
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9902055702917772,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9900826028320973,
+      "overall_final_recall": 0.9974389915423154,
+      "precision": 0.99884015200342,
+      "calibration_calls": 5478.515,
+      "execution_calls": 66092.795,
+      "total_calls": 71571.31,
+      "cost_ratio": 0.21507934981533622
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.05769147877984084,
+       "cost_increase": 1.0968965370621653
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.004109748010610067,
+       "cost_increase": -0.19130578784560826
+      }
+     },
+     "_slack_goal": 0.8100441004410043,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9990303291493832,
+       "precision": 0.9988420003770231,
+       "calibration_calls": 0,
+       "execution_calls": 299282,
+       "total_calls": 299282,
+       "cost_ratio": 0.8993740364879931
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9791114058355438,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9791114058355438,
+       "overall_final_recall": 0.9956364811722244,
+       "precision": 0.9988380576647661,
+       "calibration_calls": 0,
+       "execution_calls": 26627,
+       "total_calls": 26627,
+       "cost_ratio": 0.0800169487960044
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.8365565910682541,
+      "calls": 4720
+     },
+     "_sizes": {
+      "exact": 31101,
+      "residual": 11111,
+      "residual_true": 6032,
+      "below_floor": 3,
+      "full_calls": 332767
+     },
+     "_seconds": 377.1
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "3": 1,
+       "5": 7,
+       "10": 90,
+       "20": 31,
+       "50": 71
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9897528517110266,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.986687116564417,
+      "overall_final_recall": 0.9990116091149058,
+      "precision": 0.9988419786977775,
+      "calibration_calls": 121659.005,
+      "execution_calls": 78542.04,
+      "total_calls": 200201.045,
+      "cost_ratio": 0.6034677966306055
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.8897338403041826,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.8901533742331289,
+      "overall_final_recall": 0.9983030760114207,
+      "precision": 0.998841157764243,
+      "calibration_calls": 121659.005,
+      "execution_calls": 13988.97,
+      "total_calls": 135647.975,
+      "cost_ratio": 0.40888490162802826
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "5": 2,
+       "10": 42,
+       "20": 24,
+       "50": 132
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9950570342205323,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9927607361963189,
+      "overall_final_recall": 0.9990491838603675,
+      "precision": 0.9988420222030947,
+      "calibration_calls": 121659.005,
+      "execution_calls": 106598.635,
+      "total_calls": 228257.64,
+      "cost_ratio": 0.6880390413291897
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.10001901140684417,
+       "cost_increase": 0.4807754785845003
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.005304182509505707,
+       "cost_increase": -0.11278446505676577
+      }
+     },
+     "_slack_goal": 0.6047565543071157,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9990841997521952,
+       "precision": 0.998842062744042,
+       "calibration_calls": 0,
+       "execution_calls": 298300,
+       "total_calls": 298300,
+       "cost_ratio": 0.8991683521677403
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9391634980988594,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9391634980988594,
+       "overall_final_recall": 0.9986532349296988,
+       "precision": 0.9988415636197095,
+       "calibration_calls": 0,
+       "execution_calls": 26136,
+       "total_calls": 26136,
+       "cost_ratio": 0.07878197804980241
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.9920002154824112,
+      "calls": 10575
+     },
+     "_sizes": {
+      "exact": 36872,
+      "residual": 5340,
+      "residual_true": 263,
+      "below_floor": 1,
+      "full_calls": 331751
+     },
+     "_seconds": 986.2
+    }
+   }
+  },
+  {
+   "seed": 507,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.015,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 3,
+       "2": 14,
+       "3": 38,
+       "5": 84,
+       "10": 57,
+       "20": 4
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9866741034539744,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9865501596370359,
+      "overall_final_recall": 0.9967574723148047,
+      "precision": 0.99894941563896,
+      "calibration_calls": 5215.97,
+      "execution_calls": 40595.955,
+      "total_calls": 45811.925,
+      "cost_ratio": 0.14012634087106532
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.98,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 196,
+       "2": 4
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9282630970087591,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9282372710468829,
+      "overall_final_recall": 0.9872572841629935,
+      "precision": 0.9989393209914789,
+      "calibration_calls": 5215.97,
+      "execution_calls": 15684.725,
+      "total_calls": 20900.695,
+      "cost_ratio": 0.0639295971957557
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.01,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 2,
+       "2": 5,
+       "3": 22,
+       "5": 62,
+       "10": 77,
+       "20": 15,
+       "50": 17
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9916228722525201,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.991516551840027,
+      "overall_final_recall": 0.9975623588861413,
+      "precision": 0.9989502637896959,
+      "calibration_calls": 5215.97,
+      "execution_calls": 62736.68,
+      "total_calls": 67952.65,
+      "cost_ratio": 0.20784885588178617
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.05841100644521566,
+       "cost_increase": 1.191068211356372
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.004948768798545695,
+       "cost_increase": -0.1752497348546189
+      }
+     },
+     "_slack_goal": 0.8091681735985532,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9989248467906676,
+       "precision": 0.9989516974437546,
+       "calibration_calls": 0,
+       "execution_calls": 294569,
+       "total_calls": 294569,
+       "cost_ratio": 0.9010072400155383
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9755412328540737,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9755412328540737,
+       "overall_final_recall": 0.994946779916138,
+       "precision": 0.9989475104574281,
+       "calibration_calls": 0,
+       "execution_calls": 26289,
+       "total_calls": 26289,
+       "cost_ratio": 0.0804109710552315
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.8362810450489194,
+      "calls": 4618
+     },
+     "_sizes": {
+      "exact": 31152,
+      "residual": 11060,
+      "residual_true": 6051,
+      "below_floor": 6,
+      "full_calls": 326933
+     },
+     "_seconds": 376.7
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.015,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 1,
+       "3": 2,
+       "5": 4,
+       "10": 52,
+       "20": 99,
+       "50": 42
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9884647302904566,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.985,
+      "overall_final_recall": 0.9989576389635522,
+      "precision": 0.9989517318134951,
+      "calibration_calls": 129914.33,
+      "execution_calls": 70129.395,
+      "total_calls": 200043.725,
+      "cost_ratio": 0.6136574116679856
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.8713692946058095,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.8712765957446809,
+      "overall_final_recall": 0.9981991183743681,
+      "precision": 0.9989509360877983,
+      "calibration_calls": 129914.33,
+      "execution_calls": 13683.065,
+      "total_calls": 143597.395,
+      "cost_ratio": 0.44050172400041715
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "5": 2,
+       "10": 16,
+       "20": 59,
+       "50": 123
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.995435684647303,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9933687943262413,
+      "overall_final_recall": 0.9990027953983442,
+      "precision": 0.998951779150898,
+      "calibration_calls": 129914.33,
+      "execution_calls": 101008.7,
+      "total_calls": 230923.03,
+      "cost_ratio": 0.7083832741283368
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.1170954356846473,
+       "cost_increase": 0.39491526999306814
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.006970954356846473,
+       "cost_increase": -0.12327875474151542
+      }
+     },
+     "_slack_goal": 0.5976744186046508,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.999032362111601,
+       "precision": 0.9989518101432526,
+       "calibration_calls": 0,
+       "execution_calls": 293662,
+       "total_calls": 293662,
+       "cost_ratio": 0.9008423674636334
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9336099585062241,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9336099585062241,
+       "overall_final_recall": 0.9986023008278679,
+       "precision": 0.9989513591998064,
+       "calibration_calls": 0,
+       "execution_calls": 25794,
+       "total_calls": 25794,
+       "cost_ratio": 0.07912609743976735
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.9925545640253736,
+      "calls": 10522
+     },
+     "_sizes": {
+      "exact": 36966,
+      "residual": 5246,
+      "residual_true": 241,
+      "below_floor": 2,
+      "full_calls": 325986
+     },
+     "_seconds": 986.1
+    }
+   }
+  },
+  {
+   "seed": 508,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 1,
+       "2": 16,
+       "3": 37,
+       "5": 80,
+       "10": 57,
+       "20": 9
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9867955472467709,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9866744467496542,
+      "overall_final_recall": 0.9969608424799762,
+      "precision": 0.9988381887222363,
+      "calibration_calls": 5535.325,
+      "execution_calls": 43090.4,
+      "total_calls": 48625.725,
+      "cost_ratio": 0.14608768735748215
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.98,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 196,
+       "2": 4
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9260978925900745,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9260952627939143,
+      "overall_final_recall": 0.9873293600496211,
+      "precision": 0.998826871847762,
+      "calibration_calls": 5535.325,
+      "execution_calls": 15772.765,
+      "total_calls": 21308.09,
+      "cost_ratio": 0.0640165178021529
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.01,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 2,
+       "2": 3,
+       "3": 25,
+       "5": 54,
+       "10": 68,
+       "20": 35,
+       "50": 13
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.991595853161115,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9914825380359612,
+      "overall_final_recall": 0.997722553329198,
+      "precision": 0.9988390752625946,
+      "calibration_calls": 5535.325,
+      "execution_calls": 66196.675,
+      "total_calls": 71732.0,
+      "cost_ratio": 0.2155065449312459
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.06069765465669613,
+       "cost_increase": 1.28689875839344
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.00480030591434399,
+       "cost_increase": -0.19106860069289947
+      }
+     },
+     "_slack_goal": 0.8082492959026073,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9990561203851028,
+       "precision": 0.9988406266008789,
+       "calibration_calls": 0,
+       "execution_calls": 300051,
+       "total_calls": 300051,
+       "cost_ratio": 0.9014519923209344
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9750169952413325,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9750169952413325,
+       "overall_final_recall": 0.995091826002535,
+       "precision": 0.9988360132098966,
+       "calibration_calls": 0,
+       "execution_calls": 26612,
+       "total_calls": 26612,
+       "cost_ratio": 0.07995120969316785
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.840376473126399,
+      "calls": 4718
+     },
+     "_sizes": {
+      "exact": 31205,
+      "residual": 11007,
+      "residual_true": 5884,
+      "below_floor": 0,
+      "full_calls": 332853
+     },
+     "_seconds": 375.9
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "5": 4,
+       "10": 40,
+       "20": 156
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9915057915057913,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9898427672955975,
+      "overall_final_recall": 0.9989967908093095,
+      "precision": 0.9988405578218169,
+      "calibration_calls": 124175.99,
+      "execution_calls": 62849.565,
+      "total_calls": 187025.555,
+      "cost_ratio": 0.563572728615036
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.8918918918918918,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.8916352201257862,
+      "overall_final_recall": 0.998301016693185,
+      "precision": 0.9988397506813093,
+      "calibration_calls": 124175.99,
+      "execution_calls": 13815.225,
+      "total_calls": 137991.215,
+      "cost_ratio": 0.41581529092350017
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "5": 1,
+       "10": 14,
+       "20": 122,
+       "50": 63
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9958108108108107,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.993993710691824,
+      "overall_final_recall": 0.9990268601170412,
+      "precision": 0.9988405926814713,
+      "calibration_calls": 124175.99,
+      "execution_calls": 87504.455,
+      "total_calls": 211680.445,
+      "cost_ratio": 0.6378664454870622
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.09961389961389963,
+       "cost_increase": 0.35840044094072715
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.004305019305019298,
+       "cost_increase": -0.10102302517749827
+      }
+     },
+     "_slack_goal": 0.6078409513192118,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9990561203851028,
+       "precision": 0.9988406266008789,
+       "calibration_calls": 0,
+       "execution_calls": 299084,
+       "total_calls": 299084,
+       "cost_ratio": 0.9012436079395644
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9305019305019305,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9305019305019305,
+       "overall_final_recall": 0.9985706965831558,
+       "precision": 0.9988400636616223,
+       "calibration_calls": 0,
+       "execution_calls": 26097,
+       "total_calls": 26097,
+       "cost_ratio": 0.07863929343060415
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.9920714112348642,
+      "calls": 10413
+     },
+     "_sizes": {
+      "exact": 36830,
+      "residual": 5382,
+      "residual_true": 259,
+      "below_floor": 0,
+      "full_calls": 331857
+     },
+     "_seconds": 984.1
+    }
+   }
+  },
+  {
+   "seed": 509,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 1,
+       "2": 17,
+       "3": 54,
+       "5": 68,
+       "10": 44,
+       "20": 13,
+       "50": 3
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9851145815650995,
+      "survival": 0.9996604990663726,
+      "heldout_final_residual_recall": 0.9849775513728198,
+      "overall_final_recall": 0.9967043623079402,
+      "precision": 0.9988693625928883,
+      "calibration_calls": 5442.695,
+      "execution_calls": 43718.155,
+      "total_calls": 49160.85,
+      "cost_ratio": 0.1489036867866922
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.97,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 194,
+       "2": 6
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9245374299779323,
+      "survival": 0.9996604990663726,
+      "heldout_final_residual_recall": 0.9245052667933001,
+      "overall_final_recall": 0.9871185666702484,
+      "precision": 0.9988583982660805,
+      "calibration_calls": 5442.695,
+      "execution_calls": 15673.55,
+      "total_calls": 21116.245,
+      "cost_ratio": 0.06395916123482516
+     },
+     "bargain": {
+      "certified_rate": 0.975,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "0": 6,
+       "2": 13,
+       "3": 26,
+       "5": 44,
+       "10": 62,
+       "20": 26,
+       "50": 18
+      },
+      "threshold": 0.11000000000000001,
+      "final_residual_recall": 0.9900273777034938,
+      "survival": 0.9996604990663723,
+      "heldout_final_residual_recall": 0.9898923617107004,
+      "overall_final_recall": 0.9974817686163985,
+      "precision": 0.9988702433237236,
+      "calibration_calls": 5438.784615384616,
+      "execution_calls": 73411.61025641026,
+      "total_calls": 78850.39487179487,
+      "cost_ratio": 0.23883058370627733
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.060577151587166915,
+       "cost_increase": 1.3199506244242778
+      },
+      "bargain": {
+       "both_certified": 0.975,
+       "diff": -0.00514735646292257,
+       "cost_increase": -0.22137640162385205
+      }
+     },
+     "_slack_goal": 0.805796834744203,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 0.9996604990663724,
+       "survival": 0.9996604990663724,
+       "heldout_final_residual_recall": 0.9996604990663724,
+       "overall_final_recall": 0.9990061244224777,
+       "precision": 0.9988719684151156,
+       "calibration_calls": 0,
+       "execution_calls": 298079,
+       "total_calls": 298079,
+       "cost_ratio": 0.9028538370205239
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9775929383805806,
+       "survival": 0.9996604990663724,
+       "heldout_final_residual_recall": 0.9775929383805806,
+       "overall_final_recall": 0.9955141291501021,
+       "precision": 0.9988680160633912,
+       "calibration_calls": 0,
+       "execution_calls": 26213,
+       "total_calls": 26213,
+       "cost_ratio": 0.07939676270323973
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.8408187385838616,
+      "calls": 4703
+     },
+     "_sizes": {
+      "exact": 31344,
+      "residual": 10868,
+      "residual_true": 5891,
+      "below_floor": 4,
+      "full_calls": 330152
+     },
+     "_seconds": 373.5
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "3": 1,
+       "5": 18,
+       "10": 72,
+       "20": 88,
+       "50": 21
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9867210144927537,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9830681818181817,
+      "overall_final_recall": 0.9990419845277746,
+      "precision": 0.9988720088532402,
+      "calibration_calls": 114529.57,
+      "execution_calls": 62581.78,
+      "total_calls": 177111.35,
+      "cost_ratio": 0.5382865591986092
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.8478260869565216,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.8484375,
+      "overall_final_recall": 0.9980122488449551,
+      "precision": 0.9988708463275623,
+      "calibration_calls": 114529.57,
+      "execution_calls": 13865.8,
+      "total_calls": 128395.37,
+      "cost_ratio": 0.39022627253607595
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "5": 7,
+       "10": 47,
+       "20": 55,
+       "50": 91
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.992481884057971,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9895170454545453,
+      "overall_final_recall": 0.9990846943161061,
+      "precision": 0.9988720570205549,
+      "calibration_calls": 114529.57,
+      "execution_calls": 91967.13,
+      "total_calls": 206496.7,
+      "cost_ratio": 0.6275961316362134
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.13889492753623187,
+       "cost_increase": 0.38012915922076657
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.0057608695652173955,
+       "cost_increase": -0.12046454147496348
+      }
+     },
+     "_slack_goal": 0.5979809523809521,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9991404319329537,
+       "precision": 0.9988721198775444,
+       "calibration_calls": 0,
+       "execution_calls": 296989,
+       "total_calls": 296989,
+       "cost_ratio": 0.9026253084843843
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9384057971014492,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9384057971014492,
+       "overall_final_recall": 0.9986837863973353,
+       "precision": 0.9988716047392601,
+       "calibration_calls": 0,
+       "execution_calls": 25716,
+       "total_calls": 25716,
+       "cost_ratio": 0.07815748203800285
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.9917266573546792,
+      "calls": 10392
+     },
+     "_sizes": {
+      "exact": 36962,
+      "residual": 5250,
+      "residual_true": 276,
+      "below_floor": 1,
+      "full_calls": 329028
+     },
+     "_seconds": 969.0
+    }
+   }
+  },
+  {
+   "seed": 510,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 21,
+       "3": 50,
+       "5": 70,
+       "10": 47,
+       "20": 9,
+       "50": 3
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9852321575061525,
+      "survival": 0.9995077932731747,
+      "heldout_final_residual_recall": 0.9851000834028357,
+      "overall_final_recall": 0.9963122762630207,
+      "precision": 0.9987857812953632,
+      "calibration_calls": 5438.49,
+      "execution_calls": 43334.995,
+      "total_calls": 48773.485,
+      "cost_ratio": 0.146055510304308
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.995,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 199,
+       "2": 1
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9281410992616899,
+      "survival": 0.9995077932731747,
+      "heldout_final_residual_recall": 0.9281042535446207,
+      "overall_final_recall": 0.9869464107878234,
+      "precision": 0.9987742766224482,
+      "calibration_calls": 5438.49,
+      "execution_calls": 15809.9,
+      "total_calls": 21248.39,
+      "cost_ratio": 0.0636297456414065
+     },
+     "bargain": {
+      "certified_rate": 0.94,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "2": 10,
+       "3": 24,
+       "5": 49,
+       "10": 61,
+       "20": 17,
+       "50": 27
+      },
+      "threshold": 0.11,
+      "final_residual_recall": 0.9905791283402859,
+      "survival": 0.999507793273175,
+      "heldout_final_residual_recall": 0.9904512625769701,
+      "overall_final_recall": 0.9971894540746116,
+      "precision": 0.998786848868457,
+      "calibration_calls": 5440.239361702128,
+      "execution_calls": 72624.71276595745,
+      "total_calls": 78064.95212765958,
+      "cost_ratio": 0.2337707961587468
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.057091058244462686,
+       "cost_increase": 1.3003280124066277
+      },
+      "bargain": {
+       "both_certified": 0.94,
+       "diff": -0.005813973783882843,
+       "cost_increase": -0.23749276004058684
+      }
+     },
+     "_slack_goal": 0.8108103262818213,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 0.9995077932731747,
+       "survival": 0.9995077932731747,
+       "heldout_final_residual_recall": 0.9995077932731747,
+       "overall_final_recall": 0.9986542136570398,
+       "precision": 0.998788629266717,
+       "calibration_calls": 0,
+       "execution_calls": 301577,
+       "total_calls": 301577,
+       "cost_ratio": 0.9030927896795213
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9767022149302708,
+       "survival": 0.9995077932731747,
+       "heldout_final_residual_recall": 0.9767022149302708,
+       "overall_final_recall": 0.9949129276236105,
+       "precision": 0.998784079548218,
+       "calibration_calls": 0,
+       "execution_calls": 26583,
+       "total_calls": 26583,
+       "cost_ratio": 0.07960459726056933
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.83468360563077,
+      "calls": 4691
+     },
+     "_sizes": {
+      "exact": 31056,
+      "residual": 11156,
+      "residual_true": 6095,
+      "below_floor": 5,
+      "full_calls": 333938
+     },
+     "_seconds": 376.5
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.015,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "5": 3,
+       "10": 160,
+       "50": 37
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9933210332103322,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9921052631578945,
+      "overall_final_recall": 0.9987939062794391,
+      "precision": 0.9987887984828925,
+      "calibration_calls": 117751.79,
+      "execution_calls": 59439.46,
+      "total_calls": 177191.25,
+      "cost_ratio": 0.5322672942844526
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.8929889298892989,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.8939473684210526,
+      "overall_final_recall": 0.9980620676661373,
+      "precision": 0.998787911436729,
+      "calibration_calls": 117751.79,
+      "execution_calls": 14090.805,
+      "total_calls": 131842.595,
+      "cost_ratio": 0.3960438301106342
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "5": 1,
+       "10": 101,
+       "50": 98
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9960147601476015,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9946198830409355,
+      "overall_final_recall": 0.9988135547600462,
+      "precision": 0.9987888222814771,
+      "calibration_calls": 117751.79,
+      "execution_calls": 88382.12,
+      "total_calls": 206133.91,
+      "cost_ratio": 0.6192085587520539
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.10033210332103319,
+       "cost_increase": 0.3485512084417792
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.0026937269372693754,
+       "cost_increase": -0.11126836740462942
+      }
+     },
+     "_slack_goal": 0.603866366366366,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9988426237450543,
+       "precision": 0.9987888574888979,
+       "calibration_calls": 0,
+       "execution_calls": 300576,
+       "total_calls": 300576,
+       "cost_ratio": 0.90290448454336
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.922509225092251,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.922509225092251,
+       "overall_final_recall": 0.998277393481011,
+       "precision": 0.9987881725642268,
+       "calibration_calls": 0,
+       "execution_calls": 26098,
+       "total_calls": 26098,
+       "cost_ratio": 0.07839615018368935
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.99154846176621,
+      "calls": 10605
+     },
+     "_sizes": {
+      "exact": 36884,
+      "residual": 5328,
+      "residual_true": 271,
+      "below_floor": 1,
+      "full_calls": 332899
+     },
+     "_seconds": 982.3
+    }
+   }
+  },
+  {
+   "seed": 511,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.01,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 2,
+       "2": 21,
+       "3": 55,
+       "5": 70,
+       "10": 50,
+       "20": 2
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9866719086243999,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9865561353307524,
+      "overall_final_recall": 0.9969432626023266,
+      "precision": 0.9990285595496556,
+      "calibration_calls": 5477.895,
+      "execution_calls": 38362.77,
+      "total_calls": 43840.665,
+      "cost_ratio": 0.13053216955823987
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.98,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 196,
+       "2": 4
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9328422446614799,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9328606295236491,
+      "overall_final_recall": 0.9881866652305041,
+      "precision": 0.9990199621586648,
+      "calibration_calls": 5477.895,
+      "execution_calls": 15962.285,
+      "total_calls": 21440.18,
+      "cost_ratio": 0.0638364680626807
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "0": 2,
+       "2": 13,
+       "3": 19,
+       "5": 66,
+       "10": 58,
+       "20": 32,
+       "50": 10
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9921825856646251,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9920821410536946,
+      "overall_final_recall": 0.9978396973287375,
+      "precision": 0.999029432550515,
+      "calibration_calls": 5477.895,
+      "execution_calls": 63616.945,
+      "total_calls": 69094.84,
+      "cost_ratio": 0.205724511032838
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.053829663962920035,
+       "cost_increase": 1.042662003492295
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.005510677040225132,
+       "cost_increase": -0.2192240342416296
+      }
+     },
+     "_slack_goal": 0.8100953752024471,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9991113744075829,
+       "precision": 0.9990306685694283,
+       "calibration_calls": 0,
+       "execution_calls": 303001,
+       "total_calls": 303001,
+       "cost_ratio": 0.9021619062647941
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9801357391160403,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9801357391160403,
+       "overall_final_recall": 0.9958800086169755,
+       "precision": 0.9990275264053594,
+       "calibration_calls": 0,
+       "execution_calls": 26640,
+       "total_calls": 26640,
+       "cost_ratio": 0.07931852760517
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.8364390348987505,
+      "calls": 4770
+     },
+     "_sizes": {
+      "exact": 31098,
+      "residual": 11114,
+      "residual_true": 6041,
+      "below_floor": 1,
+      "full_calls": 335861
+     },
+     "_seconds": 374.1
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.015,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "3": 3,
+       "5": 9,
+       "10": 108,
+       "20": 80
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9893548387096774,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9857821229050279,
+      "overall_final_recall": 0.9990583261525205,
+      "precision": 0.9990306171416689,
+      "calibration_calls": 114339.075,
+      "execution_calls": 53777.33,
+      "total_calls": 168116.405,
+      "cost_ratio": 0.5019179245733666
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.8709677419354839,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.8707262569832404,
+      "overall_final_recall": 0.9981688927186559,
+      "precision": 0.9990297542043984,
+      "calibration_calls": 114339.075,
+      "execution_calls": 14175.85,
+      "total_calls": 128514.925,
+      "cost_ratio": 0.3836861990517931
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "3": 1,
+       "5": 6,
+       "10": 60,
+       "20": 133
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9940860215053763,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9917597765363128,
+      "overall_final_recall": 0.9990938711762172,
+      "precision": 0.999030651598434,
+      "calibration_calls": 114339.075,
+      "execution_calls": 62145.085,
+      "total_calls": 176484.16,
+      "cost_ratio": 0.5269001755496376
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.11838709677419353,
+       "cost_increase": 0.31208029239599305
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.004731182795698931,
+       "cost_increase": -0.04433767071595355
+      }
+     },
+     "_slack_goal": 0.6055690525135485,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.999138302455838,
+       "precision": 0.9990306946688207,
+       "calibration_calls": 0,
+       "execution_calls": 302117,
+       "total_calls": 302117,
+       "cost_ratio": 0.9019818001600248
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9354838709677419,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9354838709677419,
+       "overall_final_recall": 0.9986535975872469,
+       "precision": 0.9990302246646193,
+       "calibration_calls": 0,
+       "execution_calls": 26183,
+       "total_calls": 26183,
+       "cost_ratio": 0.07817034285919008
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.9916253769926756,
+      "calls": 10592
+     },
+     "_sizes": {
+      "exact": 36861,
+      "residual": 5351,
+      "residual_true": 279,
+      "below_floor": 0,
+      "full_calls": 334948
+     },
+     "_seconds": 972.6
+    }
+   }
+  },
+  {
+   "seed": 512,
+   "main": {
+    "standard_keys": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.005,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 1,
+       "2": 14,
+       "3": 50,
+       "5": 77,
+       "10": 50,
+       "20": 7,
+       "50": 1
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9860178952552948,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9858971791019863,
+      "overall_final_recall": 0.9967071428571427,
+      "precision": 0.99886546930191,
+      "calibration_calls": 5528.51,
+      "execution_calls": 41894.02,
+      "total_calls": 47422.53,
+      "cost_ratio": 0.1424245418451133
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.955,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 191,
+       "2": 9
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9258348382859957,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9258037055583376,
+      "overall_final_recall": 0.9868264150943395,
+      "precision": 0.998854124586793,
+      "calibration_calls": 5528.51,
+      "execution_calls": 16019.575,
+      "total_calls": 21548.085,
+      "cost_ratio": 0.06471557155985896
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "0": 2,
+       "2": 10,
+       "3": 22,
+       "5": 62,
+       "10": 57,
+       "20": 27,
+       "50": 20
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9909440157609589,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9908279085294609,
+      "overall_final_recall": 0.9975159029649595,
+      "precision": 0.9988663890692361,
+      "calibration_calls": 5528.51,
+      "execution_calls": 70379.315,
+      "total_calls": 75907.825,
+      "cost_ratio": 0.2279747031228414
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.060183056969298966,
+       "cost_increase": 1.1980883553802568
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.004926120505664095,
+       "cost_increase": -0.21828656259476895
+      }
+     },
+     "_slack_goal": 0.8115199142704053,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9990026954177897,
+       "precision": 0.9988680770785608,
+       "calibration_calls": 0,
+       "execution_calls": 299951,
+       "total_calls": 299951,
+       "cost_ratio": 0.9008457319966603
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.9761943851584305,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.9761943851584305,
+       "overall_final_recall": 0.9950943396226415,
+       "precision": 0.9988636363636364,
+       "calibration_calls": 0,
+       "execution_calls": 26697,
+       "total_calls": 26697,
+       "cost_ratio": 0.08017935765213265
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.8348247978436658,
+      "calls": 4662
+     },
+     "_sizes": {
+      "exact": 31014,
+      "residual": 11198,
+      "residual_true": 6091,
+      "below_floor": 2,
+      "full_calls": 332966
+     },
+     "_seconds": 375.4
+    },
+    "tautomer_key": {
+     "ahr": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "3": 4,
+       "5": 98,
+       "10": 68,
+       "50": 30
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9889312977099237,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9860802469135802,
+      "overall_final_recall": 0.998978436657682,
+      "precision": 0.9988680496191193,
+      "calibration_calls": 121117.185,
+      "execution_calls": 47631.215,
+      "total_calls": 168748.4,
+      "cost_ratio": 0.5086782078682337
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "certified_final_below": 1.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "1": 200
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.8816793893129767,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.8817283950617284,
+      "overall_final_recall": 0.9982210242587601,
+      "precision": 0.9988671917143163,
+      "calibration_calls": 121117.185,
+      "execution_calls": 14016.86,
+      "total_calls": 135134.045,
+      "cost_ratio": 0.40735049240517396
+     },
+     "bargain": {
+      "certified_rate": 1.0,
+      "certified_final_below": 0.0,
+      "certified_overall_below": 0.0,
+      "limits": {
+       "3": 2,
+       "5": 48,
+       "10": 47,
+       "50": 103
+      },
+      "threshold": 0.11000000000000004,
+      "final_residual_recall": 0.9940458015267175,
+      "survival": 1.0,
+      "heldout_final_residual_recall": 0.9915123456790123,
+      "overall_final_recall": 0.9990145552560648,
+      "precision": 0.9988680904976968,
+      "calibration_calls": 121117.185,
+      "execution_calls": 85668.64,
+      "total_calls": 206785.825,
+      "cost_ratio": 0.6233389049825314
+     },
+     "_pairs": {
+      "slack": {
+       "both_certified": 1.0,
+       "diff": 0.10725190839694658,
+       "cost_increase": 0.24954669980898878
+      },
+      "bargain": {
+       "both_certified": 1.0,
+       "diff": -0.0051145038167939,
+       "cost_increase": -0.15133103660755595
+      }
+     },
+     "_slack_goal": 0.6067449226756099,
+     "_fixed": {
+      "0": {
+       "threshold": 0.11,
+       "verify_limit": 0,
+       "final_residual_recall": 1.0,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 1.0,
+       "overall_final_recall": 0.9990566037735849,
+       "precision": 0.9988681380871534,
+       "calibration_calls": 0,
+       "execution_calls": 298771,
+       "total_calls": 298771,
+       "cost_ratio": 0.9006206686581921
+      },
+      "3": {
+       "threshold": 0.11,
+       "verify_limit": 3,
+       "final_residual_recall": 0.950381679389313,
+       "survival": 1.0,
+       "heldout_final_residual_recall": 0.950381679389313,
+       "overall_final_recall": 0.9987061994609164,
+       "precision": 0.9988677414137057,
+       "calibration_calls": 0,
+       "execution_calls": 26187,
+       "total_calls": 26187,
+       "cost_ratio": 0.07893856314753465
+      }
+     },
+     "_exact_only": {
+      "overall_final_recall": 0.9919946091644205,
+      "calls": 10581
+     },
+     "_sizes": {
+      "exact": 36845,
+      "residual": 5367,
+      "residual_true": 262,
+      "below_floor": 0,
+      "full_calls": 331739
+     },
+     "_seconds": 977.0
+    }
+   }
+  }
+ ]
+}

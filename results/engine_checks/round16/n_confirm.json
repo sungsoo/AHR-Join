@@ -1,0 +1,478 @@
+{
+ "engine_sha256": "cf8c9f49bc40a923fb7428ce8f8eba9174a1b1fc9f502bba33b6c0df5847c185",
+ "scripts_sha256": {
+  "check_engine.py": "27727bbfe328a8220efd9dd17b14f823acce82947c4689c9f9b74f6f60628eda",
+  "run_n_confirm.py": "9c48aeda16d3e8fc425108c69a61fcb16fa0b4faeb3bb9507f90bbb9832b1aec"
+ },
+ "all_match": true,
+ "runs": [
+  {
+   "pair": "DBLP-ACM",
+   "seed": 17,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calibration": 866,
+    "execution": 309,
+    "exact": 2010,
+    "correct": 2214
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calibration": 866,
+    "execution": 309,
+    "exact": 2010,
+    "correct": 2214
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "seed": 29,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 20,
+    "calibration": 760,
+    "execution": 633,
+    "exact": 2010,
+    "correct": 2221
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 20,
+    "calibration": 760,
+    "execution": 633,
+    "exact": 2010,
+    "correct": 2221
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "seed": 43,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 20,
+    "calibration": 925,
+    "execution": 506,
+    "exact": 2010,
+    "correct": 2221
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 20,
+    "calibration": 925,
+    "execution": 506,
+    "exact": 2010,
+    "correct": 2221
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 17,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 50,
+    "calibration": 281,
+    "execution": 2456,
+    "exact": 10,
+    "correct": 1060
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 50,
+    "calibration": 281,
+    "execution": 2456,
+    "exact": 10,
+    "correct": 1060
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 29,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 50,
+    "calibration": 192,
+    "execution": 2535,
+    "exact": 10,
+    "correct": 1060
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 50,
+    "calibration": 192,
+    "execution": 2535,
+    "exact": 10,
+    "correct": 1060
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 43,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 50,
+    "calibration": 246,
+    "execution": 2481,
+    "exact": 10,
+    "correct": 1060
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 50,
+    "calibration": 246,
+    "execution": 2481,
+    "exact": 10,
+    "correct": 1060
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "seed": 17,
+   "cap": 0,
+   "divisor": 2,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 142,
+    "limit": 20,
+    "calibration": 1056,
+    "execution": 406,
+    "exact": 2010,
+    "correct": 2221
+   },
+   "engine": {
+    "met": true,
+    "n": 142,
+    "limit": 20,
+    "calibration": 1056,
+    "execution": 406,
+    "exact": 2010,
+    "correct": 2221
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "seed": 17,
+   "cap": 10,
+   "divisor": 40,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calibration": 866,
+    "execution": 309,
+    "exact": 2010,
+    "correct": 2214
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calibration": 866,
+    "execution": 309,
+    "exact": 2010,
+    "correct": 2214
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "seed": 17,
+   "cap": 5,
+   "divisor": 40,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calibration": 866,
+    "execution": 309,
+    "exact": 2010,
+    "correct": 2214
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calibration": 866,
+    "execution": 309,
+    "exact": 2010,
+    "correct": 2214
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "seed": 17,
+   "cap": 3,
+   "divisor": 2,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": false,
+    "n": 142,
+    "limit": 0,
+    "calibration": 1056,
+    "execution": 0,
+    "exact": 2010,
+    "correct": 2149
+   },
+   "engine": {
+    "met": false,
+    "n": 142,
+    "limit": 0,
+    "calibration": 1056,
+    "execution": 0,
+    "exact": 2010,
+    "correct": 2149
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 17,
+   "cap": 0,
+   "divisor": 4,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 271,
+    "limit": 20,
+    "calibration": 658,
+    "execution": 1936,
+    "exact": 10,
+    "correct": 1054
+   },
+   "engine": {
+    "met": true,
+    "n": 271,
+    "limit": 20,
+    "calibration": 658,
+    "execution": 1936,
+    "exact": 10,
+    "correct": 1054
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 17,
+   "cap": 10,
+   "divisor": 40,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": false,
+    "n": 100,
+    "limit": 0,
+    "calibration": 281,
+    "execution": 0,
+    "exact": 10,
+    "correct": 110
+   },
+   "engine": {
+    "met": false,
+    "n": 100,
+    "limit": 0,
+    "calibration": 281,
+    "execution": 0,
+    "exact": 10,
+    "correct": 110
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 17,
+   "cap": 5,
+   "divisor": 40,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": false,
+    "n": 100,
+    "limit": 0,
+    "calibration": 281,
+    "execution": 0,
+    "exact": 10,
+    "correct": 110
+   },
+   "engine": {
+    "met": false,
+    "n": 100,
+    "limit": 0,
+    "calibration": 281,
+    "execution": 0,
+    "exact": 10,
+    "correct": 110
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 17,
+   "cap": 3,
+   "divisor": 4,
+   "basis": "queries",
+   "match": true,
+   "runner": {
+    "met": false,
+    "n": 271,
+    "limit": 0,
+    "calibration": 658,
+    "execution": 0,
+    "exact": 10,
+    "correct": 281
+   },
+   "engine": {
+    "met": false,
+    "n": 271,
+    "limit": 0,
+    "calibration": 658,
+    "execution": 0,
+    "exact": 10,
+    "correct": 281
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "seed": 17,
+   "cap": 0,
+   "divisor": 2,
+   "basis": "partners",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 109,
+    "limit": 10,
+    "calibration": 928,
+    "execution": 404,
+    "exact": 2010,
+    "correct": 2219
+   },
+   "engine": {
+    "met": true,
+    "n": 109,
+    "limit": 10,
+    "calibration": 928,
+    "execution": 404,
+    "exact": 2010,
+    "correct": 2219
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "seed": 29,
+   "cap": 0,
+   "divisor": 2,
+   "basis": "partners",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 113,
+    "limit": 20,
+    "calibration": 950,
+    "execution": 543,
+    "exact": 2010,
+    "correct": 2221
+   },
+   "engine": {
+    "met": true,
+    "n": 113,
+    "limit": 20,
+    "calibration": 950,
+    "execution": 543,
+    "exact": 2010,
+    "correct": 2221
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 17,
+   "cap": 0,
+   "divisor": 4,
+   "basis": "partners",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 263,
+    "limit": 20,
+    "calibration": 648,
+    "execution": 1946,
+    "exact": 10,
+    "correct": 1054
+   },
+   "engine": {
+    "met": true,
+    "n": 263,
+    "limit": 20,
+    "calibration": 648,
+    "execution": 1946,
+    "exact": 10,
+    "correct": 1054
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 29,
+   "cap": 0,
+   "divisor": 4,
+   "basis": "partners",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 266,
+    "limit": 20,
+    "calibration": 639,
+    "execution": 1951,
+    "exact": 10,
+    "correct": 1054
+   },
+   "engine": {
+    "met": true,
+    "n": 266,
+    "limit": 20,
+    "calibration": 639,
+    "execution": 1951,
+    "exact": 10,
+    "correct": 1054
+   }
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+# Experiment 14, asked for by the simulated editorial screening of round 25 (does the window explain the losses of a published method; a planned
+# confirmation of the SUPG result, whose first version was added after a failed hypothesis; do simpler remedies work in the case where the residual target is the best choice).
+# Locked after exploration on Abt-Buy and on the second half of DBLP-Scholar only, and before any run of this program on the other data.
+[study]
+title = "Which policy keeps the records outside exact keys safe in every natural case, and at what price?"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: Does the closed formula of Proposition 2(b) give the share of runs in which the USER receives less than the target of the residual partners?",
+  "RQ2: Does a further key turn a published method with an overall guarantee, unchanged otherwise, from harmless to harmful for the hard records?",
+  "RQ3: Where the residual target seemed the best choice (Amazon-Google, further key), do a higher overall target, a larger sample, or SUPG on the residual do as well?",
+  "RQ4: Which policies are safe in every natural case?",
+]
+synthetic_data = false
+
+[data]
+confirmation = "Amazon-Google, DBLP-ACM, DBLP-Scholar with ALL queries (its first half was never used with an overall target of SUPG or with the learned score); Abt-Buy is repeated for completeness and enters only H1 and H5"
+cases = "4 pairs x 2 keys (first key; further key = a word that at most three left records contain, confirmed by the oracle) x 5 scores = 40 combinations; those with at most 100 residual partners are scanned by every policy"
+floor = "z0 = .10, theta = .11; for the learned score z0 = .01, theta = .011 (experiment 13)"
+
+[exploration]
+used = "Abt-Buy and the second half of DBLP-Scholar, both keys, all scores (SUPG without the embedding on both)"
+seen = "DBLP-Scholar, second half, SUPG public code with overall target .95: share of runs with residual recall below .95 between 4% and 17% with the first key, between 95% and 100% with the further key; the overall target is met in at least 99% of the runs. Abt-Buy: the public code selects every pair. Formula and simulation differ by at most .035. The policy with a three times larger sample is safe except with the embedding."
+known_before = "from experiments 12 and 13: the policies residual0.95 and overall0.95 on all pairs; SUPG with the similarity as proxy on DBLP-ACM (first key, Jaccard and trigrams: 76% and 92% of the runs) and Amazon-Google (further key, trigrams: 30%); an overall target of .98 is refused on Amazon-Google with the first floor"
+not_seen = "SUPG with the similarity on Amazon-Google with the first key and with the other scores, on DBLP-ACM with the other scores, on the first half of DBLP-Scholar; SUPG on the residual with these keys; the larger sample and the targets .98 and .99 with the conversion of BaS on Amazon-Google, DBLP-ACM and the whole of DBLP-Scholar"
+
+[seeds]
+values = [1701]
+unit = "calibration sample"
+number = 2000
+number_supg = "200; 40 for the embedding on DBLP-Scholar, where one run labels millions of pairs"
+
+[methods]
+residual = "AHR-Join: target gamma on the residual, error level .05, targets .90, .95, .97"
+overall = "same sample, test and limits, overall target gamma converted with an upper bound on the number of partners (BaS, Lemma 5.1), .025 + .025; targets .90, .95, .97, .98, .99. For .98 and .99 we still ask whether the residual recall reaches .95"
+overall_x3 = "the overall target .95 with a calibration sample three times as large"
+supg = "SUPG (PVLDB 2020, Algorithm 4), recall target .95, failure probability .05, the similarity as proxy (exact links 1), label budget = calibration calls of AHR-Join on the same sample; on the whole result and on the residual alone; the public code is primary, the formulas of the paper are secondary"
+fixed3 = "three candidates per query, no guarantee"
+scan = "every residual block down to z0 in the order of the score, until the partner is found"
+
+[stats]
+note = "all criteria are thresholds on shares of runs; the data are fixed, so the runs cover the sampling and not new data"
+
+[[claims]]
+id = "H1"
+claim = "Formula (Proposition 2(b)) and simulation differ by at most .04 in the share of runs with delivered residual recall below the target, in every sampled combination and for all residual and overall policies"
+metric = "absolute difference of the two shares"
+min_effect = 0.04
+falsify_if = "a difference exceeds .04"
+expected = "Expected (not a result): holds, since the formula is proved; this checks proof and code"
+
+[[claims]]
+id = "H2"
+claim = "SUPG (public code) with an overall target of .95 falls short on the residual at least 20 percentage points more often with the further key than with the first key, in at least 6 of the 10 combinations of Amazon-Google and DBLP-Scholar with the five scores"
+metric = "difference of the shares of runs with delivered residual recall below .95"
+min_effect = 0.20
+falsify_if = "fewer than 6 combinations reach the difference"
+expected = "Expected (not a result): holds on DBLP-Scholar for four or five scores; open on Amazon-Google"
+
+[[claims]]
+id = "H3"
+claim = "On Amazon-Google with the further key each of three simpler remedies (overall target .98, overall target .99, overall target .95 with three times the sample) fails for at least 4 of the 5 scores: residual recall below .95 in more than 5% of the runs, or more than 20% refusals, or more calls than AHR-Join"
+metric = "number of scores with a failure"
+min_effect = 4
+falsify_if = "one of the remedies fails for fewer than 4 scores"
+expected = "Expected (not a result): holds for .98 and .99; open for the larger sample"
+
+[[claims]]
+id = "H4"
+claim = "On Amazon-Google with the further key SUPG on the residual (public code, target .95) needs more calls than AHR-Join for at least 4 of the 5 scores"
+metric = "ratio of mean calls"
+min_effect = 1
+falsify_if = "the ratio is above 1 for fewer than 4 scores"
+expected = "Expected (not a result): open"
+
+[[claims]]
+id = "H5"
+claim = "AHR-Join delivers less than .95 of the residual partners in at most 5% of the runs in every sampled combination"
+metric = "share of runs"
+min_effect = 0.05
+falsify_if = "a share exceeds .05"
+expected = "Expected (not a result): holds; largely known from experiment 12, stated because the comparison of policies rests on it"
+
+[budget]
+hours = 1
+stop = "none; the run is complete or it is not used"

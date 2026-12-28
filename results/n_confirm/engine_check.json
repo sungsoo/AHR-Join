@@ -1,0 +1,352 @@
+[
+ {
+  "pair": "DBLP-ACM",
+  "seed": 17,
+  "cap": 0,
+  "divisor": 40,
+  "match": true,
+  "runner": {
+   "met": true,
+   "n": 100,
+   "limit": 5,
+   "calibration": 866,
+   "execution": 309,
+   "exact": 2010,
+   "correct": 2214
+  },
+  "engine": {
+   "met": true,
+   "n": 100,
+   "limit": 5,
+   "calibration": 866,
+   "execution": 309,
+   "exact": 2010,
+   "correct": 2214
+  }
+ },
+ {
+  "pair": "DBLP-ACM",
+  "seed": 29,
+  "cap": 0,
+  "divisor": 40,
+  "match": true,
+  "runner": {
+   "met": true,
+   "n": 100,
+   "limit": 20,
+   "calibration": 760,
+   "execution": 633,
+   "exact": 2010,
+   "correct": 2221
+  },
+  "engine": {
+   "met": true,
+   "n": 100,
+   "limit": 20,
+   "calibration": 760,
+   "execution": 633,
+   "exact": 2010,
+   "correct": 2221
+  }
+ },
+ {
+  "pair": "DBLP-ACM",
+  "seed": 43,
+  "cap": 0,
+  "divisor": 40,
+  "match": true,
+  "runner": {
+   "met": true,
+   "n": 100,
+   "limit": 20,
+   "calibration": 925,
+   "execution": 506,
+   "exact": 2010,
+   "correct": 2221
+  },
+  "engine": {
+   "met": true,
+   "n": 100,
+   "limit": 20,
+   "calibration": 925,
+   "execution": 506,
+   "exact": 2010,
+   "correct": 2221
+  }
+ },
+ {
+  "pair": "Abt-Buy",
+  "seed": 17,
+  "cap": 0,
+  "divisor": 40,
+  "match": true,
+  "runner": {
+   "met": true,
+   "n": 100,
+   "limit": 50,
+   "calibration": 281,
+   "execution": 2456,
+   "exact": 10,
+   "correct": 1060
+  },
+  "engine": {
+   "met": true,
+   "n": 100,
+   "limit": 50,
+   "calibration": 281,
+   "execution": 2456,
+   "exact": 10,
+   "correct": 1060
+  }
+ },
+ {
+  "pair": "Abt-Buy",
+  "seed": 29,
+  "cap": 0,
+  "divisor": 40,
+  "match": true,
+  "runner": {
+   "met": true,
+   "n": 100,
+   "limit": 50,
+   "calibration": 192,
+   "execution": 2535,
+   "exact": 10,
+   "correct": 1060
+  },
+  "engine": {
+   "met": true,
+   "n": 100,
+   "limit": 50,
+   "calibration": 192,
+   "execution": 2535,
+   "exact": 10,
+   "correct": 1060
+  }
+ },
+ {
+  "pair": "Abt-Buy",
+  "seed": 43,
+  "cap": 0,
+  "divisor": 40,
+  "match": true,
+  "runner": {
+   "met": true,
+   "n": 100,
+   "limit": 50,
+   "calibration": 246,
+   "execution": 2481,
+   "exact": 10,
+   "correct": 1060
+  },
+  "engine": {
+   "met": true,
+   "n": 100,
+   "limit": 50,
+   "calibration": 246,
+   "execution": 2481,
+   "exact": 10,
+   "correct": 1060
+  }
+ },
+ {
+  "pair": "DBLP-ACM",
+  "seed": 17,
+  "cap": 0,
+  "divisor": 2,
+  "match": true,
+  "runner": {
+   "met": true,
+   "n": 142,
+   "limit": 20,
+   "calibration": 1056,
+   "execution": 406,
+   "exact": 2010,
+   "correct": 2221
+  },
+  "engine": {
+   "met": true,
+   "n": 142,
+   "limit": 20,
+   "calibration": 1056,
+   "execution": 406,
+   "exact": 2010,
+   "correct": 2221
+  }
+ },
+ {
+  "pair": "DBLP-ACM",
+  "seed": 17,
+  "cap": 10,
+  "divisor": 40,
+  "match": true,
+  "runner": {
+   "met": true,
+   "n": 100,
+   "limit": 5,
+   "calibration": 866,
+   "execution": 309,
+   "exact": 2010,
+   "correct": 2214
+  },
+  "engine": {
+   "met": true,
+   "n": 100,
+   "limit": 5,
+   "calibration": 866,
+   "execution": 309,
+   "exact": 2010,
+   "correct": 2214
+  }
+ },
+ {
+  "pair": "DBLP-ACM",
+  "seed": 17,
+  "cap": 5,
+  "divisor": 40,
+  "match": true,
+  "runner": {
+   "met": true,
+   "n": 100,
+   "limit": 5,
+   "calibration": 866,
+   "execution": 309,
+   "exact": 2010,
+   "correct": 2214
+  },
+  "engine": {
+   "met": true,
+   "n": 100,
+   "limit": 5,
+   "calibration": 866,
+   "execution": 309,
+   "exact": 2010,
+   "correct": 2214
+  }
+ },
+ {
+  "pair": "DBLP-ACM",
+  "seed": 17,
+  "cap": 3,
+  "divisor": 2,
+  "match": true,
+  "runner": {
+   "met": false,
+   "n": 142,
+   "limit": 0,
+   "calibration": 1056,
+   "execution": 0,
+   "exact": 2010,
+   "correct": 2149
+  },
+  "engine": {
+   "met": false,
+   "n": 142,
+   "limit": 0,
+   "calibration": 1056,
+   "execution": 0,
+   "exact": 2010,
+   "correct": 2149
+  }
+ },
+ {
+  "pair": "Abt-Buy",
+  "seed": 17,
+  "cap": 0,
+  "divisor": 4,
+  "match": true,
+  "runner": {
+   "met": true,
+   "n": 271,
+   "limit": 20,
+   "calibration": 658,
+   "execution": 1936,
+   "exact": 10,
+   "correct": 1054
+  },
+  "engine": {
+   "met": true,
+   "n": 271,
+   "limit": 20,
+   "calibration": 658,
+   "execution": 1936,
+   "exact": 10,
+   "correct": 1054
+  }
+ },
+ {
+  "pair": "Abt-Buy",
+  "seed": 17,
+  "cap": 10,
+  "divisor": 40,
+  "match": true,
+  "runner": {
+   "met": false,
+   "n": 100,
+   "limit": 0,
+   "calibration": 281,
+   "execution": 0,
+   "exact": 10,
+   "correct": 110
+  },
+  "engine": {
+   "met": false,
+   "n": 100,
+   "limit": 0,
+   "calibration": 281,
+   "execution": 0,
+   "exact": 10,
+   "correct": 110
+  }
+ },
+ {
+  "pair": "Abt-Buy",
+  "seed": 17,
+  "cap": 5,
+  "divisor": 40,
+  "match": true,
+  "runner": {
+   "met": false,
+   "n": 100,
+   "limit": 0,
+   "calibration": 281,
+   "execution": 0,
+   "exact": 10,
+   "correct": 110
+  },
+  "engine": {
+   "met": false,
+   "n": 100,
+   "limit": 0,
+   "calibration": 281,
+   "execution": 0,
+   "exact": 10,
+   "correct": 110
+  }
+ },
+ {
+  "pair": "Abt-Buy",
+  "seed": 17,
+  "cap": 3,
+  "divisor": 4,
+  "match": true,
+  "runner": {
+   "met": false,
+   "n": 271,
+   "limit": 0,
+   "calibration": 658,
+   "execution": 0,
+   "exact": 10,
+   "correct": 281
+  },
+  "engine": {
+   "met": false,
+   "n": 271,
+   "limit": 0,
+   "calibration": 658,
+   "execution": 0,
+   "exact": 10,
+   "correct": 281
+  }
+ }
+]

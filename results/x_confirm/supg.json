@@ -1,0 +1,192 @@
+{
+ "plan_sha256": "bdc0821ea4dbc3fbac087507b2ebdc75d4f850232e0383a5b88bf1a8b14d6870",
+ "runner_sha256": "d07530b52082e470ed431e59d7bd859f5c1661298baa123b22434d2624810a2c",
+ "samples": 500,
+ "goal": 0.95,
+ "rows": [
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 214,
+   "scan": 1781,
+   "rank, formulas": {
+    "recall": 0.9563364485981308,
+    "low": 0.486,
+    "overall": 0.9957928860873481,
+    "overall_missed": 0.0,
+    "calls": 955.282,
+    "all_pairs": 0.0
+   },
+   "rank, public code": {
+    "recall": 0.8299252336448597,
+    "low": 0.854,
+    "overall": 0.9836127870328681,
+    "overall_missed": 0.004,
+    "calls": 760.156,
+    "all_pairs": 0.002
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "trigram",
+   "partners": 214,
+   "scan": 6846,
+   "rank, formulas": {
+    "recall": 0.9737196261682244,
+    "low": 0.146,
+    "overall": 0.9974678072940116,
+    "overall_missed": 0.0,
+    "calls": 2971.002,
+    "all_pairs": 0.0
+   },
+   "rank, public code": {
+    "recall": 0.7893084112149532,
+    "low": 0.996,
+    "overall": 0.9796992345790185,
+    "overall_missed": 0.0,
+    "calls": 2547.006,
+    "all_pairs": 0.0
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 479,
+   "scan": 128109,
+   "rank, formulas": {
+    "recall": 0.9788977035490605,
+    "low": 0.036,
+    "overall": 0.9921338521400778,
+    "overall_missed": 0.0,
+    "calls": 36321.874,
+    "all_pairs": 0.0
+   },
+   "rank, public code": {
+    "recall": 0.9533862212943632,
+    "low": 0.432,
+    "overall": 0.9826241245136187,
+    "overall_missed": 0.0,
+    "calls": 31950.612,
+    "all_pairs": 0.0
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "learned",
+   "partners": 444,
+   "scan": 14731,
+   "rank, formulas": {
+    "recall": 0.9876081081081082,
+    "low": 0.0,
+    "overall": 0.9955984000000001,
+    "overall_missed": 0.0,
+    "calls": 10715.572,
+    "all_pairs": 0.0
+   },
+   "rank, public code": {
+    "recall": 0.9559279279279279,
+    "low": 0.338,
+    "overall": 0.9843455999999999,
+    "overall_missed": 0.002,
+    "calls": 9658.004,
+    "all_pairs": 0.0
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 394,
+   "scan": 2002726,
+   "rank, formulas": {
+    "recall": 0.9895431472081216,
+    "low": 0.0,
+    "overall": 0.9984012417539775,
+    "overall_missed": 0.0,
+    "calls": 549064.116,
+    "all_pairs": 0.0
+   },
+   "rank, public code": {
+    "recall": 0.9149644670050762,
+    "low": 0.982,
+    "overall": 0.9869988358556461,
+    "overall_missed": 0.0,
+    "calls": 482958.706,
+    "all_pairs": 0.0
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 399,
+   "scan": 2918525,
+   "rank, formulas": {
+    "recall": 0.9951328320802004,
+    "low": 0.0,
+    "overall": 0.999247869868319,
+    "overall_missed": 0.0,
+    "calls": 795514.21,
+    "all_pairs": 0.0
+   },
+   "rank, public code": {
+    "recall": 0.924501253132832,
+    "low": 0.942,
+    "overall": 0.9883330751355538,
+    "overall_missed": 0.0,
+    "calls": 668950.034,
+    "all_pairs": 0.0
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 368,
+   "scan": 1978,
+   "rank, formulas": {
+    "recall": 0.9035434782608696,
+    "low": 0.68,
+    "overall": 0.9674348623853211,
+    "overall_missed": 0.226,
+    "calls": 1926.338,
+    "all_pairs": 0.0
+   },
+   "rank, public code": {
+    "recall": 1.0,
+    "low": 0.0,
+    "overall": 1.0,
+    "overall_missed": 0.0,
+    "calls": 2201.94,
+    "all_pairs": 1.0
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "learned",
+   "partners": 347,
+   "scan": 3031,
+   "rank, formulas": {
+    "recall": 0.9220691642651296,
+    "low": 0.7,
+    "overall": 0.9747034611786717,
+    "overall_missed": 0.066,
+    "calls": 2430.154,
+    "all_pairs": 0.0
+   },
+   "rank, public code": {
+    "recall": 0.9991296829971181,
+    "low": 0.004,
+    "overall": 0.9997174929840974,
+    "overall_missed": 0.004,
+    "calls": 3430.762,
+    "all_pairs": 0.996
+   }
+  }
+ ]
+}

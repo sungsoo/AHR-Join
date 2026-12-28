@@ -1,0 +1,22 @@
+\multicolumn{11}{@{}l}{\emph{Full file}} \\
+\quad Morgan, standard & 5,960 & .94 & .986 & .984 & 0\% & 43,609 & .940 & .930 & 100\% & 23,898 \\
+\quad skeleton, standard & 5,962 & .98 & .993 & .986 & 0\% & 30,028 & .985 & .971 & 0\% & 25,171 \\
+\quad + skeleton key & 17 & \multicolumn{9}{l}{scan: 332,478 calls (Morgan), 385,037 (skeleton)} \\
+\midrule
+\multicolumn{11}{@{}l}{\emph{Workload A}} \\
+\quad Morgan, standard & 588 & .82 & .990 & .989 & 1\% & 19,288 & .930 & .925 & 85\% & 11,982 \\
+\quad skeleton, standard & 588 & .96 & .994 & .989 & 0\% & 13,272 & .968 & .943 & 85\% & 12,103 \\
+\quad + tautomer key & 45 & \multicolumn{9}{l}{scan: 58,407 calls (Morgan), 63,620 (skeleton)} \\
+\quad + skeleton key & 4 & \multicolumn{9}{l}{scan: 58,326 calls (Morgan), 63,613 (skeleton)} \\
+\midrule
+\multicolumn{11}{@{}l}{\emph{Workload B}} \\
+\quad Morgan, standard & 333 & .93 & .990 & .990 & 0\% & 5,094 & .953 & .948 & 55\% & 4,303 \\
+\quad skeleton, standard & 333 & .99 & .999 & .992 & 0\% & 4,955 & .996 & .984 & 0\% & 4,792 \\
+\quad + tautomer key & 13 & \multicolumn{9}{l}{scan: 12,136 calls (Morgan), 13,847 (skeleton)} \\
+\quad + skeleton key & $<1$ & \multicolumn{9}{l}{scan: 12,135 calls (Morgan), 13,847 (skeleton)} \\
+\midrule
+\multicolumn{11}{@{}l}{\emph{Full file, more plausible tautomers, skeleton similarity}} \\
+\quad no new enol, standard & 1,663 & .99 & .995 & .989 & 0\% & 40,708 & .990 & .978 & 0\% & 34,209 \\
+\quad same sp$^3$ carbons, standard & 1,308 & .99 & .996 & .988 & 0\% & 46,711 & .992 & .980 & 0\% & 39,800 \\
+\quad not less stable, standard & 591 & .99 & .998 & .989 & 0\% & 83,955 & .994 & .970 & 0\% & 73,381 \\
+\quad the three, + skeleton key & 9--10 & \multicolumn{9}{l}{scan: 378,706 to 380,761 calls} \\

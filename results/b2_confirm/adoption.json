@@ -1,0 +1,15 @@
+{
+ "experiment": "b2_confirm",
+ "adopted": [
+  "R1",
+  "R2",
+  "R3"
+ ],
+ "date": "2026-12-27",
+ "basis": "사용자가 결과별로 채택을 말한 것은 아니다. 결과 보고 직후 사용자가 '묻지말고 진행'으로 리뷰 반영을 맡겼고, 작업자(Claude)가 그 범위 안에서 채택했다. 사용자가 되돌릴 수 있다.",
+ "limits": "예산을 순위대로 나누는 규칙은 b_confirm의 결과를 본 뒤 골랐다. 원고 한계에 쓴다.",
+ "author_confirmation": {
+  "date": "2026-12-27",
+  "statement": "The author checked the results and adopted all of them (reply to the check sheet: \"확인했고 모두 채택\")."
+ }
+}

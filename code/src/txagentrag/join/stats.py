@@ -4,6 +4,8 @@ from dataclasses import dataclass
 from math import ceil, log, sqrt
 from statistics import NormalDist
 
+from scipy.stats import binom
+
 
 def _clip_confidence(confidence: float) -> float:
     return min(max(float(confidence), 0.500001), 0.999999)
@@ -95,6 +97,23 @@ def simultaneous_lower_bound(
     if method == "jeffreys":
         return jeffreys_lower_bound(successes, n, c)
     raise ValueError(f"unsupported lower-bound method={method!r}")
+
+
+def proposition_condition(target: float, alpha: float, n: int) -> bool:
+    """Condition of Proposition 1: the number c of tolerated failures satisfies c <= n(1 - target) - 1 (or no c exists)."""
+    c = int(binom.ppf(alpha, n, 1 - target))
+    while c >= 0 and binom.cdf(c, n, 1 - target) > alpha:
+        c -= 1
+    return c < 0 or c <= n * (1 - target) - 1
+
+
+def calibration_size(residual: int, *, divisor: int = 40, minimum: int = 100, target: float = .95, alpha: float = .05) -> int:
+    """Rule used in the paper: 100 sampled partners, or one per 40 residual queries if that is more.  The next larger n is
+    taken in the rare case that Proposition 1 does not cover the first one."""
+    n = max(minimum, ceil(residual / divisor))
+    while not proposition_condition(target, alpha, n):
+        n += 1
+    return n
 
 
 def required_all_success_sample_size(

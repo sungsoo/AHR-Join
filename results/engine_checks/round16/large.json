@@ -1,0 +1,89 @@
+{
+ "engine_sha256": "cf8c9f49bc40a923fb7428ce8f8eba9174a1b1fc9f502bba33b6c0df5847c185",
+ "scripts_sha256": {
+  "check_engine_large.py": "c7d9252469c9ad7656999968fa336c3eb53785b2bfc2070d9cbfeffc75409875"
+ },
+ "all_match": true,
+ "runs": [
+  {
+   "workload": "all",
+   "seed": 701,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "queries",
+   "queries": 42212,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 282,
+    "limit": 2,
+    "calls": 36995,
+    "correct": 36798
+   },
+   "engine": {
+    "met": true,
+    "n": 282,
+    "limit": 2,
+    "calls": 36995,
+    "correct": 36798
+   },
+   "seconds": 410.9,
+   "join_seconds": 48.7,
+   "peak_memory_gb": 0.33
+  },
+  {
+   "workload": "all",
+   "seed": 701,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "partners",
+   "queries": 42212,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 160,
+    "limit": 2,
+    "calls": 30568,
+    "correct": 36797
+   },
+   "engine": {
+    "met": true,
+    "n": 160,
+    "limit": 2,
+    "calls": 30568,
+    "correct": 36797
+   },
+   "seconds": 411.2,
+   "join_seconds": 48.5,
+   "peak_memory_gb": 0.33
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "seed": 17,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "partners",
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 1,
+    "calibration": 102577,
+    "execution": 53848,
+    "exact": 1989,
+    "correct": 5145
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 1,
+    "calibration": 102577,
+    "execution": 53848,
+    "exact": 1989,
+    "correct": 5145
+   },
+   "join_seconds": 235.9,
+   "peak_memory_gb": 0.59
+  }
+ ]
+}

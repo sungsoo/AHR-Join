@@ -1,0 +1,205 @@
+{
+ "sha256": "e1318439fd8a4c8d3cb66d6c5f71ae092fb6dd03929acb311f9a5429bc22363f",
+ "locked_at": "2026-12-27T09:15:16",
+ "plan": {
+  "study": {
+   "title": "Residual contract on decidable queries, with a calibration size that follows the batch, and with capped limits",
+   "venue": "Information Sciences (Elsevier)",
+   "research_questions": [
+    "RQ1: Does the overall target still lose residual partners when only queries whose partner the records single out are counted?",
+    "RQ2: Is the loss absent where similarity already ranks every such partner first?",
+    "RQ3: Does a calibration size of one per 40 residual queries bring the cost on statements to at most half of a scan?",
+    "RQ4: Do wrong certificates stay at or below 5% with that rule and with a cap on the limit?"
+   ],
+   "synthetic_data": false
+  },
+  "seeds": {
+   "values": [
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710,
+    711,
+    712,
+    713,
+    714,
+    715,
+    716,
+    717,
+    718,
+    719,
+    720
+   ],
+   "full_first": 8,
+   "unit": "seed",
+   "reason": "Not used before. The mean over 200 calibration samples per seed is one observation. The full chemistry file uses the first 8 seeds because of its run time. A pilot on the old seeds 17, 29, 43 and the results of w_confirm were known when this plan was written: the expected directions are therefore not blind."
+  },
+  "stats": {
+   "interval": "t95",
+   "paired": true,
+   "test": "paired_t",
+   "alpha": 0.05,
+   "correction": "holm",
+   "correction_reason": "four hypotheses, H1 to H4"
+  },
+  "budget": {
+   "per_run_minutes": 1.0,
+   "total_limit_minutes": 60,
+   "hardware": "MacBook Pro (18 cores, 128 GB)",
+   "tuning_trials_per_method": 0,
+   "tuning_reason": "No method is tuned. The rule n = max(100, ceil(residual/40)) was chosen on the old seeds.",
+   "tuning_split": "none"
+  },
+  "datasets": [
+   {
+    "name": "statements",
+    "source": "WD50K(100), 31,246 distinct statements, workload generator of w_confirm. natural = all; pi80 and pi90 = residual of 1,000 with 4,000 or 9,000 exact queries added. Decidable = exactly one left statement of the relation contains all remaining tokens.",
+    "split": "simple random sample from the residual until n partners are found; the rest is executed",
+    "leakage_unit": "row",
+    "license": "terms of the WD50K distribution; not redistributed"
+   },
+   {
+    "name": "chemistry",
+    "source": "BindingDB_Kd.csv, workloads A (20 largest targets), B (next 40) and all records, standard keys, generator build_mixed. Decidable = the partner's RDKit tautomer key (largest fragment, neutral, no stereochemistry) is unique in the target block.",
+    "split": "as for statements",
+    "leakage_unit": "row",
+    "license": "terms of BindingDB; not redistributed"
+   }
+  ],
+  "methods": [
+   {
+    "name": "ahr",
+    "role": "proposed",
+    "source": "residual target .95 on final recall; limits unlimited, 50, 20, 10, 5, 3, 2, 1",
+    "components": [
+     "residual_target",
+     "calibration_rule"
+    ]
+   },
+   {
+    "name": "slack",
+    "role": "baseline",
+    "source": "same sample, test and limits with the residual target that an overall target of .95 permits (BaS, Lemma 5.1); not a reimplementation of BaS",
+    "why": "comparison of the central claim"
+   },
+   {
+    "name": "slack_target",
+    "role": "ablation",
+    "removes": "residual_target",
+    "source": "identical to slack"
+   },
+   {
+    "name": "n100",
+    "role": "ablation",
+    "removes": "calibration_rule",
+    "source": "ahr with 100 sampled partners in every workload"
+   },
+   {
+    "name": "full_verify",
+    "role": "simple_baseline",
+    "source": "scan of every residual block in similarity order down to score .10 until the partner is found; the reference for cost",
+    "why": "simplest complete method"
+   }
+  ],
+  "metrics": [
+   {
+    "name": "decidable_residual_recall",
+    "direction": "higher",
+    "primary": true,
+    "expected_sd": 0.02
+   },
+   {
+    "name": "cost_ratio",
+    "direction": "lower",
+    "primary": true,
+    "expected_sd": 0.05
+   },
+   {
+    "name": "violation_rate",
+    "direction": "lower",
+    "primary": true,
+    "expected_sd": 0.02
+   }
+  ],
+  "claims": [
+   {
+    "id": "H1",
+    "claim": "On chemistry A and B the overall-target policy finds at least .05 fewer of the decidable residual partners (n = 100)",
+    "metric": "decidable_residual_recall",
+    "compare": [
+     "ahr",
+     "slack"
+    ],
+    "datasets": [
+     "chemistry"
+    ],
+    "min_effect": 0.05,
+    "min_effect_reason": "same criterion as in the earlier plans",
+    "falsify_if": "on A or on B the mean difference is below .05 or the adjusted interval contains 0",
+    "expected": "Expected (not a result): about .08 on A and .06 on B"
+   },
+   {
+    "id": "H2",
+    "claim": "On statements with 80% exact queries the two policies differ by less than .01 on decidable queries (n = 100)",
+    "metric": "decidable_residual_recall",
+    "compare": [
+     "ahr",
+     "slack"
+    ],
+    "datasets": [
+     "statements"
+    ],
+    "min_effect": 0.01,
+    "min_effect_reason": "a difference below .01 has no practical meaning beside the target of .95",
+    "falsify_if": "the adjusted interval of the difference in pi80 is not inside (-.01, .01)",
+    "expected": "Expected (not a result): 0, because deletions leave the partner in first place"
+   },
+   {
+    "id": "H3",
+    "claim": "With the calibration rule, total oracle calls on the full statement workload are at most half of a scan",
+    "metric": "cost_ratio",
+    "compare": [
+     "ahr",
+     "full_verify"
+    ],
+    "datasets": [
+     "statements"
+    ],
+    "min_effect": 0.5,
+    "min_effect_reason": "criterion of the failed hypothesis H3 of w_confirm, which stays reported as failed",
+    "falsify_if": "the upper adjusted limit in natural exceeds .50",
+    "expected": "Expected (not a result): about .4"
+   },
+   {
+    "id": "H4",
+    "claim": "Wrong certificates occur in at most 5% of the samples with the rule and with limits capped at 10",
+    "metric": "violation_rate",
+    "compare": [
+     "ahr",
+     "full_verify"
+    ],
+    "datasets": [
+     "statements",
+     "chemistry"
+    ],
+    "min_effect": 0.05,
+    "min_effect_reason": "the promised error level",
+    "falsify_if": "the upper adjusted limit exceeds .05 for the rule on natural, A, B or all chemistry records, or for the cap of 10 on natural, A or B",
+    "expected": "Expected (not a result): at most .05 by Proposition 1"
+   }
+  ],
+  "stop_rules": {
+   "rules": [
+    "No verdict is given if a run is missing.",
+    "After a bug fix all affected runs are repeated with the same seeds and the earlier output is kept.",
+    "Seeds and criteria are not changed after looking at results; a change needs a relock with a reason and a note in the paper."
+   ]
+  }
+ }
+}

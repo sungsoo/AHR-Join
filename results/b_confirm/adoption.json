@@ -1,0 +1,39 @@
+{
+ "adopted_on": "2026-12-27",
+ "adopted_by": "사용자 승인",
+ "adopted": [
+  "H1",
+  "H2",
+  "H5"
+ ],
+ "held": [
+  "H3",
+  "H4"
+ ],
+ "held_reason": "잠근 기준으로는 지지되지만, 차이의 크기가 계획한 예산 배분 방식(모든 쌍을 점수순으로 한 줄로 확인)의 영향을 크게 받는다는 것을 사후 분석에서 확인했다. 배분 방식을 바꾼 계획을 다시 잠가 새 시드로 확인하기 전에는 원고 근거로 쓰지 않는다.",
+ "judgement": {
+  "H1": true,
+  "H2": false,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ },
+ "use_in_paper": {
+  "H1": "C1의 근거에 공개된 보증 방법(SUPG)을 더한다. SUPG의 결함이 아니라 전체 목표 하나만 준 계약의 성질이라고 쓴다.",
+  "H2": "미지지. 순위를 대리 점수로 쓴 SUPG(잔여)가 비슷한 재현율에 더 싸다고 쓴다. 대리 점수를 밝힌다.",
+  "H5": "확인 단계의 필요를 뒷받침하는 근거로 쓴다. oracle이 틀리지 않는다는 조건, 합성한 비매칭 쿼리의 비율, F1 임계값을 함께 밝힌다."
+ },
+ "not_for_paper": [
+  "judgement.json의 H3, H4 항목",
+  "confirm.json의 verify 아래 값",
+  "runs/manual/b_confirm/posthoc_allocation.*(사후 분석, 채택본에 넣지 않음)"
+ ],
+ "plan_sha256": "3ac695c5ce061e6492c247d2816dd38005fef6fe54c573b2f976eb21dfbde30c",
+ "files_sha256": {
+  "confirm.json": "21a04908b327898d5d981316b31c64c05e0e0cda753a49b68add3d16144d773e",
+  "judgement.json": "21fb01cce42d216c46e707efc6d06bb31f9f68afe4dcf2ee6bac52ee59603e9e",
+  "env.txt": "ff5c51d002fb1ad7c502feaf5dcaaa24359a29874520574b1df2a51cb5e50eef",
+  "plan.lock.json": "2c4444ee36cbfbdc1406d95a81879e92435b92e863c44fa5ea82e24debda0d8d",
+  "gates.json": "306bf970dbec65aa7932fb1c8a95f68eceb5082f76fa567261c4af926cb1703c"
+ }
+}

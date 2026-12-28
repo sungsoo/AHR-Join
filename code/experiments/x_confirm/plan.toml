@@ -1,0 +1,86 @@
+# Experiment 13, asked for by the simulated editorial screening of round 24 (a rule that predicts when an overall target fails; a published
+# method with an overall target on natural pairs; the learned score without the partners that it puts below the floor).
+# Locked before any run with the targets .90 or .97 on these scores and keys, before any run of SUPG on these cases, and before any profile with the lower floor.
+[study]
+title = "The window: when does an overall target put the records outside exact keys at risk?"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: Does the closed formula of Proposition 2 give the share of samples whose certified limit falls short, for targets on the whole and on the residual?",
+  "RQ2: How often is the window open on natural pairs, before and after a further key?",
+  "RQ3: Does a published method with an overall guarantee, SUPG, lose residual partners where the window is open?",
+  "RQ4: Does a certificate on a learned score cover the partners below the usual floor if the floor is lowered?",
+]
+synthetic_data = false
+
+[definition]
+window = "exact keys resolve a share pi of the matchable queries correctly. An overall target gamma asks the residual for (gamma - pi)/(1 - pi). The window is the interval from this value (included) to gamma (excluded). It is open for a case if the residual recall of at least one limit of the ladder lies in it. pi and all recalls are the true values."
+risk = "with K0 the largest limit whose residual recall is below gamma, N partners, B of them missed by K0, n sampled partners and c tolerated failures, the certified limit falls short with probability P(H <= c), H hypergeometric(N, B, n)"
+
+[exploration]
+used = "all four source pairs, both keys, all five scores of experiment 12, at the target .95 (output of --explore)"
+seen = "Formula and simulation agree within .02 in all sampled cases. Window open in 6 of 20 combinations of pair and score with the first key and in 18 of 20 with the further key. Where it is closed, at most .3% of the samples of the overall-target policy fall short."
+not_seen = "the targets .90 and .97 with these keys and scores; SUPG on any of these natural pairs with an overall target; any score with the floor .01. Known: with an overall target SUPG leaves residual recall low on workloads A and B (experiments 3 and 8)."
+
+[seeds]
+values = [1601]
+unit = "calibration sample"
+number = 2000
+number_supg = 500
+
+[methods]
+residual = "AHR-Join, target on the residual, error level .05"
+overall = "the same sample, test and limits with the target (gamma - pi)/(1 - pi) in the conversion of BaS, Lemma 5.1: the number of partners is replaced by an upper bound from the same sample; .025 for the bound, .025 for the test"
+supg = "SUPG (PVLDB 2020, Algorithm 4) with recall target .95 and failure probability .05 on all pairs, exact links with proxy 1 and residual candidates with proxy 1/(1+rank); label budget = calibration calls of AHR-Join on the same sample. 'formulas' follows the paper and counts a negative lower bound as zero; 'public code' keeps the conventions of the released code. Accepted pairs are verified in rank order."
+low_floor = "the learned score with z0 = .01 and theta = .011, target .95"
+
+[stats]
+alpha = 0.05
+interval = "exact binomial limits over samples; they cover the draw of the sample, not the choice of data"
+correction = "holm over the tests within H3 and H4; H1, H2 and H5 are fixed thresholds on computed values"
+
+[[claims]]
+id = "H1"
+claim = "The formula and the simulation differ by at most .04 in every sampled case, for both targets (.90, .97) and both policies"
+metric = "absolute difference of the shares of samples whose certified limit has a residual recall below gamma"
+min_effect = 0.04
+falsify_if = "a difference exceeds .04"
+expected = "Expected (not a result): holds, since the formula is proved; this checks proof and code"
+
+[[claims]]
+id = "H2"
+claim = "At both .90 and .97 the window is open in at least 5 more of the 20 combinations of pair and score after the further key than before"
+metric = "number of combinations with an open window"
+min_effect = 5
+falsify_if = "the increase is below 5 at one of the targets"
+expected = "Expected (not a result): an increase of 5 to 12"
+
+[[claims]]
+id = "H3"
+claim = "Wherever the window is closed, the overall-target policy delivers less than the target on the residual in at most 5% of the samples"
+metric = "share of samples with delivered residual recall below gamma"
+min_effect = 0.05
+falsify_if = "an adjusted upper limit exceeds .05"
+expected = "Expected (not a result): at most .03"
+
+[[claims]]
+id = "H4"
+claim = "SUPG (formulas) with an overall target of .95 delivers less than .95 of the residual partners in at least 20% of the runs on DBLP-ACM (first key, trigrams) and on Amazon-Google (further key, trigrams)"
+metric = "share of runs with delivered residual recall below .95"
+min_effect = 0.20
+falsify_if = "an adjusted lower limit is below .20 in one of the two cases"
+expected = "Expected (not a result): open; SUPG is conservative when few labels are positive"
+
+[[claims]]
+id = "H5"
+claim = "With the learned score and the floor .01, AHR-Join delivers on average at least .95 of ALL residual partners, those below the floor included, on Amazon-Google and on the second half of DBLP-Scholar, both with the further key"
+metric = "mean delivered residual recall over all residual partners"
+min_effect = 0.95
+falsify_if = "the mean is below .95 in one of the two cases"
+expected = "Expected (not a result): open; with the floor .10 the values are about .91 and .89"
+
+[stop_rules]
+rules = [
+  "No verdict is given if a case is missing.",
+  "After a bug fix all affected runs are repeated with the same seed and the earlier output is kept.",
+  "Every score, key, case and variant is reported, whatever the outcome.",
+]

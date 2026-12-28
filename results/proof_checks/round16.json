@@ -1,0 +1,58 @@
+{
+ "condition": {
+  "combinations": 2499495,
+  "violations": 0
+ },
+ "bound": {
+  "n": 520,
+  "partners": 200000,
+  "recalls": [
+   0.9922,
+   0.9914,
+   0.9886,
+   0.9867,
+   0.9783,
+   0.9723,
+   0.9514,
+   0.9463
+  ],
+  "samples": 400000,
+  "bound_above_recall": 0.05892,
+  "wrong_certificate": 0.016205
+ },
+ "pattern": [
+  {
+   "residual": 5000,
+   "partners": 4600,
+   "recall": 0.9497826086956522,
+   "mean_n": 115.3824,
+   "samples": 20000,
+   "n = 100": 0.0331,
+   "pattern": 0.01635,
+   "looks at ranks": 0.0888,
+   "exact_n100": 0.035009581640709865
+  },
+  {
+   "residual": 40000,
+   "partners": 1200,
+   "recall": 0.9491666666666667,
+   "mean_n": 100.0,
+   "samples": 20000,
+   "n = 100": 0.0287,
+   "pattern": 0.0287,
+   "looks at ranks": 0.0727,
+   "exact_n100": 0.029454428116895845
+  },
+  {
+   "residual": 9000,
+   "partners": 8500,
+   "recall": 0.9498823529411765,
+   "mean_n": 213.23775,
+   "samples": 20000,
+   "n = 100": 0.0334,
+   "pattern": 0.0333,
+   "looks at ranks": 0.09315,
+   "exact_n100": 0.03595299819098049
+  }
+ ]
+}

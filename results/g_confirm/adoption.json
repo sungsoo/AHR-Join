@@ -1,0 +1,15 @@
+{
+ "experiment": "g_confirm",
+ "supported": [
+  "H1",
+  "H2",
+  "H3"
+ ],
+ "not_supported": [],
+ "date": "2026-12-27",
+ "basis": "Adopted by the assistant (Claude) within the review loop that the user delegated.",
+ "author_confirmation": {
+  "date": "2026-12-27",
+  "statement": "The author checked the results and adopted all of them (reply to the second check sheet: \"확인했고 모두 채택\")."
+ }
+}

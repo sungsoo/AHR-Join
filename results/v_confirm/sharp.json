@@ -1,0 +1,1576 @@
+{
+ "status": "descriptive, after the verdicts",
+ "rows": [
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 1224,
+   "status": "sampled",
+   "goal": 0.9482625754090448,
+   "bound_holds": 0.9835,
+   "scan": 53994,
+   "ahr": {
+    "certified": 0.8905,
+    "low": 0.0065,
+    "recall": 0.9843266616023164,
+    "calls": 26133.733857383493,
+    "overall_wrong": 0.0065,
+    "limits": {
+     "0": 169,
+     "50": 290,
+     "20": 698,
+     "10": 524,
+     "5": 87,
+     "3": 13
+    }
+   },
+   "sharp": {
+    "certified": 0.5455,
+    "low": 0.0005,
+    "recall": 0.9881502249540209,
+    "calls": 30920.496791934005,
+    "overall_wrong": 0.0005,
+    "limits": {
+     "0": 238,
+     "50": 295,
+     "20": 385,
+     "10": 158,
+     "5": 14,
+     "3": 1
+    }
+   },
+   "paired": {
+    "both_accept": 1091,
+    "gap": -0.006623562960167275,
+    "gap_sd": 0.008413589984283718,
+    "partners": -8.107241063244745,
+    "more_calls": -7770.1613198900095,
+    "ratio": 0.7730421273788183
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 1233,
+   "status": "sampled",
+   "goal": 0.948275621373133,
+   "bound_holds": 0.978,
+   "scan": 61170,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.002,
+    "recall": 0.9880275750202757,
+    "calls": 22621.926,
+    "overall_wrong": 0.002,
+    "limits": {
+     "50": 41,
+     "20": 490,
+     "10": 1022,
+     "5": 367,
+     "3": 76,
+     "2": 4
+    }
+   },
+   "sharp": {
+    "certified": 0.919,
+    "low": 0.0,
+    "recall": 0.9939450741179056,
+    "calls": 29466.014145810663,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 301,
+     "20": 846,
+     "10": 580,
+     "5": 101,
+     "3": 10
+    }
+   },
+   "paired": {
+    "both_accept": 1838,
+    "gap": -0.006473678590308043,
+    "gap_sd": 0.00880700047435585,
+    "partners": -7.982045701849817,
+    "more_calls": -7397.958650707291,
+    "ratio": 0.7791008339666232
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "trigram",
+   "partners": 1236,
+   "status": "sampled",
+   "goal": 0.9482781536700868,
+   "bound_holds": 0.98,
+   "scan": 127117,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.006,
+    "recall": 0.9870655339805826,
+    "calls": 27195.2685,
+    "overall_wrong": 0.006,
+    "limits": {
+     "50": 31,
+     "20": 351,
+     "10": 632,
+     "5": 722,
+     "3": 252,
+     "2": 12
+    }
+   },
+   "sharp": {
+    "certified": 0.9155,
+    "low": 0.0,
+    "recall": 0.9931881529713898,
+    "calls": 39722.539595849266,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 301,
+     "20": 695,
+     "10": 488,
+     "5": 292,
+     "3": 55
+    }
+   },
+   "paired": {
+    "both_accept": 1831,
+    "gap": -0.006703589210628183,
+    "gap_sd": 0.007840895038466899,
+    "partners": -8.285636264336434,
+    "more_calls": -13546.043145821955,
+    "ratio": 0.7244635992338414
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "neural",
+   "partners": 1129,
+   "status": "sampled",
+   "goal": 0.948120326717484,
+   "bound_holds": 0.9805,
+   "scan": 918338,
+   "ahr": {
+    "certified": 0.9845,
+    "low": 0.0,
+    "recall": 0.9975479093351732,
+    "calls": 879283.4870492636,
+    "overall_wrong": 0.0,
+    "limits": {
+     "0": 1969
+    }
+   },
+   "sharp": {
+    "certified": 0.7565,
+    "low": 0.0,
+    "recall": 0.9973427812223205,
+    "calls": 879287.0152015863,
+    "overall_wrong": 0.0,
+    "limits": {
+     "0": 1513
+    }
+   },
+   "paired": {
+    "both_accept": 1513,
+    "gap": 0.0,
+    "gap_sd": 0.0,
+    "partners": 0.0,
+    "more_calls": 0.0,
+    "ratio": 1.0
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "learned",
+   "partners": 1182,
+   "status": "sampled",
+   "goal": 0.9482012470843083,
+   "bound_holds": 0.9775,
+   "scan": 12278,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.026,
+    "recall": 0.9885004230118443,
+    "calls": 7490.599,
+    "overall_wrong": 0.026,
+    "limits": {
+     "50": 15,
+     "10": 271,
+     "5": 1066,
+     "3": 596,
+     "2": 52
+    }
+   },
+   "sharp": {
+    "certified": 0.908,
+    "low": 0.006,
+    "recall": 0.9938840313960507,
+    "calls": 8508.19383259912,
+    "overall_wrong": 0.006,
+    "limits": {
+     "50": 159,
+     "10": 672,
+     "5": 810,
+     "3": 163,
+     "2": 12
+    }
+   },
+   "paired": {
+    "both_accept": 1816,
+    "gap": -0.006003693433812643,
+    "gap_sd": 0.008161877306292491,
+    "partners": -7.096365638766544,
+    "more_calls": -1114.568281938326,
+    "ratio": 0.8805955071416478
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 472,
+   "status": "sampled",
+   "goal": 0.8775904586055582,
+   "bound_holds": 0.9905,
+   "scan": 55955,
+   "ahr": {
+    "certified": 0.7955,
+    "low": 0.01,
+    "recall": 0.985459789706932,
+    "calls": 37593.49654305468,
+    "overall_wrong": 0.0,
+    "limits": {
+     "0": 173,
+     "50": 762,
+     "20": 533,
+     "10": 103,
+     "5": 20
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.1545,
+    "recall": 0.961166313559322,
+    "calls": 24756.914,
+    "overall_wrong": 0.0015,
+    "limits": {
+     "50": 14,
+     "20": 274,
+     "10": 695,
+     "5": 900,
+     "3": 114,
+     "2": 3
+    }
+   },
+   "paired": {
+    "both_accept": 1591,
+    "gap": 0.026861903290756287,
+    "gap_sd": 0.01550509387380017,
+    "partners": 12.678818353236966,
+    "more_calls": 13470.725329981144,
+    "ratio": 1.575310126189305
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 476,
+   "status": "sampled",
+   "goal": 0.8782074731816997,
+   "bound_holds": 0.984,
+   "scan": 61826,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0125,
+    "recall": 0.9900367647058823,
+    "calls": 35191.76,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 218,
+     "20": 985,
+     "10": 772,
+     "5": 25
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.1585,
+    "recall": 0.9663623949579832,
+    "calls": 26293.05,
+    "overall_wrong": 0.0,
+    "limits": {
+     "20": 6,
+     "10": 955,
+     "5": 922,
+     "3": 117
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.023674369747899136,
+    "gap_sd": 0.01866500656669756,
+    "partners": 11.268999999999988,
+    "more_calls": 8898.71,
+    "ratio": 1.343964879673226
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 479,
+   "status": "sampled",
+   "goal": 0.8787538716753863,
+   "bound_holds": 0.9895,
+   "scan": 128109,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0055,
+    "recall": 0.9896189979123173,
+    "calls": 49188.0035,
+    "overall_wrong": 0.0,
+    "limits": {
+     "20": 897,
+     "10": 718,
+     "5": 374,
+     "3": 11
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.337,
+    "recall": 0.9667640918580376,
+    "calls": 37414.314,
+    "overall_wrong": 0.0,
+    "limits": {
+     "20": 1,
+     "10": 62,
+     "5": 1263,
+     "3": 656,
+     "2": 18
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.022854906054279752,
+    "gap_sd": 0.01680476154395418,
+    "partners": 10.947500000000002,
+    "more_calls": 11773.6895,
+    "ratio": 1.3149371355138402
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "neural",
+   "partners": 439,
+   "status": "sampled",
+   "goal": 0.872616251556181,
+   "bound_holds": 0.99,
+   "scan": 863917,
+   "ahr": {
+    "certified": 0.944,
+    "low": 0.0,
+    "recall": 0.9962791011930041,
+    "calls": 831702.1355932204,
+    "overall_wrong": 0.0,
+    "limits": {
+     "0": 1888
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.996487471526196,
+    "calls": 831706.986,
+    "overall_wrong": 0.0,
+    "limits": {
+     "0": 2000
+    }
+   },
+   "paired": {
+    "both_accept": 1888,
+    "gap": 0.0,
+    "gap_sd": 0.0,
+    "partners": 0.0,
+    "more_calls": 0.0,
+    "ratio": 1.0
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "learned",
+   "partners": 444,
+   "status": "sampled",
+   "goal": 0.87330891987123,
+   "bound_holds": 0.988,
+   "scan": 14731,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9923772522522523,
+    "calls": 11325.3275,
+    "overall_wrong": 0.0,
+    "limits": {
+     "10": 452,
+     "5": 1441,
+     "3": 107
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.057,
+    "recall": 0.9682128378378378,
+    "calls": 10200.917,
+    "overall_wrong": 0.0,
+    "limits": {
+     "5": 269,
+     "3": 1617,
+     "2": 114
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.02416441441441439,
+    "gap_sd": 0.01599031877170709,
+    "partners": 10.728999999999989,
+    "more_calls": 1124.4105,
+    "ratio": 1.111127283828755
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 214,
+   "status": "sampled",
+   "goal": 0.5178704805413374,
+   "bound_holds": 0.997,
+   "scan": 1781,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9929836448598132,
+    "calls": 1311.1435,
+    "overall_wrong": 0.0,
+    "limits": {
+     "20": 898,
+     "10": 1009,
+     "5": 59,
+     "3": 17,
+     "2": 17
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.4335,
+    "recall": 0.953088785046729,
+    "calls": 982.4985,
+    "overall_wrong": 0.0,
+    "limits": {
+     "1": 2000
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.0398948598130841,
+    "gap_sd": 0.01034605692030947,
+    "partners": 8.537499999999996,
+    "more_calls": 328.645,
+    "ratio": 1.3469544365396968
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 214,
+   "status": "sampled",
+   "goal": 0.5182267080718489,
+   "bound_holds": 0.996,
+   "scan": 1761,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0025,
+    "recall": 0.9920817757009346,
+    "calls": 1364.1585,
+    "overall_wrong": 0.0,
+    "limits": {
+     "20": 941,
+     "10": 603,
+     "5": 402,
+     "3": 49,
+     "2": 5
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.63,
+    "recall": 0.9476518691588786,
+    "calls": 972.813,
+    "overall_wrong": 0.0,
+    "limits": {
+     "1": 2000
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.04442990654205606,
+    "gap_sd": 0.010557530156754858,
+    "partners": 9.507999999999996,
+    "more_calls": 391.3455,
+    "ratio": 1.4106452033617791
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "trigram",
+   "partners": 214,
+   "status": "sampled",
+   "goal": 0.5177085080462389,
+   "bound_holds": 0.996,
+   "scan": 6846,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.004,
+    "recall": 0.9916869158878505,
+    "calls": 3814.203,
+    "overall_wrong": 0.0,
+    "limits": {
+     "20": 877,
+     "10": 641,
+     "5": 434,
+     "3": 40,
+     "2": 8
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.436,
+    "recall": 0.9523901869158878,
+    "calls": 3353.1345,
+    "overall_wrong": 0.0,
+    "limits": {
+     "1": 2000
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.0392967289719626,
+    "gap_sd": 0.009938090399595067,
+    "partners": 8.409499999999996,
+    "more_calls": 461.0685,
+    "ratio": 1.1436547163421587
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "neural",
+   "partners": 213,
+   "status": "sampled",
+   "goal": 0.5164435460108985,
+   "bound_holds": 0.9965,
+   "scan": 49885,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.001,
+    "recall": 0.9999389671361503,
+    "calls": 48186.236,
+    "overall_wrong": 0.0,
+    "limits": {
+     "0": 1998,
+     "50": 2
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 1.0,
+    "recall": 0.8731032863849765,
+    "calls": 23458.1455,
+    "overall_wrong": 0.0,
+    "limits": {
+     "1": 2000
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.1268356807511737,
+    "gap_sd": 0.014456347254368338,
+    "partners": 27.016000000000002,
+    "more_calls": 24728.0905,
+    "ratio": 2.097591071639249
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "learned",
+   "partners": 208,
+   "status": "sampled",
+   "goal": 0.5082215114917125,
+   "bound_holds": 0.9965,
+   "scan": 453,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9916346153846155,
+    "calls": 414.946,
+    "overall_wrong": 0.0,
+    "limits": {
+     "10": 458,
+     "5": 901,
+     "3": 245,
+     "2": 384,
+     "1": 12
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9725528846153846,
+    "calls": 359.1385,
+    "overall_wrong": 0.0,
+    "limits": {
+     "1": 2000
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.01908173076923078,
+    "gap_sd": 0.007270881781270467,
+    "partners": 3.9690000000000025,
+    "more_calls": 55.8075,
+    "ratio": 1.1562242630710107
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 48,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 48,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 48,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "neural",
+   "partners": 48,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "learned",
+   "partners": 43,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 1596,
+   "status": "sampled",
+   "goal": 0.9244346295052012,
+   "bound_holds": 0.98,
+   "scan": 1961339,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9875538847117793,
+    "calls": 190795.922,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 10,
+     "20": 27,
+     "10": 173,
+     "5": 80,
+     "3": 235,
+     "2": 831,
+     "1": 644
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9835422932330825,
+    "calls": 162755.8795,
+    "overall_wrong": 0.0,
+    "limits": {
+     "20": 3,
+     "10": 24,
+     "5": 24,
+     "3": 103,
+     "2": 697,
+     "1": 1149
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.004011591478696737,
+    "gap_sd": 0.005589530303466662,
+    "partners": 6.402499999999992,
+    "more_calls": 28040.0425,
+    "ratio": 1.16412355699805
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 1598,
+   "status": "sampled",
+   "goal": 0.9244479035843404,
+   "bound_holds": 0.975,
+   "scan": 383797,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9893354192740926,
+    "calls": 69086.94,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 6,
+     "20": 9,
+     "10": 48,
+     "5": 121,
+     "2": 948,
+     "1": 868
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9857931789737172,
+    "calls": 57274.0325,
+    "overall_wrong": 0.0,
+    "limits": {
+     "20": 1,
+     "10": 5,
+     "5": 27,
+     "2": 549,
+     "1": 1418
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.003542240300375476,
+    "gap_sd": 0.005520809414187834,
+    "partners": 5.6605000000000105,
+    "more_calls": 11812.9075,
+    "ratio": 1.205658681755034
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "name",
+   "score": "trigram",
+   "partners": 1601,
+   "status": "sampled",
+   "goal": 0.9244339885117986,
+   "bound_holds": 0.9755,
+   "scan": 2907125,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9901105559025609,
+    "calls": 232122.081,
+    "overall_wrong": 0.0,
+    "limits": {
+     "10": 40,
+     "5": 130,
+     "2": 725,
+     "1": 1105
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9875599625234229,
+    "calls": 216643.22,
+    "overall_wrong": 0.0,
+    "limits": {
+     "10": 1,
+     "5": 22,
+     "2": 350,
+     "1": 1627
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.0025505933791380273,
+    "gap_sd": 0.004110158079740149,
+    "partners": 4.083499999999981,
+    "more_calls": 15478.861,
+    "ratio": 1.0700041347768192
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "name",
+   "score": "neural",
+   "partners": 1587,
+   "status": "sampled",
+   "goal": 0.9242633655151844,
+   "bound_holds": 0.9725,
+   "scan": 19847400,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0205,
+    "recall": 0.9927583490863267,
+    "calls": 15533973.63,
+    "overall_wrong": 0.0025,
+    "limits": {
+     "0": 1633,
+     "50": 223,
+     "20": 103,
+     "10": 22,
+     "5": 11,
+     "3": 3,
+     "2": 5
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.0705,
+    "recall": 0.984004095778198,
+    "calls": 11908556.6325,
+    "overall_wrong": 0.004,
+    "limits": {
+     "0": 1191,
+     "50": 425,
+     "20": 243,
+     "10": 71,
+     "5": 39,
+     "3": 23,
+     "2": 7,
+     "1": 1
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.008754253308128554,
+    "gap_sd": 0.014525089711837616,
+    "partners": 13.893000000000015,
+    "more_calls": 3625416.9975,
+    "ratio": 2.6024982119894777
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "name",
+   "score": "learned",
+   "partners": 1521,
+   "status": "sampled",
+   "goal": 0.9232101631786468,
+   "bound_holds": 0.9815,
+   "scan": 7662,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9900216962524655,
+    "calls": 5260.8735,
+    "overall_wrong": 0.0,
+    "limits": {
+     "5": 44,
+     "3": 47,
+     "2": 1151,
+     "1": 758
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9854480604865221,
+    "calls": 4959.72,
+    "overall_wrong": 0.0,
+    "limits": {
+     "5": 4,
+     "3": 4,
+     "2": 670,
+     "1": 1322
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.004573635765943454,
+    "gap_sd": 0.007204557262290915,
+    "partners": 6.956499999999994,
+    "more_calls": 301.1535,
+    "ratio": 1.0644782314092478
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 394,
+   "status": "sampled",
+   "goal": 0.720295008443604,
+   "bound_holds": 0.987,
+   "scan": 2002726,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0085,
+    "recall": 0.9885329949238578,
+    "calls": 665968.4045,
+    "overall_wrong": 0.0,
+    "limits": {
+     "20": 129,
+     "10": 833,
+     "5": 345,
+     "3": 226,
+     "2": 450,
+     "1": 17
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.2245,
+    "recall": 0.9545177664974621,
+    "calls": 568128.7835,
+    "overall_wrong": 0.0,
+    "limits": {
+     "1": 2000
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.03401522842639595,
+    "gap_sd": 0.008253877286432251,
+    "partners": 13.402000000000003,
+    "more_calls": 97839.621,
+    "ratio": 1.1734484292736338
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 396,
+   "status": "sampled",
+   "goal": 0.7218180943441592,
+   "bound_holds": 0.986,
+   "scan": 393507,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0025,
+    "recall": 0.9885277777777776,
+    "calls": 214241.9615,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 129,
+     "20": 193,
+     "10": 454,
+     "5": 394,
+     "3": 151,
+     "2": 636,
+     "1": 43
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.0025,
+    "recall": 0.9623977272727274,
+    "calls": 157362.3875,
+    "overall_wrong": 0.0,
+    "limits": {
+     "1": 2000
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.026130050505050528,
+    "gap_sd": 0.006930661255132153,
+    "partners": 10.347500000000009,
+    "more_calls": 56879.574,
+    "ratio": 1.3626921051190013
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 399,
+   "status": "sampled",
+   "goal": 0.7234644562803181,
+   "bound_holds": 0.9915,
+   "scan": 2918525,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9886829573934837,
+    "calls": 871716.452,
+    "overall_wrong": 0.0,
+    "limits": {
+     "10": 521,
+     "5": 449,
+     "3": 174,
+     "2": 705,
+     "1": 151
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.0,
+    "recall": 0.9718208020050125,
+    "calls": 792690.4335,
+    "overall_wrong": 0.0,
+    "limits": {
+     "1": 2000
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.016862155388471176,
+    "gap_sd": 0.007001376811701833,
+    "partners": 6.727999999999999,
+    "more_calls": 79026.0185,
+    "ratio": 1.10036553334448
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "neural",
+   "partners": 396,
+   "status": "sampled",
+   "goal": 0.7209894189366042,
+   "bound_holds": 0.986,
+   "scan": 19858004,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0115,
+    "recall": 0.9975555555555554,
+    "calls": 18651233.094,
+    "overall_wrong": 0.0,
+    "limits": {
+     "0": 1977,
+     "50": 23
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.9975,
+    "recall": 0.8730732323232323,
+    "calls": 5112018.7745,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 1,
+     "20": 11,
+     "10": 76,
+     "5": 261,
+     "3": 62,
+     "2": 868,
+     "1": 721
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.12448232323232326,
+    "gap_sd": 0.027425445726594663,
+    "partners": 49.295000000000016,
+    "more_calls": 13539214.3195,
+    "ratio": 3.6710811078452434
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "learned",
+   "partners": 359,
+   "status": "sampled",
+   "goal": 0.6987604060958933,
+   "bound_holds": 0.9895,
+   "scan": 61252,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.009,
+    "recall": 0.9913871866295264,
+    "calls": 59878.509,
+    "overall_wrong": 0.0,
+    "limits": {
+     "5": 383,
+     "3": 492,
+     "2": 1107,
+     "1": 18
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.048,
+    "recall": 0.959958217270195,
+    "calls": 59001.7955,
+    "overall_wrong": 0.0,
+    "limits": {
+     "1": 2000
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.03142896935933145,
+    "gap_sd": 0.006103592068780801,
+    "partners": 11.282999999999989,
+    "more_calls": 876.7135,
+    "ratio": 1.014860009447887
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 1057,
+   "status": "sampled",
+   "goal": 0.9495340015169654,
+   "bound_holds": 0.9745,
+   "scan": 2930,
+   "ahr": {
+    "certified": 0.8325,
+    "low": 0.0035,
+    "recall": 0.9857463897198998,
+    "calls": 2616.1603603603603,
+    "overall_wrong": 0.0035,
+    "limits": {
+     "50": 655,
+     "20": 868,
+     "10": 135,
+     "5": 7
+    }
+   },
+   "sharp": {
+    "certified": 0.4595,
+    "low": 0.0005,
+    "recall": 0.9884885776259211,
+    "calls": 2662.5788900979323,
+    "overall_wrong": 0.0005,
+    "limits": {
+     "50": 565,
+     "20": 330,
+     "10": 23,
+     "5": 1
+    }
+   },
+   "paired": {
+    "both_accept": 919,
+    "gap": -0.005687766823178915,
+    "gap_sd": 0.008695324700206909,
+    "partners": -6.011969532100113,
+    "more_calls": -97.22198041349293,
+    "ratio": 0.9638422279492893
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 1063,
+   "status": "sampled",
+   "goal": 0.9495350600506604,
+   "bound_holds": 0.9645,
+   "scan": 2746,
+   "ahr": {
+    "certified": 0.994,
+    "low": 0.001,
+    "recall": 0.989286140171225,
+    "calls": 2568.7017102615696,
+    "overall_wrong": 0.001,
+    "limits": {
+     "50": 602,
+     "20": 1161,
+     "10": 223,
+     "5": 2
+    }
+   },
+   "sharp": {
+    "certified": 0.8205,
+    "low": 0.0,
+    "recall": 0.9941652721907975,
+    "calls": 2642.3473491773307,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 1071,
+     "20": 524,
+     "10": 46
+    }
+   },
+   "paired": {
+    "both_accept": 1641,
+    "gap": -0.006017027223952507,
+    "gap_sd": 0.008424578842374431,
+    "partners": -6.396099939061515,
+    "more_calls": -89.37842778793419,
+    "ratio": 0.9664489638785141
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "trigram",
+   "partners": 1080,
+   "status": "sampled",
+   "goal": 0.9495376652041171,
+   "bound_holds": 0.816,
+   "scan": 1585,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0245,
+    "recall": 0.9870875000000001,
+    "calls": 1447.052,
+    "overall_wrong": 0.0245,
+    "limits": {
+     "50": 13,
+     "20": 663,
+     "10": 794,
+     "5": 390,
+     "3": 91,
+     "2": 49
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.0035,
+    "recall": 0.9942425925925926,
+    "calls": 1511.2525,
+    "overall_wrong": 0.0035,
+    "limits": {
+     "50": 339,
+     "20": 1088,
+     "10": 416,
+     "5": 128,
+     "3": 22,
+     "2": 7
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": -0.007155092592592556,
+    "gap_sd": 0.008979584988987684,
+    "partners": -7.72749999999996,
+    "more_calls": -64.2005,
+    "ratio": 0.9577870977484697
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "neural",
+   "partners": 1058,
+   "status": "sampled",
+   "goal": 0.9495341702277399,
+   "bound_holds": 0.977,
+   "scan": 21147,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0075,
+    "recall": 0.9986535916824193,
+    "calls": 20653.041,
+    "overall_wrong": 0.0075,
+    "limits": {
+     "0": 1985,
+     "50": 15
+    }
+   },
+   "sharp": {
+    "certified": 0.8985,
+    "low": 0.001,
+    "recall": 0.9989801317676066,
+    "calls": 20717.28491930996,
+    "overall_wrong": 0.001,
+    "limits": {
+     "0": 1795,
+     "50": 2
+    }
+   },
+   "paired": {
+    "both_accept": 1797,
+    "gap": -0.0004786385206177485,
+    "gap_sd": 0.005608597431641006,
+    "partners": -0.5063995548135779,
+    "more_calls": -73.43183082915971,
+    "ratio": 0.9964569869434009
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "learned",
+   "partners": 1057,
+   "status": "sampled",
+   "goal": 0.9495339787564713,
+   "bound_holds": 0.974,
+   "scan": 2949,
+   "ahr": {
+    "certified": 0.981,
+    "low": 0.015,
+    "recall": 0.9865114565582396,
+    "calls": 2160.5137614678897,
+    "overall_wrong": 0.015,
+    "limits": {
+     "0": 683,
+     "50": 150,
+     "20": 123,
+     "10": 812,
+     "5": 164,
+     "3": 22,
+     "2": 8
+    }
+   },
+   "sharp": {
+    "certified": 0.746,
+    "low": 0.0015,
+    "recall": 0.9921860138334756,
+    "calls": 2546.3210455764074,
+    "overall_wrong": 0.0015,
+    "limits": {
+     "0": 993,
+     "50": 86,
+     "20": 65,
+     "10": 313,
+     "5": 32,
+     "3": 3
+    }
+   },
+   "paired": {
+    "both_accept": 1492,
+    "gap": -0.00752166711898969,
+    "gap_sd": 0.009108239577964757,
+    "partners": -7.950402144772102,
+    "more_calls": -492.78552278820376,
+    "ratio": 0.8241088461741857
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 349,
+   "status": "sampled",
+   "goal": 0.8496363168624,
+   "bound_holds": 0.98,
+   "scan": 3083,
+   "ahr": {
+    "certified": 0.355,
+    "low": 0.0,
+    "recall": 0.9801807982565884,
+    "calls": 2915.1774647887323,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 654,
+     "20": 56
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.143,
+    "recall": 0.961362464183381,
+    "calls": 2801.368,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 111,
+     "20": 1603,
+     "10": 286
+    }
+   },
+   "paired": {
+    "both_accept": 710,
+    "gap": 0.028209370838209836,
+    "gap_sd": 0.02064226801279087,
+    "partners": 9.845070422535233,
+    "more_calls": 172.2225352112676,
+    "ratio": 1.0641833479154554
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 351,
+   "status": "sampled",
+   "goal": 0.8500110722210601,
+   "bound_holds": 0.9935,
+   "scan": 2998,
+   "ahr": {
+    "certified": 0.918,
+    "low": 0.0,
+    "recall": 0.9925128329267763,
+    "calls": 2950.8197167755993,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 1626,
+     "20": 210
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.154,
+    "recall": 0.966883190883191,
+    "calls": 2831.534,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 13,
+     "20": 1679,
+     "10": 308
+    }
+   },
+   "paired": {
+    "both_accept": 1836,
+    "gap": 0.026710177581637278,
+    "gap_sd": 0.02124375138236624,
+    "partners": 9.375272331154685,
+    "more_calls": 124.12309368191721,
+    "ratio": 1.0450076334061271
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 368,
+   "status": "sampled",
+   "goal": 0.8522943697924138,
+   "bound_holds": 0.9315,
+   "scan": 1978,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0025,
+    "recall": 0.9935665760869566,
+    "calls": 1942.89,
+    "overall_wrong": 0.0,
+    "limits": {
+     "50": 150,
+     "20": 1678,
+     "10": 167,
+     "5": 5
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.3325,
+    "recall": 0.9525828804347823,
+    "calls": 1811.3985,
+    "overall_wrong": 0.0,
+    "limits": {
+     "20": 10,
+     "10": 597,
+     "5": 1066,
+     "3": 244,
+     "2": 83
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.04098369565217392,
+    "gap_sd": 0.02053291211836368,
+    "partners": 15.082000000000003,
+    "more_calls": 131.4915,
+    "ratio": 1.0735069661860626
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "neural",
+   "partners": 354,
+   "status": "sampled",
+   "goal": 0.8505476794944864,
+   "bound_holds": 0.9825,
+   "scan": 13531,
+   "ahr": {
+    "certified": 1.0,
+    "low": 0.0005,
+    "recall": 0.9979435028248587,
+    "calls": 13295.029,
+    "overall_wrong": 0.0,
+    "limits": {
+     "0": 1999,
+     "50": 1
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.063,
+    "recall": 0.9919632768361581,
+    "calls": 12960.1795,
+    "overall_wrong": 0.0,
+    "limits": {
+     "0": 1874,
+     "50": 126
+    }
+   },
+   "paired": {
+    "both_accept": 2000,
+    "gap": 0.005980225988700564,
+    "gap_sd": 0.023177268050680325,
+    "partners": 2.1169999999999995,
+    "more_calls": 334.8495,
+    "ratio": 1.0425135959631489
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "learned",
+   "partners": 347,
+   "status": "sampled",
+   "goal": 0.849287746339551,
+   "bound_holds": 0.983,
+   "scan": 3031,
+   "ahr": {
+    "certified": 0.928,
+    "low": 0.0,
+    "recall": 0.9923823660936102,
+    "calls": 2946.436422413793,
+    "overall_wrong": 0.0,
+    "limits": {
+     "0": 1667,
+     "50": 39,
+     "20": 69,
+     "10": 81
+    }
+   },
+   "sharp": {
+    "certified": 1.0,
+    "low": 0.153,
+    "recall": 0.9613948126801154,
+    "calls": 2280.756,
+    "overall_wrong": 0.0,
+    "limits": {
+     "0": 10,
+     "50": 10,
+     "20": 34,
+     "10": 1640,
+     "5": 290,
+     "3": 16
+    }
+   },
+   "paired": {
+    "both_accept": 1856,
+    "gap": 0.03187885074033586,
+    "gap_sd": 0.020582538268949083,
+    "partners": 11.061961206896544,
+    "more_calls": 670.4563577586207,
+    "ratio": 1.2967404617406622
+   }
+  }
+ ]
+}

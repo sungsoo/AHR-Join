@@ -1,0 +1,4827 @@
+{
+ "plan_sha256": "bdc0821ea4dbc3fbac087507b2ebdc75d4f850232e0383a5b88bf1a8b14d6870",
+ "runner_sha256": "d07530b52082e470ed431e59d7bd859f5c1661298baa123b22434d2624810a2c",
+ "samples": 2000,
+ "rows": [
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 1224,
+   "below_z0": 16,
+   "right": 49,
+   "pi": 0.0384917517674784,
+   "rho": {
+    "0": 0.994281045751634,
+    "50": 0.9918300653594772,
+    "20": 0.9877450980392157,
+    "10": 0.9763071895424836,
+    "5": 0.9550653594771242,
+    "3": 0.9338235294117647,
+    "2": 0.8970588235294118,
+    "1": 0.7736928104575164
+   },
+   "scan": 53994,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.8959967320261438,
+     "largest_short_limit": 2,
+     "its_recall": 0.8970588235294118,
+     "in_window": [
+      2
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9687990196078431,
+     "largest_short_limit": 5,
+     "its_recall": 0.9550653594771242,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.9479983660130719,
+     "largest_short_limit": 3,
+     "its_recall": 0.9338235294117647,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.01576641135734805,
+     "simulated_short": 0.0175,
+     "low": 0.005,
+     "certified": 1.0,
+     "recall": 0.9639714052287581,
+     "calls": 15613.487,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.01576641135734805,
+     "simulated_short": 0.0175,
+     "low": 0.005,
+     "certified": 1.0,
+     "recall": 0.9639714052287581,
+     "calls": 15613.487,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.008237315327880431,
+     "simulated_short": 0.0105,
+     "low": 0.0105,
+     "certified": 0.565,
+     "recall": 0.9880957545259992,
+     "calls": 30805.513274336285,
+     "overall_missed": 0.018584070796460177
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.0,
+     "recall": null,
+     "calls": null,
+     "overall_missed": null
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.006870602154186199,
+     "simulated_short": 0.005,
+     "low": 0.005,
+     "certified": 0.889,
+     "recall": 0.9849288140453031,
+     "calls": 26461.544431946008,
+     "overall_missed": 0.00562429696287964
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0007844388286275575,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.5235,
+     "recall": 0.9882889800300891,
+     "calls": 31132.0152817574,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 1233,
+   "below_z0": 7,
+   "right": 49,
+   "pi": 0.038221528861154444,
+   "rho": {
+    "0": 0.9991889699918897,
+    "50": 0.9991889699918897,
+    "20": 0.9975669099756691,
+    "10": 0.9902676399026764,
+    "5": 0.9732360097323601,
+    "3": 0.9521492295214923,
+    "2": 0.9148418491484185,
+    "1": 0.7883211678832117
+   },
+   "scan": 61170,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.8960259529602596,
+     "largest_short_limit": 1,
+     "its_recall": 0.7883211678832117,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9688077858880778,
+     "largest_short_limit": 3,
+     "its_recall": 0.9521492295214923,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.9480129764801297,
+     "largest_short_limit": 2,
+     "its_recall": 0.9148418491484185,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 5.213711539377573e-07,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9655835360908355,
+     "calls": 13831.257,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 5.213711539377573e-07,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9655835360908355,
+     "calls": 13831.257,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0059941425538902905,
+     "simulated_short": 0.0035,
+     "low": 0.0035,
+     "certified": 0.9235,
+     "recall": 0.9936773031473847,
+     "calls": 28931.64103952355,
+     "overall_missed": 0.003789929615592853
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.0,
+     "recall": null,
+     "calls": null,
+     "overall_missed": null
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0010278366709892807,
+     "simulated_short": 0.0025,
+     "low": 0.0025,
+     "certified": 1.0,
+     "recall": 0.9878236009732358,
+     "calls": 22273.1185,
+     "overall_missed": 0.0025
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 9.17376992321945e-05,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.914,
+     "recall": 0.9935845219270925,
+     "calls": 28831.078774617068,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "trigram",
+   "partners": 1236,
+   "below_z0": 4,
+   "right": 49,
+   "pi": 0.03813229571984436,
+   "rho": {
+    "0": 0.9991909385113269,
+    "50": 0.9991909385113269,
+    "20": 0.9975728155339806,
+    "10": 0.9919093851132686,
+    "5": 0.9838187702265372,
+    "3": 0.9660194174757282,
+    "2": 0.9344660194174758,
+    "1": 0.8284789644012945
+   },
+   "scan": 127117,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.8960355987055016,
+     "largest_short_limit": 1,
+     "its_recall": 0.8284789644012945,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9688106796116505,
+     "largest_short_limit": 3,
+     "its_recall": 0.9660194174757282,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.9480177993527508,
+     "largest_short_limit": 2,
+     "its_recall": 0.9344660194174758,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 3.524192896347379e-05,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9666715210355987,
+     "calls": 17519.3365,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 3.524192896347379e-05,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9666715210355987,
+     "calls": 17519.3365,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.02715462172308751,
+     "simulated_short": 0.031,
+     "low": 0.031,
+     "certified": 0.9135,
+     "recall": 0.9929000093881246,
+     "calls": 38978.73617952928,
+     "overall_missed": 0.03393541324575807
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.0,
+     "recall": null,
+     "calls": null,
+     "overall_missed": null
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.007331412022634511,
+     "simulated_short": 0.01,
+     "low": 0.01,
+     "certified": 1.0,
+     "recall": 0.9863867313915857,
+     "calls": 26784.557,
+     "overall_missed": 0.01
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0008455625923877285,
+     "simulated_short": 0.0005,
+     "low": 0.0005,
+     "certified": 0.918,
+     "recall": 0.9928585781669733,
+     "calls": 38471.09477124183,
+     "overall_missed": 0.0005446623093681918
+    }
+   ]
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "neural",
+   "partners": 1129,
+   "below_z0": 111,
+   "right": 49,
+   "pi": 0.04159592529711375,
+   "rho": {
+    "0": 0.9973427812223207,
+    "50": 0.8246235606731621,
+    "20": 0.7440212577502214,
+    "10": 0.7006200177147919,
+    "5": 0.6598759964570416,
+    "3": 0.6235606731620903,
+    "2": 0.5810451727192205,
+    "1": 0.4818423383525244
+   },
+   "scan": 918338,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.895659875996457,
+     "largest_short_limit": 50,
+     "its_recall": 0.8246235606731621,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.968697962798937,
+     "largest_short_limit": 50,
+     "its_recall": 0.8246235606731621,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.9478299379982285,
+     "largest_short_limit": 50,
+     "its_recall": 0.8246235606731621,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 2.2656293174511003e-05,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9975726306465899,
+     "calls": 879264.7045,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 2.2656293174511003e-05,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9975726306465899,
+     "calls": 879264.7045,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.5566676803248594e-09,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.755,
+     "recall": 0.9973427812223206,
+     "calls": 879271.8662251655,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.0,
+     "recall": null,
+     "calls": null,
+     "overall_missed": null
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 3.860236488036353e-08,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.977,
+     "recall": 0.9975499373092191,
+     "calls": 879290.702149437,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.5566676803248594e-09,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.7485,
+     "recall": 0.9973427812223205,
+     "calls": 879292.2177688711,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "learned",
+   "partners": 1182,
+   "below_z0": 58,
+   "right": 49,
+   "pi": 0.039805036555645816,
+   "rho": {
+    "0": 0.9991539763113367,
+    "50": 0.9991539763113367,
+    "20": 0.9983079526226735,
+    "10": 0.9983079526226735,
+    "5": 0.9932318104906938,
+    "3": 0.9771573604060914,
+    "2": 0.9475465313028765,
+    "1": 0.8570219966159053
+   },
+   "scan": 12278,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.8958544839255499,
+     "largest_short_limit": 1,
+     "its_recall": 0.8570219966159053,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.968756345177665,
+     "largest_short_limit": 2,
+     "its_recall": 0.9475465313028765,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.9479272419627749,
+     "largest_short_limit": 2,
+     "its_recall": 0.9475465313028765,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0005281282904046016,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 1.0,
+     "recall": 0.968972081218274,
+     "calls": 6046.499,
+     "overall_missed": 0.001
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0005281282904046016,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 1.0,
+     "recall": 0.968972081218274,
+     "calls": 6046.499,
+     "overall_missed": 0.001
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0035740658520019217,
+     "simulated_short": 0.0045,
+     "low": 0.0045,
+     "certified": 0.9055,
+     "recall": 0.9939801980938071,
+     "calls": 8531.81612368857,
+     "overall_missed": 0.004969630038652678
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.0,
+     "recall": null,
+     "calls": null,
+     "overall_missed": null
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.025277501975813757,
+     "simulated_short": 0.0215,
+     "low": 0.0215,
+     "certified": 1.0,
+     "recall": 0.9887677664974619,
+     "calls": 7492.0805,
+     "overall_missed": 0.0215
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0035740658520019217,
+     "simulated_short": 0.003,
+     "low": 0.003,
+     "certified": 0.9155,
+     "recall": 0.9941263500107657,
+     "calls": 8525.105406881485,
+     "overall_missed": 0.0032768978700163844
+    }
+   ]
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 472,
+   "below_z0": 11,
+   "right": 806,
+   "pi": 0.6306729264475743,
+   "rho": {
+    "0": 0.9915254237288136,
+    "50": 0.989406779661017,
+    "20": 0.9788135593220338,
+    "10": 0.961864406779661,
+    "5": 0.9427966101694916,
+    "3": 0.902542372881356,
+    "2": 0.847457627118644,
+    "1": 0.701271186440678
+   },
+   "scan": 55955,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.7292372881355933,
+     "largest_short_limit": 2,
+     "its_recall": 0.847457627118644,
+     "in_window": [
+      2
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9187711864406779,
+     "largest_short_limit": 10,
+     "its_recall": 0.961864406779661,
+     "in_window": [
+      10,
+      5
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.8646186440677965,
+     "largest_short_limit": 5,
+     "its_recall": 0.9427966101694916,
+     "in_window": [
+      5,
+      3
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 9.656861157789513e-05,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9685699152542372,
+     "calls": 27239.2085,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.5697897177441493,
+     "simulated_short": 0.5545,
+     "low": 0.5545,
+     "certified": 1.0,
+     "recall": 0.8989184322033897,
+     "calls": 18986.6895,
+     "overall_missed": 0.0005
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.01258570592764899,
+     "simulated_short": 0.0105,
+     "low": 0.0105,
+     "certified": 0.389,
+     "recall": 0.9869041653958432,
+     "calls": 39982.277634961436,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.19937279368839328,
+     "simulated_short": 0.1975,
+     "low": 0.1975,
+     "certified": 0.942,
+     "recall": 0.9814944762316024,
+     "calls": 34443.22505307855,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.011539556933598814,
+     "simulated_short": 0.013,
+     "low": 0.013,
+     "certified": 0.8035,
+     "recall": 0.985038971449063,
+     "calls": 37464.75917859365,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.5116675089324795,
+     "simulated_short": 0.507,
+     "low": 0.1565,
+     "certified": 1.0,
+     "recall": 0.9609343220338983,
+     "calls": 24709.77,
+     "overall_missed": 0.0005
+    }
+   ]
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 476,
+   "below_z0": 7,
+   "right": 806,
+   "pi": 0.6287051482059283,
+   "rho": {
+    "0": 0.9978991596638656,
+    "50": 0.9978991596638656,
+    "20": 0.9936974789915967,
+    "10": 0.9810924369747899,
+    "5": 0.9432773109243697,
+    "3": 0.9033613445378151,
+    "2": 0.842436974789916,
+    "1": 0.6953781512605042
+   },
+   "scan": 61826,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.7306722689075631,
+     "largest_short_limit": 2,
+     "its_recall": 0.842436974789916,
+     "in_window": [
+      2
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9192016806722688,
+     "largest_short_limit": 5,
+     "its_recall": 0.9432773109243697,
+     "in_window": [
+      5
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.8653361344537814,
+     "largest_short_limit": 5,
+     "its_recall": 0.9432773109243697,
+     "in_window": [
+      5,
+      3
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 5.776800505905502e-05,
+     "simulated_short": 0.0005,
+     "low": 0.0005,
+     "certified": 1.0,
+     "recall": 0.9751176470588235,
+     "calls": 27791.9645,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.5052979516990564,
+     "simulated_short": 0.502,
+     "low": 0.502,
+     "certified": 1.0,
+     "recall": 0.899138655462185,
+     "calls": 20654.758,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0013987861652992376,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 0.7905,
+     "recall": 0.9933838810666581,
+     "calls": 40156.285895003166,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.04388152061819741,
+     "simulated_short": 0.0475,
+     "low": 0.0475,
+     "certified": 1.0,
+     "recall": 0.9861355042016807,
+     "calls": 31988.3225,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.012189422297607637,
+     "simulated_short": 0.0135,
+     "low": 0.0135,
+     "certified": 1.0,
+     "recall": 0.9900231092436975,
+     "calls": 35294.342,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.5153204232288147,
+     "simulated_short": 0.5195,
+     "low": 0.1565,
+     "certified": 1.0,
+     "recall": 0.9660168067226891,
+     "calls": 26303.481,
+     "overall_missed": 0.0015
+    }
+   ]
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 479,
+   "below_z0": 4,
+   "right": 806,
+   "pi": 0.6272373540856031,
+   "rho": {
+    "0": 0.9979123173277662,
+    "50": 0.9979123173277662,
+    "20": 0.9979123173277662,
+    "10": 0.9853862212943633,
+    "5": 0.9728601252609603,
+    "3": 0.9331941544885177,
+    "2": 0.8810020876826722,
+    "1": 0.7411273486430062
+   },
+   "scan": 128109,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.7317327766179541,
+     "largest_short_limit": 2,
+     "its_recall": 0.8810020876826722,
+     "in_window": [
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9195198329853862,
+     "largest_short_limit": 3,
+     "its_recall": 0.9331941544885177,
+     "in_window": [
+      3
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.8658663883089769,
+     "largest_short_limit": 3,
+     "its_recall": 0.9331941544885177,
+     "in_window": [
+      3,
+      2
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.00264771033647257,
+     "simulated_short": 0.0015,
+     "low": 0.0015,
+     "certified": 1.0,
+     "recall": 0.9731106471816283,
+     "calls": 38516.319,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.8882395264900781,
+     "simulated_short": 0.897,
+     "low": 0.209,
+     "certified": 1.0,
+     "recall": 0.9087881002087683,
+     "calls": 33986.166,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0004176593565969558,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 0.797,
+     "recall": 0.9937762433761262,
+     "calls": 53739.07590966123,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.01707490434609447,
+     "simulated_short": 0.023,
+     "low": 0.023,
+     "certified": 1.0,
+     "recall": 0.9844728601252608,
+     "calls": 44960.792,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.004258205164385056,
+     "simulated_short": 0.006,
+     "low": 0.006,
+     "certified": 1.0,
+     "recall": 0.9896325678496869,
+     "calls": 49321.016,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.33367426363400293,
+     "simulated_short": 0.325,
+     "low": 0.325,
+     "certified": 1.0,
+     "recall": 0.9671784968684759,
+     "calls": 37548.008,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "neural",
+   "partners": 439,
+   "below_z0": 44,
+   "right": 806,
+   "pi": 0.6473895582329318,
+   "rho": {
+    "0": 0.9954441913439636,
+    "50": 0.7972665148063781,
+    "20": 0.7061503416856492,
+    "10": 0.6446469248291572,
+    "5": 0.6059225512528473,
+    "3": 0.5694760820045558,
+    "2": 0.49430523917995445,
+    "1": 0.3804100227790433
+   },
+   "scan": 863917,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.7164009111617312,
+     "largest_short_limit": 50,
+     "its_recall": 0.7972665148063781,
+     "in_window": [
+      50
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9149202733485193,
+     "largest_short_limit": 50,
+     "its_recall": 0.7972665148063781,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.8582004555808654,
+     "largest_short_limit": 50,
+     "its_recall": 0.7972665148063781,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 2.8715890920118096e-07,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.996486332574032,
+     "calls": 831766.458,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.1734882758657642,
+     "simulated_short": 0.161,
+     "low": 0.161,
+     "certified": 1.0,
+     "recall": 0.9699829157175399,
+     "calls": 743836.4635,
+     "overall_missed": 0.001
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 4.482303124752546e-12,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.614,
+     "recall": 0.9954441913439637,
+     "calls": 831719.1848534202,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 3.0888211515121673e-09,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.997,
+     "recall": 0.9964357765780256,
+     "calls": 831735.8961885656,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.6341655734904596e-10,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.949,
+     "recall": 0.9962771026209103,
+     "calls": 831715.9025289778,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 7.978119481594054e-06,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.996466970387244,
+     "calls": 831710.705,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "learned",
+   "partners": 444,
+   "below_z0": 39,
+   "right": 806,
+   "pi": 0.6448,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 1.0,
+    "10": 1.0,
+    "5": 0.990990990990991,
+    "3": 0.9594594594594594,
+    "2": 0.8986486486486487,
+    "1": 0.7635135135135135
+   },
+   "scan": 14731,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.7184684684684685,
+     "largest_short_limit": 2,
+     "its_recall": 0.8986486486486487,
+     "in_window": [
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9155405405405405,
+     "largest_short_limit": 3,
+     "its_recall": 0.9594594594594594,
+     "in_window": [
+      3
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.8592342342342341,
+     "largest_short_limit": 2,
+     "its_recall": 0.8986486486486487,
+     "in_window": [
+      2
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.011870424862806263,
+     "simulated_short": 0.0115,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9762072072072071,
+     "calls": 10485.196,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9854682740047433,
+     "simulated_short": 0.9855,
+     "low": 0.0345,
+     "certified": 1.0,
+     "recall": 0.9181272522522522,
+     "calls": 9370.5165,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.009126378581333822,
+     "simulated_short": 0.009,
+     "low": 0.009,
+     "certified": 1.0,
+     "recall": 0.99668018018018,
+     "calls": 11909.7145,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.1803299827623946,
+     "simulated_short": 0.184,
+     "low": 0.184,
+     "certified": 1.0,
+     "recall": 0.987936936936937,
+     "calls": 10983.9795,
+     "overall_missed": 0.0005
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 8.164272946134799e-05,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9921768018018018,
+     "calls": 11322.031,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.060401822981258374,
+     "simulated_short": 0.063,
+     "low": 0.063,
+     "certified": 1.0,
+     "recall": 0.968009009009009,
+     "calls": 10209.0915,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 214,
+   "below_z0": 0,
+   "right": 2007,
+   "pi": 0.9036470058532192,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 1.0,
+    "10": 0.985981308411215,
+    "5": 0.9626168224299065,
+    "3": 0.9532710280373832,
+    "2": 0.9485981308411215,
+    "1": 0.9112149532710281
+   },
+   "scan": 1781,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.0,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.688644859813084,
+     "largest_short_limit": 5,
+     "its_recall": 0.9626168224299065,
+     "in_window": [
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.48107476635514,
+     "largest_short_limit": 2,
+     "its_recall": 0.9485981308411215,
+     "in_window": [
+      2,
+      1
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9779579439252336,
+     "calls": 1115.377,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9526144859813085,
+     "calls": 977.0245,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0057589069079642405,
+     "simulated_short": 0.005,
+     "low": 0.005,
+     "certified": 1.0,
+     "recall": 0.9979719626168224,
+     "calls": 1374.9485,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 0.962,
+     "certified": 1.0,
+     "recall": 0.9525934579439251,
+     "calls": 982.7915,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.008957987676996765,
+     "simulated_short": 0.006,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9935046728971964,
+     "calls": 1312.0835,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 0.4245,
+     "certified": 1.0,
+     "recall": 0.9529392523364486,
+     "calls": 978.6175,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 214,
+   "below_z0": 0,
+   "right": 2007,
+   "pi": 0.9036470058532192,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 1.0,
+    "10": 0.985981308411215,
+    "5": 0.9766355140186916,
+    "3": 0.9579439252336449,
+    "2": 0.9392523364485982,
+    "1": 0.9018691588785047
+   },
+   "scan": 1761,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.0,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.688644859813084,
+     "largest_short_limit": 3,
+     "its_recall": 0.9579439252336449,
+     "in_window": [
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.48107476635514,
+     "largest_short_limit": 2,
+     "its_recall": 0.9392523364485982,
+     "in_window": [
+      2,
+      1
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9780794392523365,
+     "calls": 1087.9305,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.947731308411215,
+     "calls": 971.0845,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.002963321030311696,
+     "simulated_short": 0.003,
+     "low": 0.003,
+     "certified": 1.0,
+     "recall": 0.9973831775700935,
+     "calls": 1482.17,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 0.9835,
+     "certified": 1.0,
+     "recall": 0.9479018691588785,
+     "calls": 969.37,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0027249287058869966,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 1.0,
+     "recall": 0.9917943925233647,
+     "calls": 1357.738,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 0.6345,
+     "certified": 1.0,
+     "recall": 0.9477126168224299,
+     "calls": 970.005,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "trigram",
+   "partners": 214,
+   "below_z0": 0,
+   "right": 2007,
+   "pi": 0.9036470058532192,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 1.0,
+    "10": 0.985981308411215,
+    "5": 0.9766355140186916,
+    "3": 0.9579439252336449,
+    "2": 0.9439252336448598,
+    "1": 0.9112149532710281
+   },
+   "scan": 6846,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.0,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.688644859813084,
+     "largest_short_limit": 3,
+     "its_recall": 0.9579439252336449,
+     "in_window": [
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.48107476635514,
+     "largest_short_limit": 2,
+     "its_recall": 0.9439252336448598,
+     "in_window": [
+      2,
+      1
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9771658878504674,
+     "calls": 3441.429,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9526331775700935,
+     "calls": 3326.342,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.002963321030311696,
+     "simulated_short": 0.0035,
+     "low": 0.0035,
+     "certified": 1.0,
+     "recall": 0.9973691588785047,
+     "calls": 3973.677,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 0.969,
+     "certified": 1.0,
+     "recall": 0.952338785046729,
+     "calls": 3333.3765,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.004966674410770279,
+     "simulated_short": 0.007,
+     "low": 0.007,
+     "certified": 1.0,
+     "recall": 0.9919883177570095,
+     "calls": 3813.021,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 0.436,
+     "certified": 1.0,
+     "recall": 0.952605140186916,
+     "calls": 3344.2355,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "neural",
+   "partners": 213,
+   "below_z0": 1,
+   "right": 2007,
+   "pi": 0.904054054054054,
+   "rho": {
+    "0": 1.0,
+    "50": 0.9342723004694836,
+    "20": 0.9154929577464789,
+    "10": 0.892018779342723,
+    "5": 0.8685446009389671,
+    "3": 0.8356807511737089,
+    "2": 0.8215962441314554,
+    "1": 0.7605633802816901
+   },
+   "scan": 49885,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.0,
+     "largest_short_limit": 10,
+     "its_recall": 0.892018779342723,
+     "in_window": [
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.6873239436619716,
+     "largest_short_limit": 50,
+     "its_recall": 0.9342723004694836,
+     "in_window": [
+      50,
+      20,
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.47887323943661936,
+     "largest_short_limit": 50,
+     "its_recall": 0.9342723004694836,
+     "in_window": [
+      50,
+      20,
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.002006801767854169,
+     "simulated_short": 0.0035,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9936854460093897,
+     "calls": 45466.4615,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 0.9675,
+     "certified": 1.0,
+     "recall": 0.8727417840375586,
+     "calls": 23434.587,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 9.349998579010744e-05,
+     "simulated_short": 0.0005,
+     "low": 0.0005,
+     "certified": 1.0,
+     "recall": 0.9999671361502348,
+     "calls": 48191.179,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 0.9975,
+     "certified": 1.0,
+     "recall": 0.9045985915492958,
+     "calls": 23477.05,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.001402499786851611,
+     "simulated_short": 0.0015,
+     "low": 0.0015,
+     "certified": 1.0,
+     "recall": 0.9999084507042254,
+     "calls": 48173.098,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 1.0,
+     "certified": 1.0,
+     "recall": 0.8732887323943662,
+     "calls": 23522.122,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "learned",
+   "partners": 208,
+   "below_z0": 6,
+   "right": 2007,
+   "pi": 0.9060948081264109,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 1.0,
+    "10": 1.0,
+    "5": 0.9903846153846154,
+    "3": 0.9807692307692307,
+    "2": 0.9759615384615384,
+    "1": 0.9471153846153846
+   },
+   "scan": 453,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.0,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.6805288461538458,
+     "largest_short_limit": 1,
+     "its_recall": 0.9471153846153846,
+     "in_window": [
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.4675480769230763,
+     "largest_short_limit": 1,
+     "its_recall": 0.9471153846153846,
+     "in_window": [
+      1
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9816802884615384,
+     "calls": 376.769,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9726274038461538,
+     "calls": 359.9815,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0005715831545366286,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 1.0,
+     "recall": 0.996451923076923,
+     "calls": 437.917,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 0.324,
+     "certified": 1.0,
+     "recall": 0.9723653846153847,
+     "calls": 359.287,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0069873124401518445,
+     "simulated_short": 0.005,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9919399038461539,
+     "calls": 416.1945,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9729086538461538,
+     "calls": 360.1105,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 48,
+   "below_z0": 0,
+   "right": 2173,
+   "pi": 0.9783881134624043,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 1.0,
+    "10": 0.9583333333333334,
+    "5": 0.8541666666666666,
+    "3": 0.8125,
+    "2": 0.7916666666666666,
+    "1": 0.7083333333333334
+   },
+   "scan": 1899,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.0,
+     "largest_short_limit": 5,
+     "its_recall": 0.8541666666666666,
+     "in_window": [
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.0,
+     "largest_short_limit": 10,
+     "its_recall": 0.9583333333333334,
+     "in_window": [
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.0,
+     "largest_short_limit": 5,
+     "its_recall": 0.8541666666666666,
+     "in_window": [
+      5,
+      3,
+      2,
+      1
+     ]
+    }
+   ],
+   "status": "exhaustive",
+   "policies": []
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 48,
+   "below_z0": 0,
+   "right": 2173,
+   "pi": 0.9783881134624043,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 1.0,
+    "10": 0.9375,
+    "5": 0.8958333333333334,
+    "3": 0.8125,
+    "2": 0.7708333333333334,
+    "1": 0.6875
+   },
+   "scan": 1827,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.0,
+     "largest_short_limit": 5,
+     "its_recall": 0.8958333333333334,
+     "in_window": [
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.0,
+     "largest_short_limit": 10,
+     "its_recall": 0.9375,
+     "in_window": [
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.0,
+     "largest_short_limit": 10,
+     "its_recall": 0.9375,
+     "in_window": [
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    }
+   ],
+   "status": "exhaustive",
+   "policies": []
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 48,
+   "below_z0": 0,
+   "right": 2173,
+   "pi": 0.9783881134624043,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 1.0,
+    "10": 0.9375,
+    "5": 0.8958333333333334,
+    "3": 0.8125,
+    "2": 0.7708333333333334,
+    "1": 0.7083333333333334
+   },
+   "scan": 6922,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.0,
+     "largest_short_limit": 5,
+     "its_recall": 0.8958333333333334,
+     "in_window": [
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.0,
+     "largest_short_limit": 10,
+     "its_recall": 0.9375,
+     "in_window": [
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.0,
+     "largest_short_limit": 10,
+     "its_recall": 0.9375,
+     "in_window": [
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    }
+   ],
+   "status": "exhaustive",
+   "policies": []
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "neural",
+   "partners": 48,
+   "below_z0": 0,
+   "right": 2173,
+   "pi": 0.9783881134624043,
+   "rho": {
+    "0": 1.0,
+    "50": 0.875,
+    "20": 0.8541666666666666,
+    "10": 0.7916666666666666,
+    "5": 0.7291666666666666,
+    "3": 0.6666666666666666,
+    "2": 0.6458333333333334,
+    "1": 0.5416666666666666
+   },
+   "scan": 47514,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.0,
+     "largest_short_limit": 50,
+     "its_recall": 0.875,
+     "in_window": [
+      50,
+      20,
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.0,
+     "largest_short_limit": 50,
+     "its_recall": 0.875,
+     "in_window": [
+      50,
+      20,
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.0,
+     "largest_short_limit": 50,
+     "its_recall": 0.875,
+     "in_window": [
+      50,
+      20,
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    }
+   ],
+   "status": "exhaustive",
+   "policies": []
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "learned",
+   "partners": 43,
+   "below_z0": 5,
+   "right": 2173,
+   "pi": 0.980595667870036,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 1.0,
+    "10": 1.0,
+    "5": 0.9534883720930233,
+    "3": 0.9069767441860465,
+    "2": 0.8837209302325582,
+    "1": 0.813953488372093
+   },
+   "scan": 594,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.0,
+     "largest_short_limit": 2,
+     "its_recall": 0.8837209302325582,
+     "in_window": [
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.0,
+     "largest_short_limit": 5,
+     "its_recall": 0.9534883720930233,
+     "in_window": [
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.0,
+     "largest_short_limit": 3,
+     "its_recall": 0.9069767441860465,
+     "in_window": [
+      3,
+      2,
+      1
+     ]
+    }
+   ],
+   "status": "exhaustive",
+   "policies": []
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 1596,
+   "below_z0": 5,
+   "right": 981,
+   "pi": 0.3806752037252619,
+   "rho": {
+    "0": 1.0,
+    "50": 0.9993734335839599,
+    "20": 0.9987468671679198,
+    "10": 0.9974937343358395,
+    "5": 0.9943609022556391,
+    "3": 0.9931077694235589,
+    "2": 0.9899749373433584,
+    "1": 0.9768170426065163
+   },
+   "scan": 1961339,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.838533834586466,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9515601503759398,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.9192669172932331,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9791058897243106,
+     "calls": 150030.0755,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9782653508771929,
+     "calls": 148256.8825,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9932330827067669,
+     "calls": 350014.7915,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9932330827067669,
+     "calls": 350014.7915,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9877462406015038,
+     "calls": 191797.484,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9835244360902254,
+     "calls": 163061.8865,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 1598,
+   "below_z0": 3,
+   "right": 981,
+   "pi": 0.3803799922450562,
+   "rho": {
+    "0": 0.9993742177722152,
+    "50": 0.9993742177722152,
+    "20": 0.9987484355444305,
+    "10": 0.9981226533166458,
+    "5": 0.9968710888610763,
+    "3": 0.9943679599499374,
+    "2": 0.9943679599499374,
+    "1": 0.981226533166458
+   },
+   "scan": 383797,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.8386107634543177,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9515832290362953,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.9193053817271589,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.982732790988736,
+     "calls": 50603.686,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.982375156445557,
+     "calls": 49889.0555,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.9275,
+     "recall": 0.9938460811863887,
+     "calls": 111369.36226415094,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.9275,
+     "recall": 0.9938460811863887,
+     "calls": 111369.36226415094,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.989595744680851,
+     "calls": 71135.0355,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9857997496871089,
+     "calls": 57121.9135,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "name",
+   "score": "trigram",
+   "partners": 1601,
+   "below_z0": 0,
+   "right": 981,
+   "pi": 0.37993803253292024,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 0.9993753903810119,
+    "10": 0.9993753903810119,
+    "5": 0.9975015615240475,
+    "3": 0.9950031230480949,
+    "2": 0.9950031230480949,
+    "1": 0.9850093691442848
+   },
+   "scan": 2907125,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.8387257963772642,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9516177389131792,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.919362898188632,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9860171767645223,
+     "calls": 210817.48,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.985918488444722,
+     "calls": 210476.7525,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9942870081199251,
+     "calls": 335666.1995,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9942870081199251,
+     "calls": 335666.1995,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9901455340412242,
+     "calls": 233913.8275,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9876264834478452,
+     "calls": 216863.421,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "name",
+   "score": "neural",
+   "partners": 1587,
+   "below_z0": 14,
+   "right": 981,
+   "pi": 0.3820093457943925,
+   "rho": {
+    "0": 0.9993698802772527,
+    "50": 0.9697542533081286,
+    "20": 0.9577819785759294,
+    "10": 0.9439193446754883,
+    "5": 0.9332073093887838,
+    "3": 0.9224952741020794,
+    "2": 0.9136735979836169,
+    "1": 0.8865784499054821
+   },
+   "scan": 19847400,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.8381852551984877,
+     "largest_short_limit": 1,
+     "its_recall": 0.8865784499054821,
+     "in_window": [
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9514555765595463,
+     "largest_short_limit": 50,
+     "its_recall": 0.9697542533081286,
+     "in_window": [
+      50,
+      20
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.9190926275992438,
+     "largest_short_limit": 10,
+     "its_recall": 0.9439193446754883,
+     "in_window": [
+      10,
+      5,
+      3
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.007299979675949433,
+     "simulated_short": 0.006,
+     "low": 0.006,
+     "certified": 1.0,
+     "recall": 0.9609729048519219,
+     "calls": 4645196.534,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.13899464544383808,
+     "simulated_short": 0.143,
+     "low": 0.143,
+     "certified": 1.0,
+     "recall": 0.9293295526149968,
+     "calls": 1543325.2885,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.04188289676275292,
+     "simulated_short": 0.0395,
+     "low": 0.0395,
+     "certified": 0.941,
+     "recall": 0.9979489301692085,
+     "calls": 17840326.55951116,
+     "overall_missed": 0.004250797024442083
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.04188289676275292,
+     "simulated_short": 0.0395,
+     "low": 0.0395,
+     "certified": 0.941,
+     "recall": 0.9979489301692085,
+     "calls": 17840326.55951116,
+     "overall_missed": 0.004250797024442083
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.018894904921437947,
+     "simulated_short": 0.0245,
+     "low": 0.0245,
+     "certified": 1.0,
+     "recall": 0.992787334593573,
+     "calls": 15580489.678,
+     "overall_missed": 0.002
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.06931805923021986,
+     "simulated_short": 0.076,
+     "low": 0.076,
+     "certified": 1.0,
+     "recall": 0.9836981726528042,
+     "calls": 11802300.498,
+     "overall_missed": 0.006
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "name",
+   "score": "learned",
+   "partners": 1521,
+   "below_z0": 80,
+   "right": 981,
+   "pi": 0.3920863309352518,
+   "rho": {
+    "0": 0.9993425378040762,
+    "50": 0.9993425378040762,
+    "20": 0.9993425378040762,
+    "10": 0.9993425378040762,
+    "5": 0.9993425378040762,
+    "3": 0.997370151216305,
+    "2": 0.9960552268244576,
+    "1": 0.9789612097304405
+   },
+   "scan": 7662,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.8355029585798817,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9506508875739644,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.9177514792899407,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9811061801446417,
+     "calls": 4685.404,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9803632478632478,
+     "calls": 4634.7055,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.9335,
+     "recall": 0.9945082362370485,
+     "calls": 5659.07927155865,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.9335,
+     "recall": 0.9945082362370485,
+     "calls": 5659.07927155865,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9898132807363577,
+     "calls": 5251.615,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9851785009861933,
+     "calls": 4947.829,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 394,
+   "below_z0": 5,
+   "right": 2183,
+   "pi": 0.8471090415211486,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 0.9974619289340102,
+    "10": 0.9949238578680203,
+    "5": 0.9847715736040609,
+    "3": 0.9796954314720813,
+    "2": 0.9746192893401016,
+    "1": 0.9390862944162437
+   },
+   "scan": 2002726,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.34593908629441633,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.8037817258883246,
+     "largest_short_limit": 1,
+     "its_recall": 0.9390862944162437,
+     "in_window": [
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.6729695431472078,
+     "largest_short_limit": 1,
+     "its_recall": 0.9390862944162437,
+     "in_window": [
+      1
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9743147208121827,
+     "calls": 586142.3645,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9543895939086297,
+     "calls": 569224.2685,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.000691615748840029,
+     "simulated_short": 0.0005,
+     "low": 0.0005,
+     "certified": 1.0,
+     "recall": 0.9943883248730965,
+     "calls": 815726.057,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9175464219008085,
+     "simulated_short": 0.917,
+     "low": 0.917,
+     "certified": 1.0,
+     "recall": 0.9563197969543149,
+     "calls": 569284.7035,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.006816626070670544,
+     "simulated_short": 0.0085,
+     "low": 0.0085,
+     "certified": 1.0,
+     "recall": 0.9882258883248729,
+     "calls": 662719.3515,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9999983362168104,
+     "simulated_short": 1.0,
+     "low": 0.233,
+     "certified": 1.0,
+     "recall": 0.9544378172588834,
+     "calls": 567660.8815,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 396,
+   "below_z0": 3,
+   "right": 2183,
+   "pi": 0.8464521132221792,
+   "rho": {
+    "0": 0.9974747474747475,
+    "50": 0.9974747474747475,
+    "20": 0.9949494949494949,
+    "10": 0.9924242424242424,
+    "5": 0.9873737373737373,
+    "3": 0.9823232323232324,
+    "2": 0.9797979797979798,
+    "1": 0.9494949494949495
+   },
+   "scan": 393507,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.34873737373737373,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.804621212121212,
+     "largest_short_limit": 1,
+     "its_recall": 0.9494949494949495,
+     "in_window": [
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.6743686868686866,
+     "largest_short_limit": 1,
+     "its_recall": 0.9494949494949495,
+     "in_window": [
+      1
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9745845959595958,
+     "calls": 166626.7675,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9623169191919194,
+     "calls": 157477.8065,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.002504433676782776,
+     "simulated_short": 0.003,
+     "low": 0.003,
+     "certified": 0.7425,
+     "recall": 0.9913172125293337,
+     "calls": 249629.89696969697,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9708346506257126,
+     "simulated_short": 0.9675,
+     "low": 0.95,
+     "certified": 1.0,
+     "recall": 0.9628308080808082,
+     "calls": 157581.3475,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.020586987299763104,
+     "simulated_short": 0.0175,
+     "low": 0.002,
+     "certified": 1.0,
+     "recall": 0.9883977272727272,
+     "calls": 212905.7145,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9999999271103394,
+     "simulated_short": 1.0,
+     "low": 0.002,
+     "certified": 1.0,
+     "recall": 0.9623207070707072,
+     "calls": 157364.1535,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 399,
+   "below_z0": 0,
+   "right": 2183,
+   "pi": 0.8454686289697909,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 0.9974937343358395,
+    "10": 0.9974937343358395,
+    "5": 0.9899749373433584,
+    "3": 0.9849624060150376,
+    "2": 0.9824561403508771,
+    "1": 0.9624060150375939
+   },
+   "scan": 2918525,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.35288220551378435,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.8058646616541351,
+     "largest_short_limit": 1,
+     "its_recall": 0.9624060150375939,
+     "in_window": [
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.6764411027568918,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9758220551378446,
+     "calls": 798835.2675,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9718258145363409,
+     "calls": 791577.7955,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.012054085078017753,
+     "simulated_short": 0.0145,
+     "low": 0.0145,
+     "certified": 1.0,
+     "recall": 0.9942293233082705,
+     "calls": 1083812.457,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9964532854322127,
+     "simulated_short": 0.9945,
+     "low": 0.4505,
+     "certified": 1.0,
+     "recall": 0.9718959899749374,
+     "calls": 792732.139,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9887092731829573,
+     "calls": 872144.18,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9718208020050125,
+     "calls": 791752.385,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "neural",
+   "partners": 396,
+   "below_z0": 3,
+   "right": 2183,
+   "pi": 0.8464521132221792,
+   "rho": {
+    "0": 0.9974747474747475,
+    "50": 0.946969696969697,
+    "20": 0.9141414141414141,
+    "10": 0.8914141414141414,
+    "5": 0.8686868686868687,
+    "3": 0.8459595959595959,
+    "2": 0.8409090909090909,
+    "1": 0.797979797979798
+   },
+   "scan": 19858004,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.34873737373737373,
+     "largest_short_limit": 10,
+     "its_recall": 0.8914141414141414,
+     "in_window": [
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.804621212121212,
+     "largest_short_limit": 50,
+     "its_recall": 0.946969696969697,
+     "in_window": [
+      50,
+      20,
+      10,
+      5,
+      3,
+      2
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.6743686868686866,
+     "largest_short_limit": 50,
+     "its_recall": 0.946969696969697,
+     "in_window": [
+      50,
+      20,
+      10,
+      5,
+      3,
+      2,
+      1
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.005699950377250763,
+     "simulated_short": 0.0055,
+     "low": 0.0015,
+     "certified": 1.0,
+     "recall": 0.9823472222222221,
+     "calls": 14476208.3815,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 1.0,
+     "simulated_short": 1.0,
+     "low": 1.0,
+     "certified": 1.0,
+     "recall": 0.8491388888888887,
+     "calls": 5060866.6255,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0018383608904043785,
+     "simulated_short": 0.0025,
+     "low": 0.0025,
+     "certified": 0.7425,
+     "recall": 0.9973046967996464,
+     "calls": 18753406.445117846,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9616809293018572,
+     "simulated_short": 0.968,
+     "low": 0.9635,
+     "certified": 1.0,
+     "recall": 0.9368333333333334,
+     "calls": 6077539.346,
+     "overall_missed": 0.0005
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.015825889404350726,
+     "simulated_short": 0.017,
+     "low": 0.017,
+     "certified": 1.0,
+     "recall": 0.9972575757575758,
+     "calls": 18580346.533,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9999998401039666,
+     "simulated_short": 1.0,
+     "low": 0.9965,
+     "certified": 1.0,
+     "recall": 0.8736010101010102,
+     "calls": 5097822.8995,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "rare",
+   "score": "learned",
+   "partners": 359,
+   "below_z0": 40,
+   "right": 2183,
+   "pi": 0.8587726199842644,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 1.0,
+    "10": 1.0,
+    "5": 1.0,
+    "3": 0.9916434540389972,
+    "2": 0.9860724233983287,
+    "1": 0.9442896935933147
+   },
+   "scan": 61252,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.2919220055710308,
+     "largest_short_limit": null,
+     "its_recall": null,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.787576601671309,
+     "largest_short_limit": 1,
+     "its_recall": 0.9442896935933147,
+     "in_window": [
+      1
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.645961002785515,
+     "largest_short_limit": 1,
+     "its_recall": 0.9442896935933147,
+     "in_window": [
+      1
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9790292479108634,
+     "calls": 59476.644,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9597451253481895,
+     "calls": 59004.5905,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.001178498495330735,
+     "simulated_short": 0.002,
+     "low": 0.002,
+     "certified": 1.0,
+     "recall": 0.9955431754874651,
+     "calls": 60133.278,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9833045653925001,
+     "simulated_short": 0.981,
+     "low": 0.9705,
+     "certified": 1.0,
+     "recall": 0.9599986072423399,
+     "calls": 59039.362,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.01099931928975353,
+     "simulated_short": 0.0115,
+     "low": 0.0115,
+     "certified": 1.0,
+     "recall": 0.9912465181058496,
+     "calls": 59862.0525,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9999999896246855,
+     "simulated_short": 1.0,
+     "low": 0.047,
+     "certified": 1.0,
+     "recall": 0.9597339832869082,
+     "calls": 58989.605,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 1057,
+   "below_z0": 25,
+   "right": 10,
+   "pi": 0.00937207122774133,
+   "rho": {
+    "0": 0.9924314096499527,
+    "50": 0.9924314096499527,
+    "20": 0.9839167455061495,
+    "10": 0.9602649006622517,
+    "5": 0.9186376537369915,
+    "3": 0.8571428571428571,
+    "2": 0.8003784295175024,
+    "1": 0.6906338694418165
+   },
+   "scan": 2930,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.8990539262062441,
+     "largest_short_limit": 3,
+     "its_recall": 0.8571428571428571,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9697161778618733,
+     "largest_short_limit": 10,
+     "its_recall": 0.9602649006622517,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.949526963103122,
+     "largest_short_limit": 5,
+     "its_recall": 0.9186376537369915,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0005076308809382619,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 1.0,
+     "recall": 0.9682795648060548,
+     "calls": 2384.1925,
+     "overall_missed": 0.001
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0005076308809382619,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 1.0,
+     "recall": 0.9682795648060548,
+     "calls": 2384.1925,
+     "overall_missed": 0.001
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.014097279517531487,
+     "simulated_short": 0.012,
+     "low": 0.012,
+     "certified": 0.4485,
+     "recall": 0.9880986658988388,
+     "calls": 2656.928651059086,
+     "overall_missed": 0.026755852842809364
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.0,
+     "recall": null,
+     "calls": null,
+     "overall_missed": null
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0014370292669468841,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 0.8205,
+     "recall": 0.9855137134578277,
+     "calls": 2611.591102985984,
+     "overall_missed": 0.001218769043266301
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.00013229407947399512,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.448,
+     "recall": 0.9884285460873092,
+     "calls": 2661.703125,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 1063,
+   "below_z0": 19,
+   "right": 10,
+   "pi": 0.009319664492078284,
+   "rho": {
+    "0": 0.9981185324553151,
+    "50": 0.9981185324553151,
+    "20": 0.9887111947318908,
+    "10": 0.9642521166509878,
+    "5": 0.9190968955785512,
+    "3": 0.8654750705550329,
+    "2": 0.8174976481655691,
+    "1": 0.7253057384760113
+   },
+   "scan": 2746,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.8990592662276576,
+     "largest_short_limit": 3,
+     "its_recall": 0.8654750705550329,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9697177798682972,
+     "largest_short_limit": 10,
+     "its_recall": 0.9642521166509878,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.9495296331138288,
+     "largest_short_limit": 5,
+     "its_recall": 0.9190968955785512,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0010843119799570226,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 1.0,
+     "recall": 0.9695310442144872,
+     "calls": 2319.274,
+     "overall_missed": 0.001
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0010843119799570226,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 1.0,
+     "recall": 0.9695310442144872,
+     "calls": 2319.274,
+     "overall_missed": 0.001
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.021824829096124283,
+     "simulated_short": 0.0225,
+     "low": 0.0225,
+     "certified": 0.812,
+     "recall": 0.9937149252278846,
+     "calls": 2636.2419950738918,
+     "overall_missed": 0.02770935960591133
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.0,
+     "recall": null,
+     "calls": null,
+     "overall_missed": null
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0015094376568856591,
+     "simulated_short": 0.0015,
+     "low": 0.0015,
+     "certified": 0.9915,
+     "recall": 0.9891628228465001,
+     "calls": 2566.911245587494,
+     "overall_missed": 0.0015128593040847202
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0001398276284812839,
+     "simulated_short": 0.0005,
+     "low": 0.0005,
+     "certified": 0.8395,
+     "recall": 0.9938815885682075,
+     "calls": 2637.8141751042285,
+     "overall_missed": 0.0005955926146515784
+    }
+   ]
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "trigram",
+   "partners": 1080,
+   "below_z0": 2,
+   "right": 10,
+   "pi": 0.009174311926605505,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 0.9981481481481481,
+    "10": 0.9879629629629629,
+    "5": 0.975,
+    "3": 0.9583333333333334,
+    "2": 0.9462962962962963,
+    "1": 0.8981481481481481
+   },
+   "scan": 1585,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.899074074074074,
+     "largest_short_limit": 1,
+     "its_recall": 0.8981481481481481,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9697222222222222,
+     "largest_short_limit": 3,
+     "its_recall": 0.9583333333333334,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.949537037037037,
+     "largest_short_limit": 2,
+     "its_recall": 0.9462962962962963,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.01667295926034221,
+     "simulated_short": 0.0165,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.96425,
+     "calls": 1299.8195,
+     "overall_missed": 0.0165
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.01667295926034221,
+     "simulated_short": 0.0165,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.96425,
+     "calls": 1299.8195,
+     "overall_missed": 0.0165
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.011462235623505816,
+     "simulated_short": 0.01,
+     "low": 0.01,
+     "certified": 1.0,
+     "recall": 0.9944944444444446,
+     "calls": 1513.4175,
+     "overall_missed": 0.01
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.0,
+     "recall": null,
+     "calls": null,
+     "overall_missed": null
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0221017511060896,
+     "simulated_short": 0.0185,
+     "low": 0.0185,
+     "certified": 1.0,
+     "recall": 0.9873078703703704,
+     "calls": 1448.889,
+     "overall_missed": 0.0185
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0030343472067411417,
+     "simulated_short": 0.0005,
+     "low": 0.0005,
+     "certified": 1.0,
+     "recall": 0.9946754629629629,
+     "calls": 1514.6505,
+     "overall_missed": 0.0005
+    }
+   ]
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "neural",
+   "partners": 1058,
+   "below_z0": 24,
+   "right": 10,
+   "pi": 0.009363295880149813,
+   "rho": {
+    "0": 0.999054820415879,
+    "50": 0.9319470699432892,
+    "20": 0.8582230623818525,
+    "10": 0.8100189035916824,
+    "5": 0.724952741020794,
+    "3": 0.6739130434782609,
+    "2": 0.6162570888468809,
+    "1": 0.5103969754253308
+   },
+   "scan": 21147,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.899054820415879,
+     "largest_short_limit": 20,
+     "its_recall": 0.8582230623818525,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9697164461247637,
+     "largest_short_limit": 50,
+     "its_recall": 0.9319470699432892,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.9495274102079395,
+     "largest_short_limit": 50,
+     "its_recall": 0.9319470699432892,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0005608967641819573,
+     "simulated_short": 0.0005,
+     "low": 0.0005,
+     "certified": 1.0,
+     "recall": 0.9884910207939507,
+     "calls": 19081.1385,
+     "overall_missed": 0.0005
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0005608967641819573,
+     "simulated_short": 0.0005,
+     "low": 0.0005,
+     "certified": 1.0,
+     "recall": 0.9884910207939507,
+     "calls": 19081.1385,
+     "overall_missed": 0.0005
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0006030353298327477,
+     "simulated_short": 0.0005,
+     "low": 0.0005,
+     "certified": 0.8935,
+     "recall": 0.9990172671139915,
+     "calls": 20723.263570229436,
+     "overall_missed": 0.0005595970900951316
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.0,
+     "recall": null,
+     "calls": null,
+     "overall_missed": null
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.005498023351023034,
+     "simulated_short": 0.005,
+     "low": 0.005,
+     "certified": 1.0,
+     "recall": 0.9987953686200376,
+     "calls": 20679.4325,
+     "overall_missed": 0.005
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0006030353298327477,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 0.9235,
+     "recall": 0.998982153658464,
+     "calls": 20718.772062804546,
+     "overall_missed": 0.0010828370330265296
+    }
+   ]
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "learned",
+   "partners": 1057,
+   "below_z0": 25,
+   "right": 10,
+   "pi": 0.00937207122774133,
+   "rho": {
+    "0": 0.9971617786187322,
+    "50": 0.9867549668874173,
+    "20": 0.9848628192999054,
+    "10": 0.9829706717123936,
+    "5": 0.9621570482497634,
+    "3": 0.9413434247871334,
+    "2": 0.9252601702932829,
+    "1": 0.8713339640491958
+   },
+   "scan": 2949,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.8990539262062441,
+     "largest_short_limit": 1,
+     "its_recall": 0.8713339640491958,
+     "in_window": []
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9697161778618733,
+     "largest_short_limit": 5,
+     "its_recall": 0.9621570482497634,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.949526963103122,
+     "largest_short_limit": 3,
+     "its_recall": 0.9413434247871334,
+     "in_window": []
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0018162379257761492,
+     "simulated_short": 0.002,
+     "low": 0.002,
+     "certified": 1.0,
+     "recall": 0.9643032166508987,
+     "calls": 1605.4545,
+     "overall_missed": 0.002
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0018162379257761492,
+     "simulated_short": 0.002,
+     "low": 0.002,
+     "certified": 1.0,
+     "recall": 0.9643032166508987,
+     "calls": 1605.4545,
+     "overall_missed": 0.002
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.017341440192814524,
+     "simulated_short": 0.0135,
+     "low": 0.0135,
+     "certified": 0.737,
+     "recall": 0.9925674799649298,
+     "calls": 2569.071234735414,
+     "overall_missed": 0.018317503392130258
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.0,
+     "recall": null,
+     "calls": null,
+     "overall_missed": null
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.013738370096996735,
+     "simulated_short": 0.012,
+     "low": 0.012,
+     "certified": 0.972,
+     "recall": 0.98717933743688,
+     "calls": 2199.4583333333335,
+     "overall_missed": 0.012345679012345678
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0017347209141641874,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.7555,
+     "recall": 0.9926167424381404,
+     "calls": 2578.7114493712775,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 349,
+   "below_z0": 21,
+   "right": 722,
+   "pi": 0.6741363211951448,
+   "rho": {
+    "0": 0.9799426934097422,
+    "50": 0.9799426934097422,
+    "20": 0.9541547277936963,
+    "10": 0.8968481375358166,
+    "5": 0.7908309455587392,
+    "3": 0.664756446991404,
+    "2": 0.5501432664756447,
+    "1": 0.3982808022922636
+   },
+   "scan": 3083,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.6931232091690545,
+     "largest_short_limit": 10,
+     "its_recall": 0.8968481375358166,
+     "in_window": [
+      10,
+      5
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9079369627507162,
+     "largest_short_limit": 20,
+     "its_recall": 0.9541547277936963,
+     "in_window": [
+      20
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.8465616045845271,
+     "largest_short_limit": 10,
+     "its_recall": 0.8968481375358166,
+     "in_window": [
+      10
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.008174960425536419,
+     "simulated_short": 0.012,
+     "low": 0.0,
+     "certified": 0.981,
+     "recall": 0.9742149552091456,
+     "calls": 2875.151885830785,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9999352492457865,
+     "simulated_short": 1.0,
+     "low": 0.48,
+     "certified": 1.0,
+     "recall": 0.8877320916905443,
+     "calls": 2521.284,
+     "overall_missed": 0.002
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0039065167849445534,
+     "simulated_short": 0.004,
+     "low": 0.004,
+     "certified": 0.078,
+     "recall": 0.9786202336345604,
+     "calls": 2906.519230769231,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.2785611087486583,
+     "simulated_short": 0.26,
+     "low": 0.26,
+     "certified": 0.8945,
+     "recall": 0.9786934161486703,
+     "calls": 2902.064281721632,
+     "overall_missed": 0.0011179429849077697
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 4.2590147266203135e-05,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.343,
+     "recall": 0.9793746397453785,
+     "calls": 2911.2055393586006,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.14991829103086723,
+     "simulated_short": 0.1485,
+     "low": 0.1485,
+     "certified": 1.0,
+     "recall": 0.9607077363896847,
+     "calls": 2796.7195,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 351,
+   "below_z0": 19,
+   "right": 722,
+   "pi": 0.6728797763280522,
+   "rho": {
+    "0": 0.9943019943019943,
+    "50": 0.9943019943019943,
+    "20": 0.9658119658119658,
+    "10": 0.8974358974358975,
+    "5": 0.7834757834757835,
+    "3": 0.6467236467236467,
+    "2": 0.5413105413105413,
+    "1": 0.37037037037037035
+   },
+   "scan": 2998,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.6943019943019944,
+     "largest_short_limit": 10,
+     "its_recall": 0.8974358974358975,
+     "in_window": [
+      10,
+      5
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9082905982905982,
+     "largest_short_limit": 20,
+     "its_recall": 0.9658119658119658,
+     "in_window": [
+      20
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.8471509971509971,
+     "largest_short_limit": 10,
+     "its_recall": 0.8974358974358975,
+     "in_window": [
+      10
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.008674847014532914,
+     "simulated_short": 0.0095,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9785954415954415,
+     "calls": 2884.7045,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9999363728482304,
+     "simulated_short": 1.0,
+     "low": 0.396,
+     "certified": 1.0,
+     "recall": 0.8922592592592593,
+     "calls": 2559.206,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.016557173050540604,
+     "simulated_short": 0.014,
+     "low": 0.014,
+     "certified": 0.5045,
+     "recall": 0.9935113889524196,
+     "calls": 2958.966303270565,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.5388638457340885,
+     "simulated_short": 0.5335,
+     "low": 0.0985,
+     "certified": 1.0,
+     "recall": 0.9832806267806268,
+     "calls": 2908.0205,
+     "overall_missed": 0.0045
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 4.63578599603909e-05,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.924,
+     "recall": 0.9924458257791591,
+     "calls": 2949.965367965368,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.1478350134521731,
+     "simulated_short": 0.1605,
+     "low": 0.1605,
+     "certified": 1.0,
+     "recall": 0.9665398860398862,
+     "calls": 2829.8055,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 368,
+   "below_z0": 2,
+   "right": 722,
+   "pi": 0.6623853211009174,
+   "rho": {
+    "0": 1.0,
+    "50": 1.0,
+    "20": 0.9945652173913043,
+    "10": 0.9646739130434783,
+    "5": 0.9347826086956522,
+    "3": 0.8994565217391305,
+    "2": 0.8777173913043478,
+    "1": 0.8179347826086957
+   },
+   "scan": 1978,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.703804347826087,
+     "largest_short_limit": 3,
+     "its_recall": 0.8994565217391305,
+     "in_window": [
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.911141304347826,
+     "largest_short_limit": 10,
+     "its_recall": 0.9646739130434783,
+     "in_window": [
+      10,
+      5
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.8519021739130433,
+     "largest_short_limit": 5,
+     "its_recall": 0.9347826086956522,
+     "in_window": [
+      5,
+      3,
+      2
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.010894709583617181,
+     "simulated_short": 0.011,
+     "low": 0.0005,
+     "certified": 1.0,
+     "recall": 0.9742730978260868,
+     "calls": 1876.53,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.999941812242088,
+     "simulated_short": 1.0,
+     "low": 0.7345,
+     "certified": 1.0,
+     "recall": 0.878373641304348,
+     "calls": 1680.4475,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.014942771061288631,
+     "simulated_short": 0.0135,
+     "low": 0.0135,
+     "certified": 1.0,
+     "recall": 0.9967676630434784,
+     "calls": 1957.3275,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.5104746541113315,
+     "simulated_short": 0.501,
+     "low": 0.12,
+     "certified": 1.0,
+     "recall": 0.981868206521739,
+     "calls": 1902.027,
+     "overall_missed": 0.0025
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.003981943670985409,
+     "simulated_short": 0.0035,
+     "low": 0.0035,
+     "certified": 1.0,
+     "recall": 0.9937228260869565,
+     "calls": 1943.4355,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.6872709396091563,
+     "simulated_short": 0.6755,
+     "low": 0.337,
+     "certified": 1.0,
+     "recall": 0.9532364130434781,
+     "calls": 1813.772,
+     "overall_missed": 0.0005
+    }
+   ]
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "neural",
+   "partners": 354,
+   "below_z0": 16,
+   "right": 722,
+   "pi": 0.671003717472119,
+   "rho": {
+    "0": 0.9971751412429378,
+    "50": 0.884180790960452,
+    "20": 0.7711864406779662,
+    "10": 0.7146892655367232,
+    "5": 0.5988700564971752,
+    "3": 0.53954802259887,
+    "2": 0.480225988700565,
+    "1": 0.3757062146892655
+   },
+   "scan": 13531,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.6960451977401131,
+     "largest_short_limit": 50,
+     "its_recall": 0.884180790960452,
+     "in_window": [
+      50,
+      20,
+      10
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.9088135593220338,
+     "largest_short_limit": 50,
+     "its_recall": 0.884180790960452,
+     "in_window": []
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.8480225988700564,
+     "largest_short_limit": 50,
+     "its_recall": 0.884180790960452,
+     "in_window": [
+      50
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.002541930699523086,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 1.0,
+     "recall": 0.9978488700564971,
+     "calls": 13292.2385,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9992425684946857,
+     "simulated_short": 1.0,
+     "low": 0.2705,
+     "certified": 1.0,
+     "recall": 0.8929632768361583,
+     "calls": 7922.8425,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 4.4938124532201226e-07,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.726,
+     "recall": 0.9971751412429378,
+     "calls": 13297.663223140496,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.0005560048000980266,
+     "simulated_short": 0.001,
+     "low": 0.001,
+     "certified": 1.0,
+     "recall": 0.997843220338983,
+     "calls": 13293.559,
+     "overall_missed": 0.001
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 9.059021926725053e-06,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9980070621468926,
+     "calls": 13298.1385,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.06338636538786446,
+     "simulated_short": 0.063,
+     "low": 0.063,
+     "certified": 1.0,
+     "recall": 0.992002824858757,
+     "calls": 12963.764,
+     "overall_missed": 0.0
+    }
+   ]
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "learned",
+   "partners": 347,
+   "below_z0": 23,
+   "right": 722,
+   "pi": 0.6753975678203928,
+   "rho": {
+    "0": 0.9942363112391931,
+    "50": 0.9654178674351584,
+    "20": 0.962536023054755,
+    "10": 0.9567723342939481,
+    "5": 0.8962536023054755,
+    "3": 0.8472622478386167,
+    "2": 0.8040345821325648,
+    "1": 0.7319884726224783
+   },
+   "scan": 3031,
+   "windows": [
+    {
+     "goal": 0.9,
+     "slack": 0.6919308357348705,
+     "largest_short_limit": 5,
+     "its_recall": 0.8962536023054755,
+     "in_window": [
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "goal": 0.97,
+     "slack": 0.907579250720461,
+     "largest_short_limit": 50,
+     "its_recall": 0.9654178674351584,
+     "in_window": [
+      50,
+      20,
+      10
+     ]
+    },
+    {
+     "goal": 0.95,
+     "slack": 0.8459654178674351,
+     "largest_short_limit": 5,
+     "its_recall": 0.8962536023054755,
+     "in_window": [
+      5,
+      3
+     ]
+    }
+   ],
+   "status": "sampled",
+   "policies": [
+    {
+     "goal": 0.9,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.00769585218035421,
+     "simulated_short": 0.0085,
+     "low": 0.0,
+     "certified": 1.0,
+     "recall": 0.9746008645533141,
+     "calls": 2472.44,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.9,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.9999347618939002,
+     "simulated_short": 1.0,
+     "low": 0.8605,
+     "certified": 1.0,
+     "recall": 0.8687363112391931,
+     "calls": 2068.373,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.015633308272795604,
+     "simulated_short": 0.0135,
+     "low": 0.0135,
+     "certified": 0.499,
+     "recall": 0.9933353739178648,
+     "calls": 3004.061122244489,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.97,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.5284208931941005,
+     "simulated_short": 0.5425,
+     "low": 0.3425,
+     "certified": 1.0,
+     "recall": 0.9804265129682996,
+     "calls": 2628.1505,
+     "overall_missed": 0.0015
+    },
+    {
+     "goal": 0.95,
+     "policy": "residual",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 3.907773947738577e-05,
+     "simulated_short": 0.0,
+     "low": 0.0,
+     "certified": 0.925,
+     "recall": 0.9926364981696394,
+     "calls": 2953.8383783783784,
+     "overall_missed": 0.0
+    },
+    {
+     "goal": 0.95,
+     "policy": "overall",
+     "samples": 2000,
+     "exhaustive": 0,
+     "predicted_short": 0.1522517939865483,
+     "simulated_short": 0.1545,
+     "low": 0.1545,
+     "certified": 1.0,
+     "recall": 0.9613962536023055,
+     "calls": 2284.391,
+     "overall_missed": 0.0
+    }
+   ]
+  }
+ ]
+}

@@ -99,6 +99,36 @@ class MoleculeCanonicalizer:
         self._tautomer = rdMolStandardize.TautomerEnumerator() if rdMolStandardize is not None else None
 
     @property
+    def config_label(self) -> str:
+        """Everything outside the contract that changes a score or a key."""
+        version = "none"
+        if Chem is not None:
+            from rdkit import __version__ as version
+        return f"radius={self.radius};bits={self.n_bits};chirality={self.use_chirality};rdkit={version}"
+
+    def tautomer_key(self, text: str) -> str | None:
+        """Tautomer-canonical identity key: largest fragment, uncharged, RDKit canonical tautomer, no stereo."""
+        cache = self.__dict__.setdefault("_tautomer_keys", {})
+        if text not in cache:
+            cache[text] = self._tautomer_key(text)
+        return cache[text]
+
+    def _tautomer_key(self, text: str) -> str | None:
+        if not self.available or self._tautomer is None or not text:
+            return None
+        mol = Chem.MolFromSmiles(str(text).strip())
+        if mol is None:
+            return None
+        try:
+            frags = Chem.GetMolFrags(mol, asMols=True)
+            mol = max(frags, key=lambda m: (m.GetNumHeavyAtoms(), m.GetNumAtoms()))
+            mol = Chem.Mol(self._tautomer.Canonicalize(self._uncharger.uncharge(mol)))
+            Chem.RemoveStereochemistry(mol)
+            return Chem.MolToSmiles(mol)
+        except Exception:
+            return None
+
+    @property
     def available(self) -> bool:
         return Chem is not None and self._gen is not None
 

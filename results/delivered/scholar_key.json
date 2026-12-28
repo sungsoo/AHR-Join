@@ -1,0 +1,36 @@
+{
+ "status": "descriptive, after the results",
+ "no_year": 0.5413690615128457,
+ "keys": {
+  "title, year": {
+   "exact": 1989,
+   "exact_wrong": 20,
+   "share": 0.3777309313913377,
+   "correct_share": 0.3773476427750096,
+   "partners": 3239,
+   "n100": {
+    "certified_rate": 1.0,
+    "got_all": 0.9878474837912937,
+    "below_got": 0.0,
+    "calls": 279576.172
+   }
+  },
+  "title": {
+   "exact": 2756,
+   "exact_wrong": 50,
+   "share": 0.5185894978919127,
+   "correct_share": 0.5185894978919127,
+   "partners": 2505,
+   "n100": {
+    "certified_rate": 1.0,
+    "got_all": 0.9865477045908184,
+    "below_got": 0.0,
+    "calls": 322160.424
+   }
+  }
+ },
+ "loose_title": {
+  "calls": 1031,
+  "found": 780
+ }
+}

@@ -1,0 +1,1309 @@
+{
+ "part": "tautomer",
+ "status": "descriptive, same seeds and samples as the locked runs",
+ "per_seed": [
+  {
+   "seed": 701,
+   "all": {
+    "facts": {
+     "exact": 36766,
+     "wrong_exact": 49,
+     "exact_calls": 10566,
+     "residual": 5446,
+     "partners": 292,
+     "undecidable_share": 0.07191780821917804,
+     "decidable_top1": 0.9077490774907749,
+     "decidable_top3": 0.966789667896679,
+     "undecidable_top1": 0.19047619047619047,
+     "full_calls": 338178,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 304546
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 212554
+      },
+      "20": {
+       "recall": 0.9931506849315068,
+       "calls": 107265
+      },
+      "10": {
+       "recall": 0.9794520547945206,
+       "calls": 60885
+      },
+      "5": {
+       "recall": 0.952054794520548,
+       "calls": 36422
+      },
+      "3": {
+       "recall": 0.9315068493150684,
+       "calls": 26391
+      },
+      "2": {
+       "recall": 0.9041095890410958,
+       "calls": 21308
+      },
+      "1": {
+       "recall": 0.8561643835616438,
+       "calls": 16179
+      }
+     }
+    },
+    "n100": {
+     "_n": 100,
+     "_goal": 0.6124495042232828,
+     "_partners": {
+      "all": 292,
+      "decidable": 271,
+      "undecidable": 21
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 181926.55,
+      "rho_all": 0.9879109589041096,
+      "got_all": 0.9900513698630138,
+      "found_all": 289.095,
+      "rho_decidable": 0.9903690036900369,
+      "got_decidable": 0.9923985239852398,
+      "found_decidable": 268.94,
+      "rho_undecidable": 0.9561904761904763,
+      "got_undecidable": 0.9597619047619048,
+      "found_undecidable": 20.155,
+      "got_overall": 0.998761065529526,
+      "rho_overall": 0.9987441973442728
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 1.0,
+      "calls": 127331.165,
+      "rho_all": 0.8561643835616438,
+      "got_all": 0.9048801369863014,
+      "found_all": 264.225,
+      "rho_decidable": 0.907749077490775,
+      "got_decidable": 0.9389114391143911,
+      "found_decidable": 254.445,
+      "rho_undecidable": 0.19047619047619047,
+      "got_undecidable": 0.4657142857142857,
+      "found_undecidable": 9.78,
+      "got_overall": 0.9980898467019326,
+      "rho_overall": 0.9977059268055706
+     }
+    },
+    "rule": {
+     "_n": 137,
+     "_goal": 0.6124495042232828,
+     "_partners": {
+      "all": 292,
+      "decidable": 271,
+      "undecidable": 21
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 205208.68,
+      "rho_all": 0.9881506849315069,
+      "got_all": 0.9928253424657535,
+      "found_all": 289.905,
+      "rho_decidable": 0.9899630996309964,
+      "got_decidable": 0.9942435424354243,
+      "found_decidable": 269.44,
+      "rho_undecidable": 0.9647619047619048,
+      "got_undecidable": 0.9745238095238097,
+      "found_undecidable": 20.465,
+      "got_overall": 0.998782926697614,
+      "rho_overall": 0.9987460865810212
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 1.0,
+      "calls": 165268.035,
+      "rho_all": 0.8561643835616438,
+      "got_all": 0.923972602739726,
+      "found_all": 269.8,
+      "rho_decidable": 0.907749077490775,
+      "got_decidable": 0.9513468634686346,
+      "found_decidable": 257.815,
+      "rho_undecidable": 0.19047619047619047,
+      "got_undecidable": 0.5707142857142857,
+      "found_undecidable": 11.985,
+      "got_overall": 0.9982403109143906,
+      "rho_overall": 0.9977059268055706
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 5,
+      "undecidable": 5,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.4
+     },
+     "tautomer": {
+      "partners": 285,
+      "undecidable": 14,
+      "top0": 1.0,
+      "top10": 0.9789473684210527,
+      "top3": 0.9403508771929825
+     }
+    }
+   },
+   "seconds": 891.2
+  },
+  {
+   "seed": 702,
+   "all": {
+    "facts": {
+     "exact": 36736,
+     "wrong_exact": 38,
+     "exact_calls": 10414,
+     "residual": 5476,
+     "partners": 284,
+     "undecidable_share": 0.073943661971831,
+     "decidable_top1": 0.9011406844106464,
+     "decidable_top3": 0.9581749049429658,
+     "undecidable_top1": 0.5238095238095238,
+     "full_calls": 334994,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 301831
+      },
+      "50": {
+       "recall": 0.9964788732394366,
+       "calls": 215208
+      },
+      "20": {
+       "recall": 0.9964788732394366,
+       "calls": 108060
+      },
+      "10": {
+       "recall": 0.9859154929577465,
+       "calls": 61109
+      },
+      "5": {
+       "recall": 0.954225352112676,
+       "calls": 36426
+      },
+      "3": {
+       "recall": 0.9436619718309859,
+       "calls": 26309
+      },
+      "2": {
+       "recall": 0.9225352112676056,
+       "calls": 21196
+      },
+      "1": {
+       "recall": 0.8732394366197183,
+       "calls": 16041
+      }
+     }
+    },
+    "n100": {
+     "_n": 100,
+     "_goal": 0.6145726807888967,
+     "_partners": {
+      "all": 284,
+      "decidable": 263,
+      "undecidable": 21
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.005,
+      "below_got": 0.005,
+      "calls": 173309.345,
+      "rho_all": 0.9904049295774646,
+      "got_all": 0.9926760563380281,
+      "found_all": 281.92,
+      "rho_decidable": 0.9934600760456275,
+      "got_decidable": 0.9952471482889734,
+      "found_decidable": 261.75,
+      "rho_undecidable": 0.9521428571428572,
+      "got_undecidable": 0.9604761904761907,
+      "found_undecidable": 20.17,
+      "got_overall": 0.9990792673042631,
+      "rho_overall": 0.9990618414653912
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 1.0,
+      "calls": 128475.955,
+      "rho_all": 0.8732394366197181,
+      "got_all": 0.9173239436619718,
+      "found_all": 260.52,
+      "rho_decidable": 0.9011406844106467,
+      "got_decidable": 0.9358174904942966,
+      "found_decidable": 246.12,
+      "rho_undecidable": 0.5238095238095238,
+      "got_undecidable": 0.6857142857142857,
+      "found_undecidable": 14.4,
+      "got_overall": 0.9985011076889825,
+      "rho_overall": 0.9981628572972387
+     }
+    },
+    "rule": {
+     "_n": 137,
+     "_goal": 0.6145726807888967,
+     "_partners": {
+      "all": 284,
+      "decidable": 263,
+      "undecidable": 21
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 199477.725,
+      "rho_all": 0.9888204225352111,
+      "got_all": 0.9931690140845071,
+      "found_all": 282.06,
+      "rho_decidable": 0.9932129277566542,
+      "got_decidable": 0.9959885931558935,
+      "found_decidable": 261.945,
+      "rho_undecidable": 0.933809523809524,
+      "got_undecidable": 0.9578571428571431,
+      "found_undecidable": 20.115,
+      "got_overall": 0.9990830496568864,
+      "rho_overall": 0.9990496839033878
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.92,
+      "calls": 168322.8,
+      "rho_all": 0.8732394366197181,
+      "got_all": 0.9342605633802816,
+      "found_all": 265.33,
+      "rho_decidable": 0.9011406844106467,
+      "got_decidable": 0.9487452471482891,
+      "found_decidable": 249.52,
+      "rho_undecidable": 0.5238095238095238,
+      "got_undecidable": 0.7528571428571428,
+      "found_undecidable": 15.81,
+      "got_overall": 0.9986310585183983,
+      "rho_overall": 0.9981628572972387
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "salt": {
+      "partners": 1,
+      "undecidable": 0,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 3,
+      "undecidable": 3,
+      "top0": 1.0,
+      "top10": 0.6666666666666666,
+      "top3": 0.3333333333333333
+     },
+     "tautomer": {
+      "partners": 278,
+      "undecidable": 16,
+      "top0": 1.0,
+      "top10": 0.9892086330935251,
+      "top3": 0.9496402877697842
+     }
+    }
+   },
+   "seconds": 910.3
+  },
+  {
+   "seed": 703,
+   "all": {
+    "facts": {
+     "exact": 36967,
+     "wrong_exact": 40,
+     "exact_calls": 10528,
+     "residual": 5245,
+     "partners": 274,
+     "undecidable_share": 0.09124087591240881,
+     "decidable_top1": 0.9357429718875502,
+     "decidable_top3": 0.9759036144578314,
+     "undecidable_top1": 0.36,
+     "full_calls": 329594,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 297812
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 206749
+      },
+      "20": {
+       "recall": 0.9927007299270073,
+       "calls": 103746
+      },
+      "10": {
+       "recall": 0.9854014598540146,
+       "calls": 58987
+      },
+      "5": {
+       "recall": 0.9744525547445255,
+       "calls": 35442
+      },
+      "3": {
+       "recall": 0.9306569343065694,
+       "calls": 25756
+      },
+      "2": {
+       "recall": 0.9124087591240876,
+       "calls": 20855
+      },
+      "1": {
+       "recall": 0.8832116788321168,
+       "calls": 15924
+      }
+     }
+    },
+    "n100": {
+     "_n": 100,
+     "_goal": 0.5975977121067679,
+     "_partners": {
+      "all": 274,
+      "decidable": 249,
+      "undecidable": 25
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 176631.355,
+      "rho_all": 0.9870072992700729,
+      "got_all": 0.9896350364963504,
+      "found_all": 271.16,
+      "rho_decidable": 0.9911646586345381,
+      "got_decidable": 0.9929317269076304,
+      "found_decidable": 247.24,
+      "rho_undecidable": 0.9456000000000002,
+      "got_undecidable": 0.9568000000000001,
+      "found_undecidable": 23.92,
+      "got_overall": 0.9990642709424435,
+      "rho_overall": 0.9990449332581313
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.99,
+      "calls": 131080.445,
+      "rho_all": 0.8832116788321167,
+      "got_all": 0.9259671532846716,
+      "found_all": 253.715,
+      "rho_decidable": 0.93574297188755,
+      "got_decidable": 0.9593373493975901,
+      "found_decidable": 238.875,
+      "rho_undecidable": 0.36,
+      "got_undecidable": 0.5935999999999999,
+      "found_undecidable": 14.84,
+      "got_overall": 0.9985957349662934,
+      "rho_overall": 0.9982810947277955
+     }
+    },
+    "rule": {
+     "_n": 132,
+     "_goal": 0.5975977121067679,
+     "_partners": {
+      "all": 274,
+      "decidable": 249,
+      "undecidable": 25
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 192332.57,
+      "rho_all": 0.9850182481751824,
+      "got_all": 0.990875912408759,
+      "found_all": 271.5,
+      "rho_decidable": 0.9893373493975903,
+      "got_decidable": 0.9932128514056225,
+      "found_decidable": 247.31,
+      "rho_undecidable": 0.9420000000000002,
+      "got_undecidable": 0.9676,
+      "found_undecidable": 24.19,
+      "got_overall": 0.9990734026267021,
+      "rho_overall": 0.9990302957054227
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.855,
+      "calls": 166068.515,
+      "rho_all": 0.8832116788321167,
+      "got_all": 0.9394525547445255,
+      "found_all": 257.41,
+      "rho_decidable": 0.93574297188755,
+      "got_decidable": 0.9662248995983933,
+      "found_decidable": 240.59,
+      "rho_undecidable": 0.36,
+      "got_undecidable": 0.6728000000000001,
+      "found_undecidable": 16.82,
+      "got_overall": 0.9986949748878683,
+      "rho_overall": 0.9982810947277955
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 5,
+      "undecidable": 5,
+      "top0": 1.0,
+      "top10": 0.8,
+      "top3": 0.2
+     },
+     "tautomer": {
+      "partners": 268,
+      "undecidable": 19,
+      "top0": 1.0,
+      "top10": 0.9888059701492538,
+      "top3": 0.9440298507462687
+     }
+    }
+   },
+   "seconds": 888.6
+  },
+  {
+   "seed": 704,
+   "all": {
+    "facts": {
+     "exact": 36749,
+     "wrong_exact": 49,
+     "exact_calls": 10476,
+     "residual": 5463,
+     "partners": 291,
+     "undecidable_share": 0.08247422680412375,
+     "decidable_top1": 0.8838951310861424,
+     "decidable_top3": 0.9550561797752809,
+     "undecidable_top1": 0.2916666666666667,
+     "full_calls": 330445,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 297984
+      },
+      "50": {
+       "recall": 0.9896907216494846,
+       "calls": 214367
+      },
+      "20": {
+       "recall": 0.979381443298969,
+       "calls": 107883
+      },
+      "10": {
+       "recall": 0.979381443298969,
+       "calls": 61046
+      },
+      "5": {
+       "recall": 0.9553264604810997,
+       "calls": 36437
+      },
+      "3": {
+       "recall": 0.9243986254295533,
+       "calls": 26358
+      },
+      "2": {
+       "recall": 0.8900343642611683,
+       "calls": 21255
+      },
+      "1": {
+       "recall": 0.8350515463917526,
+       "calls": 16102
+      }
+     }
+    },
+    "n100": {
+     "_n": 100,
+     "_goal": 0.6136555006406732,
+     "_partners": {
+      "all": 291,
+      "decidable": 267,
+      "undecidable": 24
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 234267.62,
+      "rho_all": 0.9880068728522338,
+      "got_all": 0.9901718213058419,
+      "found_all": 288.14,
+      "rho_decidable": 0.9938389513108615,
+      "got_decidable": 0.994812734082397,
+      "found_decidable": 265.615,
+      "rho_undecidable": 0.923125,
+      "got_undecidable": 0.9385416666666666,
+      "found_undecidable": 22.525,
+      "got_overall": 0.9988965405492991,
+      "rho_overall": 0.9988795268573278
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 1.0,
+      "calls": 123527.95,
+      "rho_all": 0.8350515463917526,
+      "got_all": 0.8924054982817873,
+      "found_all": 259.69,
+      "rho_decidable": 0.8838951310861424,
+      "got_decidable": 0.9236329588014982,
+      "found_decidable": 246.61,
+      "rho_undecidable": 0.29166666666666663,
+      "got_undecidable": 0.545,
+      "found_undecidable": 13.08,
+      "got_overall": 0.99812822382457,
+      "rho_overall": 0.9976774960166354
+     }
+    },
+    "rule": {
+     "_n": 137,
+     "_goal": 0.6136555006406732,
+     "_partners": {
+      "all": 291,
+      "decidable": 267,
+      "undecidable": 24
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 238989.88,
+      "rho_all": 0.9860309278350516,
+      "got_all": 0.9911855670103094,
+      "found_all": 288.435,
+      "rho_decidable": 0.9931647940074907,
+      "got_decidable": 0.9954494382022472,
+      "found_decidable": 265.785,
+      "rho_undecidable": 0.9066666666666666,
+      "got_undecidable": 0.9437499999999999,
+      "found_undecidable": 22.65,
+      "got_overall": 0.9989045072780791,
+      "rho_overall": 0.9988639984876718
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 1.0,
+      "calls": 164248.135,
+      "rho_all": 0.8350515463917526,
+      "got_all": 0.9124398625429555,
+      "found_all": 265.52,
+      "rho_decidable": 0.8838951310861424,
+      "got_decidable": 0.9385018726591761,
+      "found_decidable": 250.58,
+      "rho_undecidable": 0.29166666666666663,
+      "got_undecidable": 0.6225,
+      "found_undecidable": 14.94,
+      "got_overall": 0.9982856679899538,
+      "rho_overall": 0.9976774960166354
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 3,
+      "undecidable": 3,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 4,
+      "undecidable": 4,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.25
+     },
+     "tautomer": {
+      "partners": 284,
+      "undecidable": 17,
+      "top0": 1.0,
+      "top10": 0.9788732394366197,
+      "top3": 0.9330985915492958
+     }
+    }
+   },
+   "seconds": 880.7
+  },
+  {
+   "seed": 705,
+   "all": {
+    "facts": {
+     "exact": 36942,
+     "wrong_exact": 32,
+     "exact_calls": 10558,
+     "residual": 5270,
+     "partners": 264,
+     "undecidable_share": 0.05303030303030298,
+     "decidable_top1": 0.888,
+     "decidable_top3": 0.952,
+     "undecidable_top1": 0.35714285714285715,
+     "full_calls": 330861,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 298083
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 208076
+      },
+      "20": {
+       "recall": 0.9962121212121212,
+       "calls": 104389
+      },
+      "10": {
+       "recall": 0.9886363636363636,
+       "calls": 59316
+      },
+      "5": {
+       "recall": 0.9696969696969697,
+       "calls": 35581
+      },
+      "3": {
+       "recall": 0.9318181818181818,
+       "calls": 25848
+      },
+      "2": {
+       "recall": 0.9166666666666666,
+       "calls": 20925
+      },
+      "1": {
+       "recall": 0.8598484848484849,
+       "calls": 15957
+      }
+     }
+    },
+    "n100": {
+     "_n": 100,
+     "_goal": 0.5995066413662236,
+     "_partners": {
+      "all": 264,
+      "decidable": 250,
+      "undecidable": 14
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 169315.78,
+      "rho_all": 0.9889583333333333,
+      "got_all": 0.9917992424242423,
+      "found_all": 261.835,
+      "rho_decidable": 0.9919400000000002,
+      "got_decidable": 0.9941600000000002,
+      "found_decidable": 248.54,
+      "rho_undecidable": 0.9357142857142858,
+      "got_undecidable": 0.9496428571428572,
+      "found_undecidable": 13.295,
+      "got_overall": 0.9992697384338288,
+      "rho_overall": 0.9992495766015216
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 1.0,
+      "calls": 134678.885,
+      "rho_all": 0.8598484848484845,
+      "got_all": 0.9127840909090906,
+      "found_all": 240.975,
+      "rho_decidable": 0.8880000000000001,
+      "got_decidable": 0.93018,
+      "found_decidable": 232.545,
+      "rho_undecidable": 0.3571428571428571,
+      "got_undecidable": 0.6021428571428571,
+      "found_undecidable": 8.43,
+      "got_overall": 0.9987089706712545,
+      "rho_overall": 0.9983332885292614
+     }
+    },
+    "rule": {
+     "_n": 132,
+     "_goal": 0.5995066413662236,
+     "_partners": {
+      "all": 264,
+      "decidable": 250,
+      "undecidable": 14
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 196038.49,
+      "rho_all": 0.9876136363636363,
+      "got_all": 0.9925946969696969,
+      "found_all": 262.045,
+      "rho_decidable": 0.9912200000000001,
+      "got_decidable": 0.9950200000000001,
+      "found_decidable": 248.755,
+      "rho_undecidable": 0.9232142857142859,
+      "got_undecidable": 0.9492857142857144,
+      "found_undecidable": 13.29,
+      "got_overall": 0.999275383746875,
+      "rho_overall": 0.9992400333342295
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.935,
+      "calls": 171892.605,
+      "rho_all": 0.8598484848484845,
+      "got_all": 0.93125,
+      "found_all": 245.85,
+      "rho_decidable": 0.8880000000000001,
+      "got_decidable": 0.94546,
+      "found_decidable": 236.365,
+      "rho_undecidable": 0.3571428571428571,
+      "got_undecidable": 0.6775,
+      "found_undecidable": 9.485,
+      "got_overall": 0.9988400225812523,
+      "rho_overall": 0.9983332885292614
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 4,
+      "undecidable": 4,
+      "top0": 1.0,
+      "top10": 0.75,
+      "top3": 0.0
+     },
+     "tautomer": {
+      "partners": 258,
+      "undecidable": 8,
+      "top0": 1.0,
+      "top10": 0.9922480620155039,
+      "top3": 0.9457364341085271
+     }
+    }
+   },
+   "seconds": 903.7
+  },
+  {
+   "seed": 706,
+   "all": {
+    "facts": {
+     "exact": 36792,
+     "wrong_exact": 38,
+     "exact_calls": 10652,
+     "residual": 5420,
+     "partners": 276,
+     "undecidable_share": 0.07608695652173914,
+     "decidable_top1": 0.9098039215686274,
+     "decidable_top3": 0.9490196078431372,
+     "undecidable_top1": 0.42857142857142855,
+     "full_calls": 334855,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 301842
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 215276
+      },
+      "20": {
+       "recall": 0.9891304347826086,
+       "calls": 107799
+      },
+      "10": {
+       "recall": 0.9782608695652174,
+       "calls": 61016
+      },
+      "5": {
+       "recall": 0.9528985507246377,
+       "calls": 36467
+      },
+      "3": {
+       "recall": 0.9202898550724637,
+       "calls": 26423
+      },
+      "2": {
+       "recall": 0.9021739130434783,
+       "calls": 21356
+      },
+      "1": {
+       "recall": 0.8731884057971014,
+       "calls": 16245
+      }
+     }
+    },
+    "n100": {
+     "_n": 100,
+     "_goal": 0.6105904059040587,
+     "_partners": {
+      "all": 276,
+      "decidable": 255,
+      "undecidable": 21
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 202320.085,
+      "rho_all": 0.9889855072463769,
+      "got_all": 0.9910507246376813,
+      "found_all": 273.53,
+      "rho_decidable": 0.9932352941176471,
+      "got_decidable": 0.9946666666666667,
+      "found_decidable": 253.64,
+      "rho_undecidable": 0.9373809523809524,
+      "got_undecidable": 0.9471428571428572,
+      "found_undecidable": 19.89,
+      "got_overall": 0.9991508135675544,
+      "rho_overall": 0.9991354326884158
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.995,
+      "calls": 130885.445,
+      "rho_all": 0.8731884057971014,
+      "got_all": 0.9191847826086956,
+      "found_all": 253.695,
+      "rho_decidable": 0.9098039215686277,
+      "got_decidable": 0.9430980392156862,
+      "found_decidable": 240.49,
+      "rho_undecidable": 0.42857142857142855,
+      "got_undecidable": 0.6288095238095238,
+      "found_undecidable": 13.205,
+      "got_overall": 0.9986155859575271,
+      "rho_overall": 0.9982730240967109
+     }
+    },
+    "rule": {
+     "_n": 136,
+     "_goal": 0.6105904059040587,
+     "_partners": {
+      "all": 276,
+      "decidable": 255,
+      "undecidable": 21
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 217375.28,
+      "rho_all": 0.9855615942028985,
+      "got_all": 0.9908333333333335,
+      "found_all": 273.47,
+      "rho_decidable": 0.9910392156862744,
+      "got_decidable": 0.9944313725490197,
+      "found_decidable": 253.58,
+      "rho_undecidable": 0.919047619047619,
+      "got_undecidable": 0.9471428571428572,
+      "found_undecidable": 19.89,
+      "got_overall": 0.9991491945276451,
+      "rho_overall": 0.9991099328098438
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.925,
+      "calls": 173566.985,
+      "rho_all": 0.8731884057971014,
+      "got_all": 0.9359782608695653,
+      "found_all": 258.33,
+      "rho_decidable": 0.9098039215686277,
+      "got_decidable": 0.9549607843137256,
+      "found_decidable": 243.515,
+      "rho_undecidable": 0.42857142857142855,
+      "got_undecidable": 0.7054761904761905,
+      "found_undecidable": 14.815,
+      "got_overall": 0.9987406567905234,
+      "rho_overall": 0.9982730240967109
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 1,
+      "undecidable": 1,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 6,
+      "undecidable": 6,
+      "top0": 1.0,
+      "top10": 0.8333333333333334,
+      "top3": 0.5
+     },
+     "tautomer": {
+      "partners": 269,
+      "undecidable": 14,
+      "top0": 1.0,
+      "top10": 0.9814126394052045,
+      "top3": 0.929368029739777
+     }
+    }
+   },
+   "seconds": 900.7
+  },
+  {
+   "seed": 707,
+   "all": {
+    "facts": {
+     "exact": 36831,
+     "wrong_exact": 31,
+     "exact_calls": 10529,
+     "residual": 5381,
+     "partners": 253,
+     "undecidable_share": 0.06324110671936756,
+     "decidable_top1": 0.9324894514767933,
+     "decidable_top3": 0.9789029535864979,
+     "undecidable_top1": 0.4375,
+     "full_calls": 334814,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 302256
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 213178
+      },
+      "20": {
+       "recall": 0.9960474308300395,
+       "calls": 107235
+      },
+      "10": {
+       "recall": 0.9841897233201581,
+       "calls": 60661
+      },
+      "5": {
+       "recall": 0.9644268774703557,
+       "calls": 36222
+      },
+      "3": {
+       "recall": 0.9565217391304348,
+       "calls": 26236
+      },
+      "2": {
+       "recall": 0.9446640316205533,
+       "calls": 21187
+      },
+      "1": {
+       "recall": 0.9011857707509882,
+       "calls": 16098
+      }
+     }
+    },
+    "n100": {
+     "_n": 100,
+     "_goal": 0.6077680728489125,
+     "_partners": {
+      "all": 253,
+      "decidable": 237,
+      "undecidable": 16
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.005,
+      "below_got": 0.005,
+      "calls": 183821.44,
+      "rho_all": 0.9896245059288538,
+      "got_all": 0.9925889328063241,
+      "found_all": 251.125,
+      "rho_decidable": 0.9949789029535865,
+      "got_decidable": 0.9970464135021097,
+      "found_decidable": 236.3,
+      "rho_undecidable": 0.9103125,
+      "got_undecidable": 0.9265625,
+      "found_undecidable": 14.825,
+      "got_overall": 0.9992751766546201,
+      "rho_overall": 0.9992549490263769
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.81,
+      "calls": 141779.415,
+      "rho_all": 0.9011857707509882,
+      "got_all": 0.94201581027668,
+      "found_all": 238.33,
+      "rho_decidable": 0.9324894514767935,
+      "got_decidable": 0.9604008438818564,
+      "found_decidable": 227.615,
+      "rho_undecidable": 0.4375,
+      "got_undecidable": 0.6696875,
+      "found_undecidable": 10.715,
+      "got_overall": 0.9989300933167917,
+      "rho_overall": 0.998651491450456
+     }
+    },
+    "rule": {
+     "_n": 135,
+     "_goal": 0.6077680728489125,
+     "_partners": {
+      "all": 253,
+      "decidable": 237,
+      "undecidable": 16
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 214409.255,
+      "rho_all": 0.9876284584980237,
+      "got_all": 0.9928260869565219,
+      "found_all": 251.185,
+      "rho_decidable": 0.995253164556962,
+      "got_decidable": 0.9977848101265824,
+      "found_decidable": 236.475,
+      "rho_undecidable": 0.8746875,
+      "got_undecidable": 0.919375,
+      "found_undecidable": 14.71,
+      "got_overall": 0.9992767948648796,
+      "rho_overall": 0.9992413290900265
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.335,
+      "calls": 186275.195,
+      "rho_all": 0.9011857707509882,
+      "got_all": 0.9542687747035573,
+      "found_all": 241.43,
+      "rho_decidable": 0.9324894514767935,
+      "got_decidable": 0.9686286919831224,
+      "found_decidable": 229.565,
+      "rho_undecidable": 0.4375,
+      "got_undecidable": 0.7415625,
+      "found_undecidable": 11.865,
+      "got_overall": 0.9990137008468634,
+      "rho_overall": 0.998651491450456
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 5,
+      "undecidable": 5,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 4,
+      "undecidable": 4,
+      "top0": 1.0,
+      "top10": 0.75,
+      "top3": 0.25
+     },
+     "tautomer": {
+      "partners": 244,
+      "undecidable": 7,
+      "top0": 1.0,
+      "top10": 0.9877049180327869,
+      "top3": 0.9672131147540983
+     }
+    }
+   },
+   "seconds": 574.0
+  },
+  {
+   "seed": 708,
+   "all": {
+    "facts": {
+     "exact": 36874,
+     "wrong_exact": 41,
+     "exact_calls": 10497,
+     "residual": 5338,
+     "partners": 264,
+     "undecidable_share": 0.09848484848484851,
+     "decidable_top1": 0.907563025210084,
+     "decidable_top3": 0.9705882352941176,
+     "undecidable_top1": 0.4230769230769231,
+     "full_calls": 335225,
+     "survival": 1.0,
+     "fixed": {
+      "0": {
+       "recall": 1.0,
+       "calls": 302007
+      },
+      "50": {
+       "recall": 1.0,
+       "calls": 211799
+      },
+      "20": {
+       "recall": 0.9924242424242424,
+       "calls": 106092
+      },
+      "10": {
+       "recall": 0.9886363636363636,
+       "calls": 60122
+      },
+      "5": {
+       "recall": 0.9696969696969697,
+       "calls": 35944
+      },
+      "3": {
+       "recall": 0.9356060606060606,
+       "calls": 26060
+      },
+      "2": {
+       "recall": 0.9090909090909091,
+       "calls": 21054
+      },
+      "1": {
+       "recall": 0.8598484848484849,
+       "calls": 16004
+      }
+     }
+    },
+    "n100": {
+     "_n": 100,
+     "_goal": 0.6046084675908576,
+     "_partners": {
+      "all": 264,
+      "decidable": 238,
+      "undecidable": 26
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.01,
+      "below_got": 0.01,
+      "calls": 184455.68,
+      "rho_all": 0.9883333333333333,
+      "got_all": 0.9907954545454544,
+      "found_all": 261.57,
+      "rho_decidable": 0.9925210084033614,
+      "got_decidable": 0.9942436974789917,
+      "found_decidable": 236.63,
+      "rho_undecidable": 0.95,
+      "got_undecidable": 0.9592307692307693,
+      "found_undecidable": 24.94,
+      "got_overall": 0.9988843709607927,
+      "rho_overall": 0.9988668677294271
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.995,
+      "calls": 137526.955,
+      "rho_all": 0.8598484848484845,
+      "got_all": 0.9124053030303029,
+      "found_all": 240.875,
+      "rho_decidable": 0.9075630252100843,
+      "got_decidable": 0.9426050420168067,
+      "found_decidable": 224.34,
+      "rho_undecidable": 0.4230769230769231,
+      "got_undecidable": 0.6359615384615384,
+      "found_undecidable": 16.535,
+      "got_overall": 0.9983270950021541,
+      "rho_overall": 0.9979534683326149
+     }
+    },
+    "rule": {
+     "_n": 134,
+     "_goal": 0.6046084675908576,
+     "_partners": {
+      "all": 264,
+      "decidable": 238,
+      "undecidable": 26
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 200350.64,
+      "rho_all": 0.9864583333333331,
+      "got_all": 0.9924242424242425,
+      "found_all": 262.0,
+      "rho_decidable": 0.9908823529411765,
+      "got_decidable": 0.9949159663865547,
+      "found_decidable": 236.79,
+      "rho_undecidable": 0.9459615384615384,
+      "got_undecidable": 0.9696153846153848,
+      "found_undecidable": 25.21,
+      "got_overall": 0.9988959500215424,
+      "rho_overall": 0.9988535383455408
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.96,
+      "calls": 177907.565,
+      "rho_all": 0.8598484848484845,
+      "got_all": 0.9296401515151514,
+      "found_all": 245.425,
+      "rho_decidable": 0.9075630252100843,
+      "got_decidable": 0.9535504201680672,
+      "found_decidable": 226.945,
+      "rho_undecidable": 0.4230769230769231,
+      "got_undecidable": 0.7107692307692308,
+      "found_undecidable": 18.48,
+      "got_overall": 0.9984496176217148,
+      "rho_overall": 0.9979534683326149
+     }
+    },
+    "families": {
+     "charge": {
+      "partners": 2,
+      "undecidable": 2,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 1.0
+     },
+     "stereo_loss": {
+      "partners": 5,
+      "undecidable": 5,
+      "top0": 1.0,
+      "top10": 1.0,
+      "top3": 0.6
+     },
+     "tautomer": {
+      "partners": 257,
+      "undecidable": 19,
+      "top0": 1.0,
+      "top10": 0.9883268482490273,
+      "top3": 0.9416342412451362
+     }
+    }
+   },
+   "seconds": 566.7
+  }
+ ]
+}

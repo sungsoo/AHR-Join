@@ -1,0 +1,189 @@
+# AHR-Join 중심 주장 확인 실험(REQ-3의 ㄱ~ㄹ). 설명과 절차: PLAN_KO.md
+[study]
+title = "AHR-Join 중심 주장(C1) 확인 실험: 쉬운 몫의 여유를 쓰는 배분과 잔여를 따로 인증하는 방식의 비교"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: 같은 전체 재현율 목표에서 여유를 쓰는 배분은 잔여 재현율을 얼마나 낮추는가",
+  "RQ2: 그 차이는 정확 식별 비율이 클수록 커지는가",
+  "RQ3: 잔여를 따로 인증하는 비용은 전수 확인보다 충분히 작은가",
+  "RQ4: BARGAIN의 재현율 검정을 잔여에만 적용하면 AHR-Join과 같은가",
+]
+synthetic_data = false            # 분자와 표적은 실데이터, 별칭 변형과 비매칭 쿼리는 합성(논문에 명시)
+
+[seeds]
+values = [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+unit = "seed"
+reason = "기존 5시드(11, 17, 23, 31, 47)는 사전 점검에만 쓰고 확인 실험에서 뺀다. 시드마다 보정 표본을 200번 다시 뽑아 평균한 값이 관측치 1개다."
+
+[stats]
+interval = "t95"
+paired = true
+test = "paired_t"
+alpha = 0.05
+correction = "holm"
+correction_reason = "H1~H4 네 판정. H1은 두 작업부하를 모두 만족해야 하므로 작업부하 사이의 보정은 하지 않는다."
+
+[budget]
+per_run_minutes = 0.05
+total_limit_minutes = 120
+hardware = "MacBook Pro(18코어, 128GB), 12프로세스"
+tuning_trials_per_method = 0
+tuning_reason = "어떤 방법도 조정하지 않는다."
+tuning_split = "none"
+
+[[datasets]]
+name = "A_top20"
+source = "BindingDB_Kd.csv(sha256 cab88dd05a2d0aec348fb83e0411d549f0526baa5d8f077454d270bc7448c924), 기록이 많은 표적 1~20위에서 표적마다 최대 200행(3,545행), build_mixed 비매칭 비율 .12"
+split = "잔여 쿼리에서 참 대응이 있는 100개가 모일 때까지 비복원 추출해 보정, 나머지는 실행"
+leakage_unit = "row"
+license = "BindingDB 원자료 조건을 따름(재배포하지 않음, 조건은 투고 전 확인)"
+
+[[datasets]]
+name = "B_rank21_60"
+source = "같은 파일, 표적 21~60위에서 표적마다 최대 60행(2,400행). A와 표적이 겹치지 않음"
+split = "A와 같음"
+leakage_unit = "row"
+license = "A와 같음"
+
+[[datasets]]
+name = "A_pi00"
+source = "A에서 잔여 430개(대응 있음 250, 없음 180) 고정, 정확 식별 0개. 음성 대조"
+split = "A와 같음"
+leakage_unit = "row"
+license = "A와 같음"
+
+[[datasets]]
+name = "A_pi50"
+source = "A_pi00의 잔여에 정확 식별 250개 추가"
+split = "A와 같음. ㄱ에는 대응이 있는 쿼리의 단순 무작위 표본 200개를 따로 사용"
+leakage_unit = "row"
+license = "A와 같음"
+
+[[datasets]]
+name = "A_pi80"
+source = "A_pi00의 잔여에 정확 식별 1,000개 추가"
+split = "A와 같음"
+leakage_unit = "row"
+license = "A와 같음"
+
+[[datasets]]
+name = "A_pi90"
+source = "A_pi00의 잔여에 정확 식별 2,250개 추가"
+split = "A와 같음"
+leakage_unit = "row"
+license = "A와 같음"
+
+[[methods]]
+name = "ahr_residual"
+role = "proposed"
+source = "본 연구(REQ-7 수정 반영): 잔여 재현율 .95를 고정 순서 Clopper-Pearson 하한으로 인증, 못 미치면 거부"
+components = ["residual_scope", "fixed_sequence"]
+
+[[methods]]
+name = "slack_bas"
+role = "baseline"
+source = "BaS(arXiv 2603.16153v1) 보조정리 5.1의 환산 목표만 사용. 목표 = .95 - .05 x 정확 식별 수 / 잔여 쿼리 수. 하한 절차는 ahr_residual과 같음"
+why = "쉬운 몫의 여유를 쓰는 가장 가까운 최근 방식. 두 방법이 목표만 다르므로 차이의 원인이 하나다. BaS 전체의 재현은 아니다."
+
+[[methods]]
+name = "bargain_residual"
+role = "baseline"
+source = "BARGAIN(arXiv 2509.02896v2) 4.2.1절 균등 표본 재현율 방식을 잔여에 적용. 원문 식으로 구현, 공개 코드 여부 미확인"
+why = "단조성 검정을 먼저 쓴 연구. 같은 결과가 나오면 우리 기여를 계약으로 한정해야 한다."
+
+[[methods]]
+name = "bargain_all"
+role = "baseline"
+source = "같은 방식을 정확 식별 기록까지 포함한 전체에 적용"
+why = "원래 방식대로 전체 재현율을 보증했을 때의 잔여 재현율을 본다."
+
+[[methods]]
+name = "full_verify"
+role = "simple_baseline"
+source = "모든 잔여 쿼리의 후보를 유사도 순으로 참 대응이 나오거나 점수 바닥에 닿을 때까지 확인"
+why = "비용의 기준. 이보다 충분히 싸지 않으면 인증할 이유가 없다."
+
+[[methods]]
+name = "all_fixed"
+role = "ablation"
+removes = "residual_scope"
+
+[[methods]]
+name = "res_bonferroni"
+role = "ablation"
+removes = "fixed_sequence"
+
+[[methods]]
+name = "all_bonferroni"
+role = "ablation"
+removes = "residual_scope+fixed_sequence"
+
+[[metrics]]
+name = "residual_recall"
+direction = "higher"
+primary = true
+expected_sd = 0.02                # 사전 점검의 시드 간 sd .003~.018(기본 격자)보다 크게 잡음. 촘촘한 격자의 sd는 미측정
+
+[[metrics]]
+name = "gap_increase"
+direction = "higher"
+primary = false
+expected_sd = 0.03                # 가정(두 차이의 차이)
+
+[[metrics]]
+name = "cost_ratio"
+direction = "lower"
+primary = false
+expected_sd = 0.10                # 가정
+
+[[claims]]
+id = "H1"
+claim = "여유를 쓰는 배분은 같은 표본에서 잔여를 따로 인증하는 방식보다 잔여 재현율이 낮고 .95에도 못 미친다"
+metric = "residual_recall"
+compare = ["ahr_residual", "slack_bas"]
+datasets = ["A_top20", "B_rank21_60"]
+min_effect = 0.05
+min_effect_reason = "전체 목표 .95가 허용하는 손실 전체(.05)만큼의 차이. 이보다 작으면 사용자에게 다른 계약을 권할 이유가 약하다."
+falsify_if = "A, B 가운데 하나라도 평균 차이가 .05 미만이거나, 보정한 구간이 0을 포함하거나, slack_bas의 평균 잔여 재현율의 95% 구간 상한이 .95 이상이면 지지되지 않음"
+expected = "기대(결과 아님): 환산 목표만 보면 A에서 약 .82로 낮아진다. 실제 차이는 점수 분포와 표본 여유에 따라 더 작을 수 있다."
+
+[[claims]]
+id = "H2"
+claim = "정확 식별 비율이 .5에서 .9로 커지면 두 방식의 잔여 재현율 차이가 커진다"
+metric = "gap_increase"
+compare = ["ahr_residual", "slack_bas"]
+datasets = ["A_pi50", "A_pi90"]
+min_effect = 0.05
+min_effect_reason = "H1과 같은 기준"
+falsify_if = "비율 .9의 차이에서 비율 .5의 차이를 뺀 값이 평균 .05 미만이거나 보정한 구간이 0을 포함하면 지지되지 않음"
+expected = "기대(결과 아님): 환산 목표가 .921에서 .688로 낮아지므로 차이가 커질 수 있다."
+
+[[claims]]
+id = "H3"
+claim = "잔여를 따로 인증하는 전체 비용은 전수 확인의 절반 이하다"
+metric = "cost_ratio"
+compare = ["ahr_residual", "full_verify"]
+datasets = ["A_top20", "B_rank21_60"]
+min_effect = 0.5
+min_effect_reason = "절반을 넘으면 전수 확인으로 표본 오차까지 없애는 편이 낫다고 본다(판단 기준)"
+falsify_if = "A, B 가운데 하나라도 (보정 + 실행 호출 수) / 전수 확인 호출 수의 보정한 구간 상한이 .50을 넘으면 지지되지 않음"
+expected = "기대(결과 아님): 정하지 않음"
+
+[[claims]]
+id = "H4"
+claim = "BARGAIN의 검정을 잔여에만 적용한 결과는 AHR-Join과 실질적으로 같다(동등성)"
+metric = "residual_recall"
+compare = ["ahr_residual", "bargain_residual"]
+datasets = ["A_top20", "B_rank21_60"]
+min_effect = 0.02
+min_effect_reason = "동등 범위 +-.02. H1 기준의 절반보다 작은 차이는 사용자 선택을 바꾸지 않는다고 본다."
+falsify_if = "차이의 양측 동등성 검정(TOST) 구간이 +-.02 안에 들지 않으면 동등하다고 쓰지 않는다. 동등하면 기여를 하한 기법이 아닌 계약으로 한정한다."
+expected = "기대(결과 아님): 같은 단조성 논리를 쓰므로 가까울 수 있다."
+
+[stop_rules]
+rules = [
+  "점검 관문 G1~G4(PLAN_KO.md 6절) 가운데 하나라도 실패하면 H1~H4를 판정하지 않고 원인을 먼저 고친다.",
+  "버그를 고치면 영향받는 실행 전부를 20시드로 다시 돌리고, 고치기 전 결과도 보관한다.",
+  "중간 결과를 보고 시드를 늘리거나 줄이지 않는다.",
+  "기준, 시드, 격자, 표본 크기를 바꾸려면 relock --reason으로 이력을 남기고 원고 한계에도 쓴다.",
+]

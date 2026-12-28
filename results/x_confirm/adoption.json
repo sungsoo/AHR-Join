@@ -1,0 +1,11 @@
+{
+ "experiment": "x_confirm",
+ "plan_sha256": "bdc0821ea4dbc3fbac087507b2ebdc75d4f850232e0383a5b88bf1a8b14d6870",
+ "date": "2026-12-28",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "H4 is not supported. supg_similarity.json (SUPG with the similarity as proxy) was computed after the verdicts and is descriptive. Between lock and run only a wrong expectation in the unit test changed, not the runner or the criteria.",
+ "author_confirmation": {
+  "date": "2026-12-28",
+  "statement": "The author checked experiment 13 and adopted the outcome (reply to the check sheets of experiments 12 to 16: \"확인했고 모두 채택\")."
+ }
+}

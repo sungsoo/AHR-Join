@@ -1,0 +1,212 @@
+{
+ "all_match": true,
+ "runs": [
+  {
+   "pair": "DBLP-ACM",
+   "seed": 17,
+   "match": true,
+   "engine": {
+    "n": 100,
+    "calibration": 866,
+    "execution": 182,
+    "exact": 2010,
+    "matches": 2217,
+    "correct": 2214,
+    "cut": 0.25
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 866,
+    "execution": 182,
+    "exact": 2010,
+    "matches": 2217,
+    "correct": 2214,
+    "cut": 0.25
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "seed": 29,
+   "match": true,
+   "engine": {
+    "n": 100,
+    "calibration": 760,
+    "execution": 321,
+    "exact": 2010,
+    "matches": 2224,
+    "correct": 2221,
+    "cut": 0.090369611412
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 760,
+    "execution": 321,
+    "exact": 2010,
+    "matches": 2224,
+    "correct": 2221,
+    "cut": 0.090369611412
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "seed": 43,
+   "match": true,
+   "engine": {
+    "n": 100,
+    "calibration": 925,
+    "execution": 256,
+    "exact": 2010,
+    "matches": 2223,
+    "correct": 2220,
+    "cut": 0.107858371488
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 925,
+    "execution": 256,
+    "exact": 2010,
+    "matches": 2223,
+    "correct": 2220,
+    "cut": 0.107858371488
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 17,
+   "match": true,
+   "engine": {
+    "n": 100,
+    "calibration": 281,
+    "execution": 2113,
+    "exact": 10,
+    "matches": 1042,
+    "correct": 1042,
+    "cut": 0.05
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 281,
+    "execution": 2113,
+    "exact": 10,
+    "matches": 1042,
+    "correct": 1042,
+    "cut": 0.05
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 29,
+   "match": true,
+   "engine": {
+    "n": 100,
+    "calibration": 192,
+    "execution": 2119,
+    "exact": 10,
+    "matches": 1038,
+    "correct": 1038,
+    "cut": 0.055328333517
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 192,
+    "execution": 2119,
+    "exact": 10,
+    "matches": 1038,
+    "correct": 1038,
+    "cut": 0.055328333517
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "seed": 43,
+   "match": true,
+   "engine": {
+    "n": 100,
+    "calibration": 246,
+    "execution": 2311,
+    "exact": 10,
+    "matches": 1056,
+    "correct": 1056,
+    "cut": 0.036021907982
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 246,
+    "execution": 2311,
+    "exact": 10,
+    "matches": 1056,
+    "correct": 1056,
+    "cut": 0.036021907982
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "seed": 17,
+   "match": true,
+   "engine": {
+    "n": 100,
+    "calibration": 5692,
+    "execution": 13385,
+    "exact": 105,
+    "matches": 1308,
+    "correct": 1252,
+    "cut": 0.047245559126
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 5692,
+    "execution": 13385,
+    "exact": 105,
+    "matches": 1308,
+    "correct": 1252,
+    "cut": 0.047245559126
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "seed": 29,
+   "match": true,
+   "engine": {
+    "n": 100,
+    "calibration": 4935,
+    "execution": 22993,
+    "exact": 105,
+    "matches": 1322,
+    "correct": 1266,
+    "cut": 0.028867513459
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 4935,
+    "execution": 22993,
+    "exact": 105,
+    "matches": 1322,
+    "correct": 1266,
+    "cut": 0.028867513459
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "seed": 43,
+   "match": true,
+   "engine": {
+    "n": 100,
+    "calibration": 4430,
+    "execution": 13743,
+    "exact": 105,
+    "matches": 1309,
+    "correct": 1253,
+    "cut": 0.047140452079
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 4430,
+    "execution": 13743,
+    "exact": 105,
+    "matches": 1309,
+    "correct": 1253,
+    "cut": 0.047140452079
+   }
+  }
+ ]
+}

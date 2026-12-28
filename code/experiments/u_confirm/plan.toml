@@ -1,0 +1,69 @@
+# Experiment 11 (REQ-145), asked for by the simulated reviews of round 20. Locked before any score or rank with the new similarities was computed.
+[study]
+title = "Does the loss on natural sources survive a better, standard similarity?"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: On the two natural cases in which exact keys resolve much, does the overall target still lose residual partners if words are weighted by their rarity (TF-IDF)?",
+  "RQ2: How do recall, refusals and calls on all five natural cases change with the similarity? (descriptive)",
+]
+synthetic_data = false
+
+[seeds]
+values = [1301]
+unit = "calibration sample"
+number = 2000
+reason = "The records are fixed; one seed, 2,000 samples per case, as in experiments 7 and 10. Known when this plan was written: with the Jaccard similarity of the paper the two targets differ by .038 (Abt-Buy, model number) and .040 (DBLP-ACM); with the year added to the Jaccard similarity on DBLP-ACM by .030. Not known: any score, rank or recall with TF-IDF or with character trigrams on any pair."
+
+[methods]
+ahr = "AHR-Join, target .95 on the residual, sample size from the estimated number of partners (pattern rule)"
+slack = "overall-target policy: same sample, test and limits with the residual recall that an overall target of .95 permits (BaS, Lemma 5.1)"
+similarities = [
+  "jaccard: the similarity of the paper (reference; repeats experiment 10 with its seed and must reproduce it exactly)",
+  "tfidf: cosine of binary word vectors weighted by idf = ln((1+|L|)/(1+df)) + 1, df counted in L; words of a query that do not occur in L count in its norm with df = 0",
+  "trigram: the same with character trigrams of each word padded by one blank on both sides",
+]
+tuning = "none; textbook definitions, no parameter was tried"
+contract = "unchanged: goal .95, alpha .05, z0 .10, theta .11, limits (inf, 50, 20, 10, 5, 3, 2, 1). The floor refers to the similarity in use, so the set U may change; its size is reported."
+
+[data]
+cases = ["DBLP-ACM", "DBLP-Scholar", "Amazon-Google", "Abt-Buy", "Abt-Buy, model number"]
+source = "as in experiments 7 and 10; exact keys unchanged"
+
+[stats]
+interval = "t95 over samples in which both policies accept; it covers the draw of the calibration sample only, not the choice of data"
+alpha = 0.05
+correction = "holm over H1 to H3"
+
+[[claims]]
+id = "H1"
+claim = "Abt-Buy with the model number as key, TF-IDF: the overall-target policy delivers at least .02 fewer of the residual partners than AHR-Join"
+metric = "delivered_residual_recall"
+min_effect = 0.02
+min_effect_reason = "criterion of experiment 10 for the same case"
+falsify_if = "the lower adjusted limit of the mean difference is below .02, or fewer than 100 samples are accepted by both"
+expected = "Expected (not a result): open; a better ranking may remove the loss"
+
+[[claims]]
+id = "H2"
+claim = "DBLP-ACM, TF-IDF: the overall-target policy delivers at least .02 fewer of the residual partners than AHR-Join"
+metric = "delivered_residual_recall"
+min_effect = 0.02
+min_effect_reason = "as H1"
+falsify_if = "as H1"
+expected = "Expected (not a result): about .03, because most of the loss comes from records with the same title, which no weighting of words separates"
+
+[[claims]]
+id = "H3"
+claim = "In every case and with both new similarities at most 5% of the samples lead to a wrong certificate"
+metric = "wrong_certificate_rate"
+min_effect = 0.05
+min_effect_reason = "alpha of the contract"
+falsify_if = "the exact binomial upper limit (adjusted) exceeds .05 in one case"
+expected = "Expected (not a result): at most .03"
+
+[stop_rules]
+rules = [
+  "No verdict is given if a case is missing or if the reference run differs from experiment 10.",
+  "After a bug fix all affected runs are repeated with the same seed and the earlier output is kept.",
+  "Every similarity and case is reported, whatever the outcome.",
+]

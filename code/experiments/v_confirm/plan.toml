@@ -1,0 +1,95 @@
+# Experiment 12, asked for by the simulated editorial screening of round 23. Locked before any key, score, rank or recall of the new settings
+# was computed on Amazon-Google, on DBLP-ACM or on the confirmation half of DBLP-Scholar.
+[study]
+title = "Do better keys make the remaining records harder, and what does an overall target then lose?"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: If a further key resolves many residual queries, does the similarity rank the partners that remain lower than before?",
+  "RQ2: Does an overall target then lose partners that a residual target keeps, also with a learned matcher as the score?",
+  "RQ3: What does the residual target cost where the overall target would have been enough? (descriptive, except H4)",
+]
+synthetic_data = false
+
+[exploration]
+used = "Abt-Buy (all queries) and one half of the DBLP-Scholar queries (half of the DBLP records that have a match, with all their matches, and half of the queries without one; seed 1401)"
+seen = "Abt-Buy: with the further key the share ranked first falls from .69 to .40 (Jaccard), .73 to .37 (TF-IDF words), .90 to .82 (trigrams), .51 to .38 (neural), .94 to .88 (learned, two-fold); the overall-target policy then delivers .955, .962, .944, .984, .960 and AHR-Join .980, .992, .993, .998, .991. DBLP-Scholar half: .984 to .953, .988 to .966, .990 to .972; both policies choose one candidate and lose nothing. Eight other keys were tried on that half and gave the same picture."
+not_seen = "Amazon-Google and the other half of DBLP-Scholar with the further key or with the neural or learned score; DBLP-ACM with the further key or these scores. Known from experiments 7 and 11: all five natural cases with the first key and Jaccard, words and trigrams."
+
+[seeds]
+values = [1501]
+unit = "calibration sample"
+number = 2000
+
+[keys]
+name = "the exact key of the paper (normalised title with year, or product name)"
+rare = "then a loose key: a word that at most three records of the left source contain. Its records are proposed from the rarest word on, at most three per query, and the oracle confirms them. The same rule everywhere. Rejected proposals are not asked again."
+
+[scores]
+jaccard = "as in the paper"
+tfidf = "words, as in experiment 11"
+trigram = "character trigrams, as in experiment 11"
+neural = "cosine of the mean token vectors of the transformer embedding that ships with macOS (NLContextualEmbedding, English, 512 dimensions), centred on the mean vector of the left source"
+learned = "gradient-boosted trees (scikit-learn HistGradientBoostingClassifier, 200 iterations, balanced classes, seed 0) on nine features: the four scores above, words with digits, containment, and the distance of three scores to the best candidate of the query; trained on the other pair of the same kind and never on the pair it scores (Abt-Buy and Amazon-Google; DBLP-ACM and the exploration half of DBLP-Scholar)"
+floor = "z0 = .10, theta = .11 on every score; the set U therefore depends on the score, and its size is reported"
+
+[methods]
+ahr = "AHR-Join, target .95 on the residual, sample size from the estimated number of partners"
+all95 = "overall-target policy, same sample, test and limits (BaS, Lemma 5.1); also with .98 and .99 (descriptive)"
+scan = "complete scan of the residual down to the floor (descriptive)"
+top = "one or three candidates per query without a certificate (descriptive)"
+
+[data]
+confirm = ["Amazon-Google", "DBLP-ACM", "DBLP-Scholar, second half"]
+descriptive = ["Abt-Buy"]
+
+[stats]
+interval = "t95 over samples in which both policies accept (H2, H3); percentile bootstrap over queries, 10,000 draws (H1). They cover the draw of the sample or of the queries, not the choice of data."
+alpha = 0.05
+correction = "holm over H1 to H5; a hypothesis on two scores needs both"
+
+[[claims]]
+id = "H1"
+claim = "Amazon-Google: the share of residual partners ranked first is at least .05 lower after the further key, with trigrams and with the learned score"
+metric = "share_first"
+min_effect = 0.05
+falsify_if = "a lower adjusted limit of the difference is below .05"
+expected = "Expected (not a result): .05 to .15"
+
+[[claims]]
+id = "H2"
+claim = "Amazon-Google with the further key: the overall-target policy delivers at least .02 fewer of the residual partners than AHR-Join, with trigrams and with the learned score"
+metric = "delivered_residual_recall"
+min_effect = 0.02
+falsify_if = "a lower adjusted limit of the mean difference is below .02, or fewer than 100 samples are accepted by both, or 100 or fewer partners remain"
+expected = "Expected (not a result): .02 to .05; the learned score is the less certain part"
+
+[[claims]]
+id = "H3"
+claim = "Amazon-Google with the further key and trigrams: AHR-Join asks at most .75 of the questions of a complete scan"
+metric = "calls"
+min_effect = 0.75
+falsify_if = "the upper adjusted limit of the mean ratio exceeds .75"
+expected = "Expected (not a result): open; it depends on how many queries have no partner"
+
+[[claims]]
+id = "H4"
+claim = "DBLP-Scholar, second half, further key, trigrams: the two policies differ by less than .01 in delivered recall and by less than 5% in calls"
+metric = "delivered_residual_recall and calls"
+min_effect = 0.01
+falsify_if = "an adjusted interval leaves (-.01, .01) or (.95, 1.05)"
+expected = "Expected (not a result): no difference, as on the first half"
+
+[[claims]]
+id = "H5"
+claim = "In every case, with every key and score, at most 5% of the samples lead to a wrong certificate of AHR-Join"
+metric = "wrong_certificate_rate"
+min_effect = 0.05
+falsify_if = "an exact binomial upper limit (adjusted) exceeds .05"
+expected = "Expected (not a result): at most .035"
+
+[stop_rules]
+rules = [
+  "No verdict is given if a case is missing.",
+  "After a bug fix all affected runs are repeated with the same seed and the earlier output is kept.",
+  "Every score, key and case is reported, whatever the outcome.",
+]

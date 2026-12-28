@@ -1,0 +1,32 @@
+{
+ "mode": "confirm",
+ "plan_sha256": "d489493339ee67001a43f969cdcf0b704fd324a01362951ce9593bcc5d73bb64",
+ "runner_sha256": "057ae2d17ff51327f2568bbc7c4dcec744f1c0c8044ecf1231a109f6ec979ed5",
+ "per_seed": {
+  "molecules": 9867,
+  "classes": 9341,
+  "classes_with_several_connectivity_keys": 14,
+  "target_groups": 41565,
+  "target_groups_with_several": 13,
+  "enumerated": 71593,
+  "allowed": {
+   "any": 43516,
+   "no_enol": 4496,
+   "hetero": 2072,
+   "score": 737
+  },
+  "molecules_with_an_allowed_form": {
+   "any": 6877,
+   "no_enol": 1675,
+   "hetero": 1059,
+   "score": 319
+  },
+  "unusual": 39020,
+  "linked_by_InChI_KET_15T": {
+   "any": 0.57725,
+   "no_enol": 0.5170149253731343,
+   "hetero": 0.550519357884797,
+   "score": 0.40752351097178685
+  }
+ }
+}

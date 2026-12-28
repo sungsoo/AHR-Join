@@ -1,15 +1,11 @@
-# AHR-Join v1 pinned reproduction environment (Apple Silicon macOS, Python 3.12).
-# Every pin was checked to have a macosx arm64 cp312 wheel on PyPI (2026-10-27).
-# RDKit must stay at the version used to produce the frozen results; do NOT install the
-# `realdata` extra (PyTDC 1.1.15 forces rdkit<2024.3.1 and numpy<2).
+# Environment of all reported runs except the linkage tools (Apple Silicon macOS, Python 3.12.16).
+# RDKit must stay at this version: the tautomers that it enumerates depend on it.
+# Splink and Dedupe need an environment of their own: code/experiments/b_confirm/code/requirements-tools.txt
 rdkit==2025.9.4
 numpy==2.2.6
-scipy==1.15.3
-scikit-learn==1.6.1
+scipy==1.18.1
 pandas==2.2.3
+scikit-learn==1.6.1
 matplotlib==3.10.3
 psutil==7.0.0
-requests==2.32.4
 pytest==8.4.1
-torch==2.7.1
-torch_geometric==2.6.1

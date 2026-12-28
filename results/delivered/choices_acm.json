@@ -1,0 +1,204 @@
+{
+ "status": "descriptive, asked for in review",
+ "pair": "DBLP-ACM",
+ "size": {
+  "30": {
+   "residual": {
+    "certified_rate": 0.0,
+    "below": 0.0,
+    "no_limit": 0.0
+   },
+   "overall0.95": {
+    "certified_rate": 1.0,
+    "below": 0.997,
+    "no_limit": 0.0,
+    "recall": 0.9238341121495375,
+    "decidable": 0.9238341121495375,
+    "calls": 490.9065
+   },
+   "overall0.98": {
+    "certified_rate": 1.0,
+    "below": 0.274,
+    "no_limit": 0.0,
+    "recall": 0.958649532710266,
+    "decidable": 0.958649532710266,
+    "calls": 697.171
+   },
+   "overall0.99": {
+    "certified_rate": 0.0,
+    "below": 0.0,
+    "no_limit": 0.0
+   }
+  },
+  "60": {
+   "residual": {
+    "certified_rate": 1.0,
+    "below": 0.026,
+    "no_limit": 0.0,
+    "recall": 0.9928761682243065,
+    "decidable": 0.9928761682243065,
+    "calls": 1169.1315
+   },
+   "overall0.95": {
+    "certified_rate": 1.0,
+    "below": 0.949,
+    "no_limit": 0.0,
+    "recall": 0.9362429906542182,
+    "decidable": 0.9362429906542182,
+    "calls": 694.855
+   },
+   "overall0.98": {
+    "certified_rate": 1.0,
+    "below": 0.338,
+    "no_limit": 0.0,
+    "recall": 0.9539719626168366,
+    "decidable": 0.9539719626168366,
+    "calls": 758.846
+   },
+   "overall0.99": {
+    "certified_rate": 1.0,
+    "below": 0.032,
+    "no_limit": 0.0,
+    "recall": 0.9823247663551264,
+    "decidable": 0.9823247663551264,
+    "calls": 1030.9965
+   }
+  },
+  "100": {
+   "residual": {
+    "certified_rate": 1.0,
+    "below": 0.0005,
+    "no_limit": 0.0,
+    "recall": 0.9933971962616669,
+    "decidable": 0.9933971962616669,
+    "calls": 1311.3695
+   },
+   "overall0.95": {
+    "certified_rate": 1.0,
+    "below": 0.4125,
+    "no_limit": 0.0,
+    "recall": 0.9529228971962671,
+    "decidable": 0.9529228971962671,
+    "calls": 978.152
+   },
+   "overall0.98": {
+    "certified_rate": 1.0,
+    "below": 0.4125,
+    "no_limit": 0.0,
+    "recall": 0.9591588785046747,
+    "decidable": 0.9591588785046747,
+    "calls": 994.66
+   },
+   "overall0.99": {
+    "certified_rate": 1.0,
+    "below": 0.0025,
+    "no_limit": 0.0,
+    "recall": 0.9838317757009125,
+    "decidable": 0.9838317757009125,
+    "calls": 1179.42
+   }
+  },
+  "125": {
+   "residual": {
+    "certified_rate": 1.0,
+    "below": 0.0,
+    "no_limit": 0.0,
+    "recall": 0.993037383177541,
+    "decidable": 0.993037383177541,
+    "calls": 1382.391
+   },
+   "overall0.95": {
+    "certified_rate": 1.0,
+    "below": 0.115,
+    "no_limit": 0.0,
+    "recall": 0.9631471962616822,
+    "decidable": 0.9631471962616822,
+    "calls": 1149.5415
+   },
+   "overall0.98": {
+    "certified_rate": 1.0,
+    "below": 0.115,
+    "no_limit": 0.0,
+    "recall": 0.9642476635514016,
+    "decidable": 0.9642476635514016,
+    "calls": 1153.5235
+   },
+   "overall0.99": {
+    "certified_rate": 1.0,
+    "below": 0.0005,
+    "no_limit": 0.0,
+    "recall": 0.9869252336448466,
+    "decidable": 0.9869252336448466,
+    "calls": 1307.535
+   }
+  },
+  "150": {
+   "residual": {
+    "certified_rate": 1.0,
+    "below": 0.0,
+    "no_limit": 0.0,
+    "recall": 0.9956098130840856,
+    "decidable": 0.9956098130840856,
+    "calls": 1507.2025
+   },
+   "overall0.95": {
+    "certified_rate": 1.0,
+    "below": 0.0075,
+    "no_limit": 0.0,
+    "recall": 0.9734929906541991,
+    "decidable": 0.9734929906541991,
+    "calls": 1326.794
+   },
+   "overall0.98": {
+    "certified_rate": 1.0,
+    "below": 0.0075,
+    "no_limit": 0.0,
+    "recall": 0.9736355140186858,
+    "decidable": 0.9736355140186858,
+    "calls": 1327.5805
+   },
+   "overall0.99": {
+    "certified_rate": 1.0,
+    "below": 0.0005,
+    "no_limit": 0.0,
+    "recall": 0.9874906542055923,
+    "decidable": 0.9874906542055923,
+    "calls": 1406.527
+   }
+  },
+  "175": {
+   "residual": {
+    "certified_rate": 1.0,
+    "below": 0.0,
+    "no_limit": 0.0,
+    "recall": 0.9973785046728781,
+    "decidable": 0.9973785046728781,
+    "calls": 1596.9555
+   },
+   "overall0.95": {
+    "certified_rate": 1.0,
+    "below": 0.0,
+    "no_limit": 0.0,
+    "recall": 0.9838925233644745,
+    "decidable": 0.9838925233644745,
+    "calls": 1499.946
+   },
+   "overall0.98": {
+    "certified_rate": 1.0,
+    "below": 0.0,
+    "no_limit": 0.0,
+    "recall": 0.9838925233644745,
+    "decidable": 0.9838925233644745,
+    "calls": 1499.946
+   },
+   "overall0.99": {
+    "certified_rate": 1.0,
+    "below": 0.0,
+    "no_limit": 0.0,
+    "recall": 0.9920490654205432,
+    "decidable": 0.9920490654205432,
+    "calls": 1549.6065
+   }
+  }
+ }
+}

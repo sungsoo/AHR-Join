@@ -1,0 +1,197 @@
+{
+ "sha256": "c4196cd1a2ef0d170342502bd73b168a90299031b60f6fadf2cf59f42d5f2baf",
+ "locked_at": "2026-12-27T06:39:35",
+ "plan": {
+  "study": {
+   "title": "공식 도구 비교 보강(REQ-3): 같은 확인 예산을 쿼리마다 순위대로 나눌 때 Splink, Dedupe와의 재현율 비교",
+   "venue": "Information Sciences (Elsevier)",
+   "research_questions": [
+    "RQ1: 같은 확인 예산을 쿼리마다 순위대로 나누어 쓰면, 확인까지 하는 Splink와 Dedupe가 AHR-Join만큼 찾아내는가",
+    "RQ2: 같은 순서로 예산을 남김없이 쓰되 인증하지 않는 확인과 비교해, AHR-Join은 보증 때문에 재현율을 얼마나 잃는가"
+   ],
+   "synthetic_data": false
+  },
+  "seeds": {
+   "values": [
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    421,
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    428,
+    429,
+    430,
+    431,
+    432,
+    433,
+    434,
+    435,
+    436,
+    437,
+    438,
+    439,
+    440
+   ],
+   "unit": "seed",
+   "reason": "시드 101~120, 201~240, 301~380은 결과를 보았으므로 뺀다(301~306은 이 배분의 사후 분석에도 썼다). 기존 5시드(11, 17, 23, 31, 47)와 301~305는 구현 점검에만 쓴다. 시드마다 보정 표본을 5번 다시 뽑아 평균한 값이 관측치 1개다."
+  },
+  "stats": {
+   "interval": "t95",
+   "paired": true,
+   "test": "paired_t",
+   "alpha": 0.05,
+   "correction": "holm",
+   "correction_reason": "R1~R3 세 판정. 두 작업부하를 모두 만족해야 하는 판정은 그 안에서 보정하지 않는다."
+  },
+  "budget": {
+   "per_run_minutes": 0.03,
+   "total_limit_minutes": 60,
+   "hardware": "MacBook Pro(18코어, 128GB), 12프로세스",
+   "tuning_trials_per_method": 0,
+   "tuning_reason": "도구 설정과 연결 코드(tool_scores.py, sha256 c83e63609706, PLAN_KO.md 3절)는 b_confirm에서 쓴 그대로 고정한다. 시험 쿼리로는 아무것도 조정하지 않는다.",
+   "tuning_split": "none"
+  },
+  "datasets": [
+   {
+    "name": "A_top20",
+    "source": "BindingDB_Kd.csv(sha256 cab88dd05a2d0aec348fb83e0411d549f0526baa5d8f077454d270bc7448c924), 기록이 많은 표적 1~20위에서 표적마다 최대 200행(3,545행), build_mixed 비매칭 비율 .12",
+    "split": "잔여 쿼리에서 참 대응이 있는 100개가 모일 때까지 비복원 추출해 보정(도구는 같은 라벨로 학습), 나머지는 실행",
+    "leakage_unit": "row",
+    "license": "BindingDB 원자료 조건을 따름(재배포하지 않음, 조건은 투고 전 확인)"
+   },
+   {
+    "name": "B_rank21_60",
+    "source": "같은 파일, 표적 21~60위에서 표적마다 최대 60행(2,400행). A와 표적이 겹치지 않음",
+    "split": "A와 같음",
+    "leakage_unit": "row",
+    "license": "A와 같음"
+   }
+  ],
+  "methods": [
+   {
+    "name": "e2e_select",
+    "role": "proposed",
+    "source": "본 연구(REQ-10, 채택): 임계값 .11 고정, 확인 한도 K를 무제한, 50, 20, 10, 5, 3, 2, 1 순서로 검정. INS-v1/code/experiments/k_confirm",
+    "components": [
+     "certified_limit"
+    ]
+   },
+   {
+    "name": "splink_rank",
+    "role": "baseline",
+    "source": "Splink 5.0.0(MIT), b_confirm과 같은 설정과 라벨. 남은 잔여 쿼리마다 점수로 순위를 매기고, 모든 쿼리의 1순위, 2순위 순서로 AHR-Join의 실행 호출 수만큼 oracle로 확인",
+    "why": "b_confirm의 한 줄 배분은 후보가 많은 쿼리가 예산을 먼저 써서 도구에 불리했다. 쿼리마다 순위대로 나누는 배분은 사후 분석에서 도구의 재현율을 크게 올렸다."
+   },
+   {
+    "name": "dedupe_rank",
+    "role": "baseline",
+    "source": "Dedupe 3.0.3(MIT), b_confirm과 같은 설정과 라벨. 배분은 splink_rank와 같음",
+    "why": "학습 기반 레코드 연결 도구에 같은 배분을 준 강한 형태"
+   },
+   {
+    "name": "tanimoto_rank",
+    "role": "ablation",
+    "removes": "certified_limit",
+    "source": "AHR-Join과 같은 유사도 순서로 같은 예산을 남김없이 쓴다. 한도 K를 인증하지 않으며 보증과 거부가 없다"
+   },
+   {
+    "name": "global_order",
+    "role": "simple_baseline",
+    "source": "b_confirm의 배분: 모든 쌍을 점수순으로 한 줄로 세워 같은 예산만큼 확인(Splink, Dedupe, 유사도 각각). 판정하지 않고 함께 보고",
+    "why": "먼저 잠갔던 배분의 결과를 새 시드에서도 숨기지 않고 보고한다"
+   }
+  ],
+  "metrics": [
+   {
+    "name": "heldout_final_recall",
+    "direction": "higher",
+    "primary": true,
+    "expected_sd": 0.024
+   }
+  ],
+  "claims": [
+   {
+    "id": "R1",
+    "claim": "같은 라벨과 확인 예산을 쿼리마다 순위대로 나눌 때, AHR-Join은 확인까지 하는 Splink보다 .02 넘게 덜 찾지 않는다",
+    "metric": "heldout_final_recall",
+    "compare": [
+     "e2e_select",
+     "splink_rank"
+    ],
+    "datasets": [
+     "A_top20",
+     "B_rank21_60"
+    ],
+    "min_effect": 0.02,
+    "min_effect_reason": "b_confirm의 H3과 같은 동등 범위",
+    "falsify_if": "A, B 가운데 하나라도 차이(AHR-Join - 도구)의 보정한 구간 하한이 -.02 이하이면 지지되지 않음",
+    "expected": "기대(결과 아님): 사후 분석 6시드의 차이는 A .014, B .004였으므로 지지를 예상한다. 새 시드에서 확인하는 것이 목적이다."
+   },
+   {
+    "id": "R2",
+    "claim": "같은 조건에서 AHR-Join은 확인까지 하는 Dedupe보다 .02 넘게 덜 찾지 않는다",
+    "metric": "heldout_final_recall",
+    "compare": [
+     "e2e_select",
+     "dedupe_rank"
+    ],
+    "datasets": [
+     "A_top20",
+     "B_rank21_60"
+    ],
+    "min_effect": 0.02,
+    "min_effect_reason": "R1과 같음",
+    "falsify_if": "A, B 가운데 하나라도 차이(AHR-Join - 도구)의 보정한 구간 하한이 -.02 이하이면 지지되지 않음",
+    "expected": "기대(결과 아님): 사후 분석 6시드의 차이는 A .16, B .09였으므로 지지를 예상한다."
+   },
+   {
+    "id": "R3",
+    "claim": "보증의 값: AHR-Join은 같은 순서로 예산을 남김없이 쓰는 인증 없는 확인보다 .02 넘게 덜 찾지 않는다",
+    "metric": "heldout_final_recall",
+    "compare": [
+     "e2e_select",
+     "tanimoto_rank"
+    ],
+    "datasets": [
+     "A_top20",
+     "B_rank21_60"
+    ],
+    "min_effect": 0.02,
+    "min_effect_reason": "R1과 같음. 이보다 작은 손실은 보증과 거부의 값으로 받아들일 만하다고 본다.",
+    "falsify_if": "A, B 가운데 하나라도 차이(AHR-Join - 인증 없는 확인)의 보정한 구간 하한이 -.02 이하이면 지지되지 않음",
+    "expected": "기대(결과 아님): 사후 분석 6시드의 차이는 A -.002, B -.007였다. AHR-Join이 조금 덜 찾되 범위 안일 것으로 예상한다."
+   }
+  ],
+  "stop_rules": {
+   "rules": [
+    "점검 관문 G1~G4(PLAN_KO.md 6절)를 먼저 본다. 실패한 관문이 가리키는 판정은 하지 않고 원인을 보고한다.",
+    "도구 설정과 tool_scores.py는 바꾸지 않는다. 바꿔야 하면 사유와 함께 relock하고 b_confirm의 채택 결과(H5)에 주는 영향도 보고한다.",
+    "버그를 고치면 영향받는 실행 전부를 40시드로 다시 돌리고, 고치기 전 결과도 보관한다.",
+    "중간 결과를 보고 시드를 늘리거나 줄이지 않는다.",
+    "새 시드를 본 뒤에는 배분 규칙을 더 바꾸지 않는다. 다른 배분을 시험하려면 새 계획과 새 시드로 한다."
+   ]
+  }
+ }
+}

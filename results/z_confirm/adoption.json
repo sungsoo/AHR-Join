@@ -1,0 +1,11 @@
+{
+ "experiment": "z_confirm",
+ "plan_sha256": "af2ddeaa4673b89f280e73a91f5aa24207f915a7944973edd8ba03797fee6d85",
+ "date": "2026-12-28",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "H1, H2, H4, H5 and H6 are supported, H3 is not: with the perfect score the share of short runs is 28% (SUPG) and 46% (BARGAIN) on Amazon-Google and at most 2% on Abt-Buy, where the methods select every pair. H5 is met with exactly six combinations: on Amazon-Google the rise of experiment 14 disappears for four of five scores when both keys get the label budget of the first key.",
+ "author_confirmation": {
+  "date": "2026-12-28",
+  "statement": "The author checked experiment 15 and the later descriptive runs (BARGAIN with beta = .02, comparison with the original SUPG program) and adopted the outcome (reply to the check sheets of experiments 12 to 16: \"확인했고 모두 채택\")."
+ }
+}

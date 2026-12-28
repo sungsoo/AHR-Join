@@ -1,0 +1,367 @@
+{
+ "part": "natural",
+ "status": "descriptive, same seeds and samples as the locked runs",
+ "per_seed": [
+  {
+   "pair": "DBLP-ACM",
+   "rule": {
+    "_n": 100,
+    "_goal": 0.59612676056338,
+    "_partners": {
+     "all": 214,
+     "shared": 21,
+     "single": 193
+    },
+    "ahr": {
+     "certified_rate": 1.0,
+     "below_rho": 0.01,
+     "below_got": 0.001,
+     "calls": 1307.081,
+     "rho_all": 0.9909369158878507,
+     "got_all": 0.9929719626168225,
+     "found_all": 212.496,
+     "rho_shared": 0.9338095238095239,
+     "got_shared": 0.9484285714285715,
+     "found_shared": 19.917,
+     "rho_single": 0.9971528497409327,
+     "got_single": 0.9978186528497408,
+     "found_single": 192.579,
+     "got_overall": 0.9979748201438848,
+     "rho_overall": 0.9977790017985612
+    },
+    "slack": {
+     "certified_rate": 1.0,
+     "below_rho": 1.0,
+     "below_got": 0.428,
+     "calls": 976.943,
+     "rho_all": 0.9112149532710277,
+     "got_all": 0.9526495327102803,
+     "found_all": 203.867,
+     "rho_shared": 0.3809523809523811,
+     "got_shared": 0.6695238095238094,
+     "found_shared": 14.06,
+     "rho_single": 0.9689119170984457,
+     "got_single": 0.9834559585492227,
+     "found_single": 189.807,
+     "got_overall": 0.9940948741007194,
+     "rho_overall": 0.9901079136690645
+    }
+   },
+   "n100": {
+    "_n": 100,
+    "_goal": 0.59612676056338,
+    "_partners": {
+     "all": 214,
+     "shared": 21,
+     "single": 193
+    },
+    "ahr": {
+     "certified_rate": 1.0,
+     "below_rho": 0.0095,
+     "below_got": 0.0005,
+     "calls": 1299.5985,
+     "rho_all": 0.9904509345794394,
+     "got_all": 0.9925186915887851,
+     "found_all": 212.399,
+     "rho_shared": 0.9297619047619049,
+     "got_shared": 0.9445476190476192,
+     "found_shared": 19.8355,
+     "rho_single": 0.9970544041450777,
+     "got_single": 0.9977383419689119,
+     "found_single": 192.5635,
+     "got_overall": 0.9979312050359711,
+     "rho_overall": 0.997732239208633
+    },
+    "slack": {
+     "certified_rate": 1.0,
+     "below_rho": 1.0,
+     "below_got": 0.438,
+     "calls": 973.5485,
+     "rho_all": 0.9112149532710277,
+     "got_all": 0.952605140186916,
+     "found_all": 203.8575,
+     "rho_shared": 0.3809523809523811,
+     "got_shared": 0.6676904761904762,
+     "found_shared": 14.0215,
+     "rho_single": 0.9689119170984457,
+     "got_single": 0.9836062176165804,
+     "found_single": 189.836,
+     "got_overall": 0.9940906025179856,
+     "rho_overall": 0.9901079136690645
+    }
+   },
+   "keys": {
+    "title": {
+     "_n": 100,
+     "_goal": 0.6459876543209874,
+     "_partners": {
+      "all": 255
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 1282.3005,
+      "rho_all": 0.9900196078431373,
+      "got_all": 0.9919509803921569,
+      "found_all": 252.9475,
+      "got_overall": 0.9972785521582735,
+      "rho_overall": 0.997057104316547
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 1.0,
+      "calls": 918.583,
+      "rho_all": 0.8588235294117648,
+      "got_all": 0.9140294117647061,
+      "found_all": 233.0775,
+      "got_overall": 0.9883441996402877,
+      "rho_overall": 0.9820143884892084
+     }
+    },
+    "title, year": {
+     "_n": 100,
+     "_goal": 0.59612676056338,
+     "_partners": {
+      "all": 214
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.006,
+      "below_got": 0.0,
+      "calls": 1316.221,
+      "rho_all": 0.991285046728972,
+      "got_all": 0.9932102803738319,
+      "found_all": 212.547,
+      "got_overall": 0.9979977517985611,
+      "rho_overall": 0.9978125
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 1.0,
+      "below_got": 0.432,
+      "calls": 985.8315,
+      "rho_all": 0.9112149532710277,
+      "got_all": 0.9526939252336449,
+      "found_all": 203.8765,
+      "got_overall": 0.9940991456834533,
+      "rho_overall": 0.9901079136690645
+     }
+    },
+    "title, year, author words": {
+     "_n": 100,
+     "_goal": 0.8767991407089151,
+     "_partners": {
+      "all": 861
+     },
+     "ahr": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 1279.7935,
+      "rho_all": 0.9863995354239254,
+      "got_all": 0.9872671312427409,
+      "found_all": 850.037,
+      "got_overall": 0.9946209532374102,
+      "rho_overall": 0.9942850719424462
+     },
+     "slack": {
+      "certified_rate": 1.0,
+      "below_rho": 0.0,
+      "below_got": 0.0,
+      "calls": 1101.907,
+      "rho_all": 0.9690505226480833,
+      "got_all": 0.9725905923344949,
+      "found_all": 837.4005,
+      "got_overall": 0.9889390737410071,
+      "rho_overall": 0.9875685701438845
+     }
+    }
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "rule": {
+    "_n": 1557,
+    "_goal": 0.9484030253396281,
+    "_partners": {
+     "all": 3239
+    },
+    "ahr": {
+     "certified_rate": 1.0,
+     "below_rho": 0.0,
+     "below_got": 0.0,
+     "calls": 1908148.833,
+     "rho_all": 0.9802408150663788,
+     "got_all": 0.9897428218585984,
+     "found_all": 3205.777,
+     "got_overall": 0.9917165580682253,
+     "rho_overall": 0.9858183211958605
+    },
+    "slack": {
+     "certified_rate": 1.0,
+     "below_rho": 0.0,
+     "below_got": 0.0,
+     "calls": 1908148.833,
+     "rho_all": 0.9802408150663788,
+     "got_all": 0.9897428218585984,
+     "found_all": 3205.777,
+     "got_overall": 0.9917165580682253,
+     "rho_overall": 0.9858183211958605
+    }
+   },
+   "n100": {
+    "_n": 100,
+    "_goal": 0.9484030253396281,
+    "_partners": {
+     "all": 3239
+    },
+    "ahr": {
+     "certified_rate": 1.0,
+     "below_rho": 0.0,
+     "below_got": 0.0,
+     "calls": 272833.6425,
+     "rho_all": 0.9878147576412474,
+     "got_all": 0.9880368941031183,
+     "found_all": 3200.2515,
+     "got_overall": 0.990657627443465,
+     "rho_overall": 0.990519739363741
+    },
+    "slack": {
+     "certified_rate": 1.0,
+     "below_rho": 0.0,
+     "below_got": 0.0,
+     "calls": 272833.6425,
+     "rho_all": 0.9878147576412474,
+     "got_all": 0.9880368941031183,
+     "found_all": 3200.2515,
+     "got_overall": 0.990657627443465,
+     "rho_overall": 0.990519739363741
+    }
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "rule": {
+    "_n": 100,
+    "_goal": 0.9483178468439603,
+    "_partners": {
+     "all": 1224
+    },
+    "ahr": {
+     "certified_rate": 0.908,
+     "below_rho": 0.0055,
+     "below_got": 0.0055,
+     "calls": 26312.725220264318,
+     "rho_all": 0.9839786501972301,
+     "got_all": 0.9846305354006508,
+     "found_all": 1205.1877753303966,
+     "got_overall": 0.9714854959956597,
+     "rho_overall": 0.9708674421699532
+    },
+    "slack": {
+     "certified_rate": 0.908,
+     "below_rho": 0.0055,
+     "below_got": 0.0055,
+     "calls": 26312.725220264318,
+     "rho_all": 0.9839786501972301,
+     "got_all": 0.9846305354006508,
+     "found_all": 1205.1877753303966,
+     "got_overall": 0.9714854959956597,
+     "rho_overall": 0.9708674421699532
+    }
+   },
+   "n100": {
+    "_n": 100,
+    "_goal": 0.9483178468439603,
+    "_partners": {
+     "all": 1224
+    },
+    "ahr": {
+     "certified_rate": 0.8955,
+     "below_rho": 0.0055,
+     "below_got": 0.0055,
+     "calls": 26906.790619765496,
+     "rho_all": 0.9842307944953527,
+     "got_all": 0.9848826558354592,
+     "found_all": 1205.4963707426018,
+     "got_overall": 0.9717245319462448,
+     "rho_overall": 0.9711065007454
+    },
+    "slack": {
+     "certified_rate": 0.8955,
+     "below_rho": 0.0055,
+     "below_got": 0.0055,
+     "calls": 26906.790619765496,
+     "rho_all": 0.9842307944953527,
+     "got_all": 0.9848826558354592,
+     "found_all": 1205.4963707426018,
+     "got_overall": 0.9717245319462448,
+     "rho_overall": 0.9711065007454
+    }
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "rule": {
+    "_n": 100,
+    "_goal": 0.9495378927911275,
+    "_partners": {
+     "all": 1057
+    },
+    "ahr": {
+     "certified_rate": 0.8305,
+     "below_rho": 0.001,
+     "below_got": 0.001,
+     "calls": 2610.7585791691754,
+     "rho_all": 0.9848292140296878,
+     "got_all": 0.9854830928468051,
+     "found_all": 1041.6556291390727,
+     "got_overall": 0.9630546054387114,
+     "rho_overall": 0.9624216842759887
+    },
+    "slack": {
+     "certified_rate": 0.8305,
+     "below_rho": 0.001,
+     "below_got": 0.001,
+     "calls": 2610.7585791691754,
+     "rho_all": 0.9848292140296878,
+     "got_all": 0.9854830928468051,
+     "found_all": 1041.6556291390727,
+     "got_overall": 0.9630546054387114,
+     "rho_overall": 0.9624216842759887
+    }
+   },
+   "n100": {
+    "_n": 100,
+    "_goal": 0.9495378927911275,
+    "_partners": {
+     "all": 1057
+    },
+    "ahr": {
+     "certified_rate": 0.823,
+     "below_rho": 0.0005,
+     "below_got": 0.0005,
+     "calls": 2614.608140947752,
+     "rho_all": 0.9850053626175552,
+     "got_all": 0.9856916397194657,
+     "found_all": 1041.876063183475,
+     "got_overall": 0.9632564681167354,
+     "rho_overall": 0.9625921870757835
+    },
+    "slack": {
+     "certified_rate": 0.823,
+     "below_rho": 0.0005,
+     "below_got": 0.0005,
+     "calls": 2614.608140947752,
+     "rho_all": 0.9850053626175552,
+     "got_all": 0.9856916397194657,
+     "found_all": 1041.876063183475,
+     "got_overall": 0.9632564681167354,
+     "rho_overall": 0.9625921870757835
+    }
+   }
+  }
+ ]
+}

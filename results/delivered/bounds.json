@@ -1,0 +1,69 @@
+{
+ "per_seed": [
+  {
+   "pair": "DBLP-ACM",
+   "samples": {
+    "negative": 106,
+    "zero": 94,
+    "positive": 0
+   },
+   "low": {
+    "negative": 33,
+    "zero": 32,
+    "positive": 0
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "samples": {
+    "negative": 197,
+    "zero": 3,
+    "positive": 0
+   },
+   "low": {
+    "negative": 10,
+    "zero": 0,
+    "positive": 0
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "samples": {
+    "negative": 1,
+    "zero": 199,
+    "positive": 0
+   },
+   "low": {
+    "negative": 1,
+    "zero": 113,
+    "positive": 0
+   }
+  },
+  {
+   "pair": "Statements, all",
+   "samples": {
+    "negative": 308,
+    "zero": 0,
+    "positive": 92
+   },
+   "low": {
+    "negative": 1,
+    "zero": 0,
+    "positive": 0
+   }
+  },
+  {
+   "pair": "1,000 statements",
+   "samples": {
+    "negative": 322,
+    "zero": 78,
+    "positive": 0
+   },
+   "low": {
+    "negative": 97,
+    "zero": 7,
+    "positive": 0
+   }
+  }
+ ]
+}

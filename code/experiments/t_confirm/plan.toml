@@ -1,0 +1,121 @@
+# Experiment 9 (REQ-76), asked for by a simulated review. Locked before the new seeds are run.
+[study]
+title = "How the loss depends on the kind of generated change"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: Does the loss of the overall target remain if the generated tautomers are restricted to more plausible forms?",
+  "RQ2: Can an overall target lose identifiable partners among statements if values differ and are not only missing?",
+]
+synthetic_data = false   # records are real; the differences between the sides are generated
+
+[seeds]
+values = [1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110, 1111, 1112, 1113, 1114, 1115, 1116, 1117, 1118, 1119, 1120]
+full_first = 8
+unit = "seed"
+reason = "Not used before. A reviewer's run with similar filters on seed 701 and our pilot on seed 17 were known when this plan was written: the expected directions are not blind. The full chemistry file uses the first 8 seeds."
+
+[stats]
+interval = "t95"
+paired = true
+test = "paired_t"
+alpha = 0.05
+correction = "holm"
+correction_reason = "three hypotheses, H1 to H3"
+
+[budget]
+per_run_minutes = 0.2
+total_limit_minutes = 60
+hardware = "MacBook Pro (18 cores, 128 GB)"
+tuning_trials_per_method = 0
+tuning_reason = "No method is tuned. All three filters are reported."
+tuning_split = "none"
+
+[[datasets]]
+name = "chemistry"
+source = "All 42,212 records of BindingDB_Kd.csv with standard keys (first 8 seeds) and workload A (20 seeds, descriptive). Tautomers: any (earlier generator), no_enol, hetero, score, as defined in run_t_confirm.py"
+split = "simple random sample from the residual until n = max(100, ceil(residual/40)) partners are found; the rest is executed"
+leakage_unit = "row"
+license = "terms of BindingDB; not redistributed"
+
+[[datasets]]
+name = "statements"
+source = "WD50K(100), generator of w_confirm; in half of the queries that lose a field one remaining qualifier also gets another value of the same key and relation. natural, pi80 and pi90 as in r_confirm."
+split = "as for chemistry; hypotheses use n = 100"
+leakage_unit = "row"
+license = "terms of the WD50K distribution; not redistributed"
+
+[[methods]]
+name = "ahr"
+role = "proposed"
+source = "AHR-Join, target .95 on the residual"
+components = ["residual_target"]
+
+[[methods]]
+name = "slack"
+role = "baseline"
+source = "same sample, test and limits with the residual recall that an overall target of .95 permits (BaS, Lemma 5.1)"
+why = "comparison of the central claim"
+
+[[methods]]
+name = "slack_target"
+role = "ablation"
+removes = "residual_target"
+source = "identical to slack"
+
+[[methods]]
+name = "full_verify"
+role = "simple_baseline"
+source = "scan of every residual block in similarity order down to score .10; the reference for cost"
+why = "simplest complete method"
+
+[[metrics]]
+name = "decidable_delivered_recall"
+direction = "higher"
+primary = true
+expected_sd = 0.01
+
+[[metrics]]
+name = "delivered_residual_recall"
+direction = "higher"
+primary = true
+expected_sd = 0.01
+
+[[claims]]
+id = "H1"
+claim = "Under each of the three restrictions the overall-target policy delivers at least .01 fewer of the decidable residual partners of the full chemistry file than AHR-Join"
+metric = "decidable_delivered_recall"
+compare = ["ahr", "slack"]
+datasets = ["chemistry"]
+min_effect = 0.01
+min_effect_reason = "one identifiable partner in a hundred; the earlier criterion of .05 is not reached even by the unrestricted generator (.042)"
+falsify_if = "the lower adjusted limit of the mean difference is below .01 under one of the restrictions"
+expected = "Expected (not a result): .014 to .026"
+
+[[claims]]
+id = "H2"
+claim = "Under each of the three restrictions the overall-target policy still delivers at least .95 of all residual partners of the full chemistry file, so that the loss stays within what a residual target of .95 would allow"
+metric = "delivered_residual_recall"
+compare = ["slack", "full_verify"]
+datasets = ["chemistry"]
+min_effect = 0.95
+min_effect_reason = "the target. This hypothesis speaks against the need for a residual target on this file"
+falsify_if = "the lower adjusted limit of the mean is below .95 under one of the restrictions"
+expected = "Expected (not a result): .955 to .960"
+
+[[claims]]
+id = "H3"
+claim = "On statements with changed values and 9,000 exact queries the overall-target policy delivers at least .01 fewer decidable partners than AHR-Join (n = 100)"
+metric = "decidable_delivered_recall"
+compare = ["ahr", "slack"]
+datasets = ["statements"]
+min_effect = 0.01
+min_effect_reason = "as for H1; with omissions alone the difference is 0 by a proof"
+falsify_if = "the lower adjusted limit of the mean difference is below .01"
+expected = "Expected (not a result): about .02"
+
+[stop_rules]
+rules = [
+  "No verdict is given if a run is missing.",
+  "After a bug fix all affected runs are repeated with the same seeds and the earlier output is kept.",
+  "Seeds and criteria are not changed after looking at results; a change needs a relock with a reason and a note in the paper.",
+]

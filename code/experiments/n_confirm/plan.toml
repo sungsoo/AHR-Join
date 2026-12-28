@@ -1,0 +1,64 @@
+# Natural pairs of sources (REQ-32). Locked before any policy, rank or recall was computed on these data.
+[study]
+title = "Residual contract on four public pairs of sources whose differences nobody generated for this study"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: Do wrong certificates stay at or below 5% on naturally different sources?",
+  "RQ2: Does an overall target lose residual partners there?",
+  "RQ3: Does the unchanged contract need at most half of the calls of a scan?",
+]
+synthetic_data = false
+known_before = "Only table sizes, column names, single example rows, and the number of partners per record in the reference links. No key, score, rank or policy had been computed."
+
+[data]
+source = "https://pages.cs.wisc.edu/~anhai/data1/deepmatcher_data/ (raw files for three pairs; processed tables for DBLP-Scholar, whose positive labels number 5,347 as in the original). Original collection: Koepcke, Thor, Rahm, PVLDB 3(1), 2010."
+reference_links = "According to that paper: bibliographic links were determined manually, product links by UPC codes that the data do not contain."
+
+[protocol]
+queries = "ACM (2,294), Scholar (64,263), Google (3,226), Buy (1,092)"
+left = "DBLP (2,616), DBLP (2,616), Amazon (1,363), Abt (1,081)"
+several_partners = "A query with several partners succeeds if the join returns the first of them in similarity order. Recall counts queries, not links."
+normalisation = "Unicode NFKD, ASCII, lower case, maximal runs of letters and digits as tokens"
+exact_key = "bibliographic: equal normalised title and equal year, both present; products: equal normalised name. The key resolves a query if exactly one left record has it. Accepted without confirmation, as strict keys are in the paper."
+similarity = "Jaccard similarity of token sets: title and authors for bibliographic records, name for products. Ties by position in the left file."
+block = "none; every query is compared with the whole left side"
+contract = "gamma .95, alpha .05, floor .10, threshold .11, limits unlimited, 50, 20, 10, 5, 3, 2, 1; n = max(100, ceil(residual/40)). Unchanged from the paper, nothing tuned on these data."
+exhaustive = "If the residual holds no more than n partners above the floor, the sample is the whole residual: recall on the residual 1, cost 1, status exhaustive."
+overall_policy = "same sample, test and limits with the residual target max(0, .95 - .05 * exact / residual)"
+
+[samples]
+number = 2000
+seed = 901
+unit = "one calibration sample. The data are fixed, so intervals describe the sampling of the calibration set only, not other sources."
+
+[stats]
+alpha = 0.05
+correction = "Holm over H1 to H3"
+
+[[claims]]
+id = "H1"
+claim = "Wrong certificates occur in at most 5% of the samples on each of the four pairs"
+falsify_if = "on any pair the upper one-sided Clopper-Pearson limit at the adjusted level exceeds .05"
+expected = "Expected (not a result): at most .05 by Proposition 1"
+
+[[claims]]
+id = "H2"
+claim = "On at least one pair the overall-target policy finds at least .05 fewer residual partners"
+falsify_if = "on every pair the mean difference is below .05"
+expected = "Open. Every pair is reported with its difference: loss (>= .05), small (.01 to .05) or none (< .01)."
+
+[[claims]]
+id = "H3"
+claim = "On each pair the mean number of oracle calls is at most half of a scan"
+falsify_if = "on any pair the upper limit of the mean cost ratio exceeds .50"
+expected = "Open. The rule for n was made for residuals in which most queries have a partner; most Scholar records have none."
+
+[secondary]
+report = "exact share and wrong exact links, partners below the floor, share of partners ranked first, distribution of the limits, n = 100, caps 20, 10, 5, 3, fixed limits, and runs of the released engine on two pairs"
+
+[stop_rules]
+rules = [
+  "All four pairs are reported whatever the outcome.",
+  "After a bug fix every pair is run again and the earlier output is kept.",
+  "Keys, similarity, floor and sample rule are not changed after looking at results.",
+]

@@ -1,0 +1,173 @@
+{
+ "engine_sha256": "cf8c9f49bc40a923fb7428ce8f8eba9174a1b1fc9f502bba33b6c0df5847c185",
+ "scripts_sha256": {
+  "check_engine_skeleton.py": "b922dde41c99627f7ee49922654a94195118227738a02889eadb52a15b44d958",
+  "run_s_confirm.py": "2ac380bbab732f82031266d6711c58eb6f463915df2e545c36313335b01b1f50",
+  "check_engine.py": "f6b53a2b490bac516df23fe7720436c5a89ac4bd6662b32ab7193430d2f46305"
+ },
+ "all_match": true,
+ "runs": [
+  {
+   "similarity": "morgan",
+   "key": "standard",
+   "workload": "A",
+   "seed": 1201,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "partners",
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 12986,
+    "correct": 3123
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 12986,
+    "correct": 3123
+   },
+   "seconds": 22.3,
+   "exhaustive": false
+  },
+  {
+   "similarity": "morgan",
+   "key": "standard",
+   "workload": "A",
+   "seed": 1202,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "partners",
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 16568,
+    "correct": 3088
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 10,
+    "calls": 16568,
+    "correct": 3088
+   },
+   "seconds": 22.0,
+   "exhaustive": false
+  },
+  {
+   "similarity": "skeleton",
+   "key": "standard",
+   "workload": "A",
+   "seed": 1201,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "partners",
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calls": 11929,
+    "correct": 3136
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 5,
+    "calls": 11929,
+    "correct": 3136
+   },
+   "seconds": 23.8,
+   "exhaustive": false
+  },
+  {
+   "similarity": "skeleton",
+   "key": "standard",
+   "workload": "A",
+   "seed": 1202,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "partners",
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": true,
+    "n": 100,
+    "limit": 3,
+    "calls": 14958,
+    "correct": 3082
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 3,
+    "calls": 14958,
+    "correct": 3082
+   },
+   "seconds": 23.7,
+   "exhaustive": false
+  },
+  {
+   "similarity": "morgan",
+   "key": "skeleton",
+   "workload": "A",
+   "seed": 1201,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "partners",
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": false,
+    "n": 1000000000,
+    "limit": 0,
+    "calls": 54602,
+    "correct": 3137
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 0,
+    "calls": 54602,
+    "correct": 3137
+   },
+   "seconds": 22.8,
+   "exhaustive": true
+  },
+  {
+   "similarity": "morgan",
+   "key": "skeleton",
+   "workload": "A",
+   "seed": 1202,
+   "cap": 0,
+   "divisor": 40,
+   "basis": "partners",
+   "queries": 3545,
+   "match": true,
+   "runner": {
+    "met": false,
+    "n": 1000000000,
+    "limit": 0,
+    "calls": 59789,
+    "correct": 3093
+   },
+   "engine": {
+    "met": true,
+    "n": 100,
+    "limit": 0,
+    "calls": 59789,
+    "correct": 3093
+   },
+   "seconds": 22.6,
+   "exhaustive": true
+  }
+ ]
+}

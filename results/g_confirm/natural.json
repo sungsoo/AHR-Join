@@ -1,0 +1,211 @@
+{
+ "mode": "confirm",
+ "plan_sha256": "ea84ea06e13e8a68faf61b7e20198996931eb6fbd9a5d78ed479fb3ca359b441",
+ "runner_sha256": "4b11a8bdab48c32af5fde1fbaa142b46e8c5e08873dc21acc225982c0116a508",
+ "per_seed": [
+  {
+   "pair": "DBLP-ACM",
+   "n": 100,
+   "goals": {
+    "residual": 0.95,
+    "overall0.95": 0.59612676056338,
+    "overall0.97": 0.7576760563380279,
+    "overall0.98": 0.838450704225352,
+    "overall0.99": 0.919225352112676
+   },
+   "partners": 214,
+   "exact": 2010,
+   "residual": {
+    "certified_rate": 1.0,
+    "below": 0.0005,
+    "no_limit": 0.0,
+    "recall": 0.993179906542042,
+    "decidable": 0.993179906542042,
+    "calls": 1309.045
+   },
+   "scan": 1781,
+   "overall0.95": {
+    "certified_rate": 1.0,
+    "below": 0.4265,
+    "no_limit": 0.0,
+    "recall": 0.9527873831775759,
+    "decidable": 0.9527873831775759,
+    "calls": 975.7785
+   },
+   "overall0.97": {
+    "certified_rate": 1.0,
+    "below": 0.4265,
+    "no_limit": 0.0,
+    "recall": 0.9527873831775759,
+    "decidable": 0.9527873831775759,
+    "calls": 975.7785
+   },
+   "overall0.98": {
+    "certified_rate": 1.0,
+    "below": 0.4265,
+    "no_limit": 0.0,
+    "recall": 0.9591028037383209,
+    "decidable": 0.9591028037383209,
+    "calls": 992.438
+   },
+   "overall0.99": {
+    "certified_rate": 1.0,
+    "below": 0.004,
+    "no_limit": 0.0,
+    "recall": 0.9833738317756798,
+    "decidable": 0.9833738317756798,
+    "calls": 1173.6595
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "n": 1557,
+   "goals": {
+    "residual": 0.95,
+    "overall0.95": 0.9484030253396281,
+    "overall0.97": 0.9690418152037769,
+    "overall0.98": 0.9793612101358512,
+    "overall0.99": 0.9896806050679257
+   },
+   "partners": 3239,
+   "exact": 1989,
+   "residual": {
+    "certified_rate": 1.0,
+    "below": 0.0,
+    "no_limit": 0.0,
+    "recall": 0.9897607286199401,
+    "decidable": 0.9897607286199401,
+    "calls": 1906993.786
+   },
+   "scan": 3910983,
+   "overall0.95": {
+    "certified_rate": 1.0,
+    "below": 0.0,
+    "no_limit": 0.0,
+    "recall": 0.9897607286199401,
+    "decidable": 0.9897607286199401,
+    "calls": 1906993.786
+   },
+   "overall0.97": {
+    "certified_rate": 1.0,
+    "below": 0.0,
+    "no_limit": 0.0,
+    "recall": 0.9900989502932966,
+    "decidable": 0.9900989502932966,
+    "calls": 1909067.455
+   },
+   "overall0.98": {
+    "certified_rate": 1.0,
+    "below": 0.0,
+    "no_limit": 0.0,
+    "recall": 0.995083204692798,
+    "decidable": 0.995083204692798,
+    "calls": 1932216.667
+   },
+   "overall0.99": {
+    "certified_rate": 1.0,
+    "below": 0.0,
+    "no_limit": 0.0,
+    "recall": 0.99713152207472,
+    "decidable": 0.99713152207472,
+    "calls": 2029562.9465
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "n": 100,
+   "goals": {
+    "residual": 0.95,
+    "overall0.95": 0.9483178468439603,
+    "overall0.97": 0.9689907081063761,
+    "overall0.98": 0.979327138737584,
+    "overall0.99": 0.9896635693687921
+   },
+   "partners": 1224,
+   "exact": 105,
+   "residual": {
+    "certified_rate": 0.904,
+    "below": 0.0055,
+    "no_limit": 0.084,
+    "recall": 0.9846095241193711,
+    "decidable": 0.9846095241193711,
+    "calls": 26209.214601769912
+   },
+   "scan": 53994,
+   "overall0.95": {
+    "certified_rate": 0.904,
+    "below": 0.0055,
+    "no_limit": 0.084,
+    "recall": 0.9846095241193711,
+    "decidable": 0.9846095241193711,
+    "calls": 26209.214601769912
+   },
+   "overall0.97": {
+    "certified_rate": 0.566,
+    "below": 0.0005,
+    "no_limit": 0.1135,
+    "recall": 0.9882409235779173,
+    "decidable": 0.9882409235779173,
+    "calls": 30671.099823321554
+   },
+   "overall0.98": {
+    "certified_rate": 0.0,
+    "below": 0.0,
+    "no_limit": 0.0
+   },
+   "overall0.99": {
+    "certified_rate": 0.0,
+    "below": 0.0,
+    "no_limit": 0.0
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "n": 100,
+   "goals": {
+    "residual": 0.95,
+    "overall0.95": 0.9495378927911275,
+    "overall0.97": 0.9697227356746765,
+    "overall0.98": 0.979815157116451,
+    "overall0.99": 0.9899075785582255
+   },
+   "partners": 1057,
+   "exact": 10,
+   "residual": {
+    "certified_rate": 0.8435,
+    "below": 0.002,
+    "no_limit": 0.0,
+    "recall": 0.985497647713972,
+    "decidable": 0.985497647713972,
+    "calls": 2611.4991108476584
+   },
+   "scan": 2930,
+   "overall0.95": {
+    "certified_rate": 0.8435,
+    "below": 0.002,
+    "no_limit": 0.0,
+    "recall": 0.985497647713972,
+    "decidable": 0.985497647713972,
+    "calls": 2611.4991108476584
+   },
+   "overall0.97": {
+    "certified_rate": 0.454,
+    "below": 0.0005,
+    "no_limit": 0.0,
+    "recall": 0.9884178895469188,
+    "decidable": 0.9884178895469188,
+    "calls": 2660.5859030837005
+   },
+   "overall0.98": {
+    "certified_rate": 0.0,
+    "below": 0.0,
+    "no_limit": 0.0
+   },
+   "overall0.99": {
+    "certified_rate": 0.0,
+    "below": 0.0,
+    "no_limit": 0.0
+   }
+  }
+ ]
+}

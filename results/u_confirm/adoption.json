@@ -1,0 +1,11 @@
+{
+ "experiment": "u_confirm",
+ "plan_sha256": "c5447b8685bd99c5ffec0f6772236012cf46515c0fdc8e314b375976c2137c9b",
+ "date": "2026-12-27",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "The size of the loss with the Jaccard similarity was known before the lock; no score, rank or recall with TF-IDF or character trigrams was.",
+ "author_confirmation": {
+  "date": "2026-12-28",
+  "statement": "The author checked experiment 11 and adopted it (reply to the fourth check sheet: \"확인했고 채택\")."
+ }
+}

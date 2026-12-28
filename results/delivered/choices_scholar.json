@@ -1,0 +1,109 @@
+{
+ "status": "descriptive, asked for in review",
+ "pair": "DBLP-Scholar",
+ "n": 100,
+ "proxy": {
+  "0.125": {
+   "ahr": {
+    "recall": 0.9872460635998767,
+    "calls": 237839.675,
+    "below": 0.0
+   },
+   "formulas": {
+    "recall": 0.944390243902439,
+    "calls": 62068.035,
+    "below": 0.425
+   },
+   "public": {
+    "recall": 1.0,
+    "calls": 3912405.71,
+    "below": 0.0
+   }
+  },
+  "0.25": {
+   "ahr": {
+    "recall": 0.9882216733559741,
+    "calls": 255935.32,
+    "below": 0.0
+   },
+   "formulas": {
+    "recall": 0.96911238036431,
+    "calls": 119210.88,
+    "below": 0.215
+   },
+   "public": {
+    "recall": 1.0,
+    "calls": 3913817.155,
+    "below": 0.0
+   }
+  },
+  "0.5": {
+   "ahr": {
+    "recall": 0.9879947514665021,
+    "calls": 310883.09,
+    "below": 0.0
+   },
+   "formulas": {
+    "recall": 0.9848934856437173,
+    "calls": 243281.485,
+    "below": 0.03
+   },
+   "public": {
+    "recall": 1.0,
+    "calls": 3916650.705,
+    "below": 0.0
+   }
+  },
+  "1.0": {
+   "ahr": {
+    "recall": 0.9882077801790677,
+    "calls": 272014.105,
+    "below": 0.0
+   },
+   "formulas": {
+    "recall": 0.9923386847792528,
+    "calls": 594341.35,
+    "below": 0.0
+   },
+   "public": {
+    "recall": 0.9954631058968818,
+    "calls": 2549456.5,
+    "below": 0.0
+   }
+  },
+  "2.0": {
+   "ahr": {
+    "recall": 0.9883204692806423,
+    "calls": 309185.665,
+    "below": 0.0
+   },
+   "formulas": {
+    "recall": 0.9901960481630132,
+    "calls": 404919.235,
+    "below": 0.0
+   },
+   "public": {
+    "recall": 0.985381290521766,
+    "calls": 264965.395,
+    "below": 0.0
+   }
+  },
+  "4.0": {
+   "ahr": {
+    "recall": 0.9873819079962953,
+    "calls": 272726.015,
+    "below": 0.0
+   },
+   "formulas": {
+    "recall": 0.9832293917875887,
+    "calls": 465125.56,
+    "below": 0.0
+   },
+   "public": {
+    "recall": 0.9792559431923433,
+    "calls": 461104.555,
+    "below": 0.0
+   }
+  }
+ }
+}

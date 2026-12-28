@@ -1,0 +1,89 @@
+{
+ "verdicts": {
+  "H1": "supported",
+  "H2": "supported",
+  "H3": "supported",
+  "H4": "supported",
+  "H5": "supported"
+ },
+ "H1": {
+  "largest_difference": 0.022587550693734693,
+  "comparisons": 315
+ },
+ "H2": {
+  "Amazon-Google, jaccard": [
+   0.0,
+   0.21
+  ],
+  "Amazon-Google, tfidf": [
+   0.0,
+   0.25
+  ],
+  "Amazon-Google, trigram": [
+   0.0,
+   0.24
+  ],
+  "Amazon-Google, neural": [
+   0.0,
+   0.305
+  ],
+  "Amazon-Google, learned": [
+   0.025,
+   0.425
+  ],
+  "DBLP-Scholar, jaccard": [
+   0.045,
+   1.0
+  ],
+  "DBLP-Scholar, tfidf": [
+   0.025,
+   1.0
+  ],
+  "DBLP-Scholar, trigram": [
+   0.1,
+   1.0
+  ],
+  "DBLP-Scholar, neural": [
+   0.05,
+   1.0
+  ],
+  "DBLP-Scholar, learned": [
+   0.16,
+   1.0
+  ]
+ },
+ "H3": {
+  "overall0.98": {
+   "jaccard": true,
+   "tfidf": true,
+   "trigram": true,
+   "neural": true,
+   "learned": true
+  },
+  "overall0.99": {
+   "jaccard": true,
+   "tfidf": true,
+   "trigram": true,
+   "neural": true,
+   "learned": true
+  },
+  "overall0.95, sample x3": {
+   "jaccard": true,
+   "tfidf": true,
+   "trigram": true,
+   "neural": true,
+   "learned": true
+  }
+ },
+ "H4": {
+  "jaccard": 1.596414738960788,
+  "tfidf": 1.8631595180475382,
+  "trigram": 2.725218030635996,
+  "neural": 1.0705976250813511,
+  "learned": 1.8828911235631414
+ },
+ "H5": {
+  "worst": 0.026,
+  "cases": 35
+ }
+}

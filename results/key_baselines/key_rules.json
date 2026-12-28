@@ -1,0 +1,105 @@
+{
+ "seeds": [
+  601,
+  602,
+  603,
+  604,
+  605
+ ],
+ "methods": {
+  "connectivity_loose_verified": {
+   "601": {
+    "recall": 0.8070512820512821,
+    "precision": 0.9976228209191759,
+    "wrong_links": 6,
+    "unmatched_queries": 425,
+    "tautomer_recall": 0.0,
+    "unmatched_linked": 3,
+    "calls": 527
+   },
+   "602": {
+    "recall": 0.8139829167984814,
+    "precision": 0.9957430340557275,
+    "wrong_links": 11,
+    "unmatched_queries": 384,
+    "tautomer_recall": 0.0,
+    "unmatched_linked": 3,
+    "calls": 533
+   },
+   "603": {
+    "recall": 0.8010286081645773,
+    "precision": 0.9948103792415169,
+    "wrong_links": 13,
+    "unmatched_queries": 434,
+    "tautomer_recall": 0.0,
+    "unmatched_linked": 3,
+    "calls": 496
+   },
+   "604": {
+    "recall": 0.8115802943058221,
+    "precision": 0.9964650432050275,
+    "wrong_links": 9,
+    "unmatched_queries": 419,
+    "tautomer_recall": 0.0,
+    "unmatched_linked": 2,
+    "calls": 512
+   },
+   "605": {
+    "recall": 0.8217279174725983,
+    "precision": 0.9964816262705238,
+    "wrong_links": 9,
+    "unmatched_queries": 443,
+    "tautomer_recall": 0.0,
+    "unmatched_linked": 2,
+    "calls": 502
+   }
+  },
+  "tautomer_loose_verified": {
+   "601": {
+    "recall": 0.9839743589743589,
+    "precision": 0.9980494148244473,
+    "wrong_links": 6,
+    "unmatched_queries": 425,
+    "tautomer_recall": 0.9215358931552587,
+    "unmatched_linked": 3,
+    "calls": 1105
+   },
+   "602": {
+    "recall": 0.9860803543182537,
+    "precision": 0.9964833759590793,
+    "wrong_links": 11,
+    "unmatched_queries": 384,
+    "tautomer_recall": 0.9379310344827586,
+    "unmatched_linked": 3,
+    "calls": 1100
+   },
+   "603": {
+    "recall": 0.9787849566055931,
+    "precision": 0.9957488554610857,
+    "wrong_links": 13,
+    "unmatched_queries": 434,
+    "tautomer_recall": 0.9065573770491804,
+    "unmatched_linked": 3,
+    "calls": 1081
+   },
+   "604": {
+    "recall": 0.982085732565579,
+    "precision": 0.9970769730431959,
+    "wrong_links": 9,
+    "unmatched_queries": 419,
+    "tautomer_recall": 0.9142367066895368,
+    "unmatched_linked": 2,
+    "calls": 1066
+   },
+   "605": {
+    "recall": 0.9816247582205029,
+    "precision": 0.9970530451866405,
+    "wrong_links": 9,
+    "unmatched_queries": 443,
+    "tautomer_recall": 0.906764168190128,
+    "unmatched_linked": 2,
+    "calls": 1015
+   }
+  }
+ }
+}

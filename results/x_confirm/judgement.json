@@ -1,0 +1,86 @@
+{
+ "verdicts": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": false,
+  "H5": true
+ },
+ "estimates": {
+  "H1": {
+   "largest_difference": 0.018561108748658295,
+   "comparisons": 140
+  },
+  "H2": {
+   "0.9": {
+    "name": 3,
+    "rare": 16
+   },
+   "0.97": {
+    "name": 6,
+    "rare": 18
+   },
+   "0.95": {
+    "name": 6,
+    "rare": 18
+   }
+  },
+  "H3": {
+   "cases": 37,
+   "largest_rate": 0.002,
+   "largest_limit": 0.004570865405067662
+  },
+  "H4": {
+   "DBLP-ACM": {
+    "rate": 0.146,
+    "limit": 0.11621898344025819
+   },
+   "Amazon-Google": {
+    "rate": 0.036,
+    "limit": 0.02339513218235798
+   }
+  },
+  "H5": {
+   "Amazon-Google, name": {
+    "partners": 1224,
+    "below": 16,
+    "recall_all": 0.9746977323859314
+   },
+   "Amazon-Google, rare": {
+    "partners": 470,
+    "below": 13,
+    "recall_all": 0.9629492753623188
+   },
+   "DBLP-ACM, name": {
+    "partners": 209,
+    "below": 5,
+    "recall_all": 0.9683481308411213
+   },
+   "DBLP-ACM, rare": {
+    "partners": 44,
+    "below": 4,
+    "recall_all": null
+   },
+   "DBLP-Scholar, second half, name": {
+    "partners": 1579,
+    "below": 22,
+    "recall_all": 0.9754612724799133
+   },
+   "DBLP-Scholar, second half, rare": {
+    "partners": 385,
+    "below": 14,
+    "recall_all": 0.9543333333333335
+   },
+   "Abt-Buy, name": {
+    "partners": 1075,
+    "below": 7,
+    "recall_all": 0.9817855822550831
+   },
+   "Abt-Buy, rare": {
+    "partners": 363,
+    "below": 7,
+    "recall_all": 0.977545945945946
+   }
+  }
+ }
+}
