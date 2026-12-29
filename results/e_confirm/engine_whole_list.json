@@ -1,0 +1,146 @@
+[
+ {
+  "pair": "Movies",
+  "key": "free",
+  "floor": 0.5,
+  "seed": 17,
+  "status": "certified",
+  "engine": {
+   "questions": 44785,
+   "matches": 5942
+  },
+  "loop": {
+   "questions": 44785,
+   "matches": 5942
+  },
+  "match": true
+ },
+ {
+  "pair": "Movies",
+  "key": "free",
+  "floor": 0.5,
+  "seed": 29,
+  "status": "certified",
+  "engine": {
+   "questions": 61514,
+   "matches": 6066
+  },
+  "loop": {
+   "questions": 61514,
+   "matches": 6066
+  },
+  "match": true
+ },
+ {
+  "pair": "Movies",
+  "key": "free",
+  "floor": 0.5,
+  "seed": 43,
+  "status": "certified",
+  "engine": {
+   "questions": 49805,
+   "matches": 5990
+  },
+  "loop": {
+   "questions": 49805,
+   "matches": 5990
+  },
+  "match": true
+ },
+ {
+  "pair": "DBLP-Scholar",
+  "key": "free",
+  "floor": 0.4,
+  "seed": 17,
+  "status": "certified",
+  "engine": {
+   "questions": 15536,
+   "matches": 1428
+  },
+  "loop": {
+   "questions": 15536,
+   "matches": 1428
+  },
+  "match": true
+ },
+ {
+  "pair": "DBLP-Scholar",
+  "key": "free",
+  "floor": 0.4,
+  "seed": 29,
+  "status": "certified",
+  "engine": {
+   "questions": 16857,
+   "matches": 1453
+  },
+  "loop": {
+   "questions": 16857,
+   "matches": 1453
+  },
+  "match": true
+ },
+ {
+  "pair": "DBLP-Scholar",
+  "key": "free",
+  "floor": 0.4,
+  "seed": 43,
+  "status": "certified",
+  "engine": {
+   "questions": 16902,
+   "matches": 1433
+  },
+  "loop": {
+   "questions": 16902,
+   "matches": 1433
+  },
+  "match": true
+ },
+ {
+  "pair": "Amazon-Google",
+  "key": "rare",
+  "floor": 0.4,
+  "seed": 17,
+  "status": "certified",
+  "engine": {
+   "questions": 14923,
+   "matches": 475
+  },
+  "loop": {
+   "questions": 14923,
+   "matches": 475
+  },
+  "match": true
+ },
+ {
+  "pair": "Amazon-Google",
+  "key": "rare",
+  "floor": 0.4,
+  "seed": 29,
+  "status": "certified",
+  "engine": {
+   "questions": 15487,
+   "matches": 475
+  },
+  "loop": {
+   "questions": 15487,
+   "matches": 475
+  },
+  "match": true
+ },
+ {
+  "pair": "Amazon-Google",
+  "key": "rare",
+  "floor": 0.4,
+  "seed": 43,
+  "status": "certified",
+  "engine": {
+   "questions": 16551,
+   "matches": 475
+  },
+  "loop": {
+   "questions": 16551,
+   "matches": 475
+  },
+  "match": true
+ }
+]

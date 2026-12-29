@@ -1,0 +1,119 @@
+{
+ "H1": {
+  "supported": true,
+  "short": {
+   "SUPG, jaccard": 0.92,
+   "SUPG, tfidf": 0.94,
+   "SUPG, trigram": 0.96,
+   "SUPG, neural": 0.775,
+   "SUPG, learned": 0.76,
+   "BARGAIN, jaccard": 0.87,
+   "BARGAIN, tfidf": 0.85,
+   "BARGAIN, trigram": 0.9,
+   "BARGAIN, neural": 0.875,
+   "BARGAIN, learned": 0.87
+  },
+  "overall target missed": {
+   "SUPG, jaccard": 0.0,
+   "SUPG, tfidf": 0.0,
+   "SUPG, trigram": 0.005,
+   "SUPG, neural": 0.0,
+   "SUPG, learned": 0.015,
+   "BARGAIN, jaccard": 0.035,
+   "BARGAIN, tfidf": 0.02,
+   "BARGAIN, trigram": 0.03,
+   "BARGAIN, neural": 0.025,
+   "BARGAIN, learned": 0.02
+  }
+ },
+ "H2": {
+  "supported": true,
+  "short": {
+   "SUPG": 0.985,
+   "BARGAIN": 0.85
+  }
+ },
+ "H3": {
+  "supported": true,
+  "short": {
+   "DBLP-Scholar, jaccard": 0.0265,
+   "DBLP-Scholar, tfidf": 0.0215,
+   "DBLP-Scholar, trigram": 0.033,
+   "DBLP-Scholar, neural": 0.01,
+   "DBLP-Scholar, learned": 0.0265,
+   "DBLP-Scholar, second half, jaccard": 0.025,
+   "DBLP-Scholar, second half, tfidf": 0.027,
+   "DBLP-Scholar, second half, trigram": 0.025,
+   "DBLP-Scholar, second half, neural": 0.02,
+   "DBLP-Scholar, second half, learned": 0.0235
+  }
+ },
+ "H4": {
+  "supported": true,
+  "of a scan": {
+   "jaccard": 0.08236066833023092,
+   "tfidf": 0.09272444489397028,
+   "trigram": 0.06973907608287543,
+   "neural": 0.42864697493766163,
+   "learned": 0.38790461708849266
+  },
+  "median": 0.09272444489397028
+ },
+ "H5": {
+  "supported": true,
+  "cheaper": {
+   "0.25": 5,
+   "0.5": 5,
+   "1": 5,
+   "2": 4,
+   "4": 4
+  },
+  "ratio": {
+   "0.25": {
+    "jaccard": 0.0822967471835453,
+    "tfidf": 0.09261311453779497,
+    "trigram": 0.06968646108452928,
+    "neural": 0.4284683237806039,
+    "learned": 0.3878718355170062
+   },
+   "0.5": {
+    "jaccard": 0.08223374368185077,
+    "tfidf": 0.09250389733562774,
+    "trigram": 0.06963495021938347,
+    "neural": 0.42829168364720144,
+    "learned": 0.38783958751968584
+   },
+   "1": {
+    "jaccard": 0.6175521470370781,
+    "tfidf": 0.39577059217983207,
+    "trigram": 0.6514370590420807,
+    "neural": 0.6795794213278515,
+    "learned": 0.6258637442715846
+   },
+   "2": {
+    "jaccard": 0.6207392822809612,
+    "tfidf": 0.6531309799155334,
+    "trigram": 0.5421320021377182,
+    "neural": 1.0009933067130894,
+    "learned": 0.8456892235139885
+   },
+   "4": {
+    "jaccard": 0.3398934346949508,
+    "tfidf": 0.3742631967002626,
+    "trigram": 0.2898999931330094,
+    "neural": 1.0166871893933749,
+    "learned": 0.7627471987841749
+   }
+  }
+ },
+ "H6": {
+  "supported": false,
+  "ratio": {
+   "jaccard": 1.9951403870180178,
+   "tfidf": 1.8801444971199521,
+   "trigram": 2.1506457927964537,
+   "neural": 1.3734622594191719,
+   "learned": 1.0655404560426127
+  }
+ }
+}

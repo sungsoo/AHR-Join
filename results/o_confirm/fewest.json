@@ -1,0 +1,130 @@
+{
+ "seed": 2304,
+ "counts": [
+  {
+   "case": "scholar_free_half",
+   "pairs above the floor": {
+    "jaccard": 2045304,
+    "tfidf": 410502,
+    "trigram": 3032058,
+    "neural": 20285654,
+    "learned": 27626
+   },
+   "fewest": "learned"
+  },
+  {
+   "case": "scholar_free",
+   "pairs above the floor": {
+    "jaccard": 4087392,
+    "tfidf": 819784,
+    "trigram": 6049622,
+    "neural": 40576936,
+    "learned": 55446
+   },
+   "fewest": "learned"
+  },
+  {
+   "case": "google_first",
+   "pairs above the floor": {
+    "jaccard": 104964,
+    "tfidf": 117071,
+    "trigram": 235547,
+    "neural": 1358681,
+    "learned": 54788
+   },
+   "fewest": "learned"
+  },
+  {
+   "case": "google_further",
+   "pairs above the floor": {
+    "jaccard": 76924,
+    "tfidf": 87468,
+    "trigram": 177817,
+    "neural": 1031865,
+    "learned": 49618
+   },
+   "fewest": "learned"
+  },
+  {
+   "case": "acm_first",
+   "pairs above the floor": {
+    "jaccard": 11417,
+    "tfidf": 8388,
+    "trigram": 46721,
+    "neural": 198634,
+    "learned": 706
+   },
+   "fewest": "learned"
+  },
+  {
+   "case": "scholar_first",
+   "pairs above the floor": {
+    "jaccard": 4311801,
+    "tfidf": 899771,
+    "trigram": 6406125,
+    "neural": 41914543,
+    "learned": 57699
+   },
+   "fewest": "learned"
+  },
+  {
+   "case": "scholar_further",
+   "pairs above the floor": {
+    "jaccard": 3974926,
+    "tfidf": 716193,
+    "trigram": 5864095,
+    "neural": 40052098,
+    "learned": 52201
+   },
+   "fewest": "learned"
+  },
+  {
+   "case": "abt_first",
+   "pairs above the floor": {
+    "jaccard": 35650,
+    "tfidf": 34355,
+    "trigram": 58952,
+    "neural": 319517,
+    "learned": 273037
+   },
+   "fewest": "tfidf"
+  },
+  {
+   "case": "abt_further",
+   "pairs above the floor": {
+    "jaccard": 14139,
+    "tfidf": 13166,
+    "trigram": 24154,
+    "neural": 109283,
+    "learned": 92560
+   },
+   "fewest": "tfidf"
+  }
+ ],
+ "runs": [
+  {
+   "case": "abt_first",
+   "candidates": "tfidf",
+   "order": "trigram",
+   "all residual partners": 1082,
+   "partners": 1063,
+   "scan": 2746,
+   "runs": 2000,
+   "low": 0.022,
+   "calls": 1461.8195,
+   "low_all": 0.123
+  },
+  {
+   "case": "abt_further",
+   "candidates": "tfidf",
+   "order": "trigram",
+   "all residual partners": 370,
+   "partners": 351,
+   "scan": 2998,
+   "runs": 2000,
+   "low": 0.0095,
+   "calls": 2053.2975,
+   "low_all": 1.0
+  }
+ ]
+}

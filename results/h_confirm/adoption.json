@@ -1,0 +1,14 @@
+{
+ "experiment": "h_confirm",
+ "plan_sha256": "aab661ac3f84584cb72f47202bba4a728fe7696f2fd8aaf21570695e37fc9a52",
+ "date": "2026-12-28",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "H1 to H5 are supported, H6 is not: with one cut the whole join asks 1.07 to 2.15 times as many questions behind the free keys as behind title and year alone, because the contract then asks for 95% of fewer and harder partners. The first lock (e00a9c6e...) was replaced two minutes later, before any result, because it stated the number of explored chains and their wrong links wrongly.",
+ "author_confirmation": {
+  "date": "2026-12-29",
+  "statement": "The author checked experiment 17 and the later descriptive computations of Supplementary Section S24 (residual_costs.json, variants.json, engine_large.json, notes.json) and adopted them (replies to the check sheet of experiments 17 to 19 on 2026-12-29: \"확인했고 모두 채택\"; then the request to build the text only on results that support the hypotheses). H1 to H5 serve as results in Section 5 of the paper.",
+  "not_supported": "H6 (free keys lower the total number of questions) is not supported. It is reported as such in Section 6 of the paper, in Table S1 and in Section S22.",
+  "reporting": "Added on 2026-12-29 by the AI assistant for readers of this file, not a statement of the author: the request quoted above concerned the results section (Section 5), which builds on supported results. It led to no omission. Every planned hypothesis of this experiment (H1 to H6) is reported with its outcome in Table S1 of the supplement, and H6, which is not supported, also in Section 6 of the paper.",
+  "section_numbers": "The statement uses the section numbers of the version that the author checked. Supplementary Sections S22, S23, S24 and S25 of that version are now S18, S19, S20 and S21."
+ }
+}

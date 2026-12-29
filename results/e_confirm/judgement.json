@@ -1,0 +1,23 @@
+{
+ "H1": {
+  "supported": true,
+  "largest share of short runs": 0.0355
+ },
+ "H2": {
+  "supported": true,
+  "largest share of runs with a poor choice": 0.1365
+ },
+ "H3": {
+  "supported": true,
+  "smallest mean share": 0.9491860465116256
+ },
+ "H4": {
+  "supported": true,
+  "ratios": [
+   0.7120232038600948,
+   0.6114897922406008,
+   0.6350742286752231,
+   0.7471262942373798
+  ]
+ }
+}

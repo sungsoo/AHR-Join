@@ -1,0 +1,1435 @@
+{
+ "plan_sha256": "2ddc3f6de41b015f56437d7adc098b611aa63b5cdb890877850db2e5c8dd64ca",
+ "runner_sha256": "a254a225ec0f628f57bc4191ef941e31c8642bede9dcb0de104d114f03b29d5f",
+ "started": "2026-12-29T10:37:22+09:00",
+ "ended": "2026-12-29T10:37:30+09:00",
+ "rows": [
+  {
+   "pair": "Movies",
+   "key": "free",
+   "part": "fresh",
+   "residual queries": 9304,
+   "runs": 2000,
+   "partners found by any way": 3302,
+   "best way": "fields 0.4",
+   "ways": {
+    "learned": {
+     "candidates": 26120,
+     "partners": 1673,
+     "complete search": 22223,
+     "one cut": 15760.788,
+     "short": 0.038
+    },
+    "title 0.4": {
+     "candidates": 42026,
+     "partners": 1984,
+     "complete search": 21735,
+     "one cut": 8163.452,
+     "short": 0.036
+    },
+    "title 0.5": {
+     "candidates": 18792,
+     "partners": 1924,
+     "complete search": 9751,
+     "one cut": 4752.596,
+     "short": 0.03
+    },
+    "title 0.6": {
+     "candidates": 9416,
+     "partners": 1862,
+     "complete search": 5066,
+     "one cut": 3527.088,
+     "short": 0.034
+    },
+    "fields 0.4": {
+     "candidates": 83980,
+     "partners": 3204,
+     "complete search": 46127,
+     "one cut": 35000.176,
+     "short": 0.028
+    },
+    "fields 0.5": {
+     "candidates": 34150,
+     "partners": 2750,
+     "complete search": 19051,
+     "one cut": 15686.056,
+     "short": 0.03
+    },
+    "fields 0.6": {
+     "candidates": 15319,
+     "partners": 2314,
+     "complete search": 8888,
+     "one cut": 7107.612,
+     "short": 0.036
+    }
+   },
+   "chosen": {
+    "fields 0.4": 1870,
+    "fields 0.5": 128,
+    "fields 0.6": 2
+   },
+   "pilot": {
+    "queries": 84.523,
+    "questions": 507.983,
+    "questions, 95th percentile": 766.0
+   },
+   "chosen way against best": {
+    "mean": 0.9906535580524366,
+    "below .9": 0.065
+   },
+   "short": 0.0355,
+   "questions": {
+    "one cut": 33228.756,
+    "complete search": 43950.758,
+    "pilot and one cut": 33736.739,
+    "pilot and complete search": 44458.741
+   },
+   "returned against best way": 0.9720040574282129,
+   "notices": {
+    "partners in 200 queries": 70.98022355975924,
+    "200 queries": 1.0,
+    "30 partners": 1.0
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "part": "fresh",
+   "residual queries": 30204,
+   "runs": 2000,
+   "partners found by any way": 717,
+   "best way": "fields 0.4",
+   "ways": {
+    "learned": {
+     "candidates": 28347,
+     "partners": 702,
+     "complete search": 28165,
+     "one cut": 5448.658,
+     "short": 0.012
+    },
+    "title 0.4": {
+     "candidates": 31629,
+     "partners": 716,
+     "complete search": 29104,
+     "one cut": 7509.518,
+     "short": 0.026
+    },
+    "title 0.5": {
+     "candidates": 8200,
+     "partners": 708,
+     "complete search": 7567,
+     "one cut": 3421.536,
+     "short": 0.026
+    },
+    "title 0.6": {
+     "candidates": 3294,
+     "partners": 675,
+     "complete search": 3071,
+     "one cut": 1965.45,
+     "short": 0.018
+    },
+    "fields 0.4": {
+     "candidates": 70088,
+     "partners": 717,
+     "complete search": 62188,
+     "one cut": 33180.658,
+     "short": 0.016
+    },
+    "fields 0.5": {
+     "candidates": 26842,
+     "partners": 711,
+     "complete search": 23469,
+     "one cut": 15335.678,
+     "short": 0.01
+    },
+    "fields 0.6": {
+     "candidates": 12534,
+     "partners": 696,
+     "complete search": 11085,
+     "one cut": 8313.54,
+     "short": 0.026
+    }
+   },
+   "chosen": {
+    "title 0.6": 980,
+    "title 0.5": 937,
+    "fields 0.5": 27,
+    "learned": 26,
+    "fields 0.6": 20,
+    "title 0.4": 10
+   },
+   "pilot": {
+    "queries": 1254.6665,
+    "questions": 3461.637,
+    "questions, 95th percentile": 4759.05
+   },
+   "chosen way against best": {
+    "mean": 0.9647315202231541,
+    "below .9": 0.0
+   },
+   "short": 0.0235,
+   "questions": {
+    "one cut": 2867.926,
+    "complete search": 5736.208,
+    "pilot and one cut": 6329.563,
+    "pilot and complete search": 9197.845
+   },
+   "returned against best way": 0.9502343096234305,
+   "notices": {
+    "partners in 200 queries": 4.747715534366309,
+    "200 queries": 0.0379,
+    "30 partners": 1.0
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "part": "fresh",
+   "residual queries": 31137,
+   "runs": 2000,
+   "partners found by any way": 1676,
+   "best way": "fields 0.4",
+   "ways": {
+    "learned": {
+     "candidates": 29249,
+     "partners": 1649,
+     "complete search": 28870,
+     "one cut": 4229.158,
+     "short": 0.032
+    },
+    "title 0.4": {
+     "candidates": 37031,
+     "partners": 1675,
+     "complete search": 30289,
+     "one cut": 5820.792,
+     "short": 0.034
+    },
+    "title 0.5": {
+     "candidates": 10300,
+     "partners": 1665,
+     "complete search": 8621,
+     "one cut": 3891.944,
+     "short": 0.018
+    },
+    "title 0.6": {
+     "candidates": 4544,
+     "partners": 1619,
+     "complete search": 4058,
+     "one cut": 2791.746,
+     "short": 0.016
+    },
+    "fields 0.4": {
+     "candidates": 82059,
+     "partners": 1676,
+     "complete search": 62882,
+     "one cut": 21647.886,
+     "short": 0.036
+    },
+    "fields 0.5": {
+     "candidates": 32244,
+     "partners": 1669,
+     "complete search": 23949,
+     "one cut": 12771.022,
+     "short": 0.036
+    },
+    "fields 0.6": {
+     "candidates": 15614,
+     "partners": 1653,
+     "complete search": 11929,
+     "one cut": 7962.45,
+     "short": 0.03
+    }
+   },
+   "chosen": {
+    "title 0.6": 1436,
+    "title 0.5": 538,
+    "learned": 12,
+    "fields 0.6": 10,
+    "title 0.4": 4
+   },
+   "pilot": {
+    "queries": 554.8665,
+    "questions": 1489.4435,
+    "questions, 95th percentile": 2087.05
+   },
+   "chosen way against best": {
+    "mean": 0.9736491646777995,
+    "below .9": 0.0
+   },
+   "short": 0.0275,
+   "questions": {
+    "one cut": 3047.9255,
+    "complete search": 5427.395,
+    "pilot and one cut": 4537.369,
+    "pilot and complete search": 6916.838500000001
+   },
+   "returned against best way": 0.9560820405727909,
+   "notices": {
+    "partners in 200 queries": 10.765327423965058,
+    "200 queries": 0.41165,
+    "30 partners": 1.0
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "rare",
+   "part": "fresh",
+   "residual queries": 29874,
+   "runs": 2000,
+   "partners found by any way": 351,
+   "best way": "title 0.4",
+   "ways": {
+    "learned": {
+     "candidates": 26321,
+     "partners": 336,
+     "complete search": 26130,
+     "one cut": 9222.258,
+     "short": 0.014
+    },
+    "title 0.4": {
+     "candidates": 29078,
+     "partners": 351,
+     "complete search": 26680,
+     "one cut": 11744.532,
+     "short": 0.004
+    },
+    "title 0.5": {
+     "candidates": 6965,
+     "partners": 348,
+     "complete search": 6287,
+     "one cut": 3972.11,
+     "short": 0.014
+    },
+    "title 0.6": {
+     "candidates": 2413,
+     "partners": 336,
+     "complete search": 2195,
+     "one cut": 1585.864,
+     "short": 0.014
+    },
+    "fields 0.4": {
+     "candidates": 62046,
+     "partners": 351,
+     "complete search": 56102,
+     "one cut": 30820.73,
+     "short": 0.01
+    },
+    "fields 0.5": {
+     "candidates": 22575,
+     "partners": 349,
+     "complete search": 19947,
+     "one cut": 14063.196,
+     "short": 0.01
+    },
+    "fields 0.6": {
+     "candidates": 10034,
+     "partners": 343,
+     "complete search": 8771,
+     "one cut": 6991.512,
+     "short": 0.004
+    }
+   },
+   "chosen": {
+    "title 0.6": 1266,
+    "title 0.5": 698,
+    "title 0.4": 14,
+    "fields 0.6": 14,
+    "fields 0.5": 8
+   },
+   "pilot": {
+    "queries": 2562.025,
+    "questions": 6591.78,
+    "questions, 95th percentile": 8843.05
+   },
+   "chosen way against best": {
+    "mean": 0.9697834757834518,
+    "below .9": 0.0
+   },
+   "short": 0.01,
+   "questions": {
+    "one cut": 2387.5295,
+    "complete search": 3572.942,
+    "pilot and one cut": 8979.3095,
+    "pilot and complete search": 10164.722
+   },
+   "returned against best way": 0.9592962962962929,
+   "notices": {
+    "partners in 200 queries": 2.349869451697128,
+    "200 queries": 0.00175,
+    "30 partners": 1.0
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "name",
+   "part": "fresh",
+   "residual queries": 1561,
+   "runs": 2000,
+   "partners found by any way": 622,
+   "best way": "learned",
+   "ways": {
+    "learned": {
+     "candidates": 27521,
+     "partners": 618,
+     "complete search": 24859,
+     "one cut": 7268.62,
+     "short": 0.024
+    },
+    "title 0.4": {
+     "candidates": 3911,
+     "partners": 587,
+     "complete search": 2317,
+     "one cut": 1690.78,
+     "short": 0.014
+    },
+    "title 0.5": {
+     "candidates": 2213,
+     "partners": 541,
+     "complete search": 1493,
+     "one cut": 1255.064,
+     "short": 0.018
+    },
+    "title 0.6": {
+     "candidates": 1283,
+     "partners": 435,
+     "complete search": 943,
+     "one cut": 868.524,
+     "short": 0.016
+    }
+   },
+   "chosen": {
+    "title 0.4": 909,
+    "learned": 896,
+    "title 0.5": 193,
+    "title 0.6": 2
+   },
+   "pilot": {
+    "queries": 75.1155,
+    "questions": 1211.7615,
+    "questions, 95th percentile": 1794.05
+   },
+   "chosen way against best": {
+    "mean": 0.9648818770226477,
+    "below .9": 0.0975
+   },
+   "short": 0.019,
+   "questions": {
+    "one cut": 3959.748,
+    "complete search": 11735.9565,
+    "pilot and one cut": 5171.5095,
+    "pilot and complete search": 12947.718
+   },
+   "returned against best way": 0.9507508090614917,
+   "notices": {
+    "partners in 200 queries": 79.69250480461243,
+    "200 queries": 1.0,
+    "30 partners": 1.0
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "rare",
+   "part": "fresh",
+   "residual queries": 1182,
+   "runs": 2000,
+   "partners found by any way": 236,
+   "best way": "learned",
+   "ways": {
+    "learned": {
+     "candidates": 24695,
+     "partners": 229,
+     "complete search": 23210,
+     "one cut": 12342.816,
+     "short": 0.0
+    },
+    "title 0.4": {
+     "candidates": 2785,
+     "partners": 226,
+     "complete search": 1621,
+     "one cut": 1342.718,
+     "short": 0.002
+    },
+    "title 0.5": {
+     "candidates": 1460,
+     "partners": 205,
+     "complete search": 931,
+     "one cut": 823.156,
+     "short": 0.002
+    },
+    "title 0.6": {
+     "candidates": 757,
+     "partners": 166,
+     "complete search": 523,
+     "one cut": 501.88,
+     "short": 0.002
+    }
+   },
+   "chosen": {
+    "title 0.4": 1300,
+    "learned": 427,
+    "title 0.5": 271,
+    "title 0.6": 2
+   },
+   "pilot": {
+    "queries": 149.354,
+    "questions": 2954.5555,
+    "questions, 95th percentile": 4045.1
+   },
+   "chosen way against best": {
+    "mean": 0.9770087336244352,
+    "below .9": 0.1365
+   },
+   "short": 0.003,
+   "questions": {
+    "one cut": 3370.122,
+    "complete search": 5361.165,
+    "pilot and one cut": 6324.6775,
+    "pilot and complete search": 8315.7205
+   },
+   "returned against best way": 0.9728733624453993,
+   "notices": {
+    "partners in 200 queries": 39.93231810490694,
+    "200 queries": 0.9997,
+    "30 partners": 1.0
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "part": "fresh",
+   "residual queries": 142,
+   "runs": 2000,
+   "partners found by any way": 106,
+   "best way": "fields 0.4",
+   "ways": {
+    "learned": {
+     "candidates": 373,
+     "partners": 103,
+     "complete search": 297,
+     "one cut": 292.818,
+     "short": 0.0
+    },
+    "title 0.4": {
+     "candidates": 776,
+     "partners": 105,
+     "complete search": 377,
+     "one cut": 370.272,
+     "short": 0.0
+    },
+    "title 0.5": {
+     "candidates": 487,
+     "partners": 104,
+     "complete search": 306,
+     "one cut": 302.884,
+     "short": 0.0
+    },
+    "title 0.6": {
+     "candidates": 370,
+     "partners": 103,
+     "complete search": 268,
+     "one cut": 266.642,
+     "short": 0.0
+    },
+    "fields 0.4": {
+     "candidates": 1705,
+     "partners": 106,
+     "complete search": 616,
+     "one cut": 603.358,
+     "short": 0.0
+    },
+    "fields 0.5": {
+     "candidates": 1112,
+     "partners": 106,
+     "complete search": 520,
+     "one cut": 512.24,
+     "short": 0.0
+    },
+    "fields 0.6": {
+     "candidates": 819,
+     "partners": 106,
+     "complete search": 452,
+     "one cut": 447.428,
+     "short": 0.0
+    }
+   },
+   "chosen": {
+    "title 0.6": 1584,
+    "learned": 358,
+    "title 0.5": 34,
+    "title 0.4": 24
+   },
+   "pilot": {
+    "queries": 40.142,
+    "questions": 166.0765,
+    "questions, 95th percentile": 242.0
+   },
+   "chosen way against best": {
+    "mean": 0.9720849056604101,
+    "below .9": 0.0
+   },
+   "short": 0.0,
+   "questions": {
+    "one cut": 197.8155,
+    "complete search": 197.8155,
+    "pilot and one cut": 363.892,
+    "pilot and complete search": 363.892
+   },
+   "returned against best way": 0.977466981132115,
+   "notices": {
+    "partners in 200 queries": 106,
+    "200 queries": 1.0,
+    "30 partners": 1.0
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "name",
+   "part": "fresh",
+   "residual queries": 541,
+   "runs": 2000,
+   "partners found by any way": 538,
+   "best way": "learned",
+   "ways": {
+    "learned": {
+     "candidates": 135570,
+     "partners": 537,
+     "complete search": 1844,
+     "one cut": 931.238,
+     "short": 0.004
+    },
+    "title 0.4": {
+     "candidates": 1911,
+     "partners": 505,
+     "complete search": 592,
+     "one cut": 572.068,
+     "short": 0.018
+    },
+    "title 0.5": {
+     "candidates": 1169,
+     "partners": 461,
+     "complete search": 519,
+     "one cut": 504.582,
+     "short": 0.022
+    },
+    "title 0.6": {
+     "candidates": 647,
+     "partners": 370,
+     "complete search": 403,
+     "one cut": 395.978,
+     "short": 0.012
+    }
+   },
+   "chosen": {
+    "learned": 1096,
+    "title 0.4": 797,
+    "title 0.5": 107
+   },
+   "pilot": {
+    "queries": 30.1695,
+    "questions": 131.0945,
+    "questions, 95th percentile": 431.04999999999995
+   },
+   "chosen way against best": {
+    "mean": 0.968681564245804,
+    "below .9": 0.0535
+   },
+   "short": 0.0185,
+   "questions": {
+    "one cut": 728.398,
+    "complete search": 1200.8935,
+    "pilot and one cut": 859.4925000000001,
+    "pilot and complete search": 1331.9879999999998
+   },
+   "returned against best way": 0.9548631284916117,
+   "notices": {
+    "partners in 200 queries": 198.8909426987061,
+    "200 queries": 1.0,
+    "30 partners": 1.0
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "rare",
+   "part": "fresh",
+   "residual queries": 185,
+   "runs": 2000,
+   "partners found by any way": 182,
+   "best way": "learned",
+   "ways": {
+    "learned": {
+     "candidates": 44912,
+     "partners": 181,
+     "complete search": 1128,
+     "one cut": 760.546,
+     "short": 0.0
+    },
+    "title 0.4": {
+     "candidates": 781,
+     "partners": 159,
+     "complete search": 214,
+     "one cut": 209.852,
+     "short": 0.002
+    },
+    "title 0.5": {
+     "candidates": 457,
+     "partners": 142,
+     "complete search": 181,
+     "one cut": 178.73,
+     "short": 0.0
+    },
+    "title 0.6": {
+     "candidates": 210,
+     "partners": 100,
+     "complete search": 124,
+     "one cut": 124.0,
+     "short": 0.0
+    }
+   },
+   "chosen": {
+    "learned": 1783,
+    "title 0.4": 207,
+    "title 0.5": 10
+   },
+   "pilot": {
+    "queries": 30.4835,
+    "questions": 184.4215,
+    "questions, 95th percentile": 500.04999999999995
+   },
+   "chosen way against best": {
+    "mean": 0.986342541436463,
+    "below .9": 0.1085
+   },
+   "short": 0.0005,
+   "questions": {
+    "one cut": 653.9005,
+    "complete search": 863.848,
+    "pilot and one cut": 838.322,
+    "pilot and complete search": 1048.2694999999999
+   },
+   "returned against best way": 0.9820607734806558,
+   "notices": {
+    "partners in 200 queries": 182,
+    "200 queries": 1.0,
+    "30 partners": 1.0
+   }
+  },
+  {
+   "pair": "Movies",
+   "key": "free",
+   "part": "all",
+   "residual queries": 18608,
+   "runs": 2000,
+   "partners found by any way": 6664,
+   "best way": "fields 0.4",
+   "ways": {
+    "learned": {
+     "candidates": 54488,
+     "partners": 3395,
+     "complete search": 45726,
+     "one cut": 30313.152,
+     "short": 0.042
+    },
+    "title 0.4": {
+     "candidates": 86158,
+     "partners": 4012,
+     "complete search": 44278,
+     "one cut": 16713.06,
+     "short": 0.038
+    },
+    "title 0.5": {
+     "candidates": 38911,
+     "partners": 3893,
+     "complete search": 20128,
+     "one cut": 9467.448,
+     "short": 0.032
+    },
+    "title 0.6": {
+     "candidates": 19400,
+     "partners": 3766,
+     "complete search": 10390,
+     "one cut": 7117.48,
+     "short": 0.04
+    },
+    "fields 0.4": {
+     "candidates": 169859,
+     "partners": 6492,
+     "complete search": 92454,
+     "one cut": 66419.522,
+     "short": 0.018
+    },
+    "fields 0.5": {
+     "candidates": 69663,
+     "partners": 5549,
+     "complete search": 38094,
+     "one cut": 29401.758,
+     "short": 0.032
+    },
+    "fields 0.6": {
+     "candidates": 32388,
+     "partners": 4688,
+     "complete search": 18005,
+     "one cut": 14353.718,
+     "short": 0.03
+    }
+   },
+   "chosen": {
+    "fields 0.4": 1883,
+    "fields 0.5": 114,
+    "fields 0.6": 3
+   },
+   "pilot": {
+    "queries": 83.9355,
+    "questions": 508.3345,
+    "questions, 95th percentile": 787.0
+   },
+   "chosen way against best": {
+    "mean": 0.9913036044362304,
+    "below .9": 0.0585
+   },
+   "short": 0.026,
+   "questions": {
+    "one cut": 63109.561,
+    "complete search": 88839.7305,
+    "pilot and one cut": 63617.8955,
+    "pilot and complete search": 89348.065
+   },
+   "returned against best way": 0.9689044208256311,
+   "notices": {
+    "partners in 200 queries": 71.62510748065348,
+    "200 queries": 1.0,
+    "30 partners": 1.0
+   },
+   "residual partners, all": 13927
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "part": "all",
+   "residual queries": 60407,
+   "runs": 2000,
+   "partners found by any way": 1468,
+   "best way": "fields 0.4",
+   "ways": {
+    "learned": {
+     "candidates": 55446,
+     "partners": 1438,
+     "complete search": 55036,
+     "one cut": 7266.938,
+     "short": 0.032
+    },
+    "title 0.4": {
+     "candidates": 62501,
+     "partners": 1467,
+     "complete search": 57085,
+     "one cut": 12022.4,
+     "short": 0.024
+    },
+    "title 0.5": {
+     "candidates": 16209,
+     "partners": 1453,
+     "complete search": 14856,
+     "one cut": 6575.618,
+     "short": 0.026
+    },
+    "title 0.6": {
+     "candidates": 6442,
+     "partners": 1391,
+     "complete search": 5993,
+     "one cut": 3881.196,
+     "short": 0.038
+    },
+    "fields 0.4": {
+     "candidates": 138399,
+     "partners": 1468,
+     "complete search": 122248,
+     "one cut": 52802.26,
+     "short": 0.042
+    },
+    "fields 0.5": {
+     "candidates": 53143,
+     "partners": 1460,
+     "complete search": 46114,
+     "one cut": 28721.984,
+     "short": 0.03
+    },
+    "fields 0.6": {
+     "candidates": 24885,
+     "partners": 1434,
+     "complete search": 21761,
+     "one cut": 16315.006,
+     "short": 0.032
+    }
+   },
+   "chosen": {
+    "title 0.6": 1013,
+    "title 0.5": 905,
+    "fields 0.6": 35,
+    "learned": 21,
+    "fields 0.5": 19,
+    "title 0.4": 7
+   },
+   "pilot": {
+    "queries": 1238.073,
+    "questions": 3339.037,
+    "questions, 95th percentile": 4561.299999999999
+   },
+   "chosen way against best": {
+    "mean": 0.9681352179836213,
+    "below .9": 0.0
+   },
+   "short": 0.0265,
+   "questions": {
+    "one cut": 5503.6325,
+    "complete search": 11121.825,
+    "pilot and one cut": 8842.6695,
+    "pilot and complete search": 14460.862000000001
+   },
+   "returned against best way": 0.9510030653950952,
+   "notices": {
+    "partners in 200 queries": 4.86036386511497,
+    "200 queries": 0.04265,
+    "30 partners": 1.0
+   },
+   "residual partners, all": 1468
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "part": "all",
+   "residual queries": 62274,
+   "runs": 2000,
+   "partners found by any way": 3247,
+   "best way": "fields 0.4",
+   "ways": {
+    "learned": {
+     "candidates": 57699,
+     "partners": 3202,
+     "complete search": 56991,
+     "one cut": 6717.464,
+     "short": 0.036
+    },
+    "title 0.4": {
+     "candidates": 73003,
+     "partners": 3246,
+     "complete search": 59607,
+     "one cut": 10065.684,
+     "short": 0.038
+    },
+    "title 0.5": {
+     "candidates": 20216,
+     "partners": 3230,
+     "complete search": 16909,
+     "one cut": 7226.58,
+     "short": 0.04
+    },
+    "title 0.6": {
+     "candidates": 8862,
+     "partners": 3156,
+     "complete search": 7905,
+     "one cut": 5359.1,
+     "short": 0.03
+    },
+    "fields 0.4": {
+     "candidates": 162846,
+     "partners": 3247,
+     "complete search": 125378,
+     "one cut": 40314.558,
+     "short": 0.032
+    },
+    "fields 0.5": {
+     "candidates": 64852,
+     "partners": 3238,
+     "complete search": 48579,
+     "one cut": 24243.626,
+     "short": 0.052
+    },
+    "fields 0.6": {
+     "candidates": 31284,
+     "partners": 3211,
+     "complete search": 24012,
+     "one cut": 15791.622,
+     "short": 0.042
+    }
+   },
+   "chosen": {
+    "title 0.6": 1575,
+    "title 0.5": 404,
+    "fields 0.6": 12,
+    "learned": 3,
+    "fields 0.5": 3,
+    "title 0.4": 3
+   },
+   "pilot": {
+    "queries": 573.5965,
+    "questions": 1530.6965,
+    "questions, 95th percentile": 2133.0
+   },
+   "chosen way against best": {
+    "mean": 0.9767801047120632,
+    "below .9": 0.0
+   },
+   "short": 0.0305,
+   "questions": {
+    "one cut": 5754.072,
+    "complete search": 9940.039,
+    "pilot and one cut": 7284.7685,
+    "pilot and complete search": 11470.7355
+   },
+   "returned against best way": 0.9584658145980883,
+   "notices": {
+    "partners in 200 queries": 10.428108038667823,
+    "200 queries": 0.3757,
+    "30 partners": 1.0
+   },
+   "residual partners, all": 3247
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "rare",
+   "part": "all",
+   "residual queries": 59748,
+   "runs": 2000,
+   "partners found by any way": 721,
+   "best way": "title 0.4",
+   "ways": {
+    "learned": {
+     "candidates": 52201,
+     "partners": 696,
+     "complete search": 51833,
+     "one cut": 10524.526,
+     "short": 0.026
+    },
+    "title 0.4": {
+     "candidates": 58635,
+     "partners": 721,
+     "complete search": 53664,
+     "one cut": 16861.358,
+     "short": 0.022
+    },
+    "title 0.5": {
+     "candidates": 14250,
+     "partners": 714,
+     "complete search": 12846,
+     "one cut": 6798.462,
+     "short": 0.022
+    },
+    "title 0.6": {
+     "candidates": 4969,
+     "partners": 689,
+     "complete search": 4506,
+     "one cut": 2868.0,
+     "short": 0.018
+    },
+    "fields 0.4": {
+     "candidates": 125803,
+     "partners": 721,
+     "complete search": 113504,
+     "one cut": 53364.096,
+     "short": 0.02
+    },
+    "fields 0.5": {
+     "candidates": 46145,
+     "partners": 717,
+     "complete search": 40722,
+     "one cut": 24845.59,
+     "short": 0.02
+    },
+    "fields 0.6": {
+     "candidates": 20621,
+     "partners": 705,
+     "complete search": 18056,
+     "one cut": 12622.366,
+     "short": 0.02
+    }
+   },
+   "chosen": {
+    "title 0.6": 1162,
+    "title 0.5": 782,
+    "fields 0.6": 24,
+    "title 0.4": 17,
+    "fields 0.5": 15
+   },
+   "pilot": {
+    "queries": 2497.503,
+    "questions": 6418.604,
+    "questions, 95th percentile": 8619.35
+   },
+   "chosen way against best": {
+    "mean": 0.9701095700416119,
+    "below .9": 0.0
+   },
+   "short": 0.0275,
+   "questions": {
+    "one cut": 4546.09,
+    "complete search": 8257.22,
+    "pilot and one cut": 10964.694,
+    "pilot and complete search": 14675.824
+   },
+   "returned against best way": 0.9549902912621344,
+   "notices": {
+    "partners in 200 queries": 2.413469906942492,
+    "200 queries": 0.00275,
+    "30 partners": 1.0
+   },
+   "residual partners, all": 721
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "name",
+   "part": "all",
+   "residual queries": 3121,
+   "runs": 2000,
+   "partners found by any way": 1234,
+   "best way": "learned",
+   "ways": {
+    "learned": {
+     "candidates": 54788,
+     "partners": 1224,
+     "complete search": 49690,
+     "one cut": 10361.83,
+     "short": 0.014
+    },
+    "title 0.4": {
+     "candidates": 7957,
+     "partners": 1176,
+     "complete search": 4543,
+     "one cut": 3376.586,
+     "short": 0.032
+    },
+    "title 0.5": {
+     "candidates": 4462,
+     "partners": 1079,
+     "complete search": 2933,
+     "one cut": 2454.876,
+     "short": 0.022
+    },
+    "title 0.6": {
+     "candidates": 2614,
+     "partners": 891,
+     "complete search": 1891,
+     "one cut": 1696.976,
+     "short": 0.036
+    }
+   },
+   "chosen": {
+    "title 0.4": 1071,
+    "learned": 715,
+    "title 0.5": 212,
+    "title 0.6": 2
+   },
+   "pilot": {
+    "queries": 76.153,
+    "questions": 1228.5855,
+    "questions, 95th percentile": 1835.0
+   },
+   "chosen way against best": {
+    "mean": 0.9661707516339951,
+    "below .9": 0.107
+   },
+   "short": 0.029,
+   "questions": {
+    "one cut": 5562.2455,
+    "complete search": 20003.8945,
+    "pilot and one cut": 6790.831,
+    "pilot and complete search": 21232.48
+   },
+   "returned against best way": 0.9496719771241809,
+   "notices": {
+    "partners in 200 queries": 79.07721884011535,
+    "200 queries": 1.0,
+    "30 partners": 1.0
+   },
+   "residual partners, all": 1240
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "rare",
+   "part": "all",
+   "residual queries": 2364,
+   "runs": 2000,
+   "partners found by any way": 478,
+   "best way": "learned",
+   "ways": {
+    "learned": {
+     "candidates": 49618,
+     "partners": 470,
+     "complete search": 46641,
+     "one cut": 14935.68,
+     "short": 0.018
+    },
+    "title 0.4": {
+     "candidates": 5602,
+     "partners": 454,
+     "complete search": 3163,
+     "one cut": 2372.31,
+     "short": 0.014
+    },
+    "title 0.5": {
+     "candidates": 2885,
+     "partners": 406,
+     "complete search": 1792,
+     "one cut": 1465.128,
+     "short": 0.016
+    },
+    "title 0.6": {
+     "candidates": 1516,
+     "partners": 335,
+     "complete search": 1010,
+     "one cut": 923.342,
+     "short": 0.012
+    }
+   },
+   "chosen": {
+    "title 0.4": 1170,
+    "learned": 691,
+    "title 0.5": 139
+   },
+   "pilot": {
+    "queries": 148.2245,
+    "questions": 2954.525,
+    "questions, 95th percentile": 4040.4999999999995
+   },
+   "chosen way against best": {
+    "mean": 0.9706212765957316,
+    "below .9": 0.0695
+   },
+   "short": 0.0125,
+   "questions": {
+    "one cut": 6427.208,
+    "complete search": 16957.3995,
+    "pilot and one cut": 9381.733,
+    "pilot and complete search": 19911.9245
+   },
+   "returned against best way": 0.958273404255317,
+   "notices": {
+    "partners in 200 queries": 40.43993231810491,
+    "200 queries": 0.9998,
+    "30 partners": 0.99995
+   },
+   "residual partners, all": 483
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "part": "all",
+   "residual queries": 284,
+   "runs": 2000,
+   "partners found by any way": 214,
+   "best way": "fields 0.4",
+   "ways": {
+    "learned": {
+     "candidates": 706,
+     "partners": 209,
+     "complete search": 565,
+     "one cut": 455.8,
+     "short": 0.004
+    },
+    "title 0.4": {
+     "candidates": 1636,
+     "partners": 213,
+     "complete search": 749,
+     "one cut": 601.776,
+     "short": 0.004
+    },
+    "title 0.5": {
+     "candidates": 969,
+     "partners": 210,
+     "complete search": 593,
+     "one cut": 518.018,
+     "short": 0.002
+    },
+    "title 0.6": {
+     "candidates": 705,
+     "partners": 206,
+     "complete search": 511,
+     "one cut": 448.754,
+     "short": 0.002
+    },
+    "fields 0.4": {
+     "candidates": 3315,
+     "partners": 214,
+     "complete search": 1173,
+     "one cut": 908.028,
+     "short": 0.0
+    },
+    "fields 0.5": {
+     "candidates": 2152,
+     "partners": 214,
+     "complete search": 963,
+     "one cut": 799.006,
+     "short": 0.008
+    },
+    "fields 0.6": {
+     "candidates": 1495,
+     "partners": 214,
+     "complete search": 810,
+     "one cut": 714.638,
+     "short": 0.006
+    }
+   },
+   "chosen": {
+    "title 0.6": 1433,
+    "learned": 453,
+    "title 0.5": 90,
+    "fields 0.6": 24
+   },
+   "pilot": {
+    "queries": 39.739,
+    "questions": 158.8205,
+    "questions, 95th percentile": 241.0
+   },
+   "chosen way against best": {
+    "mean": 0.9670817757009423,
+    "below .9": 0.0
+   },
+   "short": 0.004,
+   "questions": {
+    "one cut": 400.6775,
+    "complete search": 456.3115,
+    "pilot and one cut": 559.498,
+    "pilot and complete search": 615.1320000000001
+   },
+   "returned against best way": 0.9626752336448628,
+   "notices": {
+    "partners in 200 queries": 150.70422535211267,
+    "200 queries": 1.0,
+    "30 partners": 1.0
+   },
+   "residual partners, all": 214
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "name",
+   "part": "all",
+   "residual queries": 1082,
+   "runs": 2000,
+   "partners found by any way": 1076,
+   "best way": "learned",
+   "ways": {
+    "learned": {
+     "candidates": 273037,
+     "partners": 1075,
+     "complete search": 3245,
+     "one cut": 1526.12,
+     "short": 0.032
+    },
+    "title 0.4": {
+     "candidates": 3769,
+     "partners": 1016,
+     "complete search": 1179,
+     "one cut": 1133.306,
+     "short": 0.026
+    },
+    "title 0.5": {
+     "candidates": 2250,
+     "partners": 927,
+     "complete search": 1045,
+     "one cut": 1008.888,
+     "short": 0.026
+    },
+    "title 0.6": {
+     "candidates": 1239,
+     "partners": 754,
+     "complete search": 828,
+     "one cut": 807.826,
+     "short": 0.018
+    }
+   },
+   "chosen": {
+    "learned": 966,
+    "title 0.4": 883,
+    "title 0.5": 151
+   },
+   "pilot": {
+    "queries": 30.164,
+    "questions": 112.31,
+    "questions, 95th percentile": 414.0999999999999
+   },
+   "chosen way against best": {
+    "mean": 0.9653744186046408,
+    "below .9": 0.0755
+   },
+   "short": 0.023,
+   "questions": {
+    "one cut": 1270.583,
+    "complete search": 2107.4465,
+    "pilot and one cut": 1382.893,
+    "pilot and complete search": 2219.7565
+   },
+   "returned against best way": 0.9491860465116256,
+   "notices": {
+    "partners in 200 queries": 198.8909426987061,
+    "200 queries": 1.0,
+    "30 partners": 1.0
+   },
+   "residual partners, all": 1082
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "rare",
+   "part": "all",
+   "residual queries": 370,
+   "runs": 2000,
+   "partners found by any way": 364,
+   "best way": "learned",
+   "ways": {
+    "learned": {
+     "candidates": 92560,
+     "partners": 363,
+     "complete search": 2458,
+     "one cut": 1138.654,
+     "short": 0.008
+    },
+    "title 0.4": {
+     "candidates": 1625,
+     "partners": 316,
+     "complete search": 426,
+     "one cut": 410.758,
+     "short": 0.012
+    },
+    "title 0.5": {
+     "candidates": 907,
+     "partners": 280,
+     "complete search": 353,
+     "one cut": 343.596,
+     "short": 0.002
+    },
+    "title 0.6": {
+     "candidates": 413,
+     "partners": 190,
+     "complete search": 236,
+     "one cut": 232.44,
+     "short": 0.002
+    }
+   },
+   "chosen": {
+    "learned": 1850,
+    "title 0.4": 146,
+    "title 0.5": 4
+   },
+   "pilot": {
+    "queries": 30.4795,
+    "questions": 272.463,
+    "questions, 95th percentile": 740.05
+   },
+   "chosen way against best": {
+    "mean": 0.9900909090909065,
+    "below .9": 0.075
+   },
+   "short": 0.0115,
+   "questions": {
+    "one cut": 1051.491,
+    "complete search": 2121.004,
+    "pilot and one cut": 1323.954,
+    "pilot and complete search": 2393.467
+   },
+   "returned against best way": 0.9780826446281031,
+   "notices": {
+    "partners in 200 queries": 196.75675675675674,
+    "200 queries": 1.0,
+    "30 partners": 1.0
+   },
+   "residual partners, all": 370
+  }
+ ]
+}

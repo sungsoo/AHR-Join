@@ -82,3 +82,21 @@ In English in `code/experiments/z_confirm/plan.toml`. Locked after exploration o
 
 ## Plan 16, `q_confirm`, one cut through a fixed order (the same pairs, seed 1901)
 In English in `code/experiments/q_confirm/plan.toml`. Locked after exploration on one half of DBLP-Scholar. H1 is not supported: 6 of 100 runs fell short in one case; `more_q_confirm.py` repeats all cases with 2,000 other samples (seed 1902), after the verdicts.
+
+## Plan 17, `h_confirm`, free keys and a large residual (DBLP-Scholar, all queries and the second half, seed 2001)
+In English in `code/experiments/h_confirm/plan.toml`. Locked after exploration on the first half of the queries. A first lock was replaced two minutes later, before any result, because it stated two numbers of the exploration wrongly. H6 is not supported: free keys do not lower the total number of questions.
+
+## Plan 18, `l_confirm`, two language models as the verifier and as the order (three cases, seed 2101)
+In English in `code/experiments/l_confirm/plan.toml`. Locked after a few hundred questions on the first half of DBLP-Scholar. H5 is not supported: with the order of Qwen and an overall target SUPG fell short in 1.5% of the runs on DBLP-Scholar, where it asked nearly as many questions as a scan, and in 47.5% on DBLP-ACM; the other six combinations fell short in more than half of the runs.
+
+## Plan 19, `o_confirm`, one score selects the candidates, another orders them (nine cases, seed 2301)
+In English in `code/experiments/o_confirm/plan.toml`. Locked after exploration on the first half of the DBLP-Scholar queries. H7 is not supported: aimed at the residual, BARGAIN-A fell short in at most 2% of the runs in each of the seven other tasks.
+
+## Plan 20, `m_confirm`, everything frozen, a new domain (movies of IMDb and DBpedia, seed 2401)
+In English in `code/experiments/m_confirm/plan.toml`. Locked before the reference links of this pair were read; the plan lists what was seen before. H5 is not supported: with one score for both jobs one cut asked 42% to 55% of the questions of a scan, and the plan had allowed at most 50%.
+
+## Plan 21, `f_confirm`, what the floor hides, and a comparison field by field (movies and the eight other tasks, seeds 2601 and 2602)
+In English in `code/experiments/f_confirm/plan.toml`. Locked after exploration on one half of the residual queries of plan 20 and before the similarity by field met the reference links of the other half or of any other pair. H6 is not supported: on DBLP-ACM behind the first key the pilot showed an advantage of the similarity by field in 16.7% of the repeats, and the plan had allowed at most 5%.
+
+## Plan 22, `e_confirm`, the whole procedure: count, pilot, choice, one cut (nine tasks, seed 2701)
+In English in `code/experiments/e_confirm/plan.toml`. Locked after exploration on one half of the residual queries of every task and before the procedure ran on the other halves or on all queries. The numbers of partners above every floor were known when the list of ways was written. All four hypotheses are supported.

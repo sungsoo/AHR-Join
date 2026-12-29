@@ -12,9 +12,9 @@ WORD = ("none", "one", "two", "three", "four", "five", "six", "seven", "eight", 
 
 def hypotheses(R, load, dec, pct):
     J = load(R, J_); s = J["verdicts"]; rise = [b - a for a, b in J["H2"].values()]; f = {k: sum(z.values()) for k, z in J["H3"].items()}; h4 = list(J["H4"].values())
-    text = {"H1": ("The formula of Proposition 2(b) and the simulation differ by at most .04 in the share of runs in which the user receives less than the target", f"largest difference {dec(J['H1']['largest_difference'])} ({J['H1']['comparisons']} comparisons)"),
+    text = {"H1": ("The formula for a list of limits (Eq.~\\eqref{eq:risk}) and the simulation differ by at most .04 in the share of runs in which the user receives less than the target", f"largest difference {dec(J['H1']['largest_difference'])} ({J['H1']['comparisons']} comparisons)"),
             "H2": ("SUPG (public code) with an overall target falls short on the residual at least 20 points more often with the further key than with the first, in at least 6 of 10 combinations", f"{sum(x >= .20 for x in rise)} of {len(rise)}"),
-            "H3": ("On Amazon--Google with the further key, overall targets of .98 and .99 and a threefold sample each fail for at least 4 of 5 scores (more than 5\% short runs, or more than 20\% refusals, or more calls than \sys)", f".98: {f['overall0.98']}, .99: {f['overall0.99']}, threefold sample: {f['overall0.95, sample x3']}"),
+            "H3": (r"On Amazon--Google with the further key, overall targets of .98 and .99 and a threefold sample each fail for at least 4 of 5 scores (more than 5\% short runs, or more than 20\% refusals, or more calls than \sys)", f".98: {f['overall0.98']}, .99: {f['overall0.99']}, threefold sample: {f['overall0.95, sample x3']}"),
             "H4": ("There SUPG on the residual (public code) needs more calls than \\sys for at least 4 of 5 scores", f"{sum(x > 1 for x in h4)} of 5 (ratios {dec(min(h4), 2)} to {dec(max(h4), 2)})"),
             "H5": ("\\sys delivers less than .95 of the residual partners in at most 5\\% of the runs in every combination", f"at most {pct.up(J['H5']['worst'], 1)} ({J['H5']['cases']} combinations)")}
     return [f"14 & {h} & {t} & {x} & {'supported' if s[h] else 'not supported'}" + r" \\" for h, (t, x) in ((h, z) for h, z in text.items())], sum(v != "supported" for v in s.values()), len(text)
@@ -89,26 +89,26 @@ def add_all(R, o, T, load, dec, pct, intc):
 
 
 def figure(o, out, plt, BL, OR, GR):
-    fig, ax = plt.subplots(1, 2, figsize=(7.2, 3.7), gridspec_kw={"width_ratios": (1.1, 1), "wspace": .62}); a = ax[0]; p = np.linspace(0, 1, 50); col = {"Amazon-Google": "#2f7d5b", "DBLP-ACM": "#7a4fa0", "DBLP-Scholar": BL}
+    from matplotlib.lines import Line2D
+    fig, ax = plt.subplots(1, 2, figsize=(7.2, 3.6), gridspec_kw={"width_ratios": (1.1, 1), "wspace": .62}); a = ax[0]; p = np.linspace(0, 1, 50); col = {"Amazon-Google": "#2f7d5b", "DBLP-ACM": "#7a4fa0", "DBLP-Scholar": BL}; soft = {"DBLP-Scholar": "#a9c4de"}; mark = {"Amazon-Google": "s", "DBLP-ACM": "^", "DBLP-Scholar": "o"}
+    free = {n: x for n, *x in getattr(o, "free", ())}; three = lambda z: [(z[3], "white"), (free.get(z[2]) if z[0] == "DBLP-Scholar" else None, soft.get(z[0])), (z[4], col[z[0]])]                       # first key, free keys (DBLP--Scholar), further key: (share, overall recall, short, short with one cut)
     a.fill_between(p, .95, .95 + .05 * p, color="#f6dcc6", lw=0, zorder=0); a.plot(p, .95 + .05 * p, color=OR, lw=1.3); a.axhline(.95, color=GR, lw=.9, ls="--")
-    for c, C in col.items():
-        for k, face in ((3, "white"), (4, C)):
-            v = sorted((z[k] for z in o.keyed if z[0] == c and z[k]), key=lambda q: q[1])
-            if v:
-                a.scatter([q[0] for q in v], [q[1] for q in v], s=26, facecolor=face, edgecolor=C, linewidth=1, zorder=3)
+    for z in o.keyed:
+        for q, face in three(z):
+            if q:
+                a.scatter([q[0]], [q[1]], s=26, marker=mark[z[0]], facecolor=face, edgecolor=col[z[0]], linewidth=1, zorder=3)
     a.text(.985, .9565, "window: target met,\nhard records fall short", fontsize=8.6, color="#9a4f12", ha="right", va="center", style="italic"); a.text(.02, .9475, "overall target", fontsize=8.6, color=GR, va="top")
     a.set_xlim(-.02, 1.02); a.set_ylim(.942, 1.002); a.set_xlabel("Share $\\pi$ of matchable records resolved by keys", fontsize=9.2); a.set_ylabel("Overall recall of SUPG", fontsize=9.2)
     b = ax[1]; v = [z for z in o.keyed]; n = len(v); y = np.arange(n)[::-1].astype(float); y += np.array([.8 * (2 - next(i for i, c in enumerate(col) if c == z[0])) for z in v])
     for yy, z in zip(y, v):
-        C = col[z[0]]
-        if z[3] and z[4]:
-            b.annotate("", (100 * z[4][2], yy), (100 * z[3][2], yy), arrowprops={"arrowstyle": "-", "color": "#c9c9c9", "lw": 1.3}, zorder=1)
-        for q, face in ((z[3], "white"), (z[4], C)):
-            if q:
-                b.scatter([100 * q[2]], [yy], s=24, facecolor=face, edgecolor=C, linewidth=1, zorder=3); b.scatter([100 * q[3]], [yy], s=17, marker="D", color="#111111", linewidth=0, zorder=4)
+        t = [(q, face) for q, face in three(z) if q]
+        if len(t) > 1:
+            b.plot([100 * min(q[2] for q, _ in t), 100 * max(q[2] for q, _ in t)], [yy, yy], color="#c9c9c9", lw=1.3, zorder=1)
+        for q, face in t:
+            b.scatter([100 * q[2]], [yy], s=24, marker=mark[z[0]], facecolor=face, edgecolor=col[z[0]], linewidth=1, zorder=3); b.scatter([100 * q[3]], [yy], s=17, marker="D", color="#111111", linewidth=0, zorder=4)
     b.set_yticks(y, [z[2] for z in v], fontsize=8.6); b.tick_params(axis="y", length=0); b.set_xlim(-4, 104); b.set_ylim(-.7, y.max() + .7); b.set_axisbelow(True); b.grid(axis="x", color="#ececec", lw=.6); b.set_xlabel("Runs below .95 of the hard records (%)", fontsize=9.2)
     for c, C in col.items():
         m = [yy for yy, z in zip(y, v) if z[0] == c]; b.text(-46, np.mean(m), next(z[1] for z in v if z[0] == c), rotation=90, fontsize=8.8, color=C, ha="center", va="center")
-    from matplotlib.lines import Line2D
-    h = [Line2D([], [], marker="o", ls="", mfc="white", mec="#444444", ms=5, label="first key"), Line2D([], [], marker="o", ls="", mfc="#444444", mec="#444444", ms=5, label="further key"), Line2D([], [], marker="D", ls="", color="#111111", ms=4, label="AHR-Join, one cut (both keys)")]
-    fig.legend(handles=h, frameon=False, fontsize=8.8, loc="upper center", ncols=3, handletextpad=.2, columnspacing=1.2); fig.subplots_adjust(left=.085, right=.99, top=.91, bottom=.145); fig.savefig(out / "window.pdf", metadata={"CreationDate": None}); plt.close(fig)
+    h = [Line2D([], [], marker="o", ls="", mfc=face, mec="#444444", ms=5, label=t) for face, t in (("white", "first key"), ("#cfcfcf", "free keys"), ("#444444", "further key"))] + [Line2D([], [], marker="D", ls="", color="#111111", ms=4, label="AHR-Join, one cut (all keys)")]
+    p = [Line2D([], [], marker=mark[c], ls="", mfc=col[c], mec=col[c], ms=5, label=c.replace("-", "\N{EN DASH}")) for c in col]
+    fig.add_artist(fig.legend(handles=p, frameon=False, fontsize=8.8, loc="upper center", ncols=3, handletextpad=.2, columnspacing=1.6)); fig.legend(handles=h, frameon=False, fontsize=8.8, loc="upper center", bbox_to_anchor=(.5, .955), ncols=4, handletextpad=.2, columnspacing=1.2); fig.subplots_adjust(left=.085, right=.99, top=.865, bottom=.14); fig.savefig(out / "window.pdf", metadata={"CreationDate": None}); plt.close(fig)

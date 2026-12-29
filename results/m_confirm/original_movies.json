@@ -1,0 +1,94 @@
+{
+ "seed": 2402,
+ "limit_seconds": 60,
+ "commit": "3502b1a4ffa33ae5e5e99edecada8a127f222a58",
+ "rows": [
+  {
+   "case": "movies",
+   "partners": 3395,
+   "pairs": 54488,
+   "budget": 1348,
+   "runs": 200,
+   "overall": {
+    "same draws": {
+     "equal": 197,
+     "equal with the variance of the public code": 200,
+     "every pair": 0,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.85,
+     "recall": 0.9108365243004419,
+     "p05": 0.8365095729013255,
+     "calls": 24314.535,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.81,
+     "recall": 0.912458026509573,
+     "p05": 0.8350515463917526,
+     "calls": 24658.705,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.865,
+     "recall": 0.9022945508100148,
+     "p05": 0.8160677466863033,
+     "calls": 23714.6
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.795,
+     "recall": 0.9162812960235641,
+     "p05": 0.8467304860088365,
+     "calls": 24901.645
+    }
+   },
+   "residual": {
+    "same draws": {
+     "equal": 200,
+     "equal with the variance of the public code": 200,
+     "every pair": 47,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9894226804123712,
+     "p05": 0.9612665684830634,
+     "calls": 39679.24,
+     "did not end": 0,
+     "every pair": 44
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9991222385861562,
+     "p05": 0.9933726067746687,
+     "calls": 45229.895,
+     "did not end": 0,
+     "every pair": 182
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9899381443298969,
+     "p05": 0.9657879234167894,
+     "calls": 39665.995
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9991148748159057,
+     "p05": 0.9908541973490428,
+     "calls": 45207.23
+    }
+   }
+  }
+ ]
+}

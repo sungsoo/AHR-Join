@@ -11,7 +11,7 @@ WORD = {3: "three", 6: "six", 16: "sixteen", 18: "eighteen"}
 
 def hypotheses(R, load, effect, dec, pct):
     J = load(R, J_); e, s = J["estimates"], J["verdicts"]; h5 = e["H5"]; ex = lambda c: f"{pct(e['H4'][c]['rate'], 1)} (limit {pct(e['H4'][c]['limit'], 1)})"
-    text = {"H1": ("The formula of Proposition 2 and the simulation differ by at most .04 at the targets .90 and .97, for both policies", f"largest difference {dec(e['H1']['largest_difference'])} ({e['H1']['comparisons']} comparisons)"),
+    text = {"H1": ("The formula for a list of limits (Section~\\ref{sec:s8}) and the simulation differ by at most .04 at the targets .90 and .97, for both policies", f"largest difference {dec(e['H1']['largest_difference'])} ({e['H1']['comparisons']} comparisons)"),
             "H2": ("After a further key the window is open in at least 5 more of 20 combinations of pair and score, at .90 and at .97", "; ".join(f"{dec(float(g), 2)}: {e['H2'][g]['name']} to {e['H2'][g]['rare']}" for g in ("0.9", "0.97"))),
             "H3": ("Where the window is closed, the overall-target policy falls short in at most 5\\% of the samples", f"at most {pct.up(e['H3']['largest_rate'], 1)} ({e['H3']['cases']} cases, upper limits at most {pct.up(e['H3']['largest_limit'], 1)})"),
             "H4": ("SUPG (formulas, rank as proxy) with an overall target delivers less than .95 of the residual partners in at least 20\\% of the runs on DBLP--ACM and on Amazon--Google, further key", f"{ex('DBLP-ACM')}; {ex('Amazon-Google')}"),

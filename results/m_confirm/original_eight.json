@@ -1,0 +1,703 @@
+{
+ "seed": 2402,
+ "limit_seconds": 60,
+ "commit": "3502b1a4ffa33ae5e5e99edecada8a127f222a58",
+ "rows": [
+  {
+   "case": "scholar_free",
+   "partners": 1438,
+   "pairs": 55446,
+   "budget": 3792,
+   "runs": 200,
+   "overall": {
+    "same draws": {
+     "equal": 191,
+     "equal with the variance of the public code": 200,
+     "every pair": 0,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.88,
+     "recall": 0.9060883171070933,
+     "p05": 0.8308762169680111,
+     "calls": 5513.745,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8977051460361614,
+     "p05": 0.8684979137691238,
+     "calls": 3205.88,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.93,
+     "recall": 0.9033101529902643,
+     "p05": 0.8448887343532684,
+     "calls": 5488.53
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.899057719054242,
+     "p05": 0.869923504867872,
+     "calls": 3225.655
+    }
+   },
+   "residual": {
+    "same draws": {
+     "equal": 200,
+     "equal with the variance of the public code": 200,
+     "every pair": 1,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.03,
+     "recall": 0.9873365785813629,
+     "p05": 0.9575452016689847,
+     "calls": 8623.32,
+     "did not end": 0,
+     "every pair": 1
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9772739916550764,
+     "p05": 0.9680111265646731,
+     "calls": 3952.025,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9871870653685675,
+     "p05": 0.9568497913769123,
+     "calls": 9570.8
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9771522948539638,
+     "p05": 0.9666203059805285,
+     "calls": 4036.84
+    }
+   }
+  },
+  {
+   "case": "google_first",
+   "partners": 1224,
+   "pairs": 54788,
+   "budget": 4000,
+   "runs": 200,
+   "overall": {
+    "same draws": {
+     "equal": 200,
+     "equal with the variance of the public code": 200,
+     "every pair": 13,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9893545751633986,
+     "p05": 0.9655637254901961,
+     "calls": 15197.92,
+     "did not end": 0,
+     "every pair": 11
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.03,
+     "recall": 0.9683088235294117,
+     "p05": 0.9542075163398693,
+     "calls": 5971.045,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9884354575163399,
+     "p05": 0.9664624183006536,
+     "calls": 14607.49
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.04,
+     "recall": 0.9671241830065358,
+     "p05": 0.9501633986928104,
+     "calls": 5938.005
+    }
+   },
+   "residual": {
+    "same draws": {
+     "equal": 200,
+     "equal with the variance of the public code": 200,
+     "every pair": 22,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9909844771241829,
+     "p05": 0.970547385620915,
+     "calls": 17138.395,
+     "did not end": 0,
+     "every pair": 21
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9684150326797385,
+     "p05": 0.9558823529411765,
+     "calls": 6018.69,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9890277777777777,
+     "p05": 0.9640114379084967,
+     "calls": 16379.54
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9695547385620914,
+     "p05": 0.9542075163398693,
+     "calls": 6041.77
+    }
+   }
+  },
+  {
+   "case": "google_further",
+   "partners": 470,
+   "pairs": 49618,
+   "budget": 10624,
+   "runs": 200,
+   "overall": {
+    "same draws": {
+     "equal": 196,
+     "equal with the variance of the public code": 200,
+     "every pair": 0,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.52,
+     "recall": 0.9422021276595746,
+     "p05": 0.880531914893617,
+     "calls": 16006.825,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.73,
+     "recall": 0.9403617021276596,
+     "p05": 0.9234042553191489,
+     "calls": 8936.905,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.615,
+     "recall": 0.9381382978723404,
+     "p05": 0.8808510638297873,
+     "calls": 15968.475
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.8,
+     "recall": 0.9368404255319149,
+     "p05": 0.9211702127659575,
+     "calls": 8858.895
+    }
+   },
+   "residual": {
+    "same draws": {
+     "equal": 200,
+     "equal with the variance of the public code": 200,
+     "every pair": 5,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.987968085106383,
+     "p05": 0.961595744680851,
+     "calls": 22768.32,
+     "did not end": 0,
+     "every pair": 4
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9670638297872342,
+     "p05": 0.9574468085106383,
+     "calls": 9263.165,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9880000000000001,
+     "p05": 0.9595744680851064,
+     "calls": 22024.245
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9677021276595744,
+     "p05": 0.9595744680851064,
+     "calls": 9280.37
+    }
+   }
+  },
+  {
+   "case": "acm_first",
+   "partners": 209,
+   "pairs": 706,
+   "budget": 268,
+   "runs": 200,
+   "overall": {
+    "same draws": {
+     "equal": 195,
+     "equal with the variance of the public code": 200,
+     "every pair": 0,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.985,
+     "recall": 0.7639712918660286,
+     "p05": 0.535645933014354,
+     "calls": 258.2,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.94,
+     "recall": 0.7916028708133971,
+     "p05": 0.5686602870813398,
+     "calls": 273.105,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.98,
+     "recall": 0.7593062200956937,
+     "p05": 0.5452153110047847,
+     "calls": 254.595
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.96,
+     "recall": 0.8040191387559809,
+     "p05": 0.5739234449760765,
+     "calls": 275.685
+    }
+   },
+   "residual": {
+    "same draws": {
+     "equal": 200,
+     "equal with the variance of the public code": 200,
+     "every pair": 90,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9941626794258372,
+     "p05": 0.9760765550239234,
+     "calls": 549.325,
+     "did not end": 0,
+     "every pair": 73
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9992105263157894,
+     "p05": 1.0,
+     "calls": 594.52,
+     "did not end": 0,
+     "every pair": 186
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.993157894736842,
+     "p05": 0.9710526315789474,
+     "calls": 545.28
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9993062200956938,
+     "p05": 1.0,
+     "calls": 593.79
+    }
+   }
+  },
+  {
+   "case": "scholar_first",
+   "partners": 3202,
+   "pairs": 57699,
+   "budget": 1786,
+   "runs": 200,
+   "overall": {
+    "same draws": {
+     "equal": 200,
+     "equal with the variance of the public code": 200,
+     "every pair": 0,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.155,
+     "recall": 0.9683510306058714,
+     "p05": 0.9327451592754529,
+     "calls": 6518.025,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.555,
+     "recall": 0.9485852592129919,
+     "p05": 0.929684572142411,
+     "calls": 4821.265,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.125,
+     "recall": 0.9693910056214867,
+     "p05": 0.9296689569019363,
+     "calls": 6560.145
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.515,
+     "recall": 0.9492707682698314,
+     "p05": 0.9308244846970644,
+     "calls": 4827.275
+    }
+   },
+   "residual": {
+    "same draws": {
+     "equal": 199,
+     "equal with the variance of the public code": 200,
+     "every pair": 2,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9879138038725795,
+     "p05": 0.9637257963772642,
+     "calls": 8898.435,
+     "did not end": 0,
+     "every pair": 1
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9727201748906933,
+     "p05": 0.9565584009993754,
+     "calls": 5606.555,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9881605246720799,
+     "p05": 0.9678013741411617,
+     "calls": 9031.935
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9734212991880073,
+     "p05": 0.9584478450968146,
+     "calls": 5630.45
+    }
+   }
+  },
+  {
+   "case": "scholar_further",
+   "partners": 696,
+   "pairs": 52201,
+   "budget": 23099,
+   "runs": 200,
+   "overall": {
+    "same draws": {
+     "equal": 155,
+     "equal with the variance of the public code": 200,
+     "every pair": 0,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7972629310344828,
+     "p05": 0.724066091954023,
+     "calls": 128568.345,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.03,
+     "recall": 0.9632399425287356,
+     "p05": 0.952514367816092,
+     "calls": 115135.39,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7971264367816093,
+     "p05": 0.7413074712643678,
+     "calls": 128568.62
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.055,
+     "recall": 0.962485632183908,
+     "p05": 0.9497126436781609,
+     "calls": 115136.405
+    }
+   },
+   "residual": {
+    "same draws": {
+     "equal": 191,
+     "equal with the variance of the public code": 200,
+     "every pair": 0,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9825,
+     "p05": 0.9640804597701149,
+     "calls": 130756.505,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9925215517241377,
+     "p05": 0.9913793103448276,
+     "calls": 115193.77,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9812284482758621,
+     "p05": 0.9640086206896552,
+     "calls": 130724.705
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9924999999999998,
+     "p05": 0.9913793103448276,
+     "calls": 115193.81
+    }
+   }
+  },
+  {
+   "case": "abt_first",
+   "partners": 1075,
+   "pairs": 273037,
+   "budget": 305,
+   "runs": 200,
+   "overall": {
+    "same draws": {
+     "equal": 200,
+     "equal with the variance of the public code": 200,
+     "every pair": 200,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3545.93,
+     "did not end": 0,
+     "every pair": 200
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3519.375,
+     "did not end": 0,
+     "every pair": 200
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3545.83
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3519.485
+    }
+   },
+   "residual": {
+    "same draws": {
+     "equal": 200,
+     "equal with the variance of the public code": 200,
+     "every pair": 200,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3545.935,
+     "did not end": 0,
+     "every pair": 200
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3519.025,
+     "did not end": 0,
+     "every pair": 200
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3545.58
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3518.69
+    }
+   }
+  },
+  {
+   "case": "abt_further",
+   "partners": 363,
+   "pairs": 92560,
+   "budget": 781,
+   "runs": 200,
+   "overall": {
+    "same draws": {
+     "equal": 200,
+     "equal with the variance of the public code": 200,
+     "every pair": 200,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4386.305,
+     "did not end": 0,
+     "every pair": 200
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.175,
+     "recall": 0.9696969696969697,
+     "p05": 0.9008264462809917,
+     "calls": 2302.795,
+     "did not end": 0,
+     "every pair": 0
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4386.265
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.2,
+     "recall": 0.9693112947658403,
+     "p05": 0.9118457300275482,
+     "calls": 2298.73
+    }
+   },
+   "residual": {
+    "same draws": {
+     "equal": 200,
+     "equal with the variance of the public code": 200,
+     "every pair": 200,
+     "of": 200
+    },
+    "released, beta = 0": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4391.54,
+     "did not end": 0,
+     "every pair": 200
+    },
+    "released, beta = 0.02": {
+     "runs": 200,
+     "low": 0.13,
+     "recall": 0.9906887052341599,
+     "p05": 0.928374655647383,
+     "calls": 2513.235,
+     "did not end": 0,
+     "every pair": 6
+    },
+    "ours, beta = 0": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4392.71
+    },
+    "ours, beta = 0.02": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 2548.235
+    }
+   }
+  }
+ ]
+}

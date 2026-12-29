@@ -84,3 +84,40 @@ def test_what_it_needs():
         OneCutJoinEngine(residual_contract(max_limit=10))
     small = run(batch(3, W=60)); assert small[1].trace.certificate_status == "exhaustive"
     a, b = run(batch(1))[1].trace, run(batch(1), threshold=.12)[1].trace; assert a.contract_commitment != b.contract_commitment
+
+
+@pytest.mark.parametrize("seed", range(4))
+def test_a_second_score_orders_the_pairs_and_the_first_keeps_the_candidates(seed):
+    """experiment 19: the floor uses the similarity, everything else the second score; compared with a literal loop"""
+    left, right, score = batch(seed); rng = random.Random(100 + seed); truth = {l.representation: l.truth_key for l in left}; second = {k: round(rng.random() * .5 + .5 * (truth[k[0]] == "p" + k[1][1:]), 2) for k in score}; asked = []
+    e = OneCutJoinEngine(residual_contract(connectivity_tier="off", random_seed=seed), order=lambda l, r: second[l.representation, r.representation], order_name="second", canonicalizer=Table(score))
+    r = e.join(left, right, oracle=lambda l, x: asked.append((l.key, x.key)) or l.truth_key == x.truth_key); by = {}
+    for (l, x), s in score.items():
+        if s >= .10:
+            by.setdefault(x, []).append((-second[l, x], -s, l))
+    truth_of = {x.representation: x.truth_key for x in right}; want, values, hit, order = set(), [], {}, list(right); random.Random(seed).shuffle(order)
+    walk = lambda x: [(-t / math.sqrt(i + 1), l) for i, (t, _, l) in enumerate(sorted(by.get(x, [])))]
+    for x in (x.representation for x in order if not x.key.startswith("RE")):
+        if len(values) == 100:
+            break
+        hit[x] = None
+        for v, l in walk(x):
+            want.add((l, x))
+            if truth[l] == truth_of[x]:
+                values.append(v); hit[x] = l; break
+    cut = sorted(values)[1]; assert e.cut == cut and r.trace.calibration_oracle_calls == len(want)
+    for x in (x.representation for x in right if not x.key.startswith("RE") and x.representation not in hit):
+        for v, l in walk(x):
+            if v < cut:
+                break
+            want.add((l, x))
+            if truth[l] == truth_of[x]:
+                hit[x] = l; break
+    name = {z.key: z.representation for z in (*left, *right)}; assert {(name[a], name[b]) for a, b in asked} == want and len(asked) == len(want)
+    assert {name[m.right_key]: name[m.left_key] for m in r.matches if not m.right_key.startswith("RE")} == {x: l for x, l in hit.items() if l}
+    plain = run((left, right, score), random_seed=seed)[1]; assert plain.trace.contract_commitment != r.trace.contract_commitment
+
+
+def test_a_second_score_needs_a_name():
+    with pytest.raises(ValueError):
+        OneCutJoinEngine(residual_contract(), order=lambda l, r: 0.)

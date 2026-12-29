@@ -1,0 +1,1576 @@
+{
+ "rows": [
+  {
+   "case": "scholar",
+   "model": "qwen2.5_7b-instruct",
+   "partners": 702,
+   "wrongly confirmed": 115,
+   "of these without a partner in the reference": 95,
+   "rules": [
+    {
+     "threshold": 0.01,
+     "first yes": {
+      "recall": 0.5569800569800569,
+      "wrong": 0.23929961089494167
+     },
+     "most probable yes": {
+      "recall": 0.5555555555555556,
+      "wrong": 0.24124513618677046
+     }
+    },
+    {
+     "threshold": 0.02,
+     "first yes": {
+      "recall": 0.5455840455840456,
+      "wrong": 0.23399999999999999
+     },
+     "most probable yes": {
+      "recall": 0.5441595441595442,
+      "wrong": 0.236
+     }
+    },
+    {
+     "threshold": 0.05,
+     "first yes": {
+      "recall": 0.51994301994302,
+      "wrong": 0.22669491525423724
+     },
+     "most probable yes": {
+      "recall": 0.51994301994302,
+      "wrong": 0.22669491525423724
+     }
+    },
+    {
+     "threshold": 0.1,
+     "first yes": {
+      "recall": 0.4985754985754986,
+      "wrong": 0.22394678492239473
+     },
+     "most probable yes": {
+      "recall": 0.4985754985754986,
+      "wrong": 0.22394678492239473
+     }
+    },
+    {
+     "threshold": 0.15,
+     "first yes": {
+      "recall": 0.48717948717948717,
+      "wrong": 0.2191780821917808
+     },
+     "most probable yes": {
+      "recall": 0.48717948717948717,
+      "wrong": 0.2191780821917808
+     }
+    },
+    {
+     "threshold": 0.2,
+     "first yes": {
+      "recall": 0.47150997150997154,
+      "wrong": 0.22300469483568075
+     },
+     "most probable yes": {
+      "recall": 0.47150997150997154,
+      "wrong": 0.22300469483568075
+     }
+    },
+    {
+     "threshold": 0.25,
+     "first yes": {
+      "recall": 0.4586894586894587,
+      "wrong": 0.22033898305084743
+     },
+     "most probable yes": {
+      "recall": 0.4586894586894587,
+      "wrong": 0.22033898305084743
+     }
+    },
+    {
+     "threshold": 0.3,
+     "first yes": {
+      "recall": 0.4515669515669516,
+      "wrong": 0.2230392156862745
+     },
+     "most probable yes": {
+      "recall": 0.4515669515669516,
+      "wrong": 0.2230392156862745
+     }
+    },
+    {
+     "threshold": 0.35,
+     "first yes": {
+      "recall": 0.4458689458689459,
+      "wrong": 0.2194513715710723
+     },
+     "most probable yes": {
+      "recall": 0.4458689458689459,
+      "wrong": 0.2194513715710723
+     }
+    },
+    {
+     "threshold": 0.4,
+     "first yes": {
+      "recall": 0.43874643874643876,
+      "wrong": 0.22025316455696198
+     },
+     "most probable yes": {
+      "recall": 0.43874643874643876,
+      "wrong": 0.22025316455696198
+     }
+    },
+    {
+     "threshold": 0.45,
+     "first yes": {
+      "recall": 0.43304843304843305,
+      "wrong": 0.2205128205128205
+     },
+     "most probable yes": {
+      "recall": 0.43304843304843305,
+      "wrong": 0.2205128205128205
+     }
+    },
+    {
+     "threshold": 0.5,
+     "first yes": {
+      "recall": 0.42450142450142453,
+      "wrong": 0.2198952879581152
+     },
+     "most probable yes": {
+      "recall": 0.4230769230769231,
+      "wrong": 0.2225130890052356
+     }
+    },
+    {
+     "threshold": 0.55,
+     "first yes": {
+      "recall": 0.41737891737891736,
+      "wrong": 0.2228116710875332
+     },
+     "most probable yes": {
+      "recall": 0.41595441595441596,
+      "wrong": 0.22546419098143233
+     }
+    },
+    {
+     "threshold": 0.6,
+     "first yes": {
+      "recall": 0.41595441595441596,
+      "wrong": 0.22133333333333338
+     },
+     "most probable yes": {
+      "recall": 0.41452991452991456,
+      "wrong": 0.22399999999999998
+     }
+    },
+    {
+     "threshold": 0.65,
+     "first yes": {
+      "recall": 0.41025641025641024,
+      "wrong": 0.21525885558583102
+     },
+     "most probable yes": {
+      "recall": 0.40883190883190884,
+      "wrong": 0.21798365122615804
+     }
+    },
+    {
+     "threshold": 0.7,
+     "first yes": {
+      "recall": 0.39316239316239315,
+      "wrong": 0.20916905444126077
+     },
+     "most probable yes": {
+      "recall": 0.39316239316239315,
+      "wrong": 0.20916905444126077
+     }
+    },
+    {
+     "threshold": 0.75,
+     "first yes": {
+      "recall": 0.3817663817663818,
+      "wrong": 0.20943952802359878
+     },
+     "most probable yes": {
+      "recall": 0.3817663817663818,
+      "wrong": 0.20943952802359878
+     }
+    },
+    {
+     "threshold": 0.8,
+     "first yes": {
+      "recall": 0.37606837606837606,
+      "wrong": 0.19756838905775076
+     },
+     "most probable yes": {
+      "recall": 0.37606837606837606,
+      "wrong": 0.19756838905775076
+     }
+    },
+    {
+     "threshold": 0.85,
+     "first yes": {
+      "recall": 0.36324786324786323,
+      "wrong": 0.19558359621451105
+     },
+     "most probable yes": {
+      "recall": 0.36324786324786323,
+      "wrong": 0.19558359621451105
+     }
+    },
+    {
+     "threshold": 0.9,
+     "first yes": {
+      "recall": 0.35327635327635326,
+      "wrong": 0.1895424836601307
+     },
+     "most probable yes": {
+      "recall": 0.35327635327635326,
+      "wrong": 0.1895424836601307
+     }
+    },
+    {
+     "threshold": 0.95,
+     "first yes": {
+      "recall": 0.3262108262108262,
+      "wrong": 0.1850533807829181
+     },
+     "most probable yes": {
+      "recall": 0.3262108262108262,
+      "wrong": 0.1850533807829181
+     }
+    },
+    {
+     "threshold": 0.98,
+     "first yes": {
+      "recall": 0.301994301994302,
+      "wrong": 0.19083969465648853
+     },
+     "most probable yes": {
+      "recall": 0.301994301994302,
+      "wrong": 0.19083969465648853
+     }
+    },
+    {
+     "threshold": 0.99,
+     "first yes": {
+      "recall": 0.2792022792022792,
+      "wrong": 0.17991631799163177
+     },
+     "most probable yes": {
+      "recall": 0.2792022792022792,
+      "wrong": 0.17991631799163177
+     }
+    }
+   ]
+  },
+  {
+   "case": "scholar",
+   "model": "llama3.1_8b",
+   "partners": 702,
+   "wrongly confirmed": 1279,
+   "of these without a partner in the reference": 1172,
+   "rules": [
+    {
+     "threshold": 0.01,
+     "first yes": {
+      "recall": 0.9529914529914529,
+      "wrong": 0.8896585848589807
+     },
+     "most probable yes": {
+      "recall": 0.9472934472934473,
+      "wrong": 0.8903183242619166
+     }
+    },
+    {
+     "threshold": 0.02,
+     "first yes": {
+      "recall": 0.9529914529914529,
+      "wrong": 0.8589797639123102
+     },
+     "most probable yes": {
+      "recall": 0.9472934472934473,
+      "wrong": 0.859822934232715
+     }
+    },
+    {
+     "threshold": 0.05,
+     "first yes": {
+      "recall": 0.9544159544159544,
+      "wrong": 0.8031727379553466
+     },
+     "most probable yes": {
+      "recall": 0.9458689458689459,
+      "wrong": 0.8049353701527615
+     }
+    },
+    {
+     "threshold": 0.1,
+     "first yes": {
+      "recall": 0.9572649572649573,
+      "wrong": 0.7499069594343133
+     },
+     "most probable yes": {
+      "recall": 0.9458689458689459,
+      "wrong": 0.7528842575362859
+     }
+    },
+    {
+     "threshold": 0.15,
+     "first yes": {
+      "recall": 0.9529914529914529,
+      "wrong": 0.7174831081081081
+     },
+     "most probable yes": {
+      "recall": 0.9415954415954416,
+      "wrong": 0.7208614864864865
+     }
+    },
+    {
+     "threshold": 0.2,
+     "first yes": {
+      "recall": 0.9515669515669516,
+      "wrong": 0.6894467689446768
+     },
+     "most probable yes": {
+      "recall": 0.9387464387464387,
+      "wrong": 0.6936308693630869
+     }
+    },
+    {
+     "threshold": 0.25,
+     "first yes": {
+      "recall": 0.9444444444444444,
+      "wrong": 0.6668341708542713
+     },
+     "most probable yes": {
+      "recall": 0.9330484330484331,
+      "wrong": 0.670854271356784
+     }
+    },
+    {
+     "threshold": 0.3,
+     "first yes": {
+      "recall": 0.9358974358974359,
+      "wrong": 0.6440953412784398
+     },
+     "most probable yes": {
+      "recall": 0.9259259259259259,
+      "wrong": 0.647887323943662
+     }
+    },
+    {
+     "threshold": 0.35,
+     "first yes": {
+      "recall": 0.9316239316239316,
+      "wrong": 0.6195462478184992
+     },
+     "most probable yes": {
+      "recall": 0.9216524216524217,
+      "wrong": 0.6236183827806865
+     }
+    },
+    {
+     "threshold": 0.4,
+     "first yes": {
+      "recall": 0.9173789173789174,
+      "wrong": 0.6027143738433066
+     },
+     "most probable yes": {
+      "recall": 0.9116809116809117,
+      "wrong": 0.6051819864281307
+     }
+    },
+    {
+     "threshold": 0.45,
+     "first yes": {
+      "recall": 0.9017094017094017,
+      "wrong": 0.5824538258575198
+     },
+     "most probable yes": {
+      "recall": 0.896011396011396,
+      "wrong": 0.5850923482849604
+     }
+    },
+    {
+     "threshold": 0.5,
+     "first yes": {
+      "recall": 0.8903133903133903,
+      "wrong": 0.560478199718706
+     },
+     "most probable yes": {
+      "recall": 0.8846153846153846,
+      "wrong": 0.5632911392405063
+     }
+    },
+    {
+     "threshold": 0.55,
+     "first yes": {
+      "recall": 0.8760683760683761,
+      "wrong": 0.5382882882882882
+     },
+     "most probable yes": {
+      "recall": 0.8689458689458689,
+      "wrong": 0.542042042042042
+     }
+    },
+    {
+     "threshold": 0.6,
+     "first yes": {
+      "recall": 0.8376068376068376,
+      "wrong": 0.5238866396761134
+     },
+     "most probable yes": {
+      "recall": 0.8333333333333334,
+      "wrong": 0.5263157894736843
+     }
+    },
+    {
+     "threshold": 0.65,
+     "first yes": {
+      "recall": 0.8034188034188035,
+      "wrong": 0.5026455026455027
+     },
+     "most probable yes": {
+      "recall": 0.8005698005698005,
+      "wrong": 0.5044091710758378
+     }
+    },
+    {
+     "threshold": 0.7,
+     "first yes": {
+      "recall": 0.7364672364672364,
+      "wrong": 0.481444332998997
+     },
+     "most probable yes": {
+      "recall": 0.7364672364672364,
+      "wrong": 0.481444332998997
+     }
+    },
+    {
+     "threshold": 0.75,
+     "first yes": {
+      "recall": 0.6723646723646723,
+      "wrong": 0.4580941446613088
+     },
+     "most probable yes": {
+      "recall": 0.6723646723646723,
+      "wrong": 0.4580941446613088
+     }
+    },
+    {
+     "threshold": 0.8,
+     "first yes": {
+      "recall": 0.5911680911680912,
+      "wrong": 0.4307270233196159
+     },
+     "most probable yes": {
+      "recall": 0.5897435897435898,
+      "wrong": 0.4320987654320988
+     }
+    },
+    {
+     "threshold": 0.85,
+     "first yes": {
+      "recall": 0.47293447293447294,
+      "wrong": 0.3941605839416058
+     },
+     "most probable yes": {
+      "recall": 0.47150997150997154,
+      "wrong": 0.39598540145985406
+     }
+    },
+    {
+     "threshold": 0.9,
+     "first yes": {
+      "recall": 0.3333333333333333,
+      "wrong": 0.36239782016348776
+     },
+     "most probable yes": {
+      "recall": 0.3319088319088319,
+      "wrong": 0.36512261580381467
+     }
+    },
+    {
+     "threshold": 0.95,
+     "first yes": {
+      "recall": 0.12108262108262108,
+      "wrong": 0.3971631205673759
+     },
+     "most probable yes": {
+      "recall": 0.12108262108262108,
+      "wrong": 0.3971631205673759
+     }
+    },
+    {
+     "threshold": 0.98,
+     "first yes": {
+      "recall": 0.008547008547008548,
+      "wrong": 0.625
+     },
+     "most probable yes": {
+      "recall": 0.008547008547008548,
+      "wrong": 0.625
+     }
+    },
+    {
+     "threshold": 0.99,
+     "first yes": {
+      "recall": 0.0014245014245014246,
+      "wrong": 0.5
+     },
+     "most probable yes": {
+      "recall": 0.0014245014245014246,
+      "wrong": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "case": "acm",
+   "model": "qwen2.5_7b-instruct",
+   "partners": 214,
+   "wrongly confirmed": 65,
+   "of these without a partner in the reference": 31,
+   "rules": [
+    {
+     "threshold": 0.01,
+     "first yes": {
+      "recall": 0.5841121495327103,
+      "wrong": 0.18300653594771243
+     },
+     "most probable yes": {
+      "recall": 0.5794392523364486,
+      "wrong": 0.1895424836601307
+     }
+    },
+    {
+     "threshold": 0.02,
+     "first yes": {
+      "recall": 0.5654205607476636,
+      "wrong": 0.17123287671232879
+     },
+     "most probable yes": {
+      "recall": 0.5607476635514018,
+      "wrong": 0.17808219178082196
+     }
+    },
+    {
+     "threshold": 0.05,
+     "first yes": {
+      "recall": 0.5654205607476636,
+      "wrong": 0.16551724137931034
+     },
+     "most probable yes": {
+      "recall": 0.5607476635514018,
+      "wrong": 0.1724137931034483
+     }
+    },
+    {
+     "threshold": 0.1,
+     "first yes": {
+      "recall": 0.5607476635514018,
+      "wrong": 0.16666666666666663
+     },
+     "most probable yes": {
+      "recall": 0.5560747663551402,
+      "wrong": 0.17361111111111116
+     }
+    },
+    {
+     "threshold": 0.15,
+     "first yes": {
+      "recall": 0.5420560747663551,
+      "wrong": 0.17142857142857137
+     },
+     "most probable yes": {
+      "recall": 0.5373831775700935,
+      "wrong": 0.1785714285714286
+     }
+    },
+    {
+     "threshold": 0.2,
+     "first yes": {
+      "recall": 0.5280373831775701,
+      "wrong": 0.17518248175182483
+     },
+     "most probable yes": {
+      "recall": 0.5233644859813084,
+      "wrong": 0.18248175182481752
+     }
+    },
+    {
+     "threshold": 0.25,
+     "first yes": {
+      "recall": 0.514018691588785,
+      "wrong": 0.17910447761194026
+     },
+     "most probable yes": {
+      "recall": 0.5093457943925234,
+      "wrong": 0.18656716417910446
+     }
+    },
+    {
+     "threshold": 0.3,
+     "first yes": {
+      "recall": 0.514018691588785,
+      "wrong": 0.17910447761194026
+     },
+     "most probable yes": {
+      "recall": 0.5093457943925234,
+      "wrong": 0.18656716417910446
+     }
+    },
+    {
+     "threshold": 0.35,
+     "first yes": {
+      "recall": 0.5093457943925234,
+      "wrong": 0.18045112781954886
+     },
+     "most probable yes": {
+      "recall": 0.5046728971962616,
+      "wrong": 0.18796992481203012
+     }
+    },
+    {
+     "threshold": 0.4,
+     "first yes": {
+      "recall": 0.5046728971962616,
+      "wrong": 0.18181818181818177
+     },
+     "most probable yes": {
+      "recall": 0.5,
+      "wrong": 0.18939393939393945
+     }
+    },
+    {
+     "threshold": 0.45,
+     "first yes": {
+      "recall": 0.5046728971962616,
+      "wrong": 0.18181818181818177
+     },
+     "most probable yes": {
+      "recall": 0.5,
+      "wrong": 0.18939393939393945
+     }
+    },
+    {
+     "threshold": 0.5,
+     "first yes": {
+      "recall": 0.5,
+      "wrong": 0.18320610687022898
+     },
+     "most probable yes": {
+      "recall": 0.4953271028037383,
+      "wrong": 0.19083969465648853
+     }
+    },
+    {
+     "threshold": 0.55,
+     "first yes": {
+      "recall": 0.5,
+      "wrong": 0.18320610687022898
+     },
+     "most probable yes": {
+      "recall": 0.4953271028037383,
+      "wrong": 0.19083969465648853
+     }
+    },
+    {
+     "threshold": 0.6,
+     "first yes": {
+      "recall": 0.5,
+      "wrong": 0.18320610687022898
+     },
+     "most probable yes": {
+      "recall": 0.4953271028037383,
+      "wrong": 0.19083969465648853
+     }
+    },
+    {
+     "threshold": 0.65,
+     "first yes": {
+      "recall": 0.5,
+      "wrong": 0.18320610687022898
+     },
+     "most probable yes": {
+      "recall": 0.4953271028037383,
+      "wrong": 0.19083969465648853
+     }
+    },
+    {
+     "threshold": 0.7,
+     "first yes": {
+      "recall": 0.49065420560747663,
+      "wrong": 0.18604651162790697
+     },
+     "most probable yes": {
+      "recall": 0.48598130841121495,
+      "wrong": 0.1937984496124031
+     }
+    },
+    {
+     "threshold": 0.75,
+     "first yes": {
+      "recall": 0.48130841121495327,
+      "wrong": 0.18253968253968256
+     },
+     "most probable yes": {
+      "recall": 0.48130841121495327,
+      "wrong": 0.18253968253968256
+     }
+    },
+    {
+     "threshold": 0.8,
+     "first yes": {
+      "recall": 0.4719626168224299,
+      "wrong": 0.18548387096774188
+     },
+     "most probable yes": {
+      "recall": 0.4719626168224299,
+      "wrong": 0.18548387096774188
+     }
+    },
+    {
+     "threshold": 0.85,
+     "first yes": {
+      "recall": 0.46261682242990654,
+      "wrong": 0.18181818181818177
+     },
+     "most probable yes": {
+      "recall": 0.46261682242990654,
+      "wrong": 0.18181818181818177
+     }
+    },
+    {
+     "threshold": 0.9,
+     "first yes": {
+      "recall": 0.46261682242990654,
+      "wrong": 0.18181818181818177
+     },
+     "most probable yes": {
+      "recall": 0.46261682242990654,
+      "wrong": 0.18181818181818177
+     }
+    },
+    {
+     "threshold": 0.95,
+     "first yes": {
+      "recall": 0.46261682242990654,
+      "wrong": 0.18181818181818177
+     },
+     "most probable yes": {
+      "recall": 0.46261682242990654,
+      "wrong": 0.18181818181818177
+     }
+    },
+    {
+     "threshold": 0.98,
+     "first yes": {
+      "recall": 0.4532710280373832,
+      "wrong": 0.18487394957983194
+     },
+     "most probable yes": {
+      "recall": 0.4532710280373832,
+      "wrong": 0.18487394957983194
+     }
+    },
+    {
+     "threshold": 0.99,
+     "first yes": {
+      "recall": 0.4252336448598131,
+      "wrong": 0.19469026548672563
+     },
+     "most probable yes": {
+      "recall": 0.4252336448598131,
+      "wrong": 0.19469026548672563
+     }
+    }
+   ]
+  },
+  {
+   "case": "acm",
+   "model": "llama3.1_8b",
+   "partners": 214,
+   "wrongly confirmed": 1368,
+   "of these without a partner in the reference": 562,
+   "rules": [
+    {
+     "threshold": 0.01,
+     "first yes": {
+      "recall": 0.9018691588785047,
+      "wrong": 0.3204225352112676
+     },
+     "most probable yes": {
+      "recall": 0.8037383177570093,
+      "wrong": 0.3943661971830986
+     }
+    },
+    {
+     "threshold": 0.02,
+     "first yes": {
+      "recall": 0.9018691588785047,
+      "wrong": 0.3180212014134276
+     },
+     "most probable yes": {
+      "recall": 0.8037383177570093,
+      "wrong": 0.392226148409894
+     }
+    },
+    {
+     "threshold": 0.05,
+     "first yes": {
+      "recall": 0.9065420560747663,
+      "wrong": 0.3120567375886525
+     },
+     "most probable yes": {
+      "recall": 0.8037383177570093,
+      "wrong": 0.3900709219858156
+     }
+    },
+    {
+     "threshold": 0.1,
+     "first yes": {
+      "recall": 0.9112149532710281,
+      "wrong": 0.3085106382978723
+     },
+     "most probable yes": {
+      "recall": 0.8037383177570093,
+      "wrong": 0.3900709219858156
+     }
+    },
+    {
+     "threshold": 0.15,
+     "first yes": {
+      "recall": 0.9065420560747663,
+      "wrong": 0.30714285714285716
+     },
+     "most probable yes": {
+      "recall": 0.7990654205607477,
+      "wrong": 0.38928571428571423
+     }
+    },
+    {
+     "threshold": 0.2,
+     "first yes": {
+      "recall": 0.9065420560747663,
+      "wrong": 0.3046594982078853
+     },
+     "most probable yes": {
+      "recall": 0.7990654205607477,
+      "wrong": 0.3870967741935484
+     }
+    },
+    {
+     "threshold": 0.25,
+     "first yes": {
+      "recall": 0.9065420560747663,
+      "wrong": 0.302158273381295
+     },
+     "most probable yes": {
+      "recall": 0.7990654205607477,
+      "wrong": 0.3848920863309353
+     }
+    },
+    {
+     "threshold": 0.3,
+     "first yes": {
+      "recall": 0.897196261682243,
+      "wrong": 0.30181818181818176
+     },
+     "most probable yes": {
+      "recall": 0.7897196261682243,
+      "wrong": 0.3854545454545455
+     }
+    },
+    {
+     "threshold": 0.35,
+     "first yes": {
+      "recall": 0.897196261682243,
+      "wrong": 0.30181818181818176
+     },
+     "most probable yes": {
+      "recall": 0.7897196261682243,
+      "wrong": 0.3854545454545455
+     }
+    },
+    {
+     "threshold": 0.4,
+     "first yes": {
+      "recall": 0.897196261682243,
+      "wrong": 0.30181818181818176
+     },
+     "most probable yes": {
+      "recall": 0.7897196261682243,
+      "wrong": 0.3854545454545455
+     }
+    },
+    {
+     "threshold": 0.45,
+     "first yes": {
+      "recall": 0.8878504672897196,
+      "wrong": 0.29368029739776946
+     },
+     "most probable yes": {
+      "recall": 0.7850467289719626,
+      "wrong": 0.3754646840148699
+     }
+    },
+    {
+     "threshold": 0.5,
+     "first yes": {
+      "recall": 0.8691588785046729,
+      "wrong": 0.2927756653992395
+     },
+     "most probable yes": {
+      "recall": 0.7663551401869159,
+      "wrong": 0.376425855513308
+     }
+    },
+    {
+     "threshold": 0.55,
+     "first yes": {
+      "recall": 0.8598130841121495,
+      "wrong": 0.29230769230769227
+     },
+     "most probable yes": {
+      "recall": 0.7523364485981309,
+      "wrong": 0.38076923076923075
+     }
+    },
+    {
+     "threshold": 0.6,
+     "first yes": {
+      "recall": 0.8551401869158879,
+      "wrong": 0.28515625
+     },
+     "most probable yes": {
+      "recall": 0.7476635514018691,
+      "wrong": 0.375
+     }
+    },
+    {
+     "threshold": 0.65,
+     "first yes": {
+      "recall": 0.8130841121495327,
+      "wrong": 0.2983870967741935
+     },
+     "most probable yes": {
+      "recall": 0.7102803738317757,
+      "wrong": 0.3870967741935484
+     }
+    },
+    {
+     "threshold": 0.7,
+     "first yes": {
+      "recall": 0.7757009345794392,
+      "wrong": 0.3025210084033614
+     },
+     "most probable yes": {
+      "recall": 0.6728971962616822,
+      "wrong": 0.39495798319327735
+     }
+    },
+    {
+     "threshold": 0.75,
+     "first yes": {
+      "recall": 0.719626168224299,
+      "wrong": 0.31858407079646023
+     },
+     "most probable yes": {
+      "recall": 0.6214953271028038,
+      "wrong": 0.41150442477876104
+     }
+    },
+    {
+     "threshold": 0.8,
+     "first yes": {
+      "recall": 0.6401869158878505,
+      "wrong": 0.3381642512077294
+     },
+     "most probable yes": {
+      "recall": 0.5373831775700935,
+      "wrong": 0.4444444444444444
+     }
+    },
+    {
+     "threshold": 0.85,
+     "first yes": {
+      "recall": 0.5700934579439252,
+      "wrong": 0.3612565445026178
+     },
+     "most probable yes": {
+      "recall": 0.48130841121495327,
+      "wrong": 0.46073298429319376
+     }
+    },
+    {
+     "threshold": 0.9,
+     "first yes": {
+      "recall": 0.48130841121495327,
+      "wrong": 0.36024844720496896
+     },
+     "most probable yes": {
+      "recall": 0.397196261682243,
+      "wrong": 0.4720496894409938
+     }
+    },
+    {
+     "threshold": 0.95,
+     "first yes": {
+      "recall": 0.205607476635514,
+      "wrong": 0.5463917525773196
+     },
+     "most probable yes": {
+      "recall": 0.16355140186915887,
+      "wrong": 0.6391752577319587
+     }
+    },
+    {
+     "threshold": 0.98,
+     "first yes": {
+      "recall": 0.03271028037383177,
+      "wrong": 0.7407407407407407
+     },
+     "most probable yes": {
+      "recall": 0.03271028037383177,
+      "wrong": 0.7407407407407407
+     }
+    },
+    {
+     "threshold": 0.99,
+     "first yes": {
+      "recall": 0.014018691588785047,
+      "wrong": 0.6666666666666667
+     },
+     "most probable yes": {
+      "recall": 0.014018691588785047,
+      "wrong": 0.6666666666666667
+     }
+    }
+   ]
+  },
+  {
+   "case": "abt",
+   "model": "qwen2.5_7b-instruct",
+   "partners": 351,
+   "wrongly confirmed": 182,
+   "of these without a partner in the reference": 0,
+   "rules": [
+    {
+     "threshold": 0.01,
+     "first yes": {
+      "recall": 0.5897435897435898,
+      "wrong": 0.21292775665399244
+     },
+     "most probable yes": {
+      "recall": 0.6866096866096866,
+      "wrong": 0.08365019011406849
+     }
+    },
+    {
+     "threshold": 0.02,
+     "first yes": {
+      "recall": 0.5868945868945868,
+      "wrong": 0.20769230769230773
+     },
+     "most probable yes": {
+      "recall": 0.6780626780626781,
+      "wrong": 0.08461538461538465
+     }
+    },
+    {
+     "threshold": 0.05,
+     "first yes": {
+      "recall": 0.5868945868945868,
+      "wrong": 0.20463320463320467
+     },
+     "most probable yes": {
+      "recall": 0.6752136752136753,
+      "wrong": 0.084942084942085
+     }
+    },
+    {
+     "threshold": 0.1,
+     "first yes": {
+      "recall": 0.5897435897435898,
+      "wrong": 0.20077220077220082
+     },
+     "most probable yes": {
+      "recall": 0.6752136752136753,
+      "wrong": 0.084942084942085
+     }
+    },
+    {
+     "threshold": 0.15,
+     "first yes": {
+      "recall": 0.584045584045584,
+      "wrong": 0.196078431372549
+     },
+     "most probable yes": {
+      "recall": 0.6695156695156695,
+      "wrong": 0.07843137254901966
+     }
+    },
+    {
+     "threshold": 0.2,
+     "first yes": {
+      "recall": 0.5783475783475783,
+      "wrong": 0.20078740157480313
+     },
+     "most probable yes": {
+      "recall": 0.6666666666666666,
+      "wrong": 0.07874015748031493
+     }
+    },
+    {
+     "threshold": 0.25,
+     "first yes": {
+      "recall": 0.5783475783475783,
+      "wrong": 0.19762845849802368
+     },
+     "most probable yes": {
+      "recall": 0.6638176638176638,
+      "wrong": 0.07905138339920947
+     }
+    },
+    {
+     "threshold": 0.3,
+     "first yes": {
+      "recall": 0.5783475783475783,
+      "wrong": 0.19762845849802368
+     },
+     "most probable yes": {
+      "recall": 0.6638176638176638,
+      "wrong": 0.07905138339920947
+     }
+    },
+    {
+     "threshold": 0.35,
+     "first yes": {
+      "recall": 0.5783475783475783,
+      "wrong": 0.19444444444444442
+     },
+     "most probable yes": {
+      "recall": 0.6609686609686609,
+      "wrong": 0.07936507936507942
+     }
+    },
+    {
+     "threshold": 0.4,
+     "first yes": {
+      "recall": 0.5783475783475783,
+      "wrong": 0.19444444444444442
+     },
+     "most probable yes": {
+      "recall": 0.6609686609686609,
+      "wrong": 0.07936507936507942
+     }
+    },
+    {
+     "threshold": 0.45,
+     "first yes": {
+      "recall": 0.5783475783475783,
+      "wrong": 0.19444444444444442
+     },
+     "most probable yes": {
+      "recall": 0.6609686609686609,
+      "wrong": 0.07936507936507942
+     }
+    },
+    {
+     "threshold": 0.5,
+     "first yes": {
+      "recall": 0.5754985754985755,
+      "wrong": 0.19521912350597614
+     },
+     "most probable yes": {
+      "recall": 0.6581196581196581,
+      "wrong": 0.07968127490039845
+     }
+    },
+    {
+     "threshold": 0.55,
+     "first yes": {
+      "recall": 0.5783475783475783,
+      "wrong": 0.18799999999999994
+     },
+     "most probable yes": {
+      "recall": 0.6581196581196581,
+      "wrong": 0.07599999999999996
+     }
+    },
+    {
+     "threshold": 0.6,
+     "first yes": {
+      "recall": 0.5783475783475783,
+      "wrong": 0.18473895582329314
+     },
+     "most probable yes": {
+      "recall": 0.6581196581196581,
+      "wrong": 0.07228915662650603
+     }
+    },
+    {
+     "threshold": 0.65,
+     "first yes": {
+      "recall": 0.5783475783475783,
+      "wrong": 0.18473895582329314
+     },
+     "most probable yes": {
+      "recall": 0.6581196581196581,
+      "wrong": 0.07228915662650603
+     }
+    },
+    {
+     "threshold": 0.7,
+     "first yes": {
+      "recall": 0.5783475783475783,
+      "wrong": 0.18473895582329314
+     },
+     "most probable yes": {
+      "recall": 0.6581196581196581,
+      "wrong": 0.07228915662650603
+     }
+    },
+    {
+     "threshold": 0.75,
+     "first yes": {
+      "recall": 0.5754985754985755,
+      "wrong": 0.18548387096774188
+     },
+     "most probable yes": {
+      "recall": 0.6552706552706553,
+      "wrong": 0.07258064516129037
+     }
+    },
+    {
+     "threshold": 0.8,
+     "first yes": {
+      "recall": 0.5641025641025641,
+      "wrong": 0.1885245901639344
+     },
+     "most probable yes": {
+      "recall": 0.6438746438746439,
+      "wrong": 0.07377049180327866
+     }
+    },
+    {
+     "threshold": 0.85,
+     "first yes": {
+      "recall": 0.5527065527065527,
+      "wrong": 0.19166666666666665
+     },
+     "most probable yes": {
+      "recall": 0.6324786324786325,
+      "wrong": 0.07499999999999996
+     }
+    },
+    {
+     "threshold": 0.9,
+     "first yes": {
+      "recall": 0.5470085470085471,
+      "wrong": 0.189873417721519
+     },
+     "most probable yes": {
+      "recall": 0.6239316239316239,
+      "wrong": 0.07594936708860756
+     }
+    },
+    {
+     "threshold": 0.95,
+     "first yes": {
+      "recall": 0.5356125356125356,
+      "wrong": 0.19313304721030045
+     },
+     "most probable yes": {
+      "recall": 0.6125356125356125,
+      "wrong": 0.07725321888412018
+     }
+    },
+    {
+     "threshold": 0.98,
+     "first yes": {
+      "recall": 0.5242165242165242,
+      "wrong": 0.18584070796460173
+     },
+     "most probable yes": {
+      "recall": 0.5925925925925926,
+      "wrong": 0.07964601769911506
+     }
+    },
+    {
+     "threshold": 0.99,
+     "first yes": {
+      "recall": 0.5213675213675214,
+      "wrong": 0.179372197309417
+     },
+     "most probable yes": {
+      "recall": 0.5868945868945868,
+      "wrong": 0.07623318385650224
+     }
+    }
+   ]
+  },
+  {
+   "case": "abt",
+   "model": "llama3.1_8b",
+   "partners": 351,
+   "wrongly confirmed": 1363,
+   "of these without a partner in the reference": 8,
+   "rules": [
+    {
+     "threshold": 0.01,
+     "first yes": {
+      "recall": 0.41595441595441596,
+      "wrong": 0.5966850828729282
+     },
+     "most probable yes": {
+      "recall": 0.8347578347578347,
+      "wrong": 0.19060773480662985
+     }
+    },
+    {
+     "threshold": 0.02,
+     "first yes": {
+      "recall": 0.43304843304843305,
+      "wrong": 0.5789473684210527
+     },
+     "most probable yes": {
+      "recall": 0.8347578347578347,
+      "wrong": 0.18836565096952906
+     }
+    },
+    {
+     "threshold": 0.05,
+     "first yes": {
+      "recall": 0.45584045584045585,
+      "wrong": 0.556786703601108
+     },
+     "most probable yes": {
+      "recall": 0.8347578347578347,
+      "wrong": 0.18836565096952906
+     }
+    },
+    {
+     "threshold": 0.1,
+     "first yes": {
+      "recall": 0.47863247863247865,
+      "wrong": 0.5333333333333333
+     },
+     "most probable yes": {
+      "recall": 0.8347578347578347,
+      "wrong": 0.18611111111111112
+     }
+    },
+    {
+     "threshold": 0.15,
+     "first yes": {
+      "recall": 0.4928774928774929,
+      "wrong": 0.5181058495821727
+     },
+     "most probable yes": {
+      "recall": 0.8347578347578347,
+      "wrong": 0.18384401114206128
+     }
+    },
+    {
+     "threshold": 0.2,
+     "first yes": {
+      "recall": 0.5156695156695157,
+      "wrong": 0.49299719887955185
+     },
+     "most probable yes": {
+      "recall": 0.8347578347578347,
+      "wrong": 0.17927170868347342
+     }
+    },
+    {
+     "threshold": 0.25,
+     "first yes": {
+      "recall": 0.5384615384615384,
+      "wrong": 0.47058823529411764
+     },
+     "most probable yes": {
+      "recall": 0.8347578347578347,
+      "wrong": 0.17927170868347342
+     }
+    },
+    {
+     "threshold": 0.3,
+     "first yes": {
+      "recall": 0.5470085470085471,
+      "wrong": 0.4576271186440678
+     },
+     "most probable yes": {
+      "recall": 0.8319088319088319,
+      "wrong": 0.17514124293785316
+     }
+    },
+    {
+     "threshold": 0.35,
+     "first yes": {
+      "recall": 0.5527065527065527,
+      "wrong": 0.45197740112994356
+     },
+     "most probable yes": {
+      "recall": 0.8319088319088319,
+      "wrong": 0.17514124293785316
+     }
+    },
+    {
+     "threshold": 0.4,
+     "first yes": {
+      "recall": 0.5754985754985755,
+      "wrong": 0.42776203966005666
+     },
+     "most probable yes": {
+      "recall": 0.8319088319088319,
+      "wrong": 0.17280453257790374
+     }
+    },
+    {
+     "threshold": 0.45,
+     "first yes": {
+      "recall": 0.5954415954415955,
+      "wrong": 0.40625
+     },
+     "most probable yes": {
+      "recall": 0.8319088319088319,
+      "wrong": 0.17045454545454541
+     }
+    },
+    {
+     "threshold": 0.5,
+     "first yes": {
+      "recall": 0.5954415954415955,
+      "wrong": 0.3994252873563219
+     },
+     "most probable yes": {
+      "recall": 0.8290598290598291,
+      "wrong": 0.1637931034482759
+     }
+    },
+    {
+     "threshold": 0.55,
+     "first yes": {
+      "recall": 0.603988603988604,
+      "wrong": 0.3872832369942196
+     },
+     "most probable yes": {
+      "recall": 0.8262108262108262,
+      "wrong": 0.161849710982659
+     }
+    },
+    {
+     "threshold": 0.6,
+     "first yes": {
+      "recall": 0.6068376068376068,
+      "wrong": 0.37900874635568516
+     },
+     "most probable yes": {
+      "recall": 0.8233618233618234,
+      "wrong": 0.1574344023323615
+     }
+    },
+    {
+     "threshold": 0.65,
+     "first yes": {
+      "recall": 0.6125356125356125,
+      "wrong": 0.36950146627565983
+     },
+     "most probable yes": {
+      "recall": 0.8233618233618234,
+      "wrong": 0.15249266862170086
+     }
+    },
+    {
+     "threshold": 0.7,
+     "first yes": {
+      "recall": 0.6267806267806267,
+      "wrong": 0.3529411764705882
+     },
+     "most probable yes": {
+      "recall": 0.8205128205128205,
+      "wrong": 0.15294117647058825
+     }
+    },
+    {
+     "threshold": 0.75,
+     "first yes": {
+      "recall": 0.6467236467236467,
+      "wrong": 0.32440476190476186
+     },
+     "most probable yes": {
+      "recall": 0.8176638176638177,
+      "wrong": 0.14583333333333337
+     }
+    },
+    {
+     "threshold": 0.8,
+     "first yes": {
+      "recall": 0.6638176638176638,
+      "wrong": 0.2981927710843374
+     },
+     "most probable yes": {
+      "recall": 0.8148148148148148,
+      "wrong": 0.13855421686746983
+     }
+    },
+    {
+     "threshold": 0.85,
+     "first yes": {
+      "recall": 0.6837606837606838,
+      "wrong": 0.2682926829268293
+     },
+     "most probable yes": {
+      "recall": 0.8091168091168092,
+      "wrong": 0.13414634146341464
+     }
+    },
+    {
+     "threshold": 0.9,
+     "first yes": {
+      "recall": 0.6695156695156695,
+      "wrong": 0.24437299035369775
+     },
+     "most probable yes": {
+      "recall": 0.7749287749287749,
+      "wrong": 0.12540192926045013
+     }
+    },
+    {
+     "threshold": 0.95,
+     "first yes": {
+      "recall": 0.6353276353276354,
+      "wrong": 0.20357142857142863
+     },
+     "most probable yes": {
+      "recall": 0.7122507122507122,
+      "wrong": 0.1071428571428571
+     }
+    },
+    {
+     "threshold": 0.98,
+     "first yes": {
+      "recall": 0.4928774928774929,
+      "wrong": 0.1601941747572816
+     },
+     "most probable yes": {
+      "recall": 0.5441595441595442,
+      "wrong": 0.07281553398058249
+     }
+    },
+    {
+     "threshold": 0.99,
+     "first yes": {
+      "recall": 0.31054131054131057,
+      "wrong": 0.06034482758620685
+     },
+     "most probable yes": {
+      "recall": 0.3190883190883191,
+      "wrong": 0.03448275862068961
+     }
+    }
+   ]
+  }
+ ]
+}

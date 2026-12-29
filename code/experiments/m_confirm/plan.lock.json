@@ -1,0 +1,12 @@
+{
+ "sha256": "6c3a38e89637c571cf52ae1ebccc2f97d66363f6e963810cad73cac5fdd4acea",
+ "locked": "2026-12-29T07:11:26+09:00",
+ "hash_of": "plan.toml, bytes",
+ "locked_by": "AI assistant, under the author's general instruction",
+ "candidates": {
+  "jaccard": 2736135,
+  "tfidf": 1550296,
+  "trigram": 8663462,
+  "learned": 54488
+ }
+}

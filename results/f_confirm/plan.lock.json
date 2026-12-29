@@ -1,0 +1,18 @@
+{
+ "sha256": "1e4bacdfc806f636396503949525ef5a36491cf4d9908cb373eceaa470a58cf1",
+ "locked": "2026-12-29T10:05:27+09:00",
+ "hash_of": "plan.toml, bytes",
+ "locked_by": "AI assistant, under the author's general instruction",
+ "candidates": {
+  "fresh": {
+   "learned": 27149,
+   "fields5": 34737,
+   "fields4": 84609
+  },
+  "all": {
+   "learned": 54488,
+   "fields5": 69663,
+   "fields4": 169859
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "H1": {
+  "supported": true,
+  "short, wrong links": {
+   "scholar, qwen2.5:7b-instruct": [
+    1.0,
+    0.2115307553865009
+   ],
+   "scholar, llama3.1:8b": [
+    1.0,
+    0.5521714724794895
+   ],
+   "acm, qwen2.5:7b-instruct": [
+    1.0,
+    0.1795647928148755
+   ],
+   "acm, llama3.1:8b": [
+    1.0,
+    0.2839618819230718
+   ],
+   "abt, qwen2.5:7b-instruct": [
+    1.0,
+    0.19756922875671235
+   ],
+   "abt, llama3.1:8b": [
+    1.0,
+    0.3990213633319684
+   ]
+  }
+ },
+ "H2": {
+  "supported": true,
+  "short": {
+   "scholar": 1.0,
+   "acm": 1.0,
+   "abt": 1.0
+  }
+ },
+ "H3": {
+  "supported": true,
+  "short": {
+   "scholar, qwen2.5:7b-instruct": 0.028,
+   "scholar, llama3.1:8b": 0.022,
+   "acm, qwen2.5:7b-instruct": 0.0025,
+   "acm, llama3.1:8b": 0.0045,
+   "abt, qwen2.5:7b-instruct": 0.009,
+   "abt, llama3.1:8b": 0.01
+  }
+ },
+ "H4": {
+  "supported": true,
+  "ratio": {
+   "scholar, qwen2.5:7b-instruct": 0.9426026108607064,
+   "scholar, llama3.1:8b": 0.5359895183869859,
+   "acm, qwen2.5:7b-instruct": 0.9058413260132443,
+   "acm, llama3.1:8b": 1.122864843892043,
+   "abt, qwen2.5:7b-instruct": 0.632848435701535,
+   "abt, llama3.1:8b": 0.6142167790533031
+  },
+  "median": 0.7693448808573897
+ },
+ "H5": {
+  "supported": false,
+  "short": {
+   "scholar, qwen2.5:7b-instruct, SUPG": 0.015,
+   "scholar, qwen2.5:7b-instruct, BARGAIN": 0.885,
+   "scholar, llama3.1:8b, SUPG": 0.915,
+   "scholar, llama3.1:8b, BARGAIN": 0.875,
+   "acm, qwen2.5:7b-instruct, SUPG": 0.475,
+   "acm, qwen2.5:7b-instruct, BARGAIN": 0.905,
+   "acm, llama3.1:8b, SUPG": 0.96,
+   "acm, llama3.1:8b, BARGAIN": 0.955
+  }
+ }
+}

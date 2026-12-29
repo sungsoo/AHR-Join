@@ -1,0 +1,162 @@
+{
+ "plan_sha256": "1e4bacdfc806f636396503949525ef5a36491cf4d9908cb373eceaa470a58cf1",
+ "seed": 2602,
+ "pilot": 200,
+ "repeats": 20000,
+ "movies": {
+  "fresh": {
+   "fields5": {
+    "residual queries": 9304,
+    "covered by the learned score": 1710,
+    "covered by fields": 2789,
+    "only fields": 1367,
+    "only learned": 288,
+    "shown": 0.9914,
+    "mean questions of a pilot": 915.4557179707651
+   },
+   "fields4": {
+    "residual queries": 9304,
+    "covered by the learned score": 1710,
+    "covered by fields": 3251,
+    "only fields": 1642,
+    "only learned": 101,
+    "shown": 1.0,
+    "mean questions of a pilot": 1491.9604471195184
+   }
+  },
+  "all": {
+   "fields5": {
+    "residual queries": 18608,
+    "covered by the learned score": 3395,
+    "covered by fields": 5549,
+    "only fields": 2709,
+    "only learned": 555,
+    "shown": 0.9928,
+    "mean questions of a pilot": 917.9815133276011
+   },
+   "fields4": {
+    "residual queries": 18608,
+    "covered by the learned score": 3395,
+    "covered by fields": 6492,
+    "only fields": 3269,
+    "only learned": 172,
+    "shown": 1.0,
+    "mean questions of a pilot": 1502.2463456577816
+   }
+  }
+ },
+ "other tasks": {
+  "DBLP-Scholar, free": {
+   "residual queries": 60407,
+   "covered by the learned score": 1438,
+   "covered by fields": 1460,
+   "only fields": 27,
+   "only learned": 5,
+   "shown": 0.0,
+   "residual partners, all": 1468,
+   "covered by trigrams": 1468,
+   "check of 20 partners raises an alarm": {
+    "learned": 0.000548036486622648,
+    "trigram": 0.0
+   }
+  },
+  "DBLP-Scholar, name": {
+   "residual queries": 62274,
+   "covered by the learned score": 3202,
+   "covered by fields": 3238,
+   "only fields": 41,
+   "only learned": 5,
+   "shown": 0.0,
+   "residual partners, all": 3247,
+   "covered by trigrams": 3247,
+   "check of 20 partners raises an alarm": {
+    "learned": 0.00013274134520476966,
+    "trigram": 0.0
+   }
+  },
+  "DBLP-Scholar, rare": {
+   "residual queries": 59748,
+   "covered by the learned score": 696,
+   "covered by fields": 717,
+   "only fields": 21,
+   "only learned": 0,
+   "shown": 0.0,
+   "residual partners, all": 721,
+   "covered by trigrams": 721,
+   "check of 20 partners raises an alarm": {
+    "learned": 0.003754706825611677,
+    "trigram": 0.0
+   }
+  },
+  "Amazon-Google, name": {
+   "residual queries": 3121,
+   "covered by the learned score": 1224,
+   "covered by fields": 1079,
+   "only fields": 7,
+   "only learned": 152,
+   "shown": 0.0,
+   "residual partners, all": 1240,
+   "covered by trigrams": 1236,
+   "check of 20 partners raises an alarm": {
+    "learned": 7.937278178238535e-05,
+    "trigram": 4.942215600409072e-08
+   }
+  },
+  "Amazon-Google, rare": {
+   "residual queries": 2364,
+   "covered by the learned score": 470,
+   "covered by fields": 406,
+   "only fields": 6,
+   "only learned": 70,
+   "shown": 0.0,
+   "residual partners, all": 483,
+   "covered by trigrams": 479,
+   "check of 20 partners raises an alarm": {
+    "learned": 0.0012114917343779758,
+    "trigram": 2.1633388041470308e-06
+   }
+  },
+  "DBLP-ACM, name": {
+   "residual queries": 284,
+   "covered by the learned score": 209,
+   "covered by fields": 214,
+   "only fields": 5,
+   "only learned": 0,
+   "shown": 0.1674,
+   "residual partners, all": 214,
+   "covered by trigrams": 214,
+   "check of 20 partners raises an alarm": {
+    "learned": 0.0002677632374360673,
+    "trigram": 0.0
+   }
+  },
+  "Abt-Buy, name": {
+   "residual queries": 1082,
+   "covered by the learned score": 1075,
+   "covered by fields": 927,
+   "only fields": 0,
+   "only learned": 148,
+   "shown": 0.0,
+   "residual partners, all": 1082,
+   "covered by trigrams": 1080,
+   "check of 20 partners raises an alarm": {
+    "learned": 2.880765287916704e-06,
+    "trigram": 0.0
+   }
+  },
+  "Abt-Buy, rare": {
+   "residual queries": 370,
+   "covered by the learned score": 363,
+   "covered by fields": 280,
+   "only fields": 0,
+   "only learned": 83,
+   "shown": 0.0,
+   "residual partners, all": 370,
+   "covered by trigrams": 368,
+   "check of 20 partners raises an alarm": {
+    "learned": 0.00019834200419398672,
+    "trigram": 0.0
+   }
+  }
+ }
+}

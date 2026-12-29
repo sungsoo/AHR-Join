@@ -1,0 +1,495 @@
+{
+ "plan_sha256": "05aa3705e439c36596a8bd02bf3d41f751369e79066ccff2defe787537e43a97",
+ "runner_sha256": "be8c25b410c98fa05569f71ae858fbe627c2492bae1dff56e7748b58df8f333e",
+ "rows": [
+  {
+   "case": "scholar",
+   "workload": [
+    "DBLP-Scholar, second half",
+    "free",
+    "learned"
+   ],
+   "queries": 30182,
+   "partners": 702,
+   "pi": 0.7266355140186916,
+   "pairs": 27626,
+   "scan": 27431,
+   "models": {
+    "qwen2.5:7b-instruct": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.42276210826210825,
+      "p05": 0.4202279202279202,
+      "calls": 18952.384,
+      "wrong": 0.2115307553865009,
+      "overlooked, hard": 0.5712250712250713,
+      "overlooked, easy": 0.22099999999999997,
+      "false yes": 0.0042755697661449234,
+      "false yes, count": 115,
+      "one minus target": 0.05
+     },
+     "order": {
+      "runs": 2000,
+      "low": 0.028,
+      "recall": 0.9828041310541312,
+      "p05": 0.9558404558404558,
+      "calls": 11418.8445,
+      "scan": 27423
+     },
+     "BARGAIN, overall": {
+      "runs": 200,
+      "low": 0.885,
+      "recall": 0.9071866096866097,
+      "p05": 0.8402421652421652,
+      "calls": 4781.855,
+      "overall": 0.9746281152647976
+     },
+     "SUPG, overall": {
+      "runs": 200,
+      "low": 0.015,
+      "recall": 0.9931410256410257,
+      "p05": 1.0,
+      "calls": 27038.15,
+      "overall": 0.9981249999999999
+     },
+     "BARGAIN, residual": {
+      "runs": 200,
+      "low": 0.015,
+      "recall": 0.987977207977208,
+      "p05": 0.9615384615384616,
+      "calls": 13045.205,
+      "overall": 0.9967133956386293
+     },
+     "SUPG, residual": {
+      "runs": 200,
+      "low": 0.0,
+      "recall": 1.0,
+      "p05": 1.0,
+      "calls": 27449.945,
+      "overall": 1.0
+     }
+    },
+    "llama3.1:8b": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.8901025641025637,
+      "p05": 0.8888888888888888,
+      "calls": 21955.6135,
+      "wrong": 0.5521714724794895,
+      "overlooked, hard": 0.0854700854700855,
+      "overlooked, easy": 0.14500000000000002,
+      "false yes": 0.04755177157303789,
+      "false yes, count": 1279,
+      "one minus target": 0.05
+     },
+     "order": {
+      "runs": 2000,
+      "low": 0.022,
+      "recall": 0.9830199430199431,
+      "p05": 0.9586894586894587,
+      "calls": 6493.066,
+      "scan": 27432
+     },
+     "BARGAIN, overall": {
+      "runs": 200,
+      "low": 0.875,
+      "recall": 0.9066381766381767,
+      "p05": 0.8361823361823362,
+      "calls": 4776.985,
+      "overall": 0.9744781931464175
+     },
+     "SUPG, overall": {
+      "runs": 200,
+      "low": 0.915,
+      "recall": 0.9220512820512821,
+      "p05": 0.8830484330484331,
+      "calls": 3916.49,
+      "overall": 0.9786915887850466
+     },
+     "BARGAIN, residual": {
+      "runs": 200,
+      "low": 0.02,
+      "recall": 0.9869444444444446,
+      "p05": 0.9615384615384616,
+      "calls": 7107.705,
+      "overall": 0.9964310747663552
+     },
+     "SUPG, residual": {
+      "runs": 200,
+      "low": 0.005,
+      "recall": 0.9893945868945869,
+      "p05": 0.9728632478632478,
+      "calls": 6453.515,
+      "overall": 0.9971008566978194
+     }
+    },
+    "both say yes": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.40829344729344735,
+      "p05": 0.4031339031339031,
+      "calls": 18570.4585,
+      "wrong": 0.203319443998883,
+      "overlooked, hard": 0.586894586894587,
+      "overlooked, easy": 0.30300000000000005,
+      "false yes": 0.0037550656207011933,
+      "false yes, count": 101,
+      "one minus target": 0.05
+     }
+    },
+    "one says yes": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.902915242165242,
+      "p05": 0.9017094017094017,
+      "calls": 21902.545,
+      "wrong": 0.5504821117602585,
+      "overlooked, hard": 0.06980056980056981,
+      "overlooked, easy": 0.06299999999999994,
+      "false yes": 0.04807227571848161,
+      "false yes, count": 1293,
+      "one minus target": 0.05
+     }
+    }
+   },
+   "order: similarity": {
+    "runs": 2000,
+    "low": 0.0175,
+    "recall": 0.983329772079772,
+    "p05": 0.9586894586894587,
+    "calls": 12114.166
+   },
+   "budget": 3895
+  },
+  {
+   "case": "acm",
+   "workload": [
+    "DBLP-ACM",
+    "name",
+    "tfidf"
+   ],
+   "queries": 284,
+   "partners": 214,
+   "pi": 0.9036470058532192,
+   "pairs": 8388,
+   "scan": 1761,
+   "models": {
+    "qwen2.5:7b-instruct": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.4998200934579439,
+      "p05": 0.5,
+      "calls": 3481.332,
+      "wrong": 0.1795647928148755,
+      "overlooked, hard": 0.4532710280373832,
+      "overlooked, easy": 0.28600000000000003,
+      "false yes": 0.007952043063371666,
+      "false yes, count": 65,
+      "one minus target": 0.05
+     },
+     "order": {
+      "runs": 2000,
+      "low": 0.0025,
+      "recall": 0.9894345794392525,
+      "p05": 0.9719626168224299,
+      "calls": 966.549,
+      "scan": 1703
+     },
+     "BARGAIN, overall": {
+      "runs": 200,
+      "low": 0.905,
+      "recall": 0.8031542056074766,
+      "p05": 0.5738317757009346,
+      "calls": 840.665,
+      "overall": 0.9810333183250788
+     },
+     "SUPG, overall": {
+      "runs": 200,
+      "low": 0.475,
+      "recall": 0.7467056074766356,
+      "p05": 0.3411214953271028,
+      "calls": 1018.495,
+      "overall": 0.9755943268797839
+     },
+     "BARGAIN, residual": {
+      "runs": 200,
+      "low": 0.0,
+      "recall": 1.0,
+      "p05": 1.0,
+      "calls": 2303.325,
+      "overall": 1.0
+     },
+     "SUPG, residual": {
+      "runs": 200,
+      "low": 0.0,
+      "recall": 1.0,
+      "p05": 1.0,
+      "calls": 1787.69,
+      "overall": 1.0
+     }
+    },
+    "llama3.1:8b": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.8687079439252334,
+      "p05": 0.8644859813084113,
+      "calls": 470.509,
+      "wrong": 0.2839618819230718,
+      "overlooked, hard": 0.04205607476635509,
+      "overlooked, easy": 0.017000000000000015,
+      "false yes": 0.1673599217029606,
+      "false yes, count": 1368,
+      "one minus target": 0.05
+     },
+     "order": {
+      "runs": 2000,
+      "low": 0.0045,
+      "recall": 0.9892336448598132,
+      "p05": 0.9672897196261683,
+      "calls": 1198.117,
+      "scan": 1796
+     },
+     "BARGAIN, overall": {
+      "runs": 200,
+      "low": 0.955,
+      "recall": 0.7798831775700935,
+      "p05": 0.5186915887850467,
+      "calls": 941.145,
+      "overall": 0.9787910850968032
+     },
+     "SUPG, overall": {
+      "runs": 200,
+      "low": 0.96,
+      "recall": 0.8170093457943924,
+      "p05": 0.6490654205607477,
+      "calls": 1009.17,
+      "overall": 0.9823683025664116
+     },
+     "BARGAIN, residual": {
+      "runs": 200,
+      "low": 0.0,
+      "recall": 1.0,
+      "p05": 1.0,
+      "calls": 2411.495,
+      "overall": 1.0
+     },
+     "SUPG, residual": {
+      "runs": 200,
+      "low": 0.0,
+      "recall": 1.0,
+      "p05": 1.0,
+      "calls": 2287.38,
+      "overall": 1.0
+     }
+    },
+    "both say yes": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.4998200934579439,
+      "p05": 0.5,
+      "calls": 3481.332,
+      "wrong": 0.1795647928148755,
+      "overlooked, hard": 0.4532710280373832,
+      "overlooked, easy": 0.28800000000000003,
+      "false yes": 0.007952043063371666,
+      "false yes, count": 65,
+      "one minus target": 0.05
+     }
+    },
+    "one says yes": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.8687079439252334,
+      "p05": 0.8644859813084113,
+      "calls": 470.509,
+      "wrong": 0.2839618819230718,
+      "overlooked, hard": 0.04205607476635509,
+      "overlooked, easy": 0.015000000000000013,
+      "false yes": 0.1673599217029606,
+      "false yes, count": 1368,
+      "one minus target": 0.05
+     }
+    }
+   },
+   "order: similarity": {
+    "runs": 2000,
+    "low": 0.0045,
+    "recall": 0.9892453271028039,
+    "p05": 0.9672897196261683,
+    "calls": 1067.018
+   },
+   "budget": 819
+  },
+  {
+   "case": "abt",
+   "workload": [
+    "Abt-Buy",
+    "rare",
+    "tfidf"
+   ],
+   "queries": 370,
+   "partners": 351,
+   "pi": 0.6728797763280522,
+   "pairs": 13166,
+   "scan": 2998,
+   "models": {
+    "qwen2.5:7b-instruct": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.5668589743589744,
+      "p05": 0.5527065527065527,
+      "calls": 5095.644,
+      "wrong": 0.19756922875671235,
+      "overlooked, hard": 0.3105413105413105,
+      "overlooked, easy": 0.19999999999999996,
+      "false yes": 0.014203215233338536,
+      "false yes, count": 182,
+      "one minus target": 0.05
+     },
+     "order": {
+      "runs": 2000,
+      "low": 0.009,
+      "recall": 0.9858960113960115,
+      "p05": 0.9658119658119658,
+      "calls": 1839.411,
+      "scan": 1998
+     },
+     "BARGAIN, overall": {
+      "runs": 200,
+      "low": 0.0,
+      "recall": 1.0,
+      "p05": 1.0,
+      "calls": 2274.56,
+      "overall": 1.0
+     },
+     "SUPG, overall": {
+      "runs": 200,
+      "low": 0.615,
+      "recall": 0.8035185185185185,
+      "p05": 0.6353276353276354,
+      "calls": 1674.03,
+      "overall": 0.9357269338303822
+     },
+     "BARGAIN, residual": {
+      "runs": 200,
+      "low": 0.0,
+      "recall": 1.0,
+      "p05": 1.0,
+      "calls": 2290.795,
+      "overall": 1.0
+     },
+     "SUPG, residual": {
+      "runs": 200,
+      "low": 0.04,
+      "recall": 0.9875925925925927,
+      "p05": 1.0,
+      "calls": 1977.735,
+      "overall": 0.9959412861136999
+     }
+    },
+    "llama3.1:8b": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.587542735042735,
+      "p05": 0.5698005698005698,
+      "calls": 2281.0115,
+      "wrong": 0.3990213633319684,
+      "overlooked, hard": 0.03418803418803418,
+      "overlooked, easy": 0.0,
+      "false yes": 0.10636803496176057,
+      "false yes, count": 1363,
+      "one minus target": 0.05
+     },
+     "order": {
+      "runs": 2000,
+      "low": 0.01,
+      "recall": 0.986034188034188,
+      "p05": 0.9629629629629629,
+      "calls": 1785.257,
+      "scan": 1988
+     },
+     "BARGAIN, overall": {
+      "runs": 200,
+      "low": 0.0,
+      "recall": 1.0,
+      "p05": 1.0,
+      "calls": 2262.84,
+      "overall": 1.0
+     },
+     "SUPG, overall": {
+      "runs": 200,
+      "low": 0.0,
+      "recall": 1.0,
+      "p05": 1.0,
+      "calls": 2173.265,
+      "overall": 1.0
+     },
+     "BARGAIN, residual": {
+      "runs": 200,
+      "low": 0.0,
+      "recall": 1.0,
+      "p05": 1.0,
+      "calls": 2278.65,
+      "overall": 1.0
+     },
+     "SUPG, residual": {
+      "runs": 200,
+      "low": 0.0,
+      "recall": 1.0,
+      "p05": 1.0,
+      "calls": 2208.83,
+      "overall": 1.0
+     }
+    },
+    "both say yes": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.5668589743589744,
+      "p05": 0.5527065527065527,
+      "calls": 5095.644,
+      "wrong": 0.19756922875671235,
+      "overlooked, hard": 0.3105413105413105,
+      "overlooked, easy": 0.19999999999999996,
+      "false yes": 0.014203215233338536,
+      "false yes, count": 182,
+      "one minus target": 0.05
+     }
+    },
+    "one says yes": {
+     "verifier": {
+      "runs": 2000,
+      "low": 1.0,
+      "recall": 0.587542735042735,
+      "p05": 0.5698005698005698,
+      "calls": 2281.0115,
+      "wrong": 0.3990213633319684,
+      "overlooked, hard": 0.03418803418803418,
+      "overlooked, easy": 0.0,
+      "false yes": 0.10636803496176057,
+      "false yes, count": 1363,
+      "one minus target": 0.05
+     }
+    }
+   },
+   "order: similarity": {
+    "runs": 2000,
+    "low": 0.0135,
+    "recall": 0.9853148148148148,
+    "p05": 0.9629629629629629,
+    "calls": 2906.5585
+   },
+   "budget": 613
+  }
+ ]
+}

@@ -1,0 +1,856 @@
+{
+ "seed": 2603,
+ "runs": 2000,
+ "rows": [
+  {
+   "pair": "Movies",
+   "key": "free",
+   "similarity": "title",
+   "floor": 0.2,
+   "residual partners, all": 13927,
+   "partners": 4157,
+   "candidates": 645663,
+   "scan": 307528,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.029,
+    "recall": 0.9815579745008419,
+    "p05": 0.9559778686552802,
+    "calls": 78400.724
+   }
+  },
+  {
+   "pair": "Movies",
+   "key": "free",
+   "similarity": "title",
+   "floor": 0.3,
+   "residual partners, all": 13927,
+   "partners": 4094,
+   "candidates": 208184,
+   "scan": 104493,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0345,
+    "recall": 0.9812393746946751,
+    "p05": 0.9560210063507572,
+    "calls": 35599.862
+   }
+  },
+  {
+   "pair": "Movies",
+   "key": "free",
+   "similarity": "title",
+   "floor": 0.4,
+   "residual partners, all": 13927,
+   "partners": 4012,
+   "candidates": 86158,
+   "scan": 44278,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0275,
+    "recall": 0.9814513958125622,
+    "p05": 0.956630109670987,
+    "calls": 16604.259
+   }
+  },
+  {
+   "pair": "Movies",
+   "key": "free",
+   "similarity": "title",
+   "floor": 0.5,
+   "residual partners, all": 13927,
+   "partners": 3893,
+   "candidates": 38911,
+   "scan": 20128,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0325,
+    "recall": 0.9808225019265349,
+    "p05": 0.9553043924993578,
+    "calls": 9446.6285
+   }
+  },
+  {
+   "pair": "Movies",
+   "key": "free",
+   "similarity": "title",
+   "floor": 0.6,
+   "residual partners, all": 13927,
+   "partners": 3766,
+   "candidates": 19400,
+   "scan": 10390,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.03,
+    "recall": 0.9805160647902285,
+    "p05": 0.9553770578863515,
+    "calls": 7101.063
+   }
+  },
+  {
+   "pair": "Movies",
+   "key": "free",
+   "similarity": "fields",
+   "floor": 0.2,
+   "residual partners, all": 13927,
+   "partners": 7369,
+   "candidates": 2452954,
+   "scan": 1332267,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.028,
+    "recall": 0.9757296105306011,
+    "p05": 0.9541321753290812,
+    "calls": 440032.1035
+   }
+  },
+  {
+   "pair": "Movies",
+   "key": "free",
+   "similarity": "fields",
+   "floor": 0.3,
+   "residual partners, all": 13927,
+   "partners": 7028,
+   "candidates": 538883,
+   "scan": 295391,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0255,
+    "recall": 0.9763853870233352,
+    "p05": 0.9548947068867387,
+    "calls": 152183.8265
+   }
+  },
+  {
+   "pair": "Movies",
+   "key": "free",
+   "similarity": "fields",
+   "floor": 0.4,
+   "residual partners, all": 13927,
+   "partners": 6492,
+   "candidates": 169859,
+   "scan": 92454,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.026,
+    "recall": 0.9770060844115835,
+    "p05": 0.956092113370302,
+    "calls": 65502.967
+   }
+  },
+  {
+   "pair": "Movies",
+   "key": "free",
+   "similarity": "fields",
+   "floor": 0.5,
+   "residual partners, all": 13927,
+   "partners": 5549,
+   "candidates": 69663,
+   "scan": 38094,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0305,
+    "recall": 0.9788103261848983,
+    "p05": 0.9560281131735447,
+    "calls": 29581.4205
+   }
+  },
+  {
+   "pair": "Movies",
+   "key": "free",
+   "similarity": "fields",
+   "floor": 0.6,
+   "residual partners, all": 13927,
+   "partners": 4688,
+   "candidates": 32388,
+   "scan": 18005,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.027,
+    "recall": 0.9816536902730376,
+    "p05": 0.9579671501706485,
+    "calls": 14451.621
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "similarity": "title",
+   "floor": 0.2,
+   "residual partners, all": 1468,
+   "partners": 1468,
+   "candidates": 1936273,
+   "scan": 1826575,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.031,
+    "recall": 0.9813436648501362,
+    "p05": 0.9536784741144414,
+    "calls": 134132.5675
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "similarity": "title",
+   "floor": 0.3,
+   "residual partners, all": 1468,
+   "partners": 1468,
+   "candidates": 316137,
+   "scan": 293292,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.03,
+    "recall": 0.981583446866485,
+    "p05": 0.9550408719346049,
+    "calls": 30033.8885
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "similarity": "title",
+   "floor": 0.4,
+   "residual partners, all": 1468,
+   "partners": 1467,
+   "candidates": 62501,
+   "scan": 57085,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0345,
+    "recall": 0.9810841854124062,
+    "p05": 0.9550102249488752,
+    "calls": 12250.47
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "similarity": "title",
+   "floor": 0.5,
+   "residual partners, all": 1468,
+   "partners": 1453,
+   "candidates": 16209,
+   "scan": 14856,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.031,
+    "recall": 0.9813940123881624,
+    "p05": 0.9559187887130076,
+    "calls": 6628.232
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "similarity": "title",
+   "floor": 0.6,
+   "residual partners, all": 1468,
+   "partners": 1391,
+   "candidates": 6442,
+   "scan": 5993,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.029,
+    "recall": 0.9817411933860533,
+    "p05": 0.9561466570812365,
+    "calls": 3863.465
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "similarity": "fields",
+   "floor": 0.2,
+   "residual partners, all": 1468,
+   "partners": 1468,
+   "candidates": 2345897,
+   "scan": 2205522,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0245,
+    "recall": 0.9819363079019074,
+    "p05": 0.9570844686648501,
+    "calls": 227184.796
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "similarity": "fields",
+   "floor": 0.3,
+   "residual partners, all": 1468,
+   "partners": 1468,
+   "candidates": 477023,
+   "scan": 435590,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.029,
+    "recall": 0.9813123297002724,
+    "p05": 0.9543596730245232,
+    "calls": 96677.485
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "similarity": "fields",
+   "floor": 0.4,
+   "residual partners, all": 1468,
+   "partners": 1468,
+   "candidates": 138399,
+   "scan": 122248,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0305,
+    "recall": 0.9814884196185285,
+    "p05": 0.9557220708446866,
+    "calls": 54246.8635
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "similarity": "fields",
+   "floor": 0.5,
+   "residual partners, all": 1468,
+   "partners": 1460,
+   "candidates": 53143,
+   "scan": 46114,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.033,
+    "recall": 0.9817876712328767,
+    "p05": 0.9547945205479452,
+    "calls": 28872.4435
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "similarity": "fields",
+   "floor": 0.6,
+   "residual partners, all": 1468,
+   "partners": 1434,
+   "candidates": 24885,
+   "scan": 21761,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0305,
+    "recall": 0.9815568340306835,
+    "p05": 0.9546722454672245,
+    "calls": 16218.785
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.2,
+   "residual partners, all": 3247,
+   "partners": 3247,
+   "candidates": 2108553,
+   "scan": 1837095,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0365,
+    "recall": 0.980518016630736,
+    "p05": 0.9534955343393902,
+    "calls": 65239.482
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.3,
+   "residual partners, all": 3247,
+   "partners": 3247,
+   "candidates": 354753,
+   "scan": 297472,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0375,
+    "recall": 0.9806065599014475,
+    "p05": 0.954096088697259,
+    "calls": 18226.518
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.4,
+   "residual partners, all": 3247,
+   "partners": 3246,
+   "candidates": 73003,
+   "scan": 59607,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0435,
+    "recall": 0.9805164818237831,
+    "p05": 0.9531577325939619,
+    "calls": 10100.693
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.5,
+   "residual partners, all": 3247,
+   "partners": 3230,
+   "candidates": 20216,
+   "scan": 16909,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.035,
+    "recall": 0.980932507739938,
+    "p05": 0.9547987616099072,
+    "calls": 7254.101
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.6,
+   "residual partners, all": 3247,
+   "partners": 3156,
+   "candidates": 8862,
+   "scan": 7905,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0325,
+    "recall": 0.9812165716096324,
+    "p05": 0.9553231939163498,
+    "calls": 5349.9345
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "similarity": "fields",
+   "floor": 0.2,
+   "residual partners, all": 3247,
+   "partners": 3247,
+   "candidates": 2556964,
+   "scan": 2217327,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0425,
+    "recall": 0.9804639667385279,
+    "p05": 0.9525562057283646,
+    "calls": 116223.4595
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "similarity": "fields",
+   "floor": 0.3,
+   "residual partners, all": 3247,
+   "partners": 3247,
+   "candidates": 539402,
+   "scan": 440647,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0315,
+    "recall": 0.98110147828765,
+    "p05": 0.9553279950723745,
+    "calls": 60426.1585
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "similarity": "fields",
+   "floor": 0.4,
+   "residual partners, all": 3247,
+   "partners": 3247,
+   "candidates": 162846,
+   "scan": 125378,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0315,
+    "recall": 0.9808575608253772,
+    "p05": 0.9550354173082846,
+    "calls": 39540.8585
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "similarity": "fields",
+   "floor": 0.5,
+   "residual partners, all": 3247,
+   "partners": 3238,
+   "candidates": 64852,
+   "scan": 48579,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.031,
+    "recall": 0.9810634651019148,
+    "p05": 0.9542927733168622,
+    "calls": 24963.358
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "similarity": "fields",
+   "floor": 0.6,
+   "residual partners, all": 3247,
+   "partners": 3211,
+   "candidates": 31284,
+   "scan": 24012,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.029,
+    "recall": 0.9807790407972594,
+    "p05": 0.9548427281220804,
+    "calls": 15906.623
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.2,
+   "residual partners, all": 1240,
+   "partners": 1235,
+   "candidates": 46684,
+   "scan": 24186,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0315,
+    "recall": 0.9818672064777328,
+    "p05": 0.9554655870445344,
+    "calls": 8465.2295
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.3,
+   "residual partners, all": 1240,
+   "partners": 1224,
+   "candidates": 16114,
+   "scan": 8460,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.019,
+    "recall": 0.9823026960784313,
+    "p05": 0.9582924836601308,
+    "calls": 5041.6055
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.4,
+   "residual partners, all": 1240,
+   "partners": 1176,
+   "candidates": 7957,
+   "scan": 4543,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.025,
+    "recall": 0.9820867346938776,
+    "p05": 0.9574829931972789,
+    "calls": 3366.5735
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.5,
+   "residual partners, all": 1240,
+   "partners": 1079,
+   "candidates": 4462,
+   "scan": 2933,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.027,
+    "recall": 0.9816923076923076,
+    "p05": 0.9564411492122336,
+    "calls": 2442.098
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.6,
+   "residual partners, all": 1240,
+   "partners": 891,
+   "candidates": 2614,
+   "scan": 1891,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.027,
+    "recall": 0.9826661054994388,
+    "p05": 0.957351290684624,
+    "calls": 1703.426
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.2,
+   "residual partners, all": 214,
+   "partners": 214,
+   "candidates": 15611,
+   "scan": 2603,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.004,
+    "recall": 0.989373831775701,
+    "p05": 0.9672897196261683,
+    "calls": 1510.1115
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.3,
+   "residual partners, all": 214,
+   "partners": 214,
+   "candidates": 4069,
+   "scan": 1192,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.004,
+    "recall": 0.9892967289719627,
+    "p05": 0.9719626168224299,
+    "calls": 849.22
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.4,
+   "residual partners, all": 214,
+   "partners": 213,
+   "candidates": 1636,
+   "scan": 749,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.007,
+    "recall": 0.9894929577464788,
+    "p05": 0.9671361502347418,
+    "calls": 600.636
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.5,
+   "residual partners, all": 214,
+   "partners": 210,
+   "candidates": 969,
+   "scan": 593,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0065,
+    "recall": 0.9894404761904761,
+    "p05": 0.9666666666666667,
+    "calls": 514.703
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.6,
+   "residual partners, all": 214,
+   "partners": 206,
+   "candidates": 705,
+   "scan": 511,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.002,
+    "recall": 0.9896601941747574,
+    "p05": 0.970873786407767,
+    "calls": 446.2355
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "similarity": "fields",
+   "floor": 0.2,
+   "residual partners, all": 214,
+   "partners": 214,
+   "candidates": 20915,
+   "scan": 3428,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.006,
+    "recall": 0.9891261682242991,
+    "p05": 0.9719626168224299,
+    "calls": 1954.457
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "similarity": "fields",
+   "floor": 0.3,
+   "residual partners, all": 214,
+   "partners": 214,
+   "candidates": 6875,
+   "scan": 1744,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.004,
+    "recall": 0.9895794392523366,
+    "p05": 0.9719626168224299,
+    "calls": 1172.504
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "similarity": "fields",
+   "floor": 0.4,
+   "residual partners, all": 214,
+   "partners": 214,
+   "candidates": 3315,
+   "scan": 1173,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.006,
+    "recall": 0.9897102803738319,
+    "p05": 0.9719626168224299,
+    "calls": 904.879
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "similarity": "fields",
+   "floor": 0.5,
+   "residual partners, all": 214,
+   "partners": 214,
+   "candidates": 2152,
+   "scan": 963,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.007,
+    "recall": 0.989282710280374,
+    "p05": 0.9672897196261683,
+    "calls": 801.5945
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "similarity": "fields",
+   "floor": 0.6,
+   "residual partners, all": 214,
+   "partners": 214,
+   "candidates": 1495,
+   "scan": 810,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.004,
+    "recall": 0.9892757009345796,
+    "p05": 0.9672897196261683,
+    "calls": 716.2765
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.2,
+   "residual partners, all": 1082,
+   "partners": 1070,
+   "candidates": 15524,
+   "scan": 1504,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.032,
+    "recall": 0.9816457943925234,
+    "p05": 0.9551401869158879,
+    "calls": 1327.8675
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.3,
+   "residual partners, all": 1082,
+   "partners": 1054,
+   "candidates": 6938,
+   "scan": 1324,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.024,
+    "recall": 0.9826940227703985,
+    "p05": 0.957258064516129,
+    "calls": 1229.5015
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.4,
+   "residual partners, all": 1082,
+   "partners": 1016,
+   "candidates": 3769,
+   "scan": 1179,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.031,
+    "recall": 0.9820024606299212,
+    "p05": 0.9547244094488189,
+    "calls": 1133.1755
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.5,
+   "residual partners, all": 1082,
+   "partners": 927,
+   "candidates": 2250,
+   "scan": 1045,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0295,
+    "recall": 0.9817729234088458,
+    "p05": 0.9546925566343042,
+    "calls": 1008.8595
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "name",
+   "similarity": "title",
+   "floor": 0.6,
+   "residual partners, all": 1082,
+   "partners": 754,
+   "candidates": 1239,
+   "scan": 828,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0245,
+    "recall": 0.9832035809018568,
+    "p05": 0.9575596816976127,
+    "calls": 807.597
+   }
+  }
+ ]
+}

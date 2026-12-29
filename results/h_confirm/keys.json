@@ -1,0 +1,318 @@
+{
+ "plan_sha256": "aab661ac3f84584cb72f47202bba4a728fe7696f2fd8aaf21570695e37fc9a52",
+ "runner_sha256": "e9c4f979929fe7e5130c445b2415698265595d36a6d3a65ec5747af907d047b3",
+ "rows": [
+  {
+   "workload": "DBLP-ACM",
+   "queries": 2294,
+   "matchable": 2224,
+   "steps": [
+    {
+     "key": "title and year",
+     "links": 2010,
+     "right": 2007,
+     "wrong": 3,
+     "wrong, reference lists another partner": 3,
+     "share so far": 0.9024280575539568,
+     "left so far": 217
+    },
+    {
+     "key": "title",
+     "links": 4,
+     "right": 0,
+     "wrong": 4,
+     "wrong, reference lists another partner": 3,
+     "share so far": 0.9024280575539568,
+     "left so far": 217
+    },
+    {
+     "key": "title without spaces",
+     "links": 11,
+     "right": 11,
+     "wrong": 0,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.9073741007194245,
+     "left so far": 206
+    },
+    {
+     "key": "set of title words",
+     "links": 16,
+     "right": 16,
+     "wrong": 0,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.914568345323741,
+     "left so far": 190
+    },
+    {
+     "key": "three title words and surname",
+     "links": 58,
+     "right": 56,
+     "wrong": 2,
+     "wrong, reference lists another partner": 1,
+     "share so far": 0.939748201438849,
+     "left so far": 134
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "queries": 64263,
+   "matchable": 5218,
+   "steps": [
+    {
+     "key": "title and year",
+     "links": 1989,
+     "right": 1969,
+     "wrong": 20,
+     "wrong, reference lists another partner": 2,
+     "share so far": 0.3773476427750096,
+     "left so far": 3249
+    },
+    {
+     "key": "title",
+     "links": 800,
+     "right": 763,
+     "wrong": 37,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.5235722499041778,
+     "left so far": 2486
+    },
+    {
+     "key": "title without spaces",
+     "links": 150,
+     "right": 145,
+     "wrong": 5,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.5513606745879648,
+     "left so far": 2341
+    },
+    {
+     "key": "set of title words",
+     "links": 95,
+     "right": 83,
+     "wrong": 12,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.5672671521655807,
+     "left so far": 2258
+    },
+    {
+     "key": "three title words and surname",
+     "links": 822,
+     "right": 786,
+     "wrong": 36,
+     "wrong, reference lists another partner": 2,
+     "share so far": 0.717899578382522,
+     "left so far": 1472
+    }
+   ]
+  },
+  {
+   "workload": "Amazon-Google",
+   "queries": 3226,
+   "matchable": 1291,
+   "steps": [
+    {
+     "key": "title and year",
+     "links": 105,
+     "right": 49,
+     "wrong": 56,
+     "wrong, reference lists another partner": 2,
+     "share so far": 0.037955073586367155,
+     "left so far": 1242
+    },
+    {
+     "key": "title",
+     "links": 0,
+     "right": 0,
+     "wrong": 0,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.037955073586367155,
+     "left so far": 1242
+    },
+    {
+     "key": "title without spaces",
+     "links": 14,
+     "right": 10,
+     "wrong": 4,
+     "wrong, reference lists another partner": 1,
+     "share so far": 0.045701006971340045,
+     "left so far": 1232
+    },
+    {
+     "key": "set of title words",
+     "links": 24,
+     "right": 21,
+     "wrong": 3,
+     "wrong, reference lists another partner": 1,
+     "share so far": 0.061967467079783116,
+     "left so far": 1211
+    },
+    {
+     "key": "three title words and surname",
+     "links": 0,
+     "right": 0,
+     "wrong": 0,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.061967467079783116,
+     "left so far": 1211
+    }
+   ]
+  },
+  {
+   "workload": "Abt-Buy",
+   "queries": 1092,
+   "matchable": 1092,
+   "steps": [
+    {
+     "key": "title and year",
+     "links": 10,
+     "right": 10,
+     "wrong": 0,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.009157509157509158,
+     "left so far": 1082
+    },
+    {
+     "key": "title",
+     "links": 0,
+     "right": 0,
+     "wrong": 0,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.009157509157509158,
+     "left so far": 1082
+    },
+    {
+     "key": "title without spaces",
+     "links": 6,
+     "right": 6,
+     "wrong": 0,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.014652014652014652,
+     "left so far": 1076
+    },
+    {
+     "key": "set of title words",
+     "links": 6,
+     "right": 6,
+     "wrong": 0,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.020146520146520148,
+     "left so far": 1070
+    },
+    {
+     "key": "three title words and surname",
+     "links": 0,
+     "right": 0,
+     "wrong": 0,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.020146520146520148,
+     "left so far": 1070
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "queries": 32106,
+   "matchable": 2583,
+   "steps": [
+    {
+     "key": "title and year",
+     "links": 991,
+     "right": 981,
+     "wrong": 10,
+     "wrong, reference lists another partner": 1,
+     "share so far": 0.3797909407665505,
+     "left so far": 1602
+    },
+    {
+     "key": "title",
+     "links": 415,
+     "right": 396,
+     "wrong": 19,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.5331010452961672,
+     "left so far": 1206
+    },
+    {
+     "key": "title without spaces",
+     "links": 76,
+     "right": 73,
+     "wrong": 3,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.5613627564847077,
+     "left so far": 1133
+    },
+    {
+     "key": "set of title words",
+     "links": 50,
+     "right": 42,
+     "wrong": 8,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.5776229190863337,
+     "left so far": 1091
+    },
+    {
+     "key": "three title words and surname",
+     "links": 392,
+     "right": 374,
+     "wrong": 18,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.7224157955865272,
+     "left so far": 717
+    }
+   ]
+  },
+  {
+   "workload": "DBLP-Scholar, first half",
+   "queries": 32157,
+   "matchable": 2635,
+   "steps": [
+    {
+     "key": "title and year",
+     "links": 998,
+     "right": 988,
+     "wrong": 10,
+     "wrong, reference lists another partner": 1,
+     "share so far": 0.3749525616698292,
+     "left so far": 1647
+    },
+    {
+     "key": "title",
+     "links": 385,
+     "right": 367,
+     "wrong": 18,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.5142314990512334,
+     "left so far": 1280
+    },
+    {
+     "key": "title without spaces",
+     "links": 74,
+     "right": 72,
+     "wrong": 2,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.5415559772296015,
+     "left so far": 1208
+    },
+    {
+     "key": "set of title words",
+     "links": 45,
+     "right": 41,
+     "wrong": 4,
+     "wrong, reference lists another partner": 0,
+     "share so far": 0.5571157495256167,
+     "left so far": 1167
+    },
+    {
+     "key": "three title words and surname",
+     "links": 430,
+     "right": 412,
+     "wrong": 18,
+     "wrong, reference lists another partner": 2,
+     "share so far": 0.713472485768501,
+     "left so far": 755
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+# Experiment 17, asked for by the simulated editorial screening of round 37: all three editors missed a natural case in which a strong key is free and the residual is too large for a complete check.
+# Locked after exploration on the first half of the DBLP-Scholar queries only (runs/h_explore), and before any run of this program on the second half or on all queries.
+[study]
+title = "Free keys, a large natural residual"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: Do methods with an overall target miss the hard records when all keys are free and more than a thousand partners remain?",
+  "RQ2: Is one cut safe there, and is it needed, that is, much cheaper than a complete check?",
+  "RQ3: Do the free keys lower the total price?",
+]
+synthetic_data = "none, except the perfect score of H2"
+
+[data]
+confirmation = "DBLP-Scholar with all 64,263 queries (main); its second half alone (no query of the exploration)"
+reference = "links of the benchmark; links that the free keys propose are accepted without a question, and those that disagree with the reference are counted as wrong"
+scores = "the five of experiment 14 with their floors: Jaccard, TF-IDF of words and of trigrams, embedding (floor .10), learned score (floor .01, trained on DBLP-ACM)"
+
+[methods]
+free_keys = "a query is resolved by the first of these keys that exactly one DBLP record shares: (1) title and year; (2) title; (3) title without spaces; (4) set of title words without 18 function words; (5) first three title words without function words, and surname of the first author. No key needs a question."
+one_cut = "as in experiment 16: order score / sqrt(place in the list of the query); also the score alone"
+list = "AHR-Join with the list of limits"
+bargain = "our version of BARGAIN (beta = 0), overall target .95 with the calibration calls of AHR-Join as label budget; residual target with 1/4, 1/2, 1, 2 and 4 times that budget"
+supg = "SUPG with the rules of the public code, overall and residual target, same budget"
+exact_test = "the method of Proposition 3, overall target"
+perfect = "a score that puts every partner before every other pair, overall target"
+
+[exploration]
+used = "DBLP-Scholar, first half of the queries (split seed 1401)"
+seen = "eleven chains of free keys (exact share .55 to .86). The chain above was chosen for its share of .71 with 2.5% wrong links; the chains with a higher share had 4.6% to 9.5%. With it, overall targets fell short in 70% to 93% of 40 to 100 runs for each score; one cut in at most 4%, at .13 to .45 of a scan; BARGAIN with its own budget was cheaper than one cut for trigrams only"
+known_before = "experiments 3 to 16 on DBLP-Scholar with the first key and with the further key, whose links must be confirmed"
+not_seen = "any result with the free keys on the second half or on all queries, and the perfect score"
+
+[seeds]
+values = [2001]
+number = "2,000 samples for AHR-Join and 200 for the other methods; 400 and 40 where a case has more than 10 million candidate pairs (the embedding)"
+
+[[hypotheses]]
+id = "H1"
+statement = "An overall target misses the hard records behind free keys"
+criterion = "all queries: with an overall target of .95 SUPG and BARGAIN each deliver less than .95 of the residual partners in more than half of the runs for each of the five scores, and miss the overall target itself in at most 5% of the runs"
+falsify_if = "one method and score with at most half of the runs, or more than 5% missed overall targets"
+
+[[hypotheses]]
+id = "H2"
+statement = "A perfect score does not prevent it"
+criterion = "all queries, perfect score: SUPG and BARGAIN each fall short in more than half of the runs"
+falsify_if = "one of them does not"
+
+[[hypotheses]]
+id = "H3"
+statement = "One cut is safe"
+criterion = "less than .95 of the residual partners in at most 5% of the runs for each of the five scores, on all queries and on the second half"
+falsify_if = "one of the ten cases above 5%"
+
+[[hypotheses]]
+id = "H4"
+statement = "Here the operator is needed"
+criterion = "all queries: one cut needs at most half of the questions of a complete scan for at least 4 of 5 scores, and a median of at most .25"
+falsify_if = "fewer scores or a larger median"
+
+[[hypotheses]]
+id = "H5"
+statement = "One cut is cheaper than BARGAIN aimed at the residual"
+criterion = "all queries: fewer questions than BARGAIN with its own budget for at least 4 of 5 scores, and with each of the five budgets for at least 3 of 5"
+falsify_if = "fewer scores"
+
+[[hypotheses]]
+id = "H6"
+statement = "Free keys lower the total price"
+criterion = "all queries: the whole join with the free keys and one cut needs fewer questions than with title and year as the only key and one cut (experiment 16) for at least 4 of 5 scores"
+falsify_if = "fewer scores"
+
+[stopping]
+rule = "one run; no hypothesis is changed after it. Errors in the program are fixed, reported and all cases repeated"

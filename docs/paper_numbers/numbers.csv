@@ -287,9 +287,9 @@ macro,value,source
 \NumPresetStandardSaved,0.4\%,key_baselines/released_preset.json
 \NumPresetTautomerSaved,1.8\%,key_baselines/released_preset.json
 \NumPresetExhaustMore,7\%,key_baselines/released_preset.json
-\NumHypAll,68,*/judgement.json
-\NumHypFailed,nine,*/judgement.json
-\NumHypFailedDelivered,twelve,"*/judgement.json, delivered/*.json"
+\NumHypAll,105,*/judgement.json
+\NumHypFailed,fourteen,*/judgement.json
+\NumHypFailedDelivered,seventeen,"*/judgement.json, delivered/*.json"
 \NumProofSixty,.0460,proof_checks/result.json
 \NumProofHundred,.0370,proof_checks/result.json
 \NumProofHundredFifty,.0181,proof_checks/result.json
@@ -408,7 +408,7 @@ macro,value,source
 \NumRBAhrDec,.990,r_confirm
 \NumRBAhrUnd,.977,r_confirm
 \NumRBAhrAll,.998,r_confirm
-\NumRBAhrViol,0.2\%,r_confirm
+\NumRBAhrViol,0.3\%,r_confirm
 \NumRBAhrRho,.988,r_confirm
 \NumRBAhrCost,.43,r_confirm
 \NumRBSlackRes,.950,r_confirm
@@ -499,7 +499,7 @@ macro,value,source
 \NumRCapFiveBBelow,0.4\%,r_confirm
 \NumRCapFiveBTrue,.991,r_confirm
 \NumRCapThreeACert,0\%,r_confirm
-\NumRCapThreeABelow,0.2\%,r_confirm
+\NumRCapThreeABelow,0.3\%,r_confirm
 \NumRCapThreeATrue,.923,r_confirm
 \NumRCapThreeBCert,45\%,r_confirm
 \NumRCapThreeBBelow,0.4\%,r_confirm
@@ -626,7 +626,7 @@ macro,value,source
 \NumKBCostIncMean,11\%,k_confirm/confirm.json
 \NumBBSupgRankMean,3\%,b_confirm/confirm.json
 \NumRCapFiveAIssued,16\%,r_confirm
-\NumRCapThreeAIssued,62\%,r_confirm
+\NumRCapThreeAIssued,63\%,r_confirm
 \NumRCapThreeAWrong,10,r_confirm
 \NumRCapThreeACount,16,r_confirm
 \NumRCapThreeATried,"4,000",r_confirm
@@ -717,7 +717,7 @@ macro,value,source
 \NumNDaHundredAhrAll,.998,n_confirm/n_confirm.json
 \NumNDaHundredAhrCost,.73,n_confirm/n_confirm.json
 \NumNDaHundredAhrCalls,"1,300",n_confirm/n_confirm.json
-\NumNDaHundredAhrViol,0.9\%,n_confirm/n_confirm.json
+\NumNDaHundredAhrViol,1.0\%,n_confirm/n_confirm.json
 \NumNDaHundredAhrCert,100\%,n_confirm/n_confirm.json
 \NumNDaHundredSlackRes,.953,n_confirm/n_confirm.json
 \NumNDaHundredSlackAll,.994,n_confirm/n_confirm.json
@@ -791,25 +791,25 @@ macro,value,source
 \NumNAgAhrAll,.971,n_confirm/n_confirm.json
 \NumNAgAhrCost,.49,n_confirm/n_confirm.json
 \NumNAgAhrCalls,"26,313",n_confirm/n_confirm.json
-\NumNAgAhrViol,0.5\%,n_confirm/n_confirm.json
+\NumNAgAhrViol,0.6\%,n_confirm/n_confirm.json
 \NumNAgAhrCert,91\%,n_confirm/n_confirm.json
 \NumNAgSlackRes,.985,n_confirm/n_confirm.json
 \NumNAgSlackAll,.971,n_confirm/n_confirm.json
 \NumNAgSlackCost,.49,n_confirm/n_confirm.json
 \NumNAgSlackCalls,"26,313",n_confirm/n_confirm.json
-\NumNAgSlackViol,0.5\%,n_confirm/n_confirm.json
+\NumNAgSlackViol,0.6\%,n_confirm/n_confirm.json
 \NumNAgSlackCert,91\%,n_confirm/n_confirm.json
 \NumNAgHundredAhrRes,.985,n_confirm/n_confirm.json
 \NumNAgHundredAhrAll,.972,n_confirm/n_confirm.json
 \NumNAgHundredAhrCost,.50,n_confirm/n_confirm.json
 \NumNAgHundredAhrCalls,"26,907",n_confirm/n_confirm.json
-\NumNAgHundredAhrViol,0.5\%,n_confirm/n_confirm.json
+\NumNAgHundredAhrViol,0.6\%,n_confirm/n_confirm.json
 \NumNAgHundredAhrCert,90\%,n_confirm/n_confirm.json
 \NumNAgHundredSlackRes,.985,n_confirm/n_confirm.json
 \NumNAgHundredSlackAll,.972,n_confirm/n_confirm.json
 \NumNAgHundredSlackCost,.50,n_confirm/n_confirm.json
 \NumNAgHundredSlackCalls,"26,907",n_confirm/n_confirm.json
-\NumNAgHundredSlackViol,0.5\%,n_confirm/n_confirm.json
+\NumNAgHundredSlackViol,0.6\%,n_confirm/n_confirm.json
 \NumNAgHundredSlackCert,90\%,n_confirm/n_confirm.json
 \NumNAgCostTheta,.65,n_confirm/n_confirm.json
 \NumNAgThetaCalls,"40,310",n_confirm/n_confirm.json
@@ -944,7 +944,7 @@ macro,value,source
 \NumXNatSupgBelow,0\%,delivered/*.json
 \NumXNatPublic,.992,delivered/*.json
 \NumXNatPublicCalls,"386,808",delivered/*.json
-\NumXNatPublicBelow,0\%,delivered/*.json
+\NumXNatPublicBelow,1\%,delivered/*.json
 \NumXNatPublicRatio,1.89,delivered/*.json
 \NumXNatN,520,delivered/*.json
 \NumXNatPartners,720,delivered/*.json
@@ -980,7 +980,7 @@ macro,value,source
 \NumXDaAhrBelow,0\%,delivered/*.json
 \NumXDaSupg,.967,delivered/*.json
 \NumXDaSupgCalls,"1,259",delivered/*.json
-\NumXDaSupgBelow,32\%,delivered/*.json
+\NumXDaSupgBelow,33\%,delivered/*.json
 \NumXDaPublic,1,delivered/*.json
 \NumXDaPublicCalls,"2,372",delivered/*.json
 \NumXDaPublicBelow,0\%,delivered/*.json
@@ -1036,7 +1036,7 @@ macro,value,source
 \NumXBAllEighthLowOne,3.0\%,delivered/*.json
 \NumXBAllEighthRatio,0.91,delivered/*.json
 \NumXBAllQuarterRec,.986,delivered/*.json
-\NumXBAllQuarterLow,0\%,delivered/*.json
+\NumXBAllQuarterLow,1\%,delivered/*.json
 \NumXBAllQuarterLowOne,0.5\%,delivered/*.json
 \NumXBAllQuarterRatio,1.12,delivered/*.json
 \NumXBAllHalfBelow,0\%,delivered/*.json
@@ -1077,7 +1077,7 @@ macro,value,source
 \NumXBEightySixteenthRatio,0.13,delivered/*.json
 \NumXBEightyEighthRec,.859,delivered/*.json
 \NumXBEightyEighthLow,86\%,delivered/*.json
-\NumXBEightyEighthLowOne,86.2\%,delivered/*.json
+\NumXBEightyEighthLowOne,86.3\%,delivered/*.json
 \NumXBEightyEighthRatio,0.17,delivered/*.json
 \NumXBEightyQuarterRec,.913,delivered/*.json
 \NumXBEightyQuarterLow,68\%,delivered/*.json
@@ -1094,7 +1094,7 @@ macro,value,source
 \NumXBEightyPubFourRec,.997,delivered/*.json
 \NumXBEightyHalfRatio,0.37,delivered/*.json
 \NumXBDaSixteenthRec,.922,delivered/*.json
-\NumXBDaSixteenthLow,88\%,delivered/*.json
+\NumXBDaSixteenthLow,89\%,delivered/*.json
 \NumXBDaSixteenthLowOne,88.5\%,delivered/*.json
 \NumXBDaSixteenthRatio,0.31,delivered/*.json
 \NumXBDaEighthRec,.929,delivered/*.json
@@ -1149,7 +1149,7 @@ macro,value,source
 \NumXBAgQuarterLow,45\%,delivered/*.json
 \NumXBAgQuarterLowOne,45.0\%,delivered/*.json
 \NumXBAgQuarterRatio,0.49,delivered/*.json
-\NumXBAgHalfBelow,18\%,delivered/*.json
+\NumXBAgHalfBelow,19\%,delivered/*.json
 \NumXBAgPubEighth,2.08,delivered/*.json
 \NumXBAgPubEighthRec,1,delivered/*.json
 \NumXBAgPubHalf,2.11,delivered/*.json
@@ -1164,7 +1164,7 @@ macro,value,source
 \NumXBAbSixteenthLowOne,73.5\%,delivered/*.json
 \NumXBAbSixteenthRatio,0.64,delivered/*.json
 \NumXBAbEighthRec,.790,delivered/*.json
-\NumXBAbEighthLow,88\%,delivered/*.json
+\NumXBAbEighthLow,89\%,delivered/*.json
 \NumXBAbEighthLowOne,88.5\%,delivered/*.json
 \NumXBAbEighthRatio,0.58,delivered/*.json
 \NumXBAbQuarterRec,.827,delivered/*.json
@@ -1568,7 +1568,7 @@ macro,value,source
 \NumCAThreeNineLow,0\%,delivered/choices.json
 \NumCAThreeNineRatio,1.84,delivered/choices.json
 \NumXSAEighthRec,.846,delivered/choices.json
-\NumXSAEighthLow,74\%,delivered/choices.json
+\NumXSAEighthLow,75\%,delivered/choices.json
 \NumXSAEighthRatio,1.00,delivered/choices.json
 \NumXSAQuarterRec,.915,delivered/choices.json
 \NumXSAQuarterLow,58\%,delivered/choices.json
@@ -1595,13 +1595,13 @@ macro,value,source
 \NumCBRuleNineLow,0\%,delivered/choices.json
 \NumCBRuleNineRatio,1.15,delivered/choices.json
 \NumXSBEighthRec,.876,delivered/choices.json
-\NumXSBEighthLow,66\%,delivered/choices.json
+\NumXSBEighthLow,67\%,delivered/choices.json
 \NumXSBEighthRatio,0.66,delivered/choices.json
 \NumXSBQuarterRec,.934,delivered/choices.json
 \NumXSBQuarterLow,44\%,delivered/choices.json
 \NumXSBQuarterRatio,0.83,delivered/choices.json
 \NumXSBHalfRec,.966,delivered/choices.json
-\NumXSBHalfLow,22\%,delivered/choices.json
+\NumXSBHalfLow,23\%,delivered/choices.json
 \NumXSBHalfRatio,1.07,delivered/choices.json
 \NumXSBOneRec,.981,delivered/choices.json
 \NumXSBOneLow,9\%,delivered/choices.json
@@ -1792,7 +1792,7 @@ macro,value,source
 \NumXSEightyQuarterLow,28\%,delivered/choices.json
 \NumXSEightyQuarterRatio,0.41,delivered/choices.json
 \NumXSEightyHalfRec,.976,delivered/choices.json
-\NumXSEightyHalfLow,8\%,delivered/choices.json
+\NumXSEightyHalfLow,9\%,delivered/choices.json
 \NumXSEightyHalfRatio,0.50,delivered/choices.json
 \NumXSEightyOneRec,.996,delivered/choices.json
 \NumXSEightyOneLow,2\%,delivered/choices.json
@@ -1838,7 +1838,7 @@ macro,value,source
 \NumCDaSixtyNineLow,3.2\%,delivered/choices_acm.json
 \NumCDaSixtyNineRatio,0.79,delivered/choices_acm.json
 \NumCDaRuleFiveRec,.953,delivered/choices.json
-\NumCDaRuleFiveLow,41.2\%,delivered/choices.json
+\NumCDaRuleFiveLow,41.3\%,delivered/choices.json
 \NumCDaRuleFiveRatio,0.75,delivered/choices.json
 \NumCDaRuleFiveCert,100\%,delivered/choices.json
 \NumCDaRuleEightCert,100\%,delivered/choices.json
@@ -1924,7 +1924,7 @@ macro,value,source
 \NumXSDsRuleLow,0\%,delivered/choices.json
 \NumXSDsRuleRatio,0.25,delivered/choices.json
 \NumXSDsEighthRec,.944,delivered/choices.json
-\NumXSDsEighthLow,42\%,delivered/choices.json
+\NumXSDsEighthLow,43\%,delivered/choices.json
 \NumXSDsEighthRatio,0.26,delivered/choices.json
 \NumXSDsQuarterRec,.969,delivered/choices.json
 \NumXSDsQuarterLow,22\%,delivered/choices.json
@@ -1984,16 +1984,16 @@ macro,value,source
 \NumCAgBigNineLow,0\%,delivered/choices.json
 \NumCAgBigNineRatio,1.83,delivered/choices.json
 \NumXSAgEighthRec,.874,delivered/choices.json
-\NumXSAgEighthLow,72\%,delivered/choices.json
+\NumXSAgEighthLow,73\%,delivered/choices.json
 \NumXSAgEighthRatio,0.33,delivered/choices.json
 \NumXSAgQuarterRec,.944,delivered/choices.json
 \NumXSAgQuarterLow,42\%,delivered/choices.json
 \NumXSAgQuarterRatio,0.62,delivered/choices.json
 \NumXSAgHalfRec,.967,delivered/choices.json
-\NumXSAgHalfLow,24\%,delivered/choices.json
+\NumXSAgHalfLow,25\%,delivered/choices.json
 \NumXSAgHalfRatio,0.80,delivered/choices.json
 \NumXSAgOneRec,.981,delivered/choices.json
-\NumXSAgOneLow,8\%,delivered/choices.json
+\NumXSAgOneLow,9\%,delivered/choices.json
 \NumXSAgOneRatio,1.11,delivered/choices.json
 \NumXSAgFourRec,.994,delivered/choices.json
 \NumXSAgFourLow,0\%,delivered/choices.json
@@ -2039,12 +2039,12 @@ macro,value,source
 \NumCAbBigEightRec,.998,delivered/choices.json
 \NumCAbBigEightLow,0\%,delivered/choices.json
 \NumCAbBigEightRatio,1.10,delivered/choices.json
-\NumCAbBigNineCert,2\%,delivered/choices.json
+\NumCAbBigNineCert,3\%,delivered/choices.json
 \NumCAbBigNineRec,.995,delivered/choices.json
 \NumCAbBigNineLow,0\%,delivered/choices.json
 \NumCAbBigNineRatio,1.09,delivered/choices.json
 \NumXSAbEighthRec,.682,delivered/choices.json
-\NumXSAbEighthLow,74\%,delivered/choices.json
+\NumXSAbEighthLow,75\%,delivered/choices.json
 \NumXSAbEighthRatio,0.60,delivered/choices.json
 \NumXSAbQuarterRec,.705,delivered/choices.json
 \NumXSAbQuarterLow,84\%,delivered/choices.json
@@ -2053,7 +2053,7 @@ macro,value,source
 \NumXSAbHalfLow,82\%,delivered/choices.json
 \NumXSAbHalfRatio,0.69,delivered/choices.json
 \NumXSAbOneRec,.883,delivered/choices.json
-\NumXSAbOneLow,62\%,delivered/choices.json
+\NumXSAbOneLow,63\%,delivered/choices.json
 \NumXSAbOneRatio,0.89,delivered/choices.json
 \NumXSAbFourRec,.971,delivered/choices.json
 \NumXSAbFourLow,16\%,delivered/choices.json
@@ -2132,10 +2132,10 @@ macro,value,source
 \NumRNatSlackLowRange,under 1\% to 70\%,r_confirm
 \NumREightySlackLowRange,99\% to 100\%,r_confirm
 \NumRNinetySlackLowRange,100\% to 100\%,r_confirm
-\NumRASlackLowRange,74\% to 98\%,r_confirm
+\NumRASlackLowRange,75\% to 98\%,r_confirm
 \NumRBSlackLowRange,0\% to 90\%,r_confirm
 \NumRAllSlackLowRange,100\% to 100\%,r_confirm
-\NumPTEnolSlackLowRange,68\% to 100\%,t_confirm
+\NumPTEnolSlackLowRange,69\% to 100\%,t_confirm
 \NumPTEnolPerPartner,412,t_confirm
 \NumPTHeteroSlackLowRange,0\% to 100\%,t_confirm
 \NumPTHeteroPerPartner,639,t_confirm
@@ -2155,7 +2155,7 @@ macro,value,source
 \NumXPNatLow,1.0\%,delivered/*.json
 \NumXPEightyMin,1.27,delivered/*.json
 \NumXPEightyMax,1.5,delivered/*.json
-\NumXPEightyLow,0.2\%,delivered/*.json
+\NumXPEightyLow,0.3\%,delivered/*.json
 \NumXPDaMin,1.40,delivered/*.json
 \NumXPDaMax,3.1,delivered/*.json
 \NumXPDaLow,0.5\%,delivered/*.json
@@ -2510,8 +2510,8 @@ macro,value,source
 \NumSFAGapWideSlackCert,100\%,s_confirm/*.json
 \NumSFAGapWideRes,.989,s_confirm/*.json
 \NumSFAGapWideSlackRes,.925,s_confirm/*.json
-\NumSFAGapWideLow,0.5\%,s_confirm/*.json
-\NumSFAGapWideSlackLow,84.8\%,s_confirm/*.json
+\NumSFAGapWideLow,0.6\%,s_confirm/*.json
+\NumSFAGapWideSlackLow,84.9\%,s_confirm/*.json
 \NumSFAGapWideCalls,"19,272",s_confirm/*.json
 \NumSFAGapWideSlackCalls,"12,007",s_confirm/*.json
 \NumSFAGapWideRefuse,1\%,s_confirm/*.json
@@ -2522,7 +2522,7 @@ macro,value,source
 \NumSFStBaseRes,.980,s_confirm/*.json
 \NumSFStBaseSlackRes,.963,s_confirm/*.json
 \NumSFStBaseLow,1.4\%,s_confirm/*.json
-\NumSFStBaseSlackLow,42.2\%,s_confirm/*.json
+\NumSFStBaseSlackLow,42.3\%,s_confirm/*.json
 \NumSFStBaseCalls,"211,898",s_confirm/*.json
 \NumSFStBaseSlackCalls,"153,665",s_confirm/*.json
 \NumSFStBaseRefuse,0\%,s_confirm/*.json
@@ -2532,7 +2532,7 @@ macro,value,source
 \NumSFStGoalLowRes,.942,s_confirm/*.json
 \NumSFStGoalLowSlackRes,.901,s_confirm/*.json
 \NumSFStGoalLowLow,0.0\%,s_confirm/*.json
-\NumSFStGoalLowSlackLow,29.1\%,s_confirm/*.json
+\NumSFStGoalLowSlackLow,29.2\%,s_confirm/*.json
 \NumSFStGoalLowCalls,"113,423",s_confirm/*.json
 \NumSFStGoalLowSlackCalls,"75,613",s_confirm/*.json
 \NumSFStGoalLowRefuse,0\%,s_confirm/*.json
@@ -2552,7 +2552,7 @@ macro,value,source
 \NumSFStFloorLowRes,.980,s_confirm/*.json
 \NumSFStFloorLowSlackRes,.963,s_confirm/*.json
 \NumSFStFloorLowLow,1.4\%,s_confirm/*.json
-\NumSFStFloorLowSlackLow,42.2\%,s_confirm/*.json
+\NumSFStFloorLowSlackLow,42.3\%,s_confirm/*.json
 \NumSFStFloorLowCalls,"212,636",s_confirm/*.json
 \NumSFStFloorLowSlackCalls,"154,033",s_confirm/*.json
 \NumSFStFloorLowRefuse,0\%,s_confirm/*.json
@@ -2562,7 +2562,7 @@ macro,value,source
 \NumSFStFloorHighRes,.980,s_confirm/*.json
 \NumSFStFloorHighSlackRes,.963,s_confirm/*.json
 \NumSFStFloorHighLow,1.4\%,s_confirm/*.json
-\NumSFStFloorHighSlackLow,42.2\%,s_confirm/*.json
+\NumSFStFloorHighSlackLow,42.3\%,s_confirm/*.json
 \NumSFStFloorHighCalls,"142,280",s_confirm/*.json
 \NumSFStFloorHighSlackCalls,"113,247",s_confirm/*.json
 \NumSFStFloorHighRefuse,0\%,s_confirm/*.json
@@ -2572,7 +2572,7 @@ macro,value,source
 \NumSFStGapZeroRes,.980,s_confirm/*.json
 \NumSFStGapZeroSlackRes,.963,s_confirm/*.json
 \NumSFStGapZeroLow,1.4\%,s_confirm/*.json
-\NumSFStGapZeroSlackLow,42.2\%,s_confirm/*.json
+\NumSFStGapZeroSlackLow,42.3\%,s_confirm/*.json
 \NumSFStGapZeroCalls,"212,303",s_confirm/*.json
 \NumSFStGapZeroSlackCalls,"153,850",s_confirm/*.json
 \NumSFStGapZeroRefuse,0\%,s_confirm/*.json
@@ -2582,7 +2582,7 @@ macro,value,source
 \NumSFStGapWideRes,.980,s_confirm/*.json
 \NumSFStGapWideSlackRes,.963,s_confirm/*.json
 \NumSFStGapWideLow,1.4\%,s_confirm/*.json
-\NumSFStGapWideSlackLow,42.2\%,s_confirm/*.json
+\NumSFStGapWideSlackLow,42.3\%,s_confirm/*.json
 \NumSFStGapWideCalls,"198,535",s_confirm/*.json
 \NumSFStGapWideSlackCalls,"147,285",s_confirm/*.json
 \NumSFStGapWideRefuse,0\%,s_confirm/*.json
@@ -2719,8 +2719,8 @@ macro,value,source
 \NumSFDsGapZeroSlackCalls,"271,293",s_confirm/*.json
 \NumSFDsGapZeroRefuse,0\%,s_confirm/*.json
 \NumSFDsGapZeroBelow,8,s_confirm/*.json
-\NumSFDsGapWideCert,98\%,s_confirm/*.json
-\NumSFDsGapWideSlackCert,98\%,s_confirm/*.json
+\NumSFDsGapWideCert,99\%,s_confirm/*.json
+\NumSFDsGapWideSlackCert,99\%,s_confirm/*.json
 \NumSFDsGapWideRes,.987,s_confirm/*.json
 \NumSFDsGapWideSlackRes,.987,s_confirm/*.json
 \NumSFDsGapWideLow,0.0\%,s_confirm/*.json
@@ -2744,8 +2744,8 @@ macro,value,source
 \NumSFAgGoalLowSlackCert,100\%,s_confirm/*.json
 \NumSFAgGoalLowRes,.964,s_confirm/*.json
 \NumSFAgGoalLowSlackRes,.956,s_confirm/*.json
-\NumSFAgGoalLowLow,0.4\%,s_confirm/*.json
-\NumSFAgGoalLowSlackLow,0.4\%,s_confirm/*.json
+\NumSFAgGoalLowLow,0.5\%,s_confirm/*.json
+\NumSFAgGoalLowSlackLow,0.5\%,s_confirm/*.json
 \NumSFAgGoalLowCalls,"15,446",s_confirm/*.json
 \NumSFAgGoalLowSlackCalls,"13,539",s_confirm/*.json
 \NumSFAgGoalLowRefuse,0\%,s_confirm/*.json
@@ -2774,8 +2774,8 @@ macro,value,source
 \NumSFAgFloorHighSlackCert,27\%,s_confirm/*.json
 \NumSFAgFloorHighRes,.967,s_confirm/*.json
 \NumSFAgFloorHighSlackRes,.967,s_confirm/*.json
-\NumSFAgFloorHighLow,3.1\%,s_confirm/*.json
-\NumSFAgFloorHighSlackLow,3.1\%,s_confirm/*.json
+\NumSFAgFloorHighLow,3.2\%,s_confirm/*.json
+\NumSFAgFloorHighSlackLow,3.2\%,s_confirm/*.json
 \NumSFAgFloorHighCalls,"4,968",s_confirm/*.json
 \NumSFAgFloorHighSlackCalls,"4,968",s_confirm/*.json
 \NumSFAgFloorHighRefuse,73\%,s_confirm/*.json
@@ -2805,8 +2805,8 @@ macro,value,source
 \NumSFAbBaseSlackCert,84\%,s_confirm/*.json
 \NumSFAbBaseRes,.985,s_confirm/*.json
 \NumSFAbBaseSlackRes,.985,s_confirm/*.json
-\NumSFAbBaseLow,0.1\%,s_confirm/*.json
-\NumSFAbBaseSlackLow,0.1\%,s_confirm/*.json
+\NumSFAbBaseLow,0.2\%,s_confirm/*.json
+\NumSFAbBaseSlackLow,0.2\%,s_confirm/*.json
 \NumSFAbBaseCalls,"2,607",s_confirm/*.json
 \NumSFAbBaseSlackCalls,"2,607",s_confirm/*.json
 \NumSFAbBaseRefuse,16\%,s_confirm/*.json
@@ -2855,8 +2855,8 @@ macro,value,source
 \NumSFAbGapZeroSlackCert,100\%,s_confirm/*.json
 \NumSFAbGapZeroRes,.989,s_confirm/*.json
 \NumSFAbGapZeroSlackRes,.989,s_confirm/*.json
-\NumSFAbGapZeroLow,0.1\%,s_confirm/*.json
-\NumSFAbGapZeroSlackLow,0.1\%,s_confirm/*.json
+\NumSFAbGapZeroLow,0.2\%,s_confirm/*.json
+\NumSFAbGapZeroSlackLow,0.2\%,s_confirm/*.json
 \NumSFAbGapZeroCalls,"2,647",s_confirm/*.json
 \NumSFAbGapZeroSlackCalls,"2,647",s_confirm/*.json
 \NumSFAbGapZeroRefuse,0\%,s_confirm/*.json
@@ -2877,7 +2877,7 @@ macro,value,source
 \NumSFMoBaseRes,.987,s_confirm/*.json
 \NumSFMoBaseSlackRes,.952,s_confirm/*.json
 \NumSFMoBaseLow,0.0\%,s_confirm/*.json
-\NumSFMoBaseSlackLow,50.6\%,s_confirm/*.json
+\NumSFMoBaseSlackLow,50.7\%,s_confirm/*.json
 \NumSFMoBaseCalls,964,s_confirm/*.json
 \NumSFMoBaseSlackCalls,850,s_confirm/*.json
 \NumSFMoBaseRefuse,20\%,s_confirm/*.json
@@ -2897,7 +2897,7 @@ macro,value,source
 \NumSFMoGoalHighRes,--,s_confirm/*.json
 \NumSFMoGoalHighSlackRes,.987,s_confirm/*.json
 \NumSFMoGoalHighLow,0.0\%,s_confirm/*.json
-\NumSFMoGoalHighSlackLow,12.0\%,s_confirm/*.json
+\NumSFMoGoalHighSlackLow,12.1\%,s_confirm/*.json
 \NumSFMoGoalHighCalls,--,s_confirm/*.json
 \NumSFMoGoalHighSlackCalls,964,s_confirm/*.json
 \NumSFMoGoalHighRefuse,100\%,s_confirm/*.json
@@ -2916,7 +2916,7 @@ macro,value,source
 \NumSFMoFloorHighSlackCert,99\%,s_confirm/*.json
 \NumSFMoFloorHighRes,.952,s_confirm/*.json
 \NumSFMoFloorHighSlackRes,.949,s_confirm/*.json
-\NumSFMoFloorHighLow,0.1\%,s_confirm/*.json
+\NumSFMoFloorHighLow,0.2\%,s_confirm/*.json
 \NumSFMoFloorHighSlackLow,41.7\%,s_confirm/*.json
 \NumSFMoFloorHighCalls,664,s_confirm/*.json
 \NumSFMoFloorHighSlackCalls,650,s_confirm/*.json
@@ -2927,7 +2927,7 @@ macro,value,source
 \NumSFMoGapZeroRes,.990,s_confirm/*.json
 \NumSFMoGapZeroSlackRes,.953,s_confirm/*.json
 \NumSFMoGapZeroLow,0.0\%,s_confirm/*.json
-\NumSFMoGapZeroSlackLow,50.6\%,s_confirm/*.json
+\NumSFMoGapZeroSlackLow,50.7\%,s_confirm/*.json
 \NumSFMoGapZeroCalls,989,s_confirm/*.json
 \NumSFMoGapZeroSlackCalls,854,s_confirm/*.json
 \NumSFMoGapZeroRefuse,0\%,s_confirm/*.json
@@ -2937,7 +2937,7 @@ macro,value,source
 \NumSFMoGapWideRes,.971,s_confirm/*.json
 \NumSFMoGapWideSlackRes,.953,s_confirm/*.json
 \NumSFMoGapWideLow,0.0\%,s_confirm/*.json
-\NumSFMoGapWideSlackLow,31.6\%,s_confirm/*.json
+\NumSFMoGapWideSlackLow,31.7\%,s_confirm/*.json
 \NumSFMoGapWideCalls,885,s_confirm/*.json
 \NumSFMoGapWideSlackCalls,847,s_confirm/*.json
 \NumSFMoGapWideRefuse,79\%,s_confirm/*.json
@@ -3192,11 +3192,11 @@ macro,value,source
 \NumUAgTfMore,0.0,u_confirm/natural.json
 \NumUAgTfMoreCalls,0,u_confirm/natural.json
 \NumUAgTriAhrRes,.987,u_confirm/natural.json
-\NumUAgTriAhrLow,0\%,u_confirm/natural.json
+\NumUAgTriAhrLow,1\%,u_confirm/natural.json
 \NumUAgTriAhrCalls,"27,312",u_confirm/natural.json
 \NumUAgTriAhrRefuse,0\%,u_confirm/natural.json
 \NumUAgTriSlackRes,.987,u_confirm/natural.json
-\NumUAgTriSlackLow,0\%,u_confirm/natural.json
+\NumUAgTriSlackLow,1\%,u_confirm/natural.json
 \NumUAgTriSlackCalls,"27,312",u_confirm/natural.json
 \NumUAgTriSlackRefuse,0\%,u_confirm/natural.json
 \NumUAgTriPartner,"1,236",u_confirm/natural.json
@@ -3351,7 +3351,7 @@ macro,value,source
 \NumVAgRareTfPartner,476,v_confirm/natural.json
 \NumVAgRareTfScan,"61,826",v_confirm/natural.json
 \NumVAgRareTfAhrRes,.990,v_confirm/natural.json
-\NumVAgRareTfAhrLow,1.2\%,v_confirm/natural.json
+\NumVAgRareTfAhrLow,1.3\%,v_confirm/natural.json
 \NumVAgRareTfAhrCalls,"35,192",v_confirm/natural.json
 \NumVAgRareTfAhrCert,100\%,v_confirm/natural.json
 \NumVAgRareTfAhrCost,57\%,v_confirm/natural.json
@@ -3367,7 +3367,7 @@ macro,value,source
 \NumVAgRareTriPartner,479,v_confirm/natural.json
 \NumVAgRareTriScan,"128,109",v_confirm/natural.json
 \NumVAgRareTriAhrRes,.990,v_confirm/natural.json
-\NumVAgRareTriAhrLow,0.5\%,v_confirm/natural.json
+\NumVAgRareTriAhrLow,0.6\%,v_confirm/natural.json
 \NumVAgRareTriAhrCalls,"49,188",v_confirm/natural.json
 \NumVAgRareTriAhrCert,100\%,v_confirm/natural.json
 \NumVAgRareTriAhrCost,38\%,v_confirm/natural.json
@@ -3435,7 +3435,7 @@ macro,value,source
 \NumVDaFirstTfPartner,214,v_confirm/natural.json
 \NumVDaFirstTfScan,"1,761",v_confirm/natural.json
 \NumVDaFirstTfAhrRes,.992,v_confirm/natural.json
-\NumVDaFirstTfAhrLow,0.2\%,v_confirm/natural.json
+\NumVDaFirstTfAhrLow,0.3\%,v_confirm/natural.json
 \NumVDaFirstTfAhrCalls,"1,364",v_confirm/natural.json
 \NumVDaFirstTfAhrCert,100\%,v_confirm/natural.json
 \NumVDaFirstTfAhrCost,77\%,v_confirm/natural.json
@@ -3614,12 +3614,12 @@ macro,value,source
 \NumVDsRareTfPartner,396,v_confirm/natural.json
 \NumVDsRareTfScan,"393,507",v_confirm/natural.json
 \NumVDsRareTfAhrRes,.989,v_confirm/natural.json
-\NumVDsRareTfAhrLow,0.2\%,v_confirm/natural.json
+\NumVDsRareTfAhrLow,0.3\%,v_confirm/natural.json
 \NumVDsRareTfAhrCalls,"214,242",v_confirm/natural.json
 \NumVDsRareTfAhrCert,100\%,v_confirm/natural.json
 \NumVDsRareTfAhrCost,54\%,v_confirm/natural.json
 \NumVDsRareTfPlanRes,.989,v_confirm/natural.json
-\NumVDsRareTfPlanLow,0.2\%,v_confirm/natural.json
+\NumVDsRareTfPlanLow,0.3\%,v_confirm/natural.json
 \NumVDsRareTfPlanCalls,"214,242",v_confirm/natural.json
 \NumVDsRareTfOverRes,.962,v_confirm/sharp.json
 \NumVDsRareTfOverLow,0\%,v_confirm/sharp.json
@@ -3646,12 +3646,12 @@ macro,value,source
 \NumVDsRareNeuPartner,396,v_confirm/natural.json
 \NumVDsRareNeuScan,"19,858,004",v_confirm/natural.json
 \NumVDsRareNeuAhrRes,.998,v_confirm/natural.json
-\NumVDsRareNeuAhrLow,1.1\%,v_confirm/natural.json
+\NumVDsRareNeuAhrLow,1.2\%,v_confirm/natural.json
 \NumVDsRareNeuAhrCalls,"18,651,233",v_confirm/natural.json
 \NumVDsRareNeuAhrCert,100\%,v_confirm/natural.json
 \NumVDsRareNeuAhrCost,94\%,v_confirm/natural.json
 \NumVDsRareNeuPlanRes,.998,v_confirm/natural.json
-\NumVDsRareNeuPlanLow,1.1\%,v_confirm/natural.json
+\NumVDsRareNeuPlanLow,1.2\%,v_confirm/natural.json
 \NumVDsRareNeuPlanCalls,"18,651,233",v_confirm/natural.json
 \NumVDsRareNeuOverRes,.873,v_confirm/sharp.json
 \NumVDsRareNeuOverLow,100\%,v_confirm/sharp.json
@@ -3794,7 +3794,7 @@ macro,value,source
 \NumVAbRareTriPartner,368,v_confirm/natural.json
 \NumVAbRareTriScan,"1,978",v_confirm/natural.json
 \NumVAbRareTriAhrRes,.994,v_confirm/natural.json
-\NumVAbRareTriAhrLow,0.2\%,v_confirm/natural.json
+\NumVAbRareTriAhrLow,0.3\%,v_confirm/natural.json
 \NumVAbRareTriAhrCalls,"1,943",v_confirm/natural.json
 \NumVAbRareTriAhrCert,100\%,v_confirm/natural.json
 \NumVAbRareTriAhrCost,98\%,v_confirm/natural.json
@@ -3892,7 +3892,7 @@ macro,value,source
 \NumXSDaTriSimPubAll,.984,x_confirm/supg_similarity.json
 \NumXSDaTriSimPubMiss,0.0\%,x_confirm/supg_similarity.json
 \NumXSDaTriSimForRes,.867,x_confirm/supg_similarity.json
-\NumXSDaTriSimForLow,84\%,x_confirm/supg_similarity.json
+\NumXSDaTriSimForLow,85\%,x_confirm/supg_similarity.json
 \NumXSDaTriSimForAll,.987,x_confirm/supg_similarity.json
 \NumXSDaTriSimForMiss,0.0\%,x_confirm/supg_similarity.json
 \NumXSDaTriRankPubRes,.789,x_confirm/supg.json
@@ -4093,7 +4093,7 @@ macro,value,source
 \NumYAgResFirst,.991 to 1,y_confirm/supg.json
 \NumYAgResFirstMin,.991,y_confirm/supg.json
 \NumYAgResFirstMax,1,y_confirm/supg.json
-\NumYAgLowFirst,0\% to 2\%,y_confirm/supg.json
+\NumYAgLowFirst,0\% to 3\%,y_confirm/supg.json
 \NumYAgLowFirstMin,0\%,y_confirm/supg.json
 \NumYAgLowFirstMax,3\%,y_confirm/supg.json
 \NumYAgMissFirst,0.0\% to 2.5\%,y_confirm/supg.json
@@ -4116,7 +4116,7 @@ macro,value,source
 \NumYAgResRare,.956 to .967,y_confirm/supg.json
 \NumYAgResRareMin,.956,y_confirm/supg.json
 \NumYAgResRareMax,.967,y_confirm/supg.json
-\NumYAgLowRare,21\% to 42\%,y_confirm/supg.json
+\NumYAgLowRare,21\% to 43\%,y_confirm/supg.json
 \NumYAgLowRareMin,21\%,y_confirm/supg.json
 \NumYAgLowRareMax,43\%,y_confirm/supg.json
 \NumYAgMissRare,0.0\% to 0.5\%,y_confirm/supg.json
@@ -4125,9 +4125,9 @@ macro,value,source
 \NumYAgTailRare,.906 to .925,y_confirm/supg.json
 \NumYAgTailRareMin,.906,y_confirm/supg.json
 \NumYAgTailRareMax,.925,y_confirm/supg.json
-\NumYAgEverythingRare,0\%,y_confirm/supg.json
+\NumYAgEverythingRare,0\% to 1\%,y_confirm/supg.json
 \NumYAgEverythingRareMin,0\%,y_confirm/supg.json
-\NumYAgEverythingRareMax,0\%,y_confirm/supg.json
+\NumYAgEverythingRareMax,1\%,y_confirm/supg.json
 \NumYAgAhrLowRare,0\% to 2\%,y_confirm/policies.json
 \NumYAgOverLowRare,0\% to 34\%,y_confirm/policies.json
 \NumYDaPiFirst,.90,y_confirm/policies.json
@@ -4151,7 +4151,7 @@ macro,value,source
 \NumYDaEverythingFirst,0\% to 2\%,y_confirm/supg.json
 \NumYDaEverythingFirstMin,0\%,y_confirm/supg.json
 \NumYDaEverythingFirstMax,2\%,y_confirm/supg.json
-\NumYDaAhrLowFirst,0\%,y_confirm/policies.json
+\NumYDaAhrLowFirst,0\% to 1\%,y_confirm/policies.json
 \NumYDaOverLowFirst,0\% to 100\%,y_confirm/policies.json
 \NumYDaPiRare,.98,y_confirm/policies.json
 \NumYDaEdgeRare,.999,y_confirm/policies.json
@@ -4165,8 +4165,8 @@ macro,value,source
 \NumYDsResFirst,.971 to .980,y_confirm/supg.json
 \NumYDsResFirstMin,.971,y_confirm/supg.json
 \NumYDsResFirstMax,.980,y_confirm/supg.json
-\NumYDsLowFirst,2\% to 16\%,y_confirm/supg.json
-\NumYDsLowFirstMin,2\%,y_confirm/supg.json
+\NumYDsLowFirst,3\% to 16\%,y_confirm/supg.json
+\NumYDsLowFirstMin,3\%,y_confirm/supg.json
 \NumYDsLowFirstMax,16\%,y_confirm/supg.json
 \NumYDsMissFirst,0.0\% to 1.5\%,y_confirm/supg.json
 \NumYDsMissFirstMin,0.0\%,y_confirm/supg.json
@@ -4714,7 +4714,7 @@ macro,value,source
 \NumYDaFirstTfSupgResRatio,1.73,y_confirm/supg.json
 \NumYDaFirstTriScan,"6,846",y_confirm/policies.json
 \NumYDaFirstTriPartner,214,y_confirm/policies.json
-\NumYDaFirstTriAhrLow,0\%,y_confirm/policies.json
+\NumYDaFirstTriAhrLow,1\%,y_confirm/policies.json
 \NumYDaFirstTriAhrCert,100\%,y_confirm/policies.json
 \NumYDaFirstTriAhrRes,.992,y_confirm/policies.json
 \NumYDaFirstTriAhrCalls,"3,815",y_confirm/policies.json
@@ -5124,7 +5124,7 @@ macro,value,source
 \NumYDsRareLeaEightRes,.965,y_confirm/policies.json
 \NumYDsRareLeaEightCalls,"136,342",y_confirm/policies.json
 \NumYDsRareLeaEightRatio,.94,y_confirm/policies.json
-\NumYDsRareLeaNineLow,0\%,y_confirm/policies.json
+\NumYDsRareLeaNineLow,1\%,y_confirm/policies.json
 \NumYDsRareLeaNineCert,100\%,y_confirm/policies.json
 \NumYDsRareLeaNineRes,.988,y_confirm/policies.json
 \NumYDsRareLeaNineCalls,"145,144",y_confirm/policies.json
@@ -5524,56 +5524,56 @@ macro,value,source
 \NumZAgFirstBarPerfectAll,1,z_confirm/methods.json
 \NumZAgFirstBarFixed,0\% to 2\%,z_confirm/methods.json
 \NumZAgFirstSupgLow,0\% to 4\%,z_confirm/methods.json
-\NumZAgFirstSupgPerfect,0\%,z_confirm/methods.json
+\NumZAgFirstSupgPerfect,1\%,z_confirm/methods.json
 \NumZAgFirstSupgPerfectRes,.994,z_confirm/methods.json
 \NumZAgFirstSupgPerfectAll,.994,z_confirm/methods.json
 \NumZAgFirstSupgFixed,0\% to 2\%,z_confirm/methods.json
 \NumZAgFirstRankLow,0\% to 12\%,z_confirm/methods.json
-\NumZAgFirstRankCodeLow,0\%,z_confirm/methods.json
+\NumZAgFirstRankCodeLow,0\% to 1\%,z_confirm/methods.json
 \NumZAgFirstBarTripleLow,3\% to 5\%,z_confirm/methods.json
 \NumZAgFirstRankAll,.975 to .992,z_confirm/methods.json
 \NumZAgFirstRankMore,.21 to .81,z_confirm/methods.json
-\NumZAgRareBarLow,50\% to 56\%,z_confirm/methods.json
+\NumZAgRareBarLow,50\% to 57\%,z_confirm/methods.json
 \NumZAgRareBarPerfect,46\%,z_confirm/methods.json
 \NumZAgRareBarPerfectRes,.944,z_confirm/methods.json
 \NumZAgRareBarPerfectAll,.979,z_confirm/methods.json
-\NumZAgRareBarFixed,0\% to 28\%,z_confirm/methods.json
-\NumZAgRareSupgLow,22\% to 42\%,z_confirm/methods.json
+\NumZAgRareBarFixed,0\% to 29\%,z_confirm/methods.json
+\NumZAgRareSupgLow,22\% to 43\%,z_confirm/methods.json
 \NumZAgRareSupgPerfect,28\%,z_confirm/methods.json
 \NumZAgRareSupgPerfectRes,.958,z_confirm/methods.json
 \NumZAgRareSupgPerfectAll,.984,z_confirm/methods.json
-\NumZAgRareSupgFixed,0\% to 28\%,z_confirm/methods.json
-\NumZAgRareRankLow,4\% to 14\%,z_confirm/methods.json
-\NumZAgRareRankCodeLow,24\% to 46\%,z_confirm/methods.json
+\NumZAgRareSupgFixed,0\% to 29\%,z_confirm/methods.json
+\NumZAgRareRankLow,5\% to 14\%,z_confirm/methods.json
+\NumZAgRareRankCodeLow,24\% to 47\%,z_confirm/methods.json
 \NumZAgRareBarTripleLow,46\% to 58\%,z_confirm/methods.json
 \NumZAgRareRankAll,.992 to .993,z_confirm/methods.json
 \NumZAgRareRankMore,.91 to 1.41,z_confirm/methods.json
 \NumZDaFirstBarLow,88\% to 99\%,z_confirm/methods.json
-\NumZDaFirstBarPerfect,84\%,z_confirm/methods.json
+\NumZDaFirstBarPerfect,85\%,z_confirm/methods.json
 \NumZDaFirstBarPerfectRes,.826,z_confirm/methods.json
 \NumZDaFirstBarPerfectAll,.983,z_confirm/methods.json
 \NumZDaFirstBarFixed,82\% to 98\%,z_confirm/methods.json
 \NumZDaFirstSupgLow,76\% to 99\%,z_confirm/methods.json
-\NumZDaFirstSupgPerfect,92\%,z_confirm/methods.json
+\NumZDaFirstSupgPerfect,93\%,z_confirm/methods.json
 \NumZDaFirstSupgPerfectRes,.835,z_confirm/methods.json
 \NumZDaFirstSupgPerfectAll,.984,z_confirm/methods.json
 \NumZDaFirstSupgFixed,82\% to 98\%,z_confirm/methods.json
-\NumZDaFirstRankLow,18\% to 60\%,z_confirm/methods.json
-\NumZDaFirstRankCodeLow,82\% to 100\%,z_confirm/methods.json
+\NumZDaFirstRankLow,18\% to 61\%,z_confirm/methods.json
+\NumZDaFirstRankCodeLow,83\% to 100\%,z_confirm/methods.json
 \NumZDaFirstBarTripleLow,100\%,z_confirm/methods.json
 \NumZDaFirstRankAll,.994 to .997,z_confirm/methods.json
 \NumZDaFirstRankMore,.98 to 1.23,z_confirm/methods.json
-\NumZDsFirstBarLow,8\% to 20\%,z_confirm/methods.json
+\NumZDsFirstBarLow,8\% to 21\%,z_confirm/methods.json
 \NumZDsFirstBarPerfect,18\%,z_confirm/methods.json
 \NumZDsFirstBarPerfectRes,.969,z_confirm/methods.json
 \NumZDsFirstBarPerfectAll,.980,z_confirm/methods.json
-\NumZDsFirstBarFixed,4\% to 13\%,z_confirm/methods.json
+\NumZDsFirstBarFixed,5\% to 13\%,z_confirm/methods.json
 \NumZDsFirstSupgLow,0\% to 14\%,z_confirm/methods.json
 \NumZDsFirstSupgPerfect,8\%,z_confirm/methods.json
 \NumZDsFirstSupgPerfectRes,.966,z_confirm/methods.json
 \NumZDsFirstSupgPerfectAll,.979,z_confirm/methods.json
-\NumZDsFirstSupgFixed,4\% to 13\%,z_confirm/methods.json
-\NumZDsFirstRankLow,0\% to 12\%,z_confirm/methods.json
+\NumZDsFirstSupgFixed,5\% to 13\%,z_confirm/methods.json
+\NumZDsFirstRankLow,0\% to 13\%,z_confirm/methods.json
 \NumZDsFirstRankCodeLow,6\% to 25\%,z_confirm/methods.json
 \NumZDsFirstBarTripleLow,29\% to 38\%,z_confirm/methods.json
 \NumZDsFirstRankAll,.985 to .998,z_confirm/methods.json
@@ -5582,12 +5582,12 @@ macro,value,source
 \NumZDsRareBarPerfect,100\%,z_confirm/methods.json
 \NumZDsRareBarPerfectRes,.791,z_confirm/methods.json
 \NumZDsRareBarPerfectAll,.971,z_confirm/methods.json
-\NumZDsRareBarFixed,72\% to 95\%,z_confirm/methods.json
+\NumZDsRareBarFixed,73\% to 95\%,z_confirm/methods.json
 \NumZDsRareSupgLow,100\%,z_confirm/methods.json
 \NumZDsRareSupgPerfect,100\%,z_confirm/methods.json
 \NumZDsRareSupgPerfectRes,.823,z_confirm/methods.json
 \NumZDsRareSupgPerfectAll,.976,z_confirm/methods.json
-\NumZDsRareSupgFixed,72\% to 95\%,z_confirm/methods.json
+\NumZDsRareSupgFixed,73\% to 95\%,z_confirm/methods.json
 \NumZDsRareRankLow,0\% to 98\%,z_confirm/methods.json
 \NumZDsRareRankCodeLow,100\%,z_confirm/methods.json
 \NumZDsRareBarTripleLow,100\%,z_confirm/methods.json
@@ -5650,7 +5650,7 @@ macro,value,source
 \NumQPlanOthers,3.5\%,q_confirm/cuts.json
 \NumQPlanRuns,100,q_confirm/cuts.json
 \NumQPlanExact,2.7\%,q_confirm/more.json
-\NumQPlanMore,2.5\%,q_confirm/more.json
+\NumQPlanMore,2.6\%,q_confirm/more.json
 \NumQRuns,"2,000",q_confirm/more.json
 \NumQExactMax,3.5\%,q_confirm/more.json
 \NumQOver,.007,q_confirm/more.json
@@ -5894,7 +5894,7 @@ macro,value,source
 \NumNegAllAb,10,z_confirm/negative_bounds.json
 \NumNegAllWorst,88\%,z_confirm/negative_bounds.json
 \NumNegBothWorst,2.5\%,z_confirm/negative_bounds.json
-\NumNegAbZero,94\%,z_confirm/negative_bounds.json
+\NumNegAbZero,95\%,z_confirm/negative_bounds.json
 \NumStrongCut,.60,q_confirm/more.json
 \NumStrongCases,20,y_confirm/policies.json
 \NumBarBudgetMin,.87,q_confirm/cuts.json
@@ -5910,11 +5910,11 @@ macro,value,source
 \NumSameDsPartner,696 to 721,q_confirm/same_records.json
 \NumSameDsSupgLow,18\% to 64\%,q_confirm/same_records.json
 \NumSameDsSupgRec,.94 to .97,q_confirm/same_records.json
-\NumSameDsBarLow,35\% to 76\%,q_confirm/same_records.json
+\NumSameDsBarLow,35\% to 77\%,q_confirm/same_records.json
 \NumSameDsBarRec,.92 to .95,q_confirm/same_records.json
 \NumSameDsCutLow,13\% to 59\%,q_confirm/same_records.json
 \NumSameDsCutRec,.94 to .97,q_confirm/same_records.json
-\NumSameDsSupgResLow,0\% to 20\%,q_confirm/same_records.json
+\NumSameDsSupgResLow,0\% to 21\%,q_confirm/same_records.json
 \NumSameDsSupgResRec,.98 to 1,q_confirm/same_records.json
 \NumSameDsBarResLow,6\% to 22\%,q_confirm/same_records.json
 \NumSameDsBarResRec,.97 to .98,q_confirm/same_records.json
@@ -5952,6 +5952,8 @@ macro,value,source
 \NumSameDaBarResLow,0\% to 20\%,q_confirm/same_records.json
 \NumSameDaBarResRec,.98 to 1,q_confirm/same_records.json
 \NumEveryUnsafe,19,q_confirm/every_partner.json
+\NumEveryLeastSupg,20,q_confirm/every_partner.json
+\NumEveryLeastBar,23,q_confirm/every_partner.json
 \NumEveryScan,four,q_confirm/every_partner.json
 \NumEveryShareMax,9\%,q_confirm/every_partner.json
 \NumPriceRes,.55,q_confirm/every_partner.json
@@ -5971,3 +5973,1079 @@ macro,value,source
 \NumHypHalf,.89,n_confirm/judgement.json
 \NumHypMore,.006,v_confirm/judgement.json
 \NumQuantileChange,.017,y_confirm/quantile_check.json
+\NumFkLinks,"3,856",h_confirm/keys.json
+\NumFkWrong,110,h_confirm/keys.json
+\NumFkWrongPct,2.9\%,h_confirm/keys.json
+\NumFkWrongOther,4,h_confirm/keys.json
+\NumFkFirst,38\%,h_confirm/keys.json
+\NumFkPiPct,72\%,h_confirm/keys.json
+\NumFkLeft,"1,472",h_confirm/keys.json
+\NumFkQueries,"64,263",h_confirm/keys.json
+\NumFkOtherDa,.90 to .94,h_confirm/keys.json
+\NumFkOtherDaLeft,134,h_confirm/keys.json
+\NumFkOtherAg,.04 to .06,h_confirm/keys.json
+\NumFkOtherAgLeft,"1,211",h_confirm/keys.json
+\NumFkOtherAb,.01 to .02,h_confirm/keys.json
+\NumFkOtherAbLeft,"1,070",h_confirm/keys.json
+\NumFkPi,.72,h_confirm/cuts.json
+\NumFkPartner,"1,438 to 1,468",h_confirm/cuts.json
+\NumFkBelow,0 to 30,h_confirm/cuts.json
+\NumFkSupgLow,76\% to 96\%,h_confirm/methods.json
+\NumFkSupgRec,91\% to 93\%,h_confirm/methods.json
+\NumFkSupgOver,.98,h_confirm/methods.json
+\NumFkSupgMiss,2\%,h_confirm/methods.json
+\NumFkSupgScan,.07 to .17,h_confirm/methods.json
+\NumFkSupgAll,0\%,h_confirm/methods.json
+\NumFkSupgPerfLow,99\%,h_confirm/methods.json
+\NumFkSupgPerfRec,91\%,h_confirm/methods.json
+\NumFkBarLow,85\% to 90\%,h_confirm/methods.json
+\NumFkBarRec,90\% to 91\%,h_confirm/methods.json
+\NumFkBarOver,.97,h_confirm/methods.json
+\NumFkBarMiss,4\%,h_confirm/methods.json
+\NumFkBarScan,.07 to .15,h_confirm/methods.json
+\NumFkBarAll,0\%,h_confirm/methods.json
+\NumFkBarPerfLow,85\%,h_confirm/methods.json
+\NumFkBarPerfRec,91\%,h_confirm/methods.json
+\NumFkExactLow,96\% to 99\%,h_confirm/methods.json
+\NumFkExactRec,89\% to 90\%,h_confirm/methods.json
+\NumFkExactOver,.97,h_confirm/methods.json
+\NumFkExactMiss,8\%,h_confirm/methods.json
+\NumFkExactScan,.07 to .13,h_confirm/methods.json
+\NumFkExactAll,0\%,h_confirm/methods.json
+\NumFkExactPerfLow,96\%,h_confirm/methods.json
+\NumFkExactPerfRec,90\%,h_confirm/methods.json
+\NumFkSupgResLow,0\%,h_confirm/methods.json
+\NumFkSupgResRec,99\% to 100\%,h_confirm/methods.json
+\NumFkSupgResOver,.99 to 1,h_confirm/methods.json
+\NumFkSupgResMiss,0\%,h_confirm/methods.json
+\NumFkSupgResScan,.11 to 1,h_confirm/methods.json
+\NumFkSupgResAll,5\% to 100\%,h_confirm/methods.json
+\NumFkSupgResPerfLow,0\%,h_confirm/methods.json
+\NumFkSupgResPerfRec,99\%,h_confirm/methods.json
+\NumFkTwoLow,76\% to 96\%,h_confirm/methods.json
+\NumFkTwoLowMin,76\%,h_confirm/methods.json
+\NumFkTwoRec,90\% to 93\%,h_confirm/methods.json
+\NumFkTwoOver,.97 to .98,h_confirm/methods.json
+\NumFkTwoMiss,4\%,h_confirm/methods.json
+\NumFkEdge,.99,h_confirm/cuts.json
+\NumFkTheory,.012,h_confirm/methods.json
+\NumFkPred,98\% to 99\%,h_confirm/methods.json
+\NumFkCutWorst,3.3\%,h_confirm/cuts.json
+\NumFkCutScan,.07 to .43,h_confirm/cuts.json
+\NumFkCutMedian,.09,h_confirm/cuts.json
+\NumFkCutMedianPct,9\%,h_confirm/cuts.json
+\NumFkCutRec,98\%,h_confirm/cuts.json
+\NumFkBarResScan,.11 to .63,h_confirm/cuts.json
+\NumFkBarResWorst,7.5\%,h_confirm/cuts.json
+\NumFkCutBar,.40 to .68,h_confirm/cuts.json
+\NumFkCutBarMedian,.63,h_confirm/cuts.json
+\NumFkCutBarWins,five,h_confirm/cuts.json
+\NumFkCutBarMin,four,h_confirm/cuts.json
+\NumFkCutBest,.62 to 1.02,h_confirm/cuts.json
+\NumFkCheapCut,"21,365",h_confirm/cuts.json
+\NumFkCheapScan,"55,078",h_confirm/cuts.json
+\NumFkCheapRatio,.39,h_confirm/cuts.json
+\NumFkJacCut,"321,179",h_confirm/cuts.json
+\NumFkJacScan,"3,899,659",h_confirm/cuts.json
+\NumFkJacPartner,"1,463",h_confirm/cuts.json
+\NumFkJacCutScan,.08,h_confirm/cuts.json
+\NumFkJacBarCalls,"520,083",h_confirm/cuts.json
+\NumFkTfCut,"70,591",h_confirm/cuts.json
+\NumFkTfScan,"761,296",h_confirm/cuts.json
+\NumFkTfPartner,"1,466",h_confirm/cuts.json
+\NumFkTfCutScan,.09,h_confirm/cuts.json
+\NumFkTfBarCalls,"178,363",h_confirm/cuts.json
+\NumFkTriCut,"403,062",h_confirm/cuts.json
+\NumFkTriScan,"5,779,566",h_confirm/cuts.json
+\NumFkTriPartner,"1,468",h_confirm/cuts.json
+\NumFkTriCutScan,.07,h_confirm/cuts.json
+\NumFkTriBarCalls,"618,727",h_confirm/cuts.json
+\NumFkNeuCut,"16,962,557",h_confirm/cuts.json
+\NumFkNeuScan,"39,572,325",h_confirm/cuts.json
+\NumFkNeuPartner,"1,454",h_confirm/cuts.json
+\NumFkNeuCutScan,.43,h_confirm/cuts.json
+\NumFkNeuBarCalls,"24,960,375",h_confirm/cuts.json
+\NumFkLeaCut,"21,365",h_confirm/cuts.json
+\NumFkLeaScan,"55,078",h_confirm/cuts.json
+\NumFkLeaPartner,"1,438",h_confirm/cuts.json
+\NumFkLeaCutScan,.39,h_confirm/cuts.json
+\NumFkLeaBarCalls,"34,137",h_confirm/cuts.json
+\NumFhPi,.72 to .73,h_confirm/cuts.json
+\NumFhPartner,702 to 716,h_confirm/cuts.json
+\NumFhBelow,0 to 14,h_confirm/cuts.json
+\NumFhSupgLow,76\% to 84\%,h_confirm/methods.json
+\NumFhSupgRec,92\% to 93\%,h_confirm/methods.json
+\NumFhSupgOver,.98,h_confirm/methods.json
+\NumFhSupgMiss,0\%,h_confirm/methods.json
+\NumFhSupgScan,.13 to .21,h_confirm/methods.json
+\NumFhSupgAll,0\%,h_confirm/methods.json
+\NumFhSupgPerfLow,95\%,h_confirm/methods.json
+\NumFhSupgPerfRec,92\%,h_confirm/methods.json
+\NumFhBarLow,84\% to 95\%,h_confirm/methods.json
+\NumFhBarRec,91\%,h_confirm/methods.json
+\NumFhBarOver,.97 to .98,h_confirm/methods.json
+\NumFhBarMiss,4\%,h_confirm/methods.json
+\NumFhBarScan,.13 to .21,h_confirm/methods.json
+\NumFhBarAll,0\%,h_confirm/methods.json
+\NumFhBarPerfLow,89\%,h_confirm/methods.json
+\NumFhBarPerfRec,91\%,h_confirm/methods.json
+\NumFhExactLow,92\% to 98\%,h_confirm/methods.json
+\NumFhExactRec,90\%,h_confirm/methods.json
+\NumFhExactOver,.97,h_confirm/methods.json
+\NumFhExactMiss,3\%,h_confirm/methods.json
+\NumFhExactScan,.13 to .19,h_confirm/methods.json
+\NumFhExactAll,0\%,h_confirm/methods.json
+\NumFhExactPerfLow,96\%,h_confirm/methods.json
+\NumFhExactPerfRec,90\%,h_confirm/methods.json
+\NumFhSupgResLow,0\% to 4\%,h_confirm/methods.json
+\NumFhSupgResRec,99\% to 100\%,h_confirm/methods.json
+\NumFhSupgResOver,.99 to 1,h_confirm/methods.json
+\NumFhSupgResMiss,4\%,h_confirm/methods.json
+\NumFhSupgResScan,.14 to .99,h_confirm/methods.json
+\NumFhSupgResAll,0\% to 98\%,h_confirm/methods.json
+\NumFhSupgResPerfLow,0\%,h_confirm/methods.json
+\NumFhSupgResPerfRec,99\%,h_confirm/methods.json
+\NumFhTwoLow,76\% to 95\%,h_confirm/methods.json
+\NumFhTwoLowMin,76\%,h_confirm/methods.json
+\NumFhTwoRec,91\% to 93\%,h_confirm/methods.json
+\NumFhTwoOver,.97 to .98,h_confirm/methods.json
+\NumFhTwoMiss,4\%,h_confirm/methods.json
+\NumFhEdge,.99,h_confirm/cuts.json
+\NumFhTheory,.011,h_confirm/methods.json
+\NumFhPred,99\%,h_confirm/methods.json
+\NumFhCutWorst,2.7\%,h_confirm/cuts.json
+\NumFhCutScan,.14 to .49,h_confirm/cuts.json
+\NumFhCutMedian,.16,h_confirm/cuts.json
+\NumFhCutMedianPct,16\%,h_confirm/cuts.json
+\NumFhCutRec,98\% to 99\%,h_confirm/cuts.json
+\NumFhBarResScan,.18 to .65,h_confirm/cuts.json
+\NumFhBarResWorst,2.0\%,h_confirm/cuts.json
+\NumFhCutBar,.48 to .80,h_confirm/cuts.json
+\NumFhCutBarMedian,.78,h_confirm/cuts.json
+\NumFhCutBarWins,five,h_confirm/cuts.json
+\NumFhCutBarMin,five,h_confirm/cuts.json
+\NumFhCutBest,.61 to .92,h_confirm/cuts.json
+\NumFhCheapCut,"12,109",h_confirm/cuts.json
+\NumFhCheapScan,"27,431",h_confirm/cuts.json
+\NumFhCheapRatio,.44,h_confirm/cuts.json
+\NumFhJacCut,"291,988",h_confirm/cuts.json
+\NumFhJacScan,"1,955,442",h_confirm/cuts.json
+\NumFhJacPartner,713,h_confirm/cuts.json
+\NumFhJacCutScan,.15,h_confirm/cuts.json
+\NumFhJacBarCalls,"363,272",h_confirm/cuts.json
+\NumFhTfCut,"61,696",h_confirm/cuts.json
+\NumFhTfScan,"380,986",h_confirm/cuts.json
+\NumFhTfPartner,714,h_confirm/cuts.json
+\NumFhTfCutScan,.16,h_confirm/cuts.json
+\NumFhTfBarCalls,"129,235",h_confirm/cuts.json
+\NumFhTriCut,"406,864",h_confirm/cuts.json
+\NumFhTriScan,"2,897,700",h_confirm/cuts.json
+\NumFhTriPartner,716,h_confirm/cuts.json
+\NumFhTriCutScan,.14,h_confirm/cuts.json
+\NumFhTriBarCalls,"512,406",h_confirm/cuts.json
+\NumFhNeuCut,"9,630,264",h_confirm/cuts.json
+\NumFhNeuScan,"19,801,574",h_confirm/cuts.json
+\NumFhNeuPartner,711,h_confirm/cuts.json
+\NumFhNeuCutScan,.49,h_confirm/cuts.json
+\NumFhNeuBarCalls,"12,276,703",h_confirm/cuts.json
+\NumFhLeaCut,"12,109",h_confirm/cuts.json
+\NumFhLeaScan,"27,431",h_confirm/cuts.json
+\NumFhLeaPartner,702,h_confirm/cuts.json
+\NumFhLeaCutScan,.44,h_confirm/cuts.json
+\NumFhLeaBarCalls,"17,733",h_confirm/cuts.json
+\NumFkWhole,1.07 to 2.15,h_confirm/cuts.json
+\NumFkWholeWins,none,h_confirm/cuts.json
+\NumFkFirstPartner,"3,202 to 3,247",y_confirm/policies.json
+\NumFkScanFirst,.97 to 1,h_confirm/cuts.json
+\NumMlQuestions,"49,180",l_confirm/models.json
+\NumMlDsPartner,702,l_confirm/models.json
+\NumMlDsPairs,"27,626",l_confirm/models.json
+\NumMlDsScan,"27,431",l_confirm/models.json
+\NumMlDsSim,"12,114",l_confirm/models.json
+\NumMlDsQwenNo,57\%,l_confirm/models.json
+\NumMlDsQwenYes,0.43\%,l_confirm/models.json
+\NumMlDsQwenRec,42\%,l_confirm/models.json
+\NumMlDsQwenLow,100\%,l_confirm/models.json
+\NumMlDsQwenWrong,21\%,l_confirm/models.json
+\NumMlDsQwenOrder,"11,419",l_confirm/models.json
+\NumMlDsQwenRatio,.94,l_confirm/models.json
+\NumMlDsQwenOrderLow,2.8\%,l_confirm/models.json
+\NumMlDsLlamaNo,8.5\%,l_confirm/models.json
+\NumMlDsLlamaYes,4.76\%,l_confirm/models.json
+\NumMlDsLlamaRec,89\%,l_confirm/models.json
+\NumMlDsLlamaLow,100\%,l_confirm/models.json
+\NumMlDsLlamaWrong,55\%,l_confirm/models.json
+\NumMlDsLlamaOrder,"6,493",l_confirm/models.json
+\NumMlDsLlamaRatio,.54,l_confirm/models.json
+\NumMlDsLlamaOrderLow,2.2\%,l_confirm/models.json
+\NumMlDsBothNo,59\%,l_confirm/models.json
+\NumMlDsBothYes,0.38\%,l_confirm/models.json
+\NumMlDsBothRec,41\%,l_confirm/models.json
+\NumMlDsBothLow,100\%,l_confirm/models.json
+\NumMlDsBothWrong,20\%,l_confirm/models.json
+\NumMlDsEitherNo,7.0\%,l_confirm/models.json
+\NumMlDsEitherYes,4.81\%,l_confirm/models.json
+\NumMlDsEitherRec,90\%,l_confirm/models.json
+\NumMlDsEitherLow,100\%,l_confirm/models.json
+\NumMlDsEitherWrong,55\%,l_confirm/models.json
+\NumMlDaPartner,214,l_confirm/models.json
+\NumMlDaPairs,"8,388",l_confirm/models.json
+\NumMlDaScan,"1,761",l_confirm/models.json
+\NumMlDaSim,"1,067",l_confirm/models.json
+\NumMlDaQwenNo,45\%,l_confirm/models.json
+\NumMlDaQwenYes,0.80\%,l_confirm/models.json
+\NumMlDaQwenRec,50\%,l_confirm/models.json
+\NumMlDaQwenLow,100\%,l_confirm/models.json
+\NumMlDaQwenWrong,18\%,l_confirm/models.json
+\NumMlDaQwenOrder,967,l_confirm/models.json
+\NumMlDaQwenRatio,.91,l_confirm/models.json
+\NumMlDaQwenOrderLow,0.3\%,l_confirm/models.json
+\NumMlDaLlamaNo,4.2\%,l_confirm/models.json
+\NumMlDaLlamaYes,16.74\%,l_confirm/models.json
+\NumMlDaLlamaRec,87\%,l_confirm/models.json
+\NumMlDaLlamaLow,100\%,l_confirm/models.json
+\NumMlDaLlamaWrong,28\%,l_confirm/models.json
+\NumMlDaLlamaOrder,"1,198",l_confirm/models.json
+\NumMlDaLlamaRatio,1.12,l_confirm/models.json
+\NumMlDaLlamaOrderLow,0.5\%,l_confirm/models.json
+\NumMlDaBothNo,45\%,l_confirm/models.json
+\NumMlDaBothYes,0.80\%,l_confirm/models.json
+\NumMlDaBothRec,50\%,l_confirm/models.json
+\NumMlDaBothLow,100\%,l_confirm/models.json
+\NumMlDaBothWrong,18\%,l_confirm/models.json
+\NumMlDaEitherNo,4.2\%,l_confirm/models.json
+\NumMlDaEitherYes,16.74\%,l_confirm/models.json
+\NumMlDaEitherRec,87\%,l_confirm/models.json
+\NumMlDaEitherLow,100\%,l_confirm/models.json
+\NumMlDaEitherWrong,28\%,l_confirm/models.json
+\NumMlAbPartner,351,l_confirm/models.json
+\NumMlAbPairs,"13,166",l_confirm/models.json
+\NumMlAbScan,"2,998",l_confirm/models.json
+\NumMlAbSim,"2,907",l_confirm/models.json
+\NumMlAbQwenNo,31\%,l_confirm/models.json
+\NumMlAbQwenYes,1.42\%,l_confirm/models.json
+\NumMlAbQwenRec,57\%,l_confirm/models.json
+\NumMlAbQwenLow,100\%,l_confirm/models.json
+\NumMlAbQwenWrong,20\%,l_confirm/models.json
+\NumMlAbQwenOrder,"1,839",l_confirm/models.json
+\NumMlAbQwenRatio,.63,l_confirm/models.json
+\NumMlAbQwenOrderLow,0.9\%,l_confirm/models.json
+\NumMlAbLlamaNo,3.4\%,l_confirm/models.json
+\NumMlAbLlamaYes,10.64\%,l_confirm/models.json
+\NumMlAbLlamaRec,59\%,l_confirm/models.json
+\NumMlAbLlamaLow,100\%,l_confirm/models.json
+\NumMlAbLlamaWrong,40\%,l_confirm/models.json
+\NumMlAbLlamaOrder,"1,785",l_confirm/models.json
+\NumMlAbLlamaRatio,.61,l_confirm/models.json
+\NumMlAbLlamaOrderLow,1.0\%,l_confirm/models.json
+\NumMlAbBothNo,31\%,l_confirm/models.json
+\NumMlAbBothYes,1.42\%,l_confirm/models.json
+\NumMlAbBothRec,57\%,l_confirm/models.json
+\NumMlAbBothLow,100\%,l_confirm/models.json
+\NumMlAbBothWrong,20\%,l_confirm/models.json
+\NumMlAbEitherNo,3.4\%,l_confirm/models.json
+\NumMlAbEitherYes,10.64\%,l_confirm/models.json
+\NumMlAbEitherRec,59\%,l_confirm/models.json
+\NumMlAbEitherLow,100\%,l_confirm/models.json
+\NumMlAbEitherWrong,40\%,l_confirm/models.json
+\NumMlNo,3\% to 57\%,l_confirm/models.json
+\NumMlRec,42\% to 89\%,l_confirm/models.json
+\NumMlWrong,18\% to 55\%,l_confirm/models.json
+\NumMlYes,0.43\% to 16.74\%,l_confirm/models.json
+\NumMlOrderWorst,2.8\%,l_confirm/models.json
+\NumMlRatio,.54 to 1.12,l_confirm/judgement.json
+\NumMlRatioMedian,.77,l_confirm/judgement.json
+\NumMlRatioWins,five,l_confirm/judgement.json
+\NumMlSaved,23\%,l_confirm/judgement.json
+\NumMlOverLow,2\% to 96\%,l_confirm/judgement.json
+\NumMlBothRec,41\% to 57\%,l_confirm/models.json
+\NumMlBothWrong,18\% to 20\%,l_confirm/models.json
+\NumMlYesShort,0.4\% to 16.7\%,l_confirm/models.json
+\NumMlBothLow,100\%,l_confirm/models.json
+\NumMlQwenNo,31\% to 57\%,l_confirm/models.json
+\NumMlQwenRec,42\% to 57\%,l_confirm/models.json
+\NumMlQwenWrong,18\% to 21\%,l_confirm/models.json
+\NumMlLlamaNo,3\% to 9\%,l_confirm/models.json
+\NumMlLlamaRec,59\% to 89\%,l_confirm/models.json
+\NumMlLlamaWrong,28\% to 55\%,l_confirm/models.json
+\NumMlQwenFalse,362,l_confirm/models.json
+\NumMlBothFalse,348,l_confirm/models.json
+\NumMlOverBar,88\% to 96\%,l_confirm/judgement.json
+\NumMlOverSupg,48\% to 96\%,l_confirm/judgement.json
+\NumMlOddLow,1.5\%,l_confirm/judgement.json
+\NumMlOddScan,.99,l_confirm/models.json
+\NumMlZeroOther,98\%,l_confirm/answers_qwen2.5_7b-instruct_*.npz
+\NumMlZeroPartner,284,l_confirm/answers_qwen2.5_7b-instruct_*.npz
+\NumMlZeroOf,"1,295",l_confirm/answers_qwen2.5_7b-instruct_*.npz
+\NumMlTiesRatio,.54 to 1.12,l_confirm/independent_check_ties.json
+\NumMlTiesMedian,.75,l_confirm/independent_check_ties.json
+\NumBarDaResFirst,.76 to .83,z_confirm/methods.json
+\NumRnSevenScan,.31 to .97,h_confirm/residual_costs.json
+\NumRnSevenPct,31\% to 97\%,h_confirm/residual_costs.json
+\NumRnSevenRes,.31 to .92,h_confirm/residual_costs.json
+\NumRnSevenResMed,.51,h_confirm/residual_costs.json
+\NumRnFreePct,39\%,h_confirm/residual_costs.json
+\NumRnFreeScan,.39,h_confirm/residual_costs.json
+\NumRnManyRes,.31 to .51,h_confirm/residual_costs.json
+\NumRnFewRes,.81 to .92,h_confirm/residual_costs.json
+\NumRnManyPer,18 to 99,h_confirm/residual_costs.json
+\NumRnFewPer,1.5 to 2.7,h_confirm/residual_costs.json
+\NumRnRecords,.62 to 1,h_confirm/residual_costs.json
+\NumRnRecordsFree,.65,h_confirm/residual_costs.json
+\NumRnRecordsAll,.16 to 1,h_confirm/residual_costs.json
+\NumRnRecordsMed,1,h_confirm/residual_costs.json
+\NumRnAllResMed,.52,h_confirm/residual_costs.json
+\NumRnOthersMin,"70,591",h_confirm/cuts.json
+\NumRnOverCost,.15 to .17,h_confirm/methods.json
+\NumRnSafePrice,2.3 to 2.6,h_confirm/cuts.json
+\NumRnFreeEvery,2.2\% to 6.3\%,h_confirm/residual_costs.json
+\NumRnFreeEverySplit,2.2\% to 16.8\%,h_confirm/residual_costs.json
+\NumRnFreeEveryUnsafe,two,h_confirm/residual_costs.json
+\NumRnFreeEveryLea,5.3\%,h_confirm/residual_costs.json
+\NumRnFreeEveryLeaSplit,16.8\%,h_confirm/residual_costs.json
+\NumRnFreeBelow,30,h_confirm/residual_costs.json
+\NumRnFreeResidual,"60,407",h_confirm/residual_costs.json
+\NumRnFloorCheck,"2,500",h_confirm/residual_costs.json
+\NumRnAOverTinyLow,0\% to 100\%,h_confirm/variants.json
+\NumRnAOverTinyUnsafe,three,h_confirm/variants.json
+\NumRnAOverTinyPerfLow,100\%,h_confirm/variants.json
+\NumRnAOverTinyScan,.00 to 1,h_confirm/variants.json
+\NumRnAOverTenthLow,0\% to 100\%,h_confirm/variants.json
+\NumRnAOverTenthUnsafe,three,h_confirm/variants.json
+\NumRnAOverTenthPerfLow,0\%,h_confirm/variants.json
+\NumRnAOverTenthScan,.00 to 1,h_confirm/variants.json
+\NumRnAOverLow,0\% to 100\%,h_confirm/variants.json
+\NumRnAOverUnsafe,three,h_confirm/variants.json
+\NumRnAOverPerfLow,0\%,h_confirm/variants.json
+\NumRnAOverScan,.00 to .06,h_confirm/variants.json
+\NumRnAOverJacLow,0\%,h_confirm/variants.json
+\NumRnAOverJacCalls,"15,344",h_confirm/variants.json
+\NumRnAOverJacRegion,98\%,h_confirm/variants.json
+\NumRnAOverTfLow,7\%,h_confirm/variants.json
+\NumRnAOverTfCalls,"15,954",h_confirm/variants.json
+\NumRnAOverTfRegion,99\%,h_confirm/variants.json
+\NumRnAOverTriLow,0\%,h_confirm/variants.json
+\NumRnAOverTriCalls,"7,040",h_confirm/variants.json
+\NumRnAOverTriRegion,99\%,h_confirm/variants.json
+\NumRnAOverNeuLow,100\%,h_confirm/variants.json
+\NumRnAOverNeuCalls,"8,144",h_confirm/variants.json
+\NumRnAOverNeuRegion,69\%,h_confirm/variants.json
+\NumRnAOverLeaLow,100\%,h_confirm/variants.json
+\NumRnAOverLeaCalls,"3,544",h_confirm/variants.json
+\NumRnAOverLeaRegion,93\%,h_confirm/variants.json
+\NumRnAResTinyLow,0\% to 100\%,h_confirm/variants.json
+\NumRnAResTinyUnsafe,two,h_confirm/variants.json
+\NumRnAResTinyPerfLow,0\%,h_confirm/variants.json
+\NumRnAResTinyScan,.00 to 1,h_confirm/variants.json
+\NumRnAResTenthLow,0\% to 100\%,h_confirm/variants.json
+\NumRnAResTenthUnsafe,three,h_confirm/variants.json
+\NumRnAResTenthPerfLow,0\%,h_confirm/variants.json
+\NumRnAResTenthScan,.00 to .18,h_confirm/variants.json
+\NumRnAResLow,0\% to 100\%,h_confirm/variants.json
+\NumRnAResUnsafe,two,h_confirm/variants.json
+\NumRnAResPerfLow,0\%,h_confirm/variants.json
+\NumRnAResScan,.00 to .07,h_confirm/variants.json
+\NumRnAResJacLow,0\%,h_confirm/variants.json
+\NumRnAResJacCalls,"9,600",h_confirm/variants.json
+\NumRnAResJacRegion,98\%,h_confirm/variants.json
+\NumRnAResTfLow,0\%,h_confirm/variants.json
+\NumRnAResTfCalls,"9,572",h_confirm/variants.json
+\NumRnAResTfRegion,98\%,h_confirm/variants.json
+\NumRnAResTriLow,0\%,h_confirm/variants.json
+\NumRnAResTriCalls,"4,800",h_confirm/variants.json
+\NumRnAResTriRegion,98\%,h_confirm/variants.json
+\NumRnAResNeuLow,100\%,h_confirm/variants.json
+\NumRnAResNeuCalls,"5,760",h_confirm/variants.json
+\NumRnAResNeuRegion,67\%,h_confirm/variants.json
+\NumRnAResLeaLow,100\%,h_confirm/variants.json
+\NumRnAResLeaCalls,"4,011",h_confirm/variants.json
+\NumRnAResLeaRegion,93\%,h_confirm/variants.json
+\NumRnARegionShort,4.5\%,h_confirm/variants.json
+\NumRnAStringRegion,97.6\% to 97.9\%,h_confirm/variants.json
+\NumRnAStringOver,7\%,h_confirm/variants.json
+\NumRnAStringTenth,100\%,h_confirm/variants.json
+\NumRnASafe,three,h_confirm/variants.json
+\NumRnASafeCalls,"4,800 to 9,600",h_confirm/variants.json
+\NumRnADSafe,15,z_confirm/dense.json
+\NumRnADSafeCheaper,ten,z_confirm/dense.json
+\NumRnADCheaper,29,z_confirm/dense.json
+\NumRnADMedian,.15,z_confirm/dense.json
+\NumRnADBest,.06,z_confirm/dense.json
+\NumRnADOverUnsafe,24,z_confirm/dense.json
+\NumRnADOverUnsafeTenth,14,h_confirm/variants.json
+\NumRnANewUnsafe,21,h_confirm/variants.json
+\NumRnANewSafe,14,h_confirm/variants.json
+\NumRnANewSafeCheaper,nine,h_confirm/variants.json
+\NumRnANewOver,24,h_confirm/variants.json
+\NumRnSupgWins,one,h_confirm/variants.json
+\NumRnSupgFreeWins,none,h_confirm/variants.json
+\NumRnSupgBestRatio,.73,h_confirm/variants.json
+\NumRnSupgFreeRatio,.60 to .94,h_confirm/variants.json
+\NumRnSupgEach,34 to 35,h_confirm/variants.json
+\NumRnSupgFreeEach,five,h_confirm/variants.json
+\NumRnSupgWorst,10.5\%,h_confirm/variants.json
+\NumRnSupgFull,1\% to 100\%,h_confirm/variants.json
+\NumRnSupgLeaBest,.49,h_confirm/variants.json
+\NumRnTheoryBar,.034,z_confirm/methods.json
+\NumRnTheoryBarMax,.17,z_confirm/methods.json
+\NumRnTheorySupg,.081,z_confirm/methods.json
+\NumRnTheorySupgMax,.51,z_confirm/methods.json
+\NumRnTheoryCases,42,z_confirm/methods.json
+\NumRnTripleSafe,33,y_confirm/policies.json
+\NumRnTripleOther,25,y_confirm/policies.json
+\NumRnTripleDsFirst,26\%,y_confirm/policies.json
+\NumRnTripleDsFurther,100\%,y_confirm/policies.json
+\NumRnTripleBar,13,z_confirm/methods.json
+\NumSupgKeyDrop,.015,"y_confirm/supg.json, z_confirm/methods.json"
+\NumRnTripleCost,1.0 to 2.2,"y_confirm/policies.json, q_confirm/cuts.json"
+\NumBarResRepeat,3 of 40,q_confirm/cuts.json
+\NumRnTestMedian,.90,z_confirm/methods.json
+\NumRnFreeEdge,.986,h_confirm/cuts.json
+\NumRnVarRuns,"2,000",h_confirm/notes.json
+\NumRnVarSame,83\%,h_confirm/notes.json
+\NumRnVarDiff,.03,h_confirm/notes.json
+\NumRnSizesFixed,3.6\%,h_confirm/notes.json
+\NumRnSizesPick,11.6\%,h_confirm/notes.json
+\NumRnEngFreeSec,242,h_confirm/engine_large.json
+\NumRnEngFirstSec,224,h_confirm/engine_large.json
+\NumRnEngMemory,0.5,h_confirm/engine_large.json
+\NumRnCutChecks,11,h_confirm/engine_large.json
+\NumRnEngFreeCalls,"247,798",h_confirm/engine_large.json
+\NumRnEngFirstCalls,"120,104",h_confirm/engine_large.json
+\NumRnExpThirdArea,.92,"l_confirm/plan.toml (exploration, locked before the run)"
+\NumRnMlBest,.54 to 2.62,l_confirm/models.json
+\NumRnMlBestMed,.95,l_confirm/models.json
+\NumRnMlBestDearer,two,l_confirm/models.json
+\NumRnMlLlamaDs,.54,l_confirm/models.json
+\NumRnMlSupgRes,"6,454",l_confirm/models.json
+\NumRnMlSupgResLow,0.5\%,l_confirm/models.json
+\NumRnMlCutTie,"6,493",l_confirm/models.json
+\NumRnMlAcmBest,458,q_confirm/more.json
+\NumRnMlAbtBest,"1,914",q_confirm/more.json
+\NumMnDsFalse,115,l_confirm/rules.json
+\NumMnDsNone,95,l_confirm/rules.json
+\NumTsWorst,3.8\%,o_confirm/orders.json
+\NumTsAllWorst,3.8\%,o_confirm/orders.json
+\NumTsAll,63,o_confirm/orders.json
+\NumTsCases,nine,o_confirm/orders.json
+\NumTsFreeCalls,"7,342",o_confirm/orders.json
+\NumTsFreeScan,.13,o_confirm/orders.json
+\NumTsFreePct,13\%,o_confirm/orders.json
+\NumTsFreeOne,"21,488",o_confirm/orders.json
+\NumTsFreeRatio,.34,o_confirm/orders.json
+\NumTsFreeBest,.34,o_confirm/orders.json
+\NumTsFreeLow,3.0\%,o_confirm/orders.json
+\NumTsFreeAlone,"7,436",o_confirm/orders.json
+\NumTsFreeStrings,"7,201 to 11,276",o_confirm/orders.json
+\NumTsFreeNeural,"24,955",o_confirm/orders.json
+\NumTsHalfCalls,"5,491",o_confirm/orders.json
+\NumTsHalfScan,.20,o_confirm/orders.json
+\NumTsHalfPct,20\%,o_confirm/orders.json
+\NumTsHalfOne,"12,124",o_confirm/orders.json
+\NumTsHalfRatio,.45,o_confirm/orders.json
+\NumTsHalfBest,.45,o_confirm/orders.json
+\NumTsHalfLow,2.1\%,o_confirm/orders.json
+\NumTsHalfAlone,"5,420",o_confirm/orders.json
+\NumTsHalfStrings,"5,421 to 7,343",o_confirm/orders.json
+\NumTsHalfNeural,"14,339",o_confirm/orders.json
+\NumTsSevenPct,12\% to 119\%,o_confirm/orders.json
+\NumTsSevenScan,.12 to 1.19,o_confirm/orders.json
+\NumTsBest,.34 to 1.23,o_confirm/orders.json
+\NumTsWins,six,o_confirm/orders.json
+\NumTsWinsRatio,.34 to .99,o_confirm/orders.json
+\NumTsAbtRatio,1.10 to 1.23,o_confirm/orders.json
+\NumTsAbtScan,.96 to 1.19,o_confirm/orders.json
+\NumTsSevenOne,.33 to 1,o_confirm/orders.json
+\NumTsPubScan,.12 to .81,o_confirm/orders.json
+\NumTsSelected,4.0\%,o_confirm/orders.json
+\NumTsSupgOverLow,89\%,o_confirm/orders.json
+\NumTsSupgOverCalls,"5,196",o_confirm/orders.json
+\NumTsSupgOverWorst,100.0\%,o_confirm/orders.json
+\NumTsSupgOverUnsafe,five,o_confirm/orders.json
+\NumTsSupgOverCheaper,five,o_confirm/orders.json
+\NumTsSupgOverTotal,.98,o_confirm/orders.json
+\NumTsSupgResLow,0\%,o_confirm/orders.json
+\NumTsSupgResCalls,"10,616",o_confirm/orders.json
+\NumTsSupgResWorst,0.0\%,o_confirm/orders.json
+\NumTsSupgResUnsafe,none,o_confirm/orders.json
+\NumTsSupgResCheaper,none,o_confirm/orders.json
+\NumTsSupgResTotal,1,o_confirm/orders.json
+\NumTsBarUOverLow,89.5\%,o_confirm/orders.json
+\NumTsBarUOverCalls,"5,534",o_confirm/orders.json
+\NumTsBarUOverWorst,100.0\%,o_confirm/orders.json
+\NumTsBarUOverUnsafe,six,o_confirm/orders.json
+\NumTsBarUOverCheaper,five,o_confirm/orders.json
+\NumTsBarUOverTotal,.97 to .98,o_confirm/orders.json
+\NumTsBarUResLow,1.5\%,o_confirm/orders.json
+\NumTsBarUResCalls,"8,926",o_confirm/orders.json
+\NumTsBarUResWorst,2.0\%,o_confirm/orders.json
+\NumTsBarUResUnsafe,none,o_confirm/orders.json
+\NumTsBarUResCheaper,none,o_confirm/orders.json
+\NumTsBarUResTotal,1,o_confirm/orders.json
+\NumTsBarAOverLow,100\%,o_confirm/orders.json
+\NumTsBarAOverCalls,"3,239",o_confirm/orders.json
+\NumTsBarAOverWorst,100.0\%,o_confirm/orders.json
+\NumTsBarAOverUnsafe,six,o_confirm/orders.json
+\NumTsBarAOverCheaper,eight,o_confirm/orders.json
+\NumTsBarAOverTotal,.97 to .98,o_confirm/orders.json
+\NumTsBarAResLow,0\%,o_confirm/orders.json
+\NumTsBarAResCalls,"4,053",o_confirm/orders.json
+\NumTsBarAResWorst,2.0\%,o_confirm/orders.json
+\NumTsBarAResUnsafe,none,o_confirm/orders.json
+\NumTsBarAResCheaper,six,o_confirm/orders.json
+\NumTsBarAResTotal,.99 to 1,o_confirm/orders.json
+\NumTsOverLow,89\% to 100\%,o_confirm/orders.json
+\NumTsOverUnsafe,five or six,o_confirm/orders.json
+\NumTsBarARatio,.40 to .95,o_confirm/orders.json
+\NumTsBarARatioDear,1.09 to 2.32,o_confirm/orders.json
+\NumTsAdaCombos,45,o_confirm/adaptive.json
+\NumTsAdaUnsafe,18,o_confirm/adaptive.json
+\NumTsAdaTri,none,o_confirm/adaptive.json
+\NumTsAdaTf,two,o_confirm/adaptive.json
+\NumTsAdaJac,two,o_confirm/adaptive.json
+\NumTsAdaNeu,seven,o_confirm/adaptive.json
+\NumTsAdaLea,seven,o_confirm/adaptive.json
+\NumTsAdaBudget,6.0\% to 21.5\%,o_confirm/adaptive.json
+\NumTsEngine,seven,o_confirm/engine_check.json
+\NumTsEngineSec,100,o_confirm/engine_check.json
+\NumTsEngineCalls,"7,892",o_confirm/engine_check.json
+\NumTsCutChecks,18,o_confirm/engine_check.json
+\NumTsIndep,"7,244 to 7,303",o_confirm/notes.json
+\NumTsIndepRuns,four,o_confirm/notes.json
+\NumTsDraws,"7,307 and 7,306",o_confirm/notes.json
+\NumTsDrawsNum,"20,000",o_confirm/notes.json
+\NumTsIndepLow,3.1\% to 3.3\%,o_confirm/notes.json
+\NumTsMlSame,.87 to 2.10,o_confirm/same_candidates.json
+\NumTsMlSameMed,1.02,o_confirm/same_candidates.json
+\NumTsMlSch,1.19 and 2.10,o_confirm/same_candidates.json
+\NumTsMlQwenSch,2.10,o_confirm/same_candidates.json
+\NumTsMlLlamaSch,1.19,o_confirm/same_candidates.json
+\NumTsMlAcm,.91 and 1.13,o_confirm/same_candidates.json
+\NumTsMlQwenAcm,.91,o_confirm/same_candidates.json
+\NumTsMlLlamaAcm,1.13,o_confirm/same_candidates.json
+\NumTsMlAbt,.87 and .90,o_confirm/same_candidates.json
+\NumTsMlQwenAbt,.90,o_confirm/same_candidates.json
+\NumTsMlLlamaAbt,.87,o_confirm/same_candidates.json
+\NumTsMlAbtRes,.69 and .75,o_confirm/same_candidates.json
+\NumTsMlAcmShort,.95 and 1.06,o_confirm/same_candidates.json
+\NumTsMlSameLow,2.5\%,o_confirm/same_candidates.json
+\NumTsMlLlama,"6,484",o_confirm/same_candidates.json
+\NumTsMlSchString,"5,468",o_confirm/same_candidates.json
+\NumTsFreeEvery,17\%,o_confirm/below.json
+\NumTsFreeEveryTheory,17\%,o_confirm/below.json
+\NumTsFreeSpread,"5,700 to 10,372",o_confirm/below.json
+\NumTsFreeSpreadOne,"16,413 to 34,520",o_confirm/below.json
+\NumTsFreeRecAll,.96,o_confirm/below.json
+\NumTsFreeEveryOne,15.9\%,o_confirm/below.json
+\NumTsHalfEvery,13\%,o_confirm/below.json
+\NumTsHalfEveryTheory,14\%,o_confirm/below.json
+\NumTsHalfSpread,"4,496 to 6,830",o_confirm/below.json
+\NumTsHalfSpreadOne,"9,528 to 17,924",o_confirm/below.json
+\NumTsHalfRecAll,.96,o_confirm/below.json
+\NumTsHalfEveryOne,13.5\%,o_confirm/below.json
+\NumTsFreeAllPart,"1,468",o_confirm/below.json
+\NumTsSevenEvery,6\% to 42\%,o_confirm/below.json
+\NumTsTheoryWorst,3.4\%,o_confirm/below.json
+\NumTsEveryGap,1.0\%,o_confirm/below.json
+\NumTsRecSch,25\% to 31\%,o_confirm/below.json
+\NumTsRecSchTwo,.25 to .31,o_confirm/below.json
+\NumTsRecRest,.94 to 1,o_confirm/below.json
+\NumTsRecRestPct,94\% to 100\%,o_confirm/below.json
+\NumTsFewRatio,1.06 and 1.07,o_confirm/fewest.json
+\NumTsFewLow,2.2\%,o_confirm/fewest.json
+\NumTsFewCalls,"1,462 and 2,053",o_confirm/fewest.json
+\NumTsFewEvery,12\% and 100\%,o_confirm/fewest.json
+\NumTsFewScan,.92 and 1.04,o_confirm/fewest.json
+\NumTsTriCalls,"1,382 and 1,914",q_confirm/more.json
+\NumTsTriEvery,3.3\% and 2.1\%,h_confirm/residual_costs.json
+\NumTsTriBelow,2,h_confirm/residual_costs.json
+\NumTsFewBelow,19,o_confirm/fewest.json
+\NumTsRuleBelow,25,o_confirm/below.json
+\NumTsRuleAll,721,o_confirm/below.json
+\NumTsRuleEvery,42\%,o_confirm/below.json
+\NumTsUpCalls,"9,819",o_confirm/raised.json
+\NumTsUpScan,.18,o_confirm/raised.json
+\NumTsUpLow,3.9\%,o_confirm/raised.json
+\NumTsUpWorst,3.9\%,o_confirm/raised.json
+\NumTsUpMore,1\% to 38\%,o_confirm/raised.json
+\NumTsUpApprox,2\% to 93\%,o_confirm/raised.json and o_confirm/pairs_*.npz
+\NumTsUpTarget,.970,o_confirm/raised.json
+\NumTsUpShare,2.0\%,o_confirm/raised.json
+\NumTsUpShares,0.6\% to 3.5\%,o_confirm/raised.json
+\NumTsUpSampleMax,188,o_confirm/raised.json
+\NumTsUpSamples,100 to 188,o_confirm/raised.json
+\NumTsCheckFive,"2,300",h_confirm/residual_costs.json
+\NumTsCheckTwo,"5,600",h_confirm/residual_costs.json
+\NumTsCheckOne,"10,700",h_confirm/residual_costs.json
+\NumTsCheckUseTwo,45\%,h_confirm/residual_costs.json
+\NumTsCheckUseOne,84\%,h_confirm/residual_costs.json
+\NumTsCheckNone,5\%,h_confirm/residual_costs.json
+\NumTsCheckPartners,149,h_confirm/residual_costs.json
+\NumTsCheckDirect,"6,100",h_confirm/residual_costs.json
+\NumTsCheckDirectNone,4\%,h_confirm/residual_costs.json
+\NumTsCheckDirectUse,40\%,h_confirm/residual_costs.json
+\NumTsCheckLeft,"2,616",n_confirm/n_confirm.json
+\NumTsCheckMillion,15,h_confirm/residual_costs.json
+\NumTsElusion,.0005,h_confirm/residual_costs.json
+\NumTsWordCalls,"70,591",h_confirm/cuts.json
+\NumTsWordEvery,2.8\%,h_confirm/residual_costs.json
+\NumTsFreeRepeat,4.0\%,h_confirm/residual_costs.json
+\NumTsAloneGap,1.2\%,o_confirm/below.json
+\NumTsAloneEvery,5\% to 42\%,o_confirm/below.json
+\NumTsEightACheaper,five,o_confirm/orders.json
+\NumTsEightARatio,.47 to .95,o_confirm/orders.json
+\NumTsEightADear,1.09 to 2.32,o_confirm/orders.json
+\NumTsFreeA,"4,053",o_confirm/orders.json
+\NumTsEightU,1.08 to 2.34,o_confirm/orders.json
+\NumTsEightUMed,1.24,o_confirm/orders.json
+\NumTsEightAda,40,o_confirm/adaptive.json
+\NumTsEightAdaUnsafe,16,o_confirm/adaptive.json
+\NumTsEightOver,four or five,o_confirm/orders.json
+\NumTsEightOverA,five,o_confirm/orders.json
+\NumTsEightResA,none,o_confirm/orders.json
+\NumTsClear,five,o_confirm/orders.json
+\NumTsClearRatio,.34 to .88,o_confirm/orders.json
+\NumTsAdaHalfBudget,22\%,o_confirm/adaptive.json
+\NumTsManyRes,.12 to .32,o_confirm/orders.json
+\NumTsFewRes,.81 to 1.47,o_confirm/orders.json
+\NumTsPartnerRange,"470 to 3,202",o_confirm/orders.json
+\NumTsPartSmall,470 and 696,o_confirm/orders.json
+\NumTsPartMid,"1,224",o_confirm/orders.json
+\NumTsResMid,.20,o_confirm/orders.json
+\NumTsPartLarge,"1,438 and 3,202",o_confirm/orders.json
+\NumTsResSmall,.32 and .20,o_confirm/orders.json
+\NumTsResLarge,.13 and .12,o_confirm/orders.json
+\NumMvQueries,"27,615",m_confirm/movies.json
+\NumMvLeft,"23,182",m_confirm/movies.json
+\NumMvMatchable,"22,863",m_confirm/movies.json
+\NumMvFree,"9,007",m_confirm/movies.json
+\NumMvFreePct,33\%,m_confirm/movies.json
+\NumMvRight,"8,869",m_confirm/movies.json
+\NumMvWrong,138,m_confirm/movies.json
+\NumMvWrongPct,1.5\%,m_confirm/movies.json
+\NumMvWrongOther,67,m_confirm/movies.json
+\NumMvResidual,"18,608",m_confirm/movies.json
+\NumMvResPart,"13,927",m_confirm/movies.json
+\NumMvNoTitle,"8,395",m_confirm/movies.json
+\NumMvNoTitlePct,60\%,m_confirm/movies.json
+\NumMvResMatch,75\%,m_confirm/movies.json
+\NumMvKeyShare,39\%,m_confirm/movies.json
+\NumMvPi,.53 to .72,m_confirm/movies.json
+\NumMvPiTwo,.72,m_confirm/movies.json
+\NumMvPart,"3,395 to 7,763",m_confirm/movies.json
+\NumMvPartTwo,"3,395",m_confirm/movies.json
+\NumMvPartTri,"7,763",m_confirm/movies.json
+\NumMvBelow,44\% to 76\%,m_confirm/movies.json
+\NumMvBelowLea,76\%,m_confirm/movies.json
+\NumMvBelowTri,44\%,m_confirm/movies.json
+\NumMvKeepLea,24\%,m_confirm/movies.json
+\NumMvKeepTri,56\%,m_confirm/movies.json
+\NumMvShareRes,12\%,m_confirm/movies.json
+\NumMvShareOut,55\%,m_confirm/movies.json
+\NumMvCandLea,"54,488",m_confirm/counts.json
+\NumMvCandTri,"8,663,462",m_confirm/counts.json
+\NumMvCandWords,"1,550,296",m_confirm/counts.json
+\NumMvCandJac,"2,736,135",m_confirm/counts.json
+\NumMvEmbed,115,m_confirm/counts.json
+\NumMvAllPairs,431,m_confirm/counts.json
+\NumMvSupgOver,0.5\% to 47\%,m_confirm/movies.json
+\NumMvSupgOverWorst,47\%,m_confirm/movies.json
+\NumMvSupgOverRec,.95 to 1,m_confirm/movies.json
+\NumMvSupgOverTwo,47\%,m_confirm/movies.json
+\NumMvSupgOverCalls,"28,982",m_confirm/movies.json
+\NumMvSupgOverPerf,82\%,m_confirm/movies.json
+\NumMvSupgRes,0\% to 1\%,m_confirm/movies.json
+\NumMvSupgResWorst,1\%,m_confirm/movies.json
+\NumMvSupgResRec,1,m_confirm/movies.json
+\NumMvSupgResTwo,0\%,m_confirm/movies.json
+\NumMvSupgResCalls,"45,855",m_confirm/movies.json
+\NumMvSupgResPerf,0\%,m_confirm/movies.json
+\NumMvBarUOver,50\% to 90\%,m_confirm/movies.json
+\NumMvBarUOverWorst,90\%,m_confirm/movies.json
+\NumMvBarUOverRec,.90 to .95,m_confirm/movies.json
+\NumMvBarUOverTwo,85\%,m_confirm/movies.json
+\NumMvBarUOverCalls,"23,845",m_confirm/movies.json
+\NumMvBarUOverPerf,92\%,m_confirm/movies.json
+\NumMvBarURes,2\% to 4\%,m_confirm/movies.json
+\NumMvBarUResWorst,4\%,m_confirm/movies.json
+\NumMvBarUResRec,.98 to .99,m_confirm/movies.json
+\NumMvBarUResTwo,2\%,m_confirm/movies.json
+\NumMvBarUResCalls,"39,420",m_confirm/movies.json
+\NumMvBarUResPerf,1\%,m_confirm/movies.json
+\NumMvBarAOver,75\% to 100\%,m_confirm/movies.json
+\NumMvBarAOverWorst,100\%,m_confirm/movies.json
+\NumMvBarAOverRec,.49 to .92,m_confirm/movies.json
+\NumMvBarAOverTwo,75\%,m_confirm/movies.json
+\NumMvBarAOverCalls,"25,490",m_confirm/movies.json
+\NumMvBarAOverPerf,100\%,m_confirm/movies.json
+\NumMvBarARes,0\% to 100\%,m_confirm/movies.json
+\NumMvBarAResWorst,100\%,m_confirm/movies.json
+\NumMvBarAResRec,.46 to 1,m_confirm/movies.json
+\NumMvBarAResTwo,0\%,m_confirm/movies.json
+\NumMvBarAResCalls,"45,367",m_confirm/movies.json
+\NumMvBarAResPerf,1\%,m_confirm/movies.json
+\NumMvMissed,5\%,m_confirm/movies.json
+\NumMvOver,.97 to 1,m_confirm/movies.json
+\NumMvSupgRest,12\% to 47\%,m_confirm/movies.json
+\NumMvBarASingle,.46 to .75,m_confirm/movies.json
+\NumMvBarASingleScan,.02 to .16,m_confirm/movies.json
+\NumMvBarASingleOver,.81 to .91,m_confirm/movies.json
+\NumMvBarALists,0\%,m_confirm/movies.json
+\NumMvBarATwoScan,.96,m_confirm/movies.json
+\NumMvBarADear,1.47,m_confirm/movies.json
+\NumMvBarUDear,1.28,m_confirm/movies.json
+\NumMvCutWorst,4.1\%,m_confirm/movies.json
+\NumMvCutLow,2.6\% to 4.1\%,m_confirm/movies.json
+\NumMvTwo,"30,842",m_confirm/movies.json
+\NumMvTwoScan,.65,m_confirm/movies.json
+\NumMvTwoPct,65\%,m_confirm/movies.json
+\NumMvTwoSpread,"25,041 to 37,441",m_confirm/movies.json
+\NumMvOne,"40,785",m_confirm/movies.json
+\NumMvOneScan,.86,m_confirm/movies.json
+\NumMvTwoOne,.76,m_confirm/movies.json
+\NumMvScan,"47,315",m_confirm/movies.json
+\NumMvPer,14,m_confirm/movies.json
+\NumMvStringScan,.42 to .55,m_confirm/movies.json
+\NumMvStringCalls,"404,751 to 2,815,595",m_confirm/movies.json
+\NumMvTriScan,.55,m_confirm/movies.json
+\NumMvTriCalls,"2,815,595",m_confirm/movies.json
+\NumMvStringPer,131 to 665,m_confirm/movies.json
+\NumMvStringDear,13 to 91,m_confirm/movies.json
+\NumMvOrderWords,"25,957",m_confirm/movies.json
+\NumMvBelowJac,52\%,m_confirm/movies.json
+\NumMvTriPer,363,m_confirm/movies.json
+\NumMvOrders,"25,957 to 33,787",m_confirm/movies.json
+\NumMvSamples,100 to 194,m_confirm/movies.json
+\NumMvTheory,.045,m_confirm/judgement.json
+\NumMvSeenLea,18\%,m_confirm/coverage.json
+\NumMvSeenTri,42\%,m_confirm/coverage.json
+\NumMvFullQueries,27,m_confirm/coverage.json
+\NumMvFullNeed,four,m_confirm/coverage.json
+\NumMvFullShown,.994,m_confirm/coverage.json
+\NumMvPilot,97\%,m_confirm/coverage.json
+\NumMvPilotCost,"11,233",m_confirm/coverage.json
+\NumMvNoTrigram,16\%,m_confirm/independent_check.json
+\NumMvNoWord,46\%,m_confirm/independent_check.json
+\NumMvIndep,"30,918",m_confirm/independent_check.json
+\NumMvIndepLow,2.4\%,m_confirm/independent_check.json
+\NumMvIndepRuns,"1,000",m_confirm/independent_check.json
+\NumMvIndepErr,114,m_confirm/independent_check.json
+\NumMvEngine,three,m_confirm/engine_check.json
+\NumMvEngineMin,6,m_confirm/engine_check.json
+\NumMvCutChecks,21,m_confirm/engine_check.json
+\NumOrCases,nine,m_confirm/original_eight.json
+\NumOrSame,155 to 200,m_confirm/original_eight.json
+\NumOrSamePct,97.9\%,m_confirm/original_eight.json
+\NumOrRuns,"3,600",m_confirm/original_eight.json
+\NumOrRec,.013,m_confirm/original_eight.json
+\NumOrLow,.13,m_confirm/original_eight.json
+\NumOrCost,.90 to 1.05,m_confirm/original_eight.json
+\NumOrUnsafeUOver,six,m_confirm/original_eight.json
+\NumOrOursUOver,six,m_confirm/original_eight.json
+\NumOrWorstUOver,100.0\%,m_confirm/original_eight.json
+\NumOrUnsafeURes,none,m_confirm/original_eight.json
+\NumOrOursURes,none,m_confirm/original_eight.json
+\NumOrWorstURes,3.0\%,m_confirm/original_eight.json
+\NumOrUnsafeAOver,six,m_confirm/original_eight.json
+\NumOrOursAOver,seven,m_confirm/original_eight.json
+\NumOrWorstAOver,100.0\%,m_confirm/original_eight.json
+\NumOrUnsafeARes,one,m_confirm/original_eight.json
+\NumOrOursARes,none,m_confirm/original_eight.json
+\NumOrWorstARes,13.0\%,m_confirm/original_eight.json
+\NumOrFreeU,88\%,m_confirm/original_eight.json
+\NumOrMoviesU,85\%,m_confirm/original_movies.json
+\NumOrFreeA,"3,952",m_confirm/original_eight.json
+\NumBothBarOver,50\% to 90\%,m_confirm/movies.json
+\NumBothMissed,5\%,m_confirm/movies.json
+\NumBothRes,4\%,m_confirm/movies.json
+\NumNineOverA,six,m_confirm/movies.json
+\NumNineResA,none,m_confirm/movies.json
+\NumNineBelow,nine,m_confirm/movies.json
+\NumFoDsRank,0\%,x_confirm/supg.json
+\NumFoAgRank,0\% to 4\%,x_confirm/supg.json
+\NumFoDaRank,15\% to 49\%,x_confirm/supg.json
+\NumFoScore,18\% to 100\%,x_confirm/supg.json
+\NumFoAbt,68\% to 79\%,x_confirm/supg.json
+\NumOrGapA,.07,m_confirm/original_eight.json
+\NumTsFreeBelowPct,2\%,o_confirm/below.json
+\NumFaGoogle,.006 and .004,v_confirm/judgement.json
+\NumFaList,.487 to .891,n_confirm/judgement.json
+\NumFaFormulas,14.6\% and 3.6\%,x_confirm/judgement.json
+\NumOrEarly,26,m_confirm/region.json
+\NumOrEarlyRuns,200,m_confirm/region.json
+\NumOrEarlyFound,337,m_confirm/region.json
+\NumOrEarlyAll,363,m_confirm/region.json
+\NumMvUntitled,"11,283",m_confirm/titles.json
+\NumEmbedSystem,macOS 27.3.1,y_confirm/env.txt
+\NumMvWholeLea,54\%,m_confirm/movies.json
+\NumMvWholeTri,73\%,m_confirm/movies.json
+\NumMvWholeAll,"12,264",m_confirm/movies.json
+\NumMvPiAll,.39,m_confirm/movies.json
+\NumMvAllBarU,50\% to 90\%,m_confirm/movies.json
+\NumMvAllBarURec,.90 to .95,m_confirm/movies.json
+\NumMvAllSupg,12\% to 49\%,m_confirm/movies.json
+\NumMvAllSupgWorst,49\%,m_confirm/movies.json
+\NumMvAllSupgRec,.95 to .97,m_confirm/movies.json
+\NumMvAllMissed,5\%,m_confirm/movies.json
+\NumMvAllRes,4\%,m_confirm/movies.json
+\NumMvScanOrders,"45,109 to 46,451",m_confirm/movies.json
+\NumMvScanLess,5\%,m_confirm/movies.json
+\NumMvFullAsk,"626,000",m_confirm/coverage.json
+\NumMvFullTimes,20,m_confirm/coverage.json
+\NumFcWord,54\%,f_confirm/movies.json
+\NumFcNoWord,46\%,f_confirm/movies.json
+\NumFcWordN,"7,466",f_confirm/movies.json
+\NumFcPartLea,"3,395",f_confirm/movies.json
+\NumFcBelowLea,76\%,f_confirm/movies.json
+\NumFcHeldLea,45\%,f_confirm/movies.json
+\NumFcTitledLea,35\%,f_confirm/movies.json
+\NumFcCutLea,"30,951",f_confirm/movies.json
+\NumFcScanLea,"45,726",f_confirm/movies.json
+\NumFcWholeLea,54\%,f_confirm/movies.json
+\NumFcCandLea,"54,488",f_confirm/movies.json
+\NumFcRatioLea,.68,f_confirm/movies.json
+\NumFcPartFive,"5,549",f_confirm/movies.json
+\NumFcBelowFive,60\%,f_confirm/movies.json
+\NumFcHeldFive,73\%,f_confirm/movies.json
+\NumFcTitledFive,76\%,f_confirm/movies.json
+\NumFcCutFive,"29,471",f_confirm/movies.json
+\NumFcScanFive,"38,094",f_confirm/movies.json
+\NumFcWholeFive,63\%,f_confirm/movies.json
+\NumFcCandFive,"69,663",f_confirm/movies.json
+\NumFcRatioFive,.77,f_confirm/movies.json
+\NumFcPartFour,"6,492",f_confirm/movies.json
+\NumFcBelowFour,53\%,f_confirm/movies.json
+\NumFcHeldFour,86\%,f_confirm/movies.json
+\NumFcTitledFour,80\%,f_confirm/movies.json
+\NumFcCutFour,"65,365",f_confirm/movies.json
+\NumFcScanFour,"92,454",f_confirm/movies.json
+\NumFcWholeFour,67\%,f_confirm/movies.json
+\NumFcCandFour,"169,859",f_confirm/movies.json
+\NumFcRatioFour,.71,f_confirm/movies.json
+\NumFcMore,1.63,f_confirm/movies.json
+\NumFcMoreShort,1.6,f_confirm/movies.json
+\NumFcMoreFour,1.9,f_confirm/movies.json
+\NumFcCost,.95,f_confirm/movies.json
+\NumFcCostFour,2.1,f_confirm/movies.json
+\NumFcMoreFresh,1.63,f_confirm/movies.json
+\NumFcCostFresh,.97,f_confirm/movies.json
+\NumFcFresh,"9,304",f_confirm/movies.json
+\NumFcWorst,4.1\%,f_confirm/movies.json
+\NumFcBarOver,31\% to 53\%,f_confirm/movies.json
+\NumFcBarRes,1\%,f_confirm/movies.json
+\NumFcSupgOver,1\% to 9\%,f_confirm/movies.json
+\NumFcPilot,200,f_confirm/pilot.json
+\NumFcPilotShown,99\%,f_confirm/pilot.json
+\NumFcPilotCost,918,f_confirm/pilot.json
+\NumFcPilotAcm,17\%,f_confirm/pilot.json
+\NumFcAcmRes,284,f_confirm/pilot.json
+\NumFcAcmFields,214,f_confirm/pilot.json
+\NumFcAcmLea,209,f_confirm/pilot.json
+\NumFcAlarm,0.4\%,f_confirm/pilot.json
+\NumFlDsPart,"1,453",f_confirm/floors.json
+\NumFlDsScan,"14,856",f_confirm/floors.json
+\NumFlDsCut,"6,628",f_confirm/floors.json
+\NumFlDsRatio,.45,f_confirm/floors.json
+\NumFlDsAll,"1,468",f_confirm/floors.json
+\NumFlDsRange,.07 to .64,f_confirm/floors.json
+\NumFlDsRangeN,"1,468 to 1,391",f_confirm/floors.json
+\NumFlMvPart,"3,893",f_confirm/floors.json
+\NumFlMvCut,"9,447",f_confirm/floors.json
+\NumFlMvRatio,.47,f_confirm/floors.json
+\NumFlDsLea,"1,438",f_confirm/pilot.json
+\NumFlProdField,86\% to 87\%,f_confirm/pilot.json
+\NumFlProdLea,99\%,f_confirm/pilot.json
+\NumFrATriCost,.09,h_confirm/variants.json
+\NumFrATriCalls,"4,800",h_confirm/variants.json
+\NumMvATriRec,.60,m_confirm/movies.json
+\NumMvTriMio,2.8,m_confirm/movies.json
+\NumFlFloorTwo,.2,f_confirm/floors.json
+\NumFlFloorThree,.3,f_confirm/floors.json
+\NumFlFloorFour,.4,f_confirm/floors.json
+\NumFlFloorFive,.5,f_confirm/floors.json
+\NumFlFloorSix,.6,f_confirm/floors.json
+\NumFlWorst,4.4\%,f_confirm/floors.json
+\NumFlRuns,50,f_confirm/floors.json
+\NumFcIndep,"29,646",f_confirm/independent_check.json
+\NumFcIndepErr,51,f_confirm/independent_check.json
+\NumFcIndepLow,2.6\%,f_confirm/independent_check.json
+\NumFcIndepRuns,"4,000",f_confirm/independent_check.json
+\NumFcIndepSearch,150,f_confirm/independent_check.json
+\NumFcEngine,three,f_confirm/engine_check.json
+\NumFcEngineMin,5,f_confirm/engine_check.json
+\NumFcCutChecks,24,f_confirm/engine_check.json
+\NumFcNoWordFive,63,f_confirm/movies.json
+\NumEnShort,3.6\%,e_confirm/judgement.json
+\NumEnPoor,14\%,e_confirm/judgement.json
+\NumEnReturn,94\%,e_confirm/judgement.json
+\NumEnSave,25\% to 39\%,e_confirm/judgement.json
+\NumEnMvPilotQ,84,e_confirm/procedure.json
+\NumEnMvPilotAsk,508,e_confirm/procedure.json
+\NumEnMvTotal,"63,618",e_confirm/procedure.json
+\NumEnMvCut,"63,110",e_confirm/procedure.json
+\NumEnMvFound,"6,290",e_confirm/procedure.json
+\NumEnMvBack,97\%,e_confirm/procedure.json
+\NumEnMvPer,1,e_confirm/procedure.json
+\NumEnMvTitleAsk,"20,128",e_confirm/procedure.json
+\NumEnMvTitlePart,"3,893",e_confirm/procedure.json
+\NumEnDsPilotQ,"1,238",e_confirm/procedure.json
+\NumEnDsPilotAsk,"3,339",e_confirm/procedure.json
+\NumEnDsTotal,"8,843",e_confirm/procedure.json
+\NumEnDsCut,"5,504",e_confirm/procedure.json
+\NumEnDsFound,"1,396",e_confirm/procedure.json
+\NumEnDsBack,95\%,e_confirm/procedure.json
+\NumEnDsPer,41,e_confirm/procedure.json
+\NumEnDsTitleAsk,"14,856",e_confirm/procedure.json
+\NumEnDsTitlePart,"1,453",e_confirm/procedure.json
+\NumEnFuPilotQ,"2,498",e_confirm/procedure.json
+\NumEnFuPilotAsk,"6,419",e_confirm/procedure.json
+\NumEnFuTotal,"10,965",e_confirm/procedure.json
+\NumEnFuCut,"4,546",e_confirm/procedure.json
+\NumEnFuFound,689,e_confirm/procedure.json
+\NumEnFuBack,95\%,e_confirm/procedure.json
+\NumEnFuPer,83,e_confirm/procedure.json
+\NumEnFuTitleAsk,"12,846",e_confirm/procedure.json
+\NumEnFuTitlePart,714,e_confirm/procedure.json
+\NumEnMvAll,45\%,e_confirm/procedure.json
+\NumEnDsMore,2.0,e_confirm/procedure.json
+\NumEnMvLess,.65,e_confirm/procedure.json
+\NumEnDsNew,.49,e_confirm/procedure.json
+\NumEnProd,76\% to 87\%,e_confirm/procedure.json
+\NumEnProdLea,97\% to 99\%,e_confirm/procedure.json
+\NumEnBlind,38\%,e_confirm/procedure.json
+\NumEnBlindSpan,0.3\% to 38\%,e_confirm/procedure.json
+\NumEnBlindPart,two to ten,e_confirm/procedure.json
+\NumEnIndepRuns,400,e_confirm/independent_check.json
+\NumLinksNone,59,"exact binomial test, computed here"
+\NumLinksSome,"93, 124 or 153","exact binomial test, computed here"
+\NumWlTwoMean,94\%,e_confirm/whole_list.json
+\NumWlTwoShort,5\% to 44\%,e_confirm/whole_list.json
+\NumWlTwoWorst,44\%,e_confirm/whole_list.json
+\NumWlTwoOwn,4.0\%,e_confirm/whole_list.json
+\NumWlTwoMv,24\%,e_confirm/whole_list.json
+\NumWlTwoMvAsk,"30,751",e_confirm/whole_list.json
+\NumWlTwoMvBack,"3,329",e_confirm/whole_list.json
+\NumWlTwoDsAsk,"7,329",e_confirm/whole_list.json
+\NumWlTwoDsBack,"1,412",e_confirm/whole_list.json
+\NumWlPilotMean,93\%,e_confirm/whole_list.json
+\NumWlPilotShort,12\% to 72\%,e_confirm/whole_list.json
+\NumWlPilotWorst,72\%,e_confirm/whole_list.json
+\NumWlPilotOwn,3.3\%,e_confirm/whole_list.json
+\NumWlPilotMv,45\%,e_confirm/whole_list.json
+\NumWlPilotMvAsk,"63,456",e_confirm/whole_list.json
+\NumWlPilotMvBack,"6,286",e_confirm/whole_list.json
+\NumWlPilotDsAsk,"8,759",e_confirm/whole_list.json
+\NumWlPilotDsBack,"1,395",e_confirm/whole_list.json
+\NumWlStrictMean,95\%,e_confirm/whole_list.json
+\NumWlStrictShort,1\% to 30\%,e_confirm/whole_list.json
+\NumWlStrictWorst,30\%,e_confirm/whole_list.json
+\NumWlStrictOwn,2.7\%,e_confirm/whole_list.json
+\NumWlStrictMv,46\%,e_confirm/whole_list.json
+\NumWlStrictMvAsk,"66,226",e_confirm/whole_list.json
+\NumWlStrictMvBack,"6,349",e_confirm/whole_list.json
+\NumWlStrictDsAsk,"17,724",e_confirm/whole_list.json
+\NumWlStrictDsBack,"1,427",e_confirm/whole_list.json
+\NumWlFourMean,96\%,e_confirm/whole_list.json
+\NumWlFourShort,1\% to 6\%,e_confirm/whole_list.json
+\NumWlFourWorst,6\%,e_confirm/whole_list.json
+\NumWlFourOwn,3.4\%,e_confirm/whole_list.json
+\NumWlFourMv,47\%,e_confirm/whole_list.json
+\NumWlFourMvAsk,"94,817",e_confirm/whole_list.json
+\NumWlFourMvBack,"6,513",e_confirm/whole_list.json
+\NumWlFourDsAsk,"18,480",e_confirm/whole_list.json
+\NumWlFourDsBack,"1,441",e_confirm/whole_list.json
+\NumWlFiveMean,96\%,e_confirm/whole_list.json
+\NumWlFiveShort,1\% to 9\%,e_confirm/whole_list.json
+\NumWlFiveWorst,9\%,e_confirm/whole_list.json
+\NumWlFiveOwn,3.4\%,e_confirm/whole_list.json
+\NumWlFiveMv,43\%,e_confirm/whole_list.json
+\NumWlFiveMvAsk,"48,799",e_confirm/whole_list.json
+\NumWlFiveMvBack,"5,966",e_confirm/whole_list.json
+\NumWlFiveDsAsk,"12,244",e_confirm/whole_list.json
+\NumWlFiveDsBack,"1,438",e_confirm/whole_list.json
+\NumWlPilotBest,9\% to 57\%,e_confirm/whole_list.json
+\NumWlFourMvPart,"6,664",e_confirm/whole_list.json
+\NumWlFourMvHeld,48\%,e_confirm/whole_list.json
+\NumWlFourHeld,98\%,e_confirm/whole_list.json
+\NumWlFourTimes,.82 to 2.78,e_confirm/whole_list.json
+\NumWlFourTimesTwo,.94 to 3.08,e_confirm/whole_list.json
+\NumWlFourFull,7\% to 83\%,e_confirm/whole_list.json
+\NumWlFiveMvPart,"6,104",e_confirm/whole_list.json
+\NumWlFiveMvHeld,44\%,e_confirm/whole_list.json
+\NumWlFiveHeld,98\%,e_confirm/whole_list.json
+\NumWlFiveTimes,.77 to 1.64,e_confirm/whole_list.json
+\NumWlFiveTimesTwo,.99 to 1.71,e_confirm/whole_list.json
+\NumWlFiveFull,10\% to 74\%,e_confirm/whole_list.json
+\NumWlHind,.84 to 4.46,e_confirm/hindsight.json
+\NumHsEight,1.13 to 4.46,e_confirm/hindsight.json
+\NumHsFloors,.23 to .48,e_confirm/hindsight.json
+\NumHsWhat,"trigrams with floor .23 to .48 on five tasks, names with .34 on two tasks, Jaccard with .24 on one and, on movies, the similarity by field with .45",e_confirm/hindsight.json
+\NumWlHindPilot,.83 to 4.83,e_confirm/hindsight.json
+\NumHsTwo,1.14 to 7.01,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsTwoMvFloor,.92,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsTwoMvPart,"3,332","e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsTwoMvAsk,"4,385","e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsFixMost,four,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsDoTri,eight,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsDoWords,five,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsDoOne,one,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsMvTri,"227,173","e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsMvFields,"57,925","e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsFixFloor,.41,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsFixPart,.89 to 1.01,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsFixAsk,.18 to .97,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsFixMvPart,.49,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsFixProd,86\% to 94\%,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsFixMvAsk,.37,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumHsTriFloors,.23 to .48,"e_confirm/hindsight.json, e_confirm/whole_list.json"
+\NumTuMean,.80 to 1.15,e_confirm/turns.json
+\NumTuWorst,2.26,e_confirm/turns.json
+\NumTuWorstFour,2.32,e_confirm/turns.json
+\NumTuMeanFour,.87 to 1.19,e_confirm/turns.json
+\NumTuMvLack,9\%,e_confirm/turns.json
+\NumTuFourMv,37\%,e_confirm/turns.json
+\NumTuMost,.22 to 1.66,e_confirm/turns.json
+\NumTuTitle,5.99,e_confirm/turns.json
+\NumWlOwnMean,98\%,e_confirm/whole_list.json
+\NumWlPassFive,.55,e_confirm/whole_list.json
+\NumWlPassTen,.18,e_confirm/whole_list.json
+\NumWlPassTwenty,.01,e_confirm/whole_list.json
+\NumZfMid,22,z_confirm/methods.json
+\NumZfSure,62,z_confirm/methods.json
+\NumZfMidMean,.031,z_confirm/methods.json
+\NumHypCheck,19,*/plan.toml
+\NumHypOpen,86,*/plan.toml
+\NumHypOpenFailed,sixteen,*/judgement.json
+\NumSvCut,29\% to 51\%,e_confirm/procedure.json
+\NumSvBothAll,9\% to 68\%,e_confirm/procedure.json
+\NumSvPlain,22\% to 29\%,e_confirm/procedure.json
+\NumSvPlainMore,27\%,e_confirm/procedure.json
+\NumSvPlainAcm,5\%,e_confirm/procedure.json
+\NumSvFreshDear,four,e_confirm/procedure.json
+\NumSvPlainSmall,36\% to 67\%,e_confirm/procedure.json
+\NumSvFresh,12\% to 34\%,e_confirm/procedure.json
+\NumSvFreshAll,0\% to 60\%,e_confirm/procedure.json
+\NumSvBack,94\% to 98\%,e_confirm/procedure.json
+\NumSxDsAsk,"5,993",e_confirm/procedure.json
+\NumSxDsPart,"1,391",e_confirm/procedure.json
+\NumSxFiAsk,"7,905",e_confirm/procedure.json
+\NumSxFiPart,"3,156",e_confirm/procedure.json
+\NumSxFuAsk,"4,506",e_confirm/procedure.json
+\NumSxFuPart,689,e_confirm/procedure.json
+\NumSxMvAsk,"10,390",e_confirm/procedure.json
+\NumSxMvPart,"3,766",e_confirm/procedure.json
+\NumTtCheaper,seven,e_confirm/procedure.json
+\NumTtFuPart,714,e_confirm/procedure.json
+\NumTtFuAsk,"12,846",e_confirm/procedure.json
+\NumTtFuTurns,705,e_confirm/whole_list.json
+\NumTtFuTurnsAsk,"18,004",e_confirm/whole_list.json
+\NumStrongRec,76\% to 87\%,z_confirm/methods.json
+\NumSxProd,51\% to 72\%,e_confirm/procedure.json
+\NumSxMv,27\%,e_confirm/procedure.json
+\NumWlIndep,400,e_confirm/independent_whole_list.json
+\NumWlEngine,9,e_confirm/engine_whole_list.json
+\NumBuBest,1.01 to 2.23,e_confirm/budgets.json
+\NumBuFactors,half to 4,e_confirm/budgets.json
+\NumBuShort,4.5\%,e_confirm/budgets.json
+\NumBuDsOver,49\% to 100\%,e_confirm/budgets.json
+\NumBuMvOver,23\% to 100\%,e_confirm/budgets.json

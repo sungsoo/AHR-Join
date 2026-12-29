@@ -1,0 +1,20 @@
+{
+ "queries": 27615,
+ "left": 23182,
+ "residual queries": 18608,
+ "free links per key": [
+  0,
+  6725,
+  89,
+  2172,
+  21
+ ],
+ "candidates": {
+  "jaccard": 2736135,
+  "tfidf": 1550296,
+  "trigram": 8663462,
+  "learned": 54488
+ },
+ "embedding above .10": 115498771,
+ "all residual pairs": 431370656
+}

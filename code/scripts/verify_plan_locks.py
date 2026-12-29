@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check every locked plan against its hash:  python code/scripts/verify_plan_locks.py
 
-Plans 7, 11 and 12 hash the bytes of plan.toml. The other plans hash the parsed plan, written as JSON with sorted keys.
+Plans 7 and 11 to 22 hash the bytes of plan.toml. The other plans hash the parsed plan, written as JSON with sorted keys.
 """
 import hashlib, json, sys, tomllib
 from pathlib import Path

@@ -1,0 +1,302 @@
+{
+ "seed": 2301,
+ "rows": [
+  {
+   "case": "scholar_free_half",
+   "workload": "DBLP-Scholar, second half",
+   "key": "free",
+   "partners": 702,
+   "below": 14,
+   "runs": 2000,
+   "sampled": 100.0,
+   "two scores": {
+    "low": 0.021,
+    "low_all": 0.131,
+    "recall_all": 0.9639671787709496,
+    "calls": 5490.5785,
+    "calls_p05": 4495.95,
+    "calls_p95": 6829.949999999999,
+    "records": 2793.2895,
+    "scan_records": 9156
+   },
+   "learned score alone": {
+    "low": 0.0205,
+    "low_all": 0.1345,
+    "recall_all": 0.9639469273743015,
+    "calls": 12124.1755,
+    "calls_p05": 9527.65,
+    "calls_p95": 17923.8,
+    "records": 6291.3705,
+    "scan_records": 9156
+   },
+   "formula": {
+    "low": 0.02171079718807823,
+    "low_all": 0.13624246970481216
+   }
+  },
+  {
+   "case": "scholar_free",
+   "workload": "DBLP-Scholar",
+   "key": "free",
+   "partners": 1438,
+   "below": 30,
+   "runs": 2000,
+   "sampled": 100.0,
+   "two scores": {
+    "low": 0.03,
+    "low_all": 0.173,
+    "recall_all": 0.9614867166212534,
+    "calls": 7342.0535,
+    "calls_p05": 5699.9,
+    "calls_p95": 10372.05,
+    "records": 4559.65,
+    "scan_records": 18175
+   },
+   "learned score alone": {
+    "low": 0.0265,
+    "low_all": 0.1585,
+    "recall_all": 0.9617789509536785,
+    "calls": 21487.67,
+    "calls_p05": 16413.2,
+    "calls_p95": 34519.5,
+    "records": 11864.036,
+    "scan_records": 18175
+   },
+   "formula": {
+    "low": 0.030462800004549692,
+    "low_all": 0.1657994708839045
+   }
+  },
+  {
+   "case": "google_first",
+   "workload": "Amazon-Google",
+   "key": "name",
+   "partners": 1224,
+   "below": 16,
+   "runs": 2000,
+   "sampled": 100.0,
+   "two scores": {
+    "low": 0.0295,
+    "low_all": 0.0925,
+    "recall_all": 0.9689923387096774,
+    "calls": 10123.156,
+    "calls_p05": 6910.75,
+    "calls_p95": 17014.8,
+    "records": 2944.8715,
+    "scan_records": 3121
+   },
+   "learned score alone": {
+    "low": 0.034,
+    "low_all": 0.0835,
+    "recall_all": 0.9691185483870968,
+    "calls": 18569.5055,
+    "calls_p05": 11253.85,
+    "calls_p95": 25607.1,
+    "records": 3120.912,
+    "scan_records": 3121
+   },
+   "formula": {
+    "low": 0.027860254401374084,
+    "low_all": 0.0838715311998779
+   }
+  },
+  {
+   "case": "google_further",
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "partners": 470,
+   "below": 13,
+   "runs": 2000,
+   "sampled": 100.0,
+   "two scores": {
+    "low": 0.016,
+    "low_all": 0.207,
+    "recall_all": 0.957991718426501,
+    "calls": 19796.712,
+    "calls_p05": 16414.95,
+    "calls_p95": 23333.0,
+    "records": 2112.018,
+    "scan_records": 2189
+   },
+   "learned score alone": {
+    "low": 0.019,
+    "low_all": 0.2105,
+    "recall_all": 0.9575652173913044,
+    "calls": 28210.8795,
+    "calls_p05": 21323.2,
+    "calls_p95": 35907.15,
+    "records": 2160.6545,
+    "scan_records": 2189
+   },
+   "formula": {
+    "low": 0.01736761515915369,
+    "low_all": 0.1973199551487738
+   }
+  },
+  {
+   "case": "acm_first",
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "partners": 209,
+   "below": 5,
+   "runs": 2000,
+   "sampled": 100.0,
+   "two scores": {
+    "low": 0.0045,
+    "low_all": 0.0705,
+    "recall_all": 0.9665794392523365,
+    "calls": 454.1715,
+    "calls_p05": 389.0,
+    "calls_p95": 519.0,
+    "records": 271.4015,
+    "scan_records": 275
+   },
+   "learned score alone": {
+    "low": 0.0015,
+    "low_all": 0.0655,
+    "recall_all": 0.9667079439252336,
+    "calls": 455.3755,
+    "calls_p05": 399.0,
+    "calls_p95": 507.0,
+    "records": 273.927,
+    "scan_records": 275
+   },
+   "formula": {
+    "low": 0.003948282778544637,
+    "low_all": 0.07439621258365682
+   }
+  },
+  {
+   "case": "scholar_first",
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "partners": 3202,
+   "below": 45,
+   "runs": 2000,
+   "sampled": 100.0545,
+   "two scores": {
+    "low": 0.028,
+    "low_all": 0.098,
+    "recall_all": 0.967522174314752,
+    "calls": 6847.9755,
+    "calls_p05": 5550.9,
+    "calls_p95": 8851.3,
+    "records": 5516.2865,
+    "scan_records": 20025
+   },
+   "learned score alone": {
+    "low": 0.027,
+    "low_all": 0.099,
+    "recall_all": 0.9679844471820142,
+    "calls": 20531.3245,
+    "calls_p05": 10563.7,
+    "calls_p95": 35464.5,
+    "records": 12637.7265,
+    "scan_records": 20025
+   },
+   "formula": {
+    "low": 0.033207333116303334,
+    "low_all": 0.10617225345674043
+   }
+  },
+  {
+   "case": "scholar_further",
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "partners": 696,
+   "below": 25,
+   "runs": 2000,
+   "sampled": 100.0,
+   "two scores": {
+    "low": 0.0285,
+    "low_all": 0.4205,
+    "recall_all": 0.9487981969486824,
+    "calls": 121252.59,
+    "calls_p05": 118724.3,
+    "calls_p95": 125722.25,
+    "records": 4985.0635,
+    "scan_records": 16237
+   },
+   "learned score alone": {
+    "low": 0.021,
+    "low_all": 0.4175,
+    "recall_all": 0.948999306518724,
+    "calls": 136998.11,
+    "calls_p05": 128859.7,
+    "calls_p95": 151708.35,
+    "records": 13048.9645,
+    "scan_records": 16237
+   },
+   "formula": {
+    "low": 0.023805243157254522,
+    "low_all": 0.4213815320204908
+   }
+  },
+  {
+   "case": "abt_first",
+   "workload": "Abt-Buy",
+   "key": "name",
+   "partners": 1075,
+   "below": 7,
+   "runs": 2000,
+   "sampled": 100.0,
+   "two scores": {
+    "low": 0.0375,
+    "low_all": 0.0565,
+    "recall_all": 0.9751474121996303,
+    "calls": 1516.1085,
+    "calls_p05": 1212.95,
+    "calls_p95": 1950.0,
+    "records": 1080.982,
+    "scan_records": 1082
+   },
+   "learned score alone": {
+    "low": 0.0285,
+    "low_all": 0.045,
+    "recall_all": 0.9758082255083179,
+    "calls": 3199.331,
+    "calls_p05": 1881.9,
+    "calls_p95": 4957.45,
+    "records": 1080.304,
+    "scan_records": 1082
+   },
+   "formula": {
+    "low": 0.02801058368339582,
+    "low_all": 0.04680054542117199
+   }
+  },
+  {
+   "case": "abt_further",
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "partners": 363,
+   "below": 7,
+   "runs": 2000,
+   "sampled": 100.0,
+   "two scores": {
+    "low": 0.013,
+    "low_all": 0.0905,
+    "recall_all": 0.9668986486486487,
+    "calls": 2351.404,
+    "calls_p05": 1879.0,
+    "calls_p95": 2937.05,
+    "records": 369.992,
+    "scan_records": 370
+   },
+   "learned score alone": {
+    "low": 0.0105,
+    "low_all": 0.0935,
+    "recall_all": 0.9670662162162161,
+    "calls": 4507.205,
+    "calls_p05": 3303.9,
+    "calls_p95": 5917.0,
+    "records": 369.8795,
+    "scan_records": 370
+   },
+   "formula": {
+    "low": 0.011866199722308152,
+    "low_all": 0.0861179181904834
+   }
+  }
+ ]
+}

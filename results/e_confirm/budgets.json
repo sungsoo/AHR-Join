@@ -1,0 +1,2084 @@
+{
+ "note": "After the verdicts, descriptive: SUPG and BARGAIN-U with two scores and other label budgets, on all nine tasks. In the planned comparison both get as many labels as AHR-Join asks questions for calibration.\n\n    python budgets.py --results ../../../../results --output budgets.json\n\nSeed 2704, 200 runs per cell. Uses the policies of run_o_confirm.py; one cut with 2,000 fresh samples stands beside them.",
+ "runs": 200,
+ "factors": [
+  0.5,
+  1,
+  1.5,
+  2,
+  3,
+  4
+ ],
+ "rows": [
+  {
+   "case": "movies",
+   "partners": 3395,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.033,
+    "recall": 0.9809216494845362,
+    "p05": 0.9543446244477173,
+    "calls": 30863.569
+   },
+   "labels of one cut": 1355.86,
+   "pairs": 54488,
+   "rows": {
+    "BARGAIN-U, overall, x0.5": {
+     "runs": 200,
+     "low": 0.575,
+     "recall": 0.932039764359352,
+     "p05": 0.8245508100147275,
+     "calls": 27477.725,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x0.5": {
+     "runs": 200,
+     "low": 0.225,
+     "recall": 0.9771237113402061,
+     "p05": 0.900618556701031,
+     "calls": 38728.59,
+     "all_pairs": 0.6
+    },
+    "BARGAIN-U, overall, x1": {
+     "runs": 200,
+     "low": 0.85,
+     "recall": 0.9061885125184095,
+     "p05": 0.8273637702503681,
+     "calls": 24011.88,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1": {
+     "runs": 200,
+     "low": 0.505,
+     "recall": 0.9448762886597939,
+     "p05": 0.8867893961708394,
+     "calls": 28637.22,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x1.5": {
+     "runs": 200,
+     "low": 0.945,
+     "recall": 0.9019455081001475,
+     "p05": 0.840839469808542,
+     "calls": 23492.325,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1.5": {
+     "runs": 200,
+     "low": 0.725,
+     "recall": 0.9310824742268042,
+     "p05": 0.8859646539027982,
+     "calls": 26352.195,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x2": {
+     "runs": 200,
+     "low": 0.99,
+     "recall": 0.8937393225331371,
+     "p05": 0.8344035346097202,
+     "calls": 22984.975,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x2": {
+     "runs": 200,
+     "low": 0.895,
+     "recall": 0.9204182621502209,
+     "p05": 0.8783063328424153,
+     "calls": 25137.095,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x3": {
+     "runs": 200,
+     "low": 0.995,
+     "recall": 0.8840942562592048,
+     "p05": 0.8349042709867452,
+     "calls": 22640.215,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x3": {
+     "runs": 200,
+     "low": 0.99,
+     "recall": 0.9030736377025039,
+     "p05": 0.8611634756995582,
+     "calls": 23787.2,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x4": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.879917525773196,
+     "p05": 0.8433726067746686,
+     "calls": 22703.435,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x4": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8943784977908692,
+     "p05": 0.8600883652430045,
+     "calls": 23405.045,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 45788.44,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 45788.275,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.990577319587629,
+     "p05": 0.9640500736377026,
+     "calls": 39930.305,
+     "all_pairs": 0.215
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 45857.18,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1.5": {
+     "runs": 200,
+     "low": 0.03,
+     "recall": 0.9826745213549338,
+     "p05": 0.957260677466863,
+     "calls": 36427.56,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x1.5": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.998758468335788,
+     "p05": 0.9996023564064801,
+     "calls": 45333.835,
+     "all_pairs": 0.95
+    },
+    "BARGAIN-U, residual, x2": {
+     "runs": 200,
+     "low": 0.035,
+     "recall": 0.9781944035346097,
+     "p05": 0.9536966126656848,
+     "calls": 35103.955,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9932665684830633,
+     "p05": 0.977319587628866,
+     "calls": 41053.895,
+     "all_pairs": 0.275
+    },
+    "BARGAIN-U, residual, x3": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9767614138438881,
+     "p05": 0.9564064801178204,
+     "calls": 34705.59,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9885508100147276,
+     "p05": 0.9746244477172312,
+     "calls": 38427.51,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x4": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9752724594992637,
+     "p05": 0.9575846833578793,
+     "calls": 34450.615,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9842916053019146,
+     "p05": 0.9693372606774668,
+     "calls": 37010.6,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "case": "scholar_free_half",
+   "partners": 702,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0195,
+    "recall": 0.9828675213675214,
+    "p05": 0.9586894586894587,
+    "calls": 5484.475
+   },
+   "labels of one cut": 3905.004,
+   "pairs": 27626,
+   "rows": {
+    "BARGAIN-U, overall, x0.5": {
+     "runs": 200,
+     "low": 0.665,
+     "recall": 0.9270584045584045,
+     "p05": 0.8574786324786325,
+     "calls": 2932.345,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x0.5": {
+     "runs": 200,
+     "low": 0.52,
+     "recall": 0.9449145299145298,
+     "p05": 0.8903133903133903,
+     "calls": 2803.14,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x1": {
+     "runs": 200,
+     "low": 0.89,
+     "recall": 0.9098789173789172,
+     "p05": 0.832977207977208,
+     "calls": 4387.425,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1": {
+     "runs": 200,
+     "low": 0.855,
+     "recall": 0.924437321937322,
+     "p05": 0.8846153846153846,
+     "calls": 4047.705,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x1.5": {
+     "runs": 200,
+     "low": 0.945,
+     "recall": 0.9067521367521368,
+     "p05": 0.8532051282051283,
+     "calls": 5838.21,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1.5": {
+     "runs": 200,
+     "low": 0.91,
+     "recall": 0.9221153846153846,
+     "p05": 0.8903133903133903,
+     "calls": 5352.34,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x2": {
+     "runs": 200,
+     "low": 0.965,
+     "recall": 0.9031339031339032,
+     "p05": 0.8587606837606837,
+     "calls": 7202.395,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x2": {
+     "runs": 200,
+     "low": 0.96,
+     "recall": 0.9227421652421655,
+     "p05": 0.8916666666666667,
+     "calls": 6577.605,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x3": {
+     "runs": 200,
+     "low": 0.985,
+     "recall": 0.9114814814814816,
+     "p05": 0.8774216524216525,
+     "calls": 9721.52,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x3": {
+     "runs": 200,
+     "low": 0.905,
+     "recall": 0.9286182336182337,
+     "p05": 0.9031339031339032,
+     "calls": 8849.965,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x4": {
+     "runs": 200,
+     "low": 0.955,
+     "recall": 0.9176780626780626,
+     "p05": 0.885968660968661,
+     "calls": 11924.21,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x4": {
+     "runs": 200,
+     "low": 0.765,
+     "recall": 0.940982905982906,
+     "p05": 0.9188034188034188,
+     "calls": 10877.01,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 27423.645,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 27431.365,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9888675213675213,
+     "p05": 0.9714387464387465,
+     "calls": 5586.785,
+     "all_pairs": 0.005
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.994423076923077,
+     "p05": 0.98005698005698,
+     "calls": 6648.94,
+     "all_pairs": 0.045
+    },
+    "BARGAIN-U, residual, x1.5": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9838034188034189,
+     "p05": 0.9586182336182336,
+     "calls": 6733.125,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9891524216524217,
+     "p05": 0.9742877492877493,
+     "calls": 6501.805,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x2": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9806339031339033,
+     "p05": 0.9571937321937323,
+     "calls": 8027.375,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9876282051282053,
+     "p05": 0.9757122507122508,
+     "calls": 7718.7,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x3": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9811752136752137,
+     "p05": 0.9657407407407408,
+     "calls": 10567.19,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9876068376068377,
+     "p05": 0.9772079772079773,
+     "calls": 10089.13,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9827136752136753,
+     "p05": 0.9658119658119658,
+     "calls": 12801.81,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9886324786324786,
+     "p05": 0.9786324786324786,
+     "calls": 12185.755,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "case": "scholar_free",
+   "partners": 1438,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0335,
+    "recall": 0.9819158553546592,
+    "p05": 0.9561891515994436,
+    "calls": 7319.1305
+   },
+   "labels of one cut": 3816.1275,
+   "pairs": 55446,
+   "rows": {
+    "BARGAIN-U, overall, x0.5": {
+     "runs": 200,
+     "low": 0.72,
+     "recall": 0.9191481223922113,
+     "p05": 0.8195062586926287,
+     "calls": 4149.79,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x0.5": {
+     "runs": 200,
+     "low": 0.49,
+     "recall": 0.9469089012517385,
+     "p05": 0.8810848400556328,
+     "calls": 4213.19,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x1": {
+     "runs": 200,
+     "low": 0.885,
+     "recall": 0.9062586926286511,
+     "p05": 0.8420723226703756,
+     "calls": 5529.775,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1": {
+     "runs": 200,
+     "low": 0.915,
+     "recall": 0.9182545201668986,
+     "p05": 0.8733657858136301,
+     "calls": 5206.055,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x1.5": {
+     "runs": 200,
+     "low": 0.95,
+     "recall": 0.8978581363004173,
+     "p05": 0.824721835883171,
+     "calls": 7014.875,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1.5": {
+     "runs": 200,
+     "low": 0.97,
+     "recall": 0.9095271210013908,
+     "p05": 0.8719401947148818,
+     "calls": 6513.44,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x2": {
+     "runs": 200,
+     "low": 0.985,
+     "recall": 0.8970132127955494,
+     "p05": 0.8462100139082058,
+     "calls": 8509.845,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x2": {
+     "runs": 200,
+     "low": 0.995,
+     "recall": 0.9066724617524339,
+     "p05": 0.8726703755215578,
+     "calls": 7827.45,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x3": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8903929068150208,
+     "p05": 0.8511821974965229,
+     "calls": 11353.79,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x3": {
+     "runs": 200,
+     "low": 0.995,
+     "recall": 0.9056606397774687,
+     "p05": 0.8781988873435327,
+     "calls": 10392.33,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x4": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8936717663421418,
+     "p05": 0.8567107093184979,
+     "calls": 14072.33,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x4": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9095897079276773,
+     "p05": 0.8844575799721835,
+     "calls": 12837.36,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 55047.775,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 55055.265,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9870757997218359,
+     "p05": 0.9631084840055633,
+     "calls": 9003.98,
+     "all_pairs": 0.015
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9936230876216967,
+     "p05": 0.9804937413073713,
+     "calls": 11682.43,
+     "all_pairs": 0.06
+    },
+    "BARGAIN-U, residual, x1.5": {
+     "runs": 200,
+     "low": 0.035,
+     "recall": 0.9814916550764952,
+     "p05": 0.9547287899860918,
+     "calls": 8787.17,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x1.5": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9872566063977746,
+     "p05": 0.9714534075104311,
+     "calls": 8798.23,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x2": {
+     "runs": 200,
+     "low": 0.03,
+     "recall": 0.9784318497913769,
+     "p05": 0.9568497913769123,
+     "calls": 10078.395,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9846279554937414,
+     "p05": 0.9700973574408901,
+     "calls": 9883.145,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x3": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9775938803894297,
+     "p05": 0.9561196105702364,
+     "calls": 12942.73,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9828616133518777,
+     "p05": 0.9728442280945757,
+     "calls": 12450.78,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x4": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9775904033379694,
+     "p05": 0.9624130737134909,
+     "calls": 15693.035,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9821522948539638,
+     "p05": 0.9714881780250347,
+     "calls": 15020.76,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "case": "google_first",
+   "partners": 1224,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.027,
+    "recall": 0.9820363562091503,
+    "p05": 0.9566993464052288,
+    "calls": 10137.0295
+   },
+   "labels of one cut": 4038.4385,
+   "pairs": 54788,
+   "rows": {
+    "BARGAIN-U, overall, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 49861.245,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 49927.25,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x1": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9878145424836602,
+     "p05": 0.9615604575163399,
+     "calls": 14366.13,
+     "all_pairs": 0.04
+    },
+    "SUPG, overall, x1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9932557189542485,
+     "p05": 0.9737745098039216,
+     "calls": 30200.85,
+     "all_pairs": 0.495
+    },
+    "BARGAIN-U, overall, x1.5": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.982328431372549,
+     "p05": 0.9583333333333334,
+     "calls": 11466.945,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1.5": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9895506535947713,
+     "p05": 0.9746732026143791,
+     "calls": 14113.95,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x2": {
+     "runs": 200,
+     "low": 0.035,
+     "recall": 0.9780228758169934,
+     "p05": 0.9534313725490197,
+     "calls": 12080.185,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x2": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9856535947712417,
+     "p05": 0.9697303921568627,
+     "calls": 12320.705,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x3": {
+     "runs": 200,
+     "low": 0.035,
+     "recall": 0.9768954248366013,
+     "p05": 0.9541666666666667,
+     "calls": 14743.8,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9821609477124182,
+     "p05": 0.9689542483660131,
+     "calls": 14092.525,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x4": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9782843137254902,
+     "p05": 0.9599264705882353,
+     "calls": 17478.32,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9821200980392157,
+     "p05": 0.9697303921568627,
+     "calls": 16456.37,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 49859.9,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 49928.725,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9900081699346405,
+     "p05": 0.9647875816993464,
+     "calls": 16610.53,
+     "all_pairs": 0.09
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9941462418300654,
+     "p05": 0.9738562091503268,
+     "calls": 34214.325,
+     "all_pairs": 0.605
+    },
+    "BARGAIN-U, residual, x1.5": {
+     "runs": 200,
+     "low": 0.03,
+     "recall": 0.9820751633986927,
+     "p05": 0.9575163398692811,
+     "calls": 11219.645,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9896895424836601,
+     "p05": 0.976266339869281,
+     "calls": 13927.945,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x2": {
+     "runs": 200,
+     "low": 0.03,
+     "recall": 0.9797957516339869,
+     "p05": 0.9566584967320262,
+     "calls": 12233.76,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9868341503267973,
+     "p05": 0.9705065359477124,
+     "calls": 12823.71,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x3": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9794158496732025,
+     "p05": 0.9599264705882353,
+     "calls": 14929.91,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9840196078431371,
+     "p05": 0.9705882352941176,
+     "calls": 14304.915,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x4": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9780065359477124,
+     "p05": 0.9607843137254902,
+     "calls": 17496.05,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9834967320261438,
+     "p05": 0.9713643790849673,
+     "calls": 16541.73,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "case": "google_further",
+   "partners": 470,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0185,
+    "recall": 0.9845446808510638,
+    "p05": 0.9617021276595744,
+    "calls": 19798.3555
+   },
+   "labels of one cut": 10640.5975,
+   "pairs": 49618,
+   "rows": {
+    "BARGAIN-U, overall, x0.5": {
+     "runs": 200,
+     "low": 0.36,
+     "recall": 0.9541914893617022,
+     "p05": 0.8912765957446809,
+     "calls": 12919.96,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x0.5": {
+     "runs": 200,
+     "low": 0.16,
+     "recall": 0.9696808510638297,
+     "p05": 0.9212765957446809,
+     "calls": 13698.95,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x1": {
+     "runs": 200,
+     "low": 0.55,
+     "recall": 0.9426276595744681,
+     "p05": 0.8957446808510638,
+     "calls": 16012.63,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1": {
+     "runs": 200,
+     "low": 0.405,
+     "recall": 0.9550744680851063,
+     "p05": 0.9254255319148935,
+     "calls": 15314.485,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x1.5": {
+     "runs": 200,
+     "low": 0.56,
+     "recall": 0.9432978723404255,
+     "p05": 0.9020212765957446,
+     "calls": 19680.75,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1.5": {
+     "runs": 200,
+     "low": 0.38,
+     "recall": 0.9540851063829787,
+     "p05": 0.9191489361702128,
+     "calls": 18599.845,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x2": {
+     "runs": 200,
+     "low": 0.555,
+     "recall": 0.9452765957446809,
+     "p05": 0.9042553191489362,
+     "calls": 23045.265,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x2": {
+     "runs": 200,
+     "low": 0.305,
+     "recall": 0.956659574468085,
+     "p05": 0.9296808510638297,
+     "calls": 21659.905,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x3": {
+     "runs": 200,
+     "low": 0.475,
+     "recall": 0.949372340425532,
+     "p05": 0.9170212765957447,
+     "calls": 28799.635,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x3": {
+     "runs": 200,
+     "low": 0.12,
+     "recall": 0.9651063829787233,
+     "p05": 0.9446808510638298,
+     "calls": 27001.655,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x4": {
+     "runs": 200,
+     "low": 0.25,
+     "recall": 0.9580851063829786,
+     "p05": 0.9340425531914893,
+     "calls": 33530.085,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x4": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9725106382978723,
+     "p05": 0.9594680851063829,
+     "calls": 31404.935,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 51552.22,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 51650.315,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9883617021276595,
+     "p05": 0.9658510638297871,
+     "calls": 22236.995,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9934999999999999,
+     "p05": 0.9765957446808511,
+     "calls": 29856.31,
+     "all_pairs": 0.295
+    },
+    "BARGAIN-U, residual, x1.5": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9847234042553191,
+     "p05": 0.9659574468085106,
+     "calls": 22320.35,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9903404255319149,
+     "p05": 0.9744680851063829,
+     "calls": 22965.675,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x2": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9832872340425532,
+     "p05": 0.9637234042553191,
+     "calls": 24670.265,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9886489361702128,
+     "p05": 0.9744680851063829,
+     "calls": 24007.33,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x3": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9848191489361702,
+     "p05": 0.9638297872340426,
+     "calls": 30011.165,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9902978723404255,
+     "p05": 0.9807446808510638,
+     "calls": 28423.445,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9873829787234043,
+     "p05": 0.9743617021276595,
+     "calls": 34541.105,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9909893617021277,
+     "p05": 0.9808510638297873,
+     "calls": 32534.59,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "case": "acm_first",
+   "partners": 209,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.003,
+    "recall": 0.9898875598086124,
+    "p05": 0.9712918660287081,
+    "calls": 455.232
+   },
+   "labels of one cut": 269.7365,
+   "pairs": 706,
+   "rows": {
+    "BARGAIN-U, overall, x0.5": {
+     "runs": 200,
+     "low": 0.76,
+     "recall": 0.8431578947368421,
+     "p05": 0.5442583732057417,
+     "calls": 305.34,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 568.965,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x1": {
+     "runs": 200,
+     "low": 0.995,
+     "recall": 0.7636602870813397,
+     "p05": 0.5404306220095694,
+     "calls": 257.705,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1": {
+     "runs": 200,
+     "low": 0.84,
+     "recall": 0.8528468899521531,
+     "p05": 0.6842105263157895,
+     "calls": 303.655,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x1.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7423444976076554,
+     "p05": 0.5399521531100478,
+     "calls": 261.39,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1.5": {
+     "runs": 200,
+     "low": 0.965,
+     "recall": 0.8020813397129186,
+     "p05": 0.6217703349282296,
+     "calls": 279.445,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.737224880382775,
+     "p05": 0.5830143540669857,
+     "calls": 272.345,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x2": {
+     "runs": 200,
+     "low": 0.99,
+     "recall": 0.794665071770335,
+     "p05": 0.6791866028708133,
+     "calls": 278.425,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x3": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7497129186602871,
+     "p05": 0.5880382775119617,
+     "calls": 305.745,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x3": {
+     "runs": 200,
+     "low": 0.995,
+     "recall": 0.7759808612440192,
+     "p05": 0.645933014354067,
+     "calls": 292.545,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x4": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7546650717703349,
+     "p05": 0.6454545454545455,
+     "calls": 336.53,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x4": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7645693779904306,
+     "p05": 0.6507177033492823,
+     "calls": 313.965,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 583.16,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 582.96,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9943062200956936,
+     "p05": 0.9758373205741626,
+     "calls": 549.855,
+     "all_pairs": 0.405
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 599.74,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1.5": {
+     "runs": 200,
+     "low": 0.025,
+     "recall": 0.9891387559808612,
+     "p05": 0.9665071770334929,
+     "calls": 531.6,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9989234449760765,
+     "p05": 0.9904306220095693,
+     "calls": 605.855,
+     "all_pairs": 0.91
+    },
+    "BARGAIN-U, residual, x2": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9888995215311005,
+     "p05": 0.9712918660287081,
+     "calls": 551.525,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9949282296650717,
+     "p05": 0.9808612440191388,
+     "calls": 576.0,
+     "all_pairs": 0.02
+    },
+    "BARGAIN-U, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9911244019138755,
+     "p05": 0.9760765550239234,
+     "calls": 596.04,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9949521531100477,
+     "p05": 0.9856459330143541,
+     "calls": 597.395,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9935645933014352,
+     "p05": 0.9808612440191388,
+     "calls": 628.165,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9946889952153108,
+     "p05": 0.9856459330143541,
+     "calls": 619.69,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "case": "scholar_first",
+   "partners": 3202,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.031,
+    "recall": 0.9806392879450343,
+    "p05": 0.9537788881948782,
+    "calls": 6796.1865
+   },
+   "labels of one cut": 1792.532,
+   "pairs": 57699,
+   "rows": {
+    "BARGAIN-U, overall, x0.5": {
+     "runs": 200,
+     "low": 0.035,
+     "recall": 0.990448157401624,
+     "p05": 0.9556214865708932,
+     "calls": 31977.0,
+     "all_pairs": 0.5
+    },
+    "SUPG, overall, x0.5": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9914366021236728,
+     "p05": 0.9643191755153029,
+     "calls": 33762.145,
+     "all_pairs": 0.54
+    },
+    "BARGAIN-U, overall, x1": {
+     "runs": 200,
+     "low": 0.16,
+     "recall": 0.9683635227982511,
+     "p05": 0.927108057464085,
+     "calls": 6531.64,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1": {
+     "runs": 200,
+     "low": 0.04,
+     "recall": 0.9776920674578389,
+     "p05": 0.9534509681449095,
+     "calls": 6817.39,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x1.5": {
+     "runs": 200,
+     "low": 0.26,
+     "recall": 0.9599515927545285,
+     "p05": 0.9309337913803872,
+     "calls": 6913.09,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1.5": {
+     "runs": 200,
+     "low": 0.04,
+     "recall": 0.9705402873204246,
+     "p05": 0.9506402248594629,
+     "calls": 6876.385,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x2": {
+     "runs": 200,
+     "low": 0.245,
+     "recall": 0.958877264209869,
+     "p05": 0.918472829481574,
+     "calls": 7620.25,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x2": {
+     "runs": 200,
+     "low": 0.115,
+     "recall": 0.9650171767645221,
+     "p05": 0.9450187382885696,
+     "calls": 7343.455,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x3": {
+     "runs": 200,
+     "low": 0.255,
+     "recall": 0.956361648969394,
+     "p05": 0.9244066208619613,
+     "calls": 8985.28,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x3": {
+     "runs": 200,
+     "low": 0.145,
+     "recall": 0.9610649594003747,
+     "p05": 0.9419113054341037,
+     "calls": 8526.19,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x4": {
+     "runs": 200,
+     "low": 0.42,
+     "recall": 0.9525187382885696,
+     "p05": 0.9312773266708307,
+     "calls": 10329.16,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x4": {
+     "runs": 200,
+     "low": 0.205,
+     "recall": 0.9575484072454716,
+     "p05": 0.9418956901936291,
+     "calls": 9713.105,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 57001.27,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 57005.895,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9881480324797002,
+     "p05": 0.9699094316052468,
+     "calls": 8965.8,
+     "all_pairs": 0.01
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9925624609618987,
+     "p05": 0.9807151780137414,
+     "calls": 10789.165,
+     "all_pairs": 0.035
+    },
+    "BARGAIN-U, residual, x1.5": {
+     "runs": 200,
+     "low": 0.04,
+     "recall": 0.980557464084947,
+     "p05": 0.9503435352904435,
+     "calls": 8049.045,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x1.5": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9864022485946282,
+     "p05": 0.9712523422860713,
+     "calls": 8279.35,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x2": {
+     "runs": 200,
+     "low": 0.025,
+     "recall": 0.9786039975015615,
+     "p05": 0.9567301686445971,
+     "calls": 8488.34,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9836180512179888,
+     "p05": 0.9702529668956902,
+     "calls": 8400.935,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x3": {
+     "runs": 200,
+     "low": 0.045,
+     "recall": 0.9751217988757026,
+     "p05": 0.9527951280449719,
+     "calls": 9691.075,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9798110555902562,
+     "p05": 0.9668488444722049,
+     "calls": 9388.065,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x4": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9753763272954404,
+     "p05": 0.9603060587133041,
+     "calls": 11059.98,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9778310430980636,
+     "p05": 0.9647095565271705,
+     "calls": 10575.995,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "case": "scholar_further",
+   "partners": 696,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0255,
+    "recall": 0.9833397988505747,
+    "p05": 0.9597701149425287,
+    "calls": 121364.896
+   },
+   "labels of one cut": 22902.6915,
+   "pairs": 52201,
+   "rows": {
+    "BARGAIN-U, overall, x0.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7819324712643678,
+     "p05": 0.6996408045977012,
+     "calls": 120862.605,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x0.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8055387931034482,
+     "p05": 0.745617816091954,
+     "calls": 119827.81,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8007614942528736,
+     "p05": 0.745617816091954,
+     "calls": 128457.695,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8473204022988505,
+     "p05": 0.8103448275862069,
+     "calls": 126678.745,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x1.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8268893678160919,
+     "p05": 0.7858477011494253,
+     "calls": 134688.465,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x1.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8843318965517242,
+     "p05": 0.8591235632183908,
+     "calls": 132371.08,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8561853448275862,
+     "p05": 0.8246408045977012,
+     "calls": 139797.49,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9165517241379311,
+     "p05": 0.8979885057471264,
+     "calls": 137091.04,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x3": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8996192528735634,
+     "p05": 0.8721264367816092,
+     "calls": 147372.995,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x3": {
+     "runs": 200,
+     "low": 0.255,
+     "recall": 0.9559123563218391,
+     "p05": 0.9410201149425288,
+     "calls": 144314.2,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, overall, x4": {
+     "runs": 200,
+     "low": 0.95,
+     "recall": 0.9332543103448276,
+     "p05": 0.9179597701149426,
+     "calls": 152419.69,
+     "all_pairs": 0.0
+    },
+    "SUPG, overall, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9772557471264369,
+     "p05": 0.9655172413793104,
+     "calls": 149364.445,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x0.5": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9830459770114943,
+     "p05": 0.9596264367816092,
+     "calls": 123409.22,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9881896551724139,
+     "p05": 0.9741379310344828,
+     "calls": 123178.42,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9830316091954023,
+     "p05": 0.9655172413793104,
+     "calls": 130661.265,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9869899425287355,
+     "p05": 0.9741379310344828,
+     "calls": 129799.4,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9840732758620689,
+     "p05": 0.9711925287356322,
+     "calls": 136830.735,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9894109195402297,
+     "p05": 0.9813218390804598,
+     "calls": 135691.81,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9853376436781609,
+     "p05": 0.9727011494252874,
+     "calls": 141842.44,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9912428160919541,
+     "p05": 0.9841954022988506,
+     "calls": 140488.995,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9898419540229885,
+     "p05": 0.9813218390804598,
+     "calls": 149203.07,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9956968390804597,
+     "p05": 0.9913793103448276,
+     "calls": 147587.365,
+     "all_pairs": 0.0
+    },
+    "BARGAIN-U, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9934195402298852,
+     "p05": 0.9870689655172413,
+     "calls": 153944.18,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9975574712643679,
+     "p05": 0.9942528735632183,
+     "calls": 152292.47,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "case": "abt_first",
+   "partners": 1075,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.027,
+    "recall": 0.9822865116279069,
+    "p05": 0.9562790697674418,
+    "calls": 1524.357
+   },
+   "labels of one cut": 308.8105,
+   "pairs": 273037,
+   "rows": {
+    "BARGAIN-U, overall, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3397.06,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3394.31,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3549.5,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3544.475,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3701.705,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3693.18,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3854.28,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3843.035,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4157.25,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4141.99,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4460.52,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4438.345,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3396.76,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3394.395,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3549.835,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3543.915,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3701.905,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3693.47,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3853.965,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3843.12,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4156.42,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4141.475,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4461.12,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4438.59,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "case": "abt_further",
+   "partners": 363,
+   "one cut": {
+    "runs": 2000,
+    "low": 0.0125,
+    "recall": 0.9858691460055098,
+    "p05": 0.9641873278236914,
+    "calls": 2349.726
+   },
+   "labels of one cut": 767.814,
+   "pairs": 92560,
+   "rows": {
+    "BARGAIN-U, overall, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4007.685,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3986.485,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4372.74,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4330.22,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4738.425,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4675.8,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5101.57,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5017.695,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5823.925,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5693.145,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, overall, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6538.165,
+     "all_pairs": 1.0
+    },
+    "SUPG, overall, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6370.49,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4010.875,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3997.92,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4379.345,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4356.555,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4745.855,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4712.31,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5114.71,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5064.795,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5838.42,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x3": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5768.355,
+     "all_pairs": 1.0
+    },
+    "BARGAIN-U, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6559.395,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6466.785,
+     "all_pairs": 1.0
+    }
+   }
+  }
+ ]
+}

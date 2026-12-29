@@ -1,0 +1,121 @@
+{
+ "seed": 2303,
+ "rows": [
+  {
+   "case": "scholar",
+   "candidates": "of experiment 18 (learned)",
+   "partners": 702,
+   "pairs": 27626,
+   "runs": 2000,
+   "orders": {
+    "jaccard": {
+     "low": 0.0235,
+     "calls": 7279.5045
+    },
+    "tfidf": {
+     "low": 0.0195,
+     "calls": 5898.3815
+    },
+    "trigram": {
+     "low": 0.0245,
+     "calls": 5467.579
+    },
+    "qwen2.5:7b-instruct": {
+     "low": 0.022,
+     "calls": 11457.346
+    },
+    "llama3.1:8b": {
+     "low": 0.019,
+     "calls": 6483.6115
+    }
+   }
+  },
+  {
+   "case": "acm",
+   "candidates": "of experiment 18 (tfidf)",
+   "partners": 214,
+   "pairs": 8388,
+   "runs": 2000,
+   "orders": {
+    "jaccard": {
+     "low": 0.005,
+     "calls": 1063.8515
+    },
+    "tfidf": {
+     "low": 0.007,
+     "calls": 1070.1135
+    },
+    "trigram": {
+     "low": 0.0055,
+     "calls": 1077.497
+    },
+    "qwen2.5:7b-instruct": {
+     "low": 0.0025,
+     "calls": 969.547
+    },
+    "llama3.1:8b": {
+     "low": 0.008,
+     "calls": 1200.479
+    }
+   }
+  },
+  {
+   "case": "acm",
+   "candidates": "of the learned score",
+   "partners": 209,
+   "pairs": 706,
+   "runs": 2000,
+   "orders": {
+    "jaccard": {
+     "low": 0.0025,
+     "calls": 441.6035
+    },
+    "tfidf": {
+     "low": 0.0035,
+     "calls": 460.101
+    },
+    "trigram": {
+     "low": 0.0035,
+     "calls": 454.563
+    },
+    "qwen2.5:7b-instruct": {
+     "low": 0.004,
+     "calls": 419.8915
+    },
+    "llama3.1:8b": {
+     "low": 0.002,
+     "calls": 466.076
+    }
+   }
+  },
+  {
+   "case": "abt",
+   "candidates": "of experiment 18 (tfidf)",
+   "partners": 351,
+   "pairs": 13166,
+   "runs": 2000,
+   "orders": {
+    "jaccard": {
+     "low": 0.0125,
+     "calls": 2842.0885
+    },
+    "tfidf": {
+     "low": 0.015,
+     "calls": 2906.327
+    },
+    "trigram": {
+     "low": 0.015,
+     "calls": 2051.9285
+    },
+    "qwen2.5:7b-instruct": {
+     "low": 0.0165,
+     "calls": 1838.628
+    },
+    "llama3.1:8b": {
+     "low": 0.008,
+     "calls": 1785.1445
+    }
+   }
+  }
+ ]
+}

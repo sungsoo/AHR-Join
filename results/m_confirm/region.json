@@ -1,0 +1,51 @@
+{
+ "case": "abt_further",
+ "goal": "residual",
+ "beta": 0.02,
+ "budget": 781,
+ "pairs": 92560,
+ "partners": 363,
+ "runs": 200,
+ "rows": [
+  {
+   "search": "as released",
+   "regions": [
+    {
+     "pairs": 2400,
+     "runs": 26,
+     "partners": 337,
+     "partners in the last window": 4
+    },
+    {
+     "pairs": 4800,
+     "runs": 168,
+     "partners": 363,
+     "partners in the last window": 0
+    },
+    {
+     "pairs": 92560,
+     "runs": 6,
+     "partners": 363,
+     "partners in the last window": 0
+    }
+   ]
+  },
+  {
+   "search": "second search draws afresh",
+   "regions": [
+    {
+     "pairs": 4800,
+     "runs": 194,
+     "partners": 363,
+     "partners in the last window": 0
+    },
+    {
+     "pairs": 92560,
+     "runs": 6,
+     "partners": 363,
+     "partners in the last window": 0
+    }
+   ]
+  }
+ ]
+}

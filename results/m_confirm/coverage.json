@@ -1,0 +1,75 @@
+{
+ "seed": 2403,
+ "runs": 20000,
+ "residual queries": 18608,
+ "residual partners, all": 13927,
+ "share of residual queries with a partner above the floor": {
+  "jaccard": 0.35753439380911434,
+  "tfidf": 0.39155202063628547,
+  "trigram": 0.4171861564918315,
+  "learned": 0.18244840928632847
+ },
+ "only trigrams, only learned, both": [
+  4368,
+  0,
+  3395
+ ],
+ "pilot": {
+  "20": {
+   "shown": 0.52415,
+   "questions": 5606.6577
+  },
+  "40": {
+   "shown": 0.97485,
+   "questions": 11233.3369
+  },
+  "80": {
+   "shown": 1.0,
+   "questions": 22409.0425
+  }
+ },
+ "full searches": {
+  "20": {
+   "partners needed below the floor": 4,
+   "queries searched": 26.722194298843974,
+   "shown": {
+    "jaccard": 0.9993336013315727,
+    "tfidf": 0.9975464022002133,
+    "trigram": 0.9940696019587619,
+    "learned": 0.999999980273399
+   }
+  },
+  "40": {
+   "partners needed below the floor": 5,
+   "queries searched": 53.44438859768795,
+   "shown": {
+    "jaccard": 0.9999999788058246,
+    "tfidf": 0.9999996037071491,
+    "trigram": 0.9999970621310893,
+    "learned": 1.0
+   }
+  },
+  "80": {
+   "partners needed below the floor": 8,
+   "queries searched": 106.8887771953759,
+   "shown": {
+    "jaccard": 0.9999999999999999,
+    "tfidf": 0.9999999999999428,
+    "trigram": 0.9999999999964642,
+    "learned": 1.0
+   }
+  }
+ },
+ "queries opened": {
+  "learned": {
+   "one cut": 10411.9315,
+   "scan": 10412,
+   "questions": 40784.7505
+  },
+  "trigram": {
+   "one cut": 10376.1455,
+   "scan": 10412,
+   "questions": 30842.4785
+  }
+ }
+}

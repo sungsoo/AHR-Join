@@ -25,6 +25,13 @@ import ins_numbers_round27 as r27  # noqa: E402
 import ins_numbers_round28 as r28  # noqa: E402
 import ins_numbers_round31 as r31  # noqa: E402
 import ins_numbers_round32 as r32  # noqa: E402
+import ins_numbers_round37 as r37  # noqa: E402
+import ins_numbers_round38 as r38  # noqa: E402
+import ins_numbers_exp19 as e19  # noqa: E402
+import ins_numbers_exp20 as e20  # noqa: E402
+import ins_numbers_exp21 as e21  # noqa: E402
+import ins_numbers_exp22 as e22  # noqa: E402
+import ins_numbers_round48 as r48  # noqa: E402
 
 def effect(e):
     """estimates of one hypothesis: value and interval for one or two cases, otherwise the range over all cases"""
@@ -87,7 +94,7 @@ def dec(x, nd=3):
 
 neg = lambda x, nd=3: "$-$" + dec(-x, nd) if float(f"{x:.{nd}f}") < 0 else dec(x, nd)
 intc = lambda x: f"{int(round(float(x))):,}"
-pct = lambda x, nd=0: f"{100 * float(x):.{nd}f}\\%"
+pct = lambda x, nd=0: f"{100 * float(x) + math.copysign(1e-9, float(x)):.{nd}f}\\%"          # halves are rounded up, everywhere
 # upper bounds ("at most") are rounded up, never to the nearest value
 pct.up = lambda x, nd=0: pct(math.ceil(100 * float(x) * 10 ** nd - 1e-7) / 10 ** nd / 100, nd)
 dec.up = lambda x, nd=3: dec(math.ceil(float(x) * 10 ** nd - 1e-7) / 10 ** nd, nd)
@@ -439,7 +446,7 @@ def build(R):
         d = load(R, f"{exp}/judgement.json"); sup = d.get("supported") or d["primary"]["supported"]
         for h, text in hyps:
             ok = sup[h]; failed += not ok
-            T["tab_hyp"].append(f"{name} & {h} & {text} & {effect((d.get('primary') or d)['estimates'][h])} & {'supported' if ok else 'not supported'}{'$^\\ddagger$' if (exp, h) in late else ''}" + r" \\")
+            T["tab_hyp"].append(f"{name} & {h} & {text} & {effect((d.get('primary') or d)['estimates'][h])} & {'supported' if ok and (exp, h) not in late else 'not supported'}{'$^\\ddagger$' if (exp, h) in late else ''}" + r" \\")
             assert not ((exp, h) in late and not ok)
     count = sum(len(h) for _, _, h in HYP)
     if Path(R, "s_confirm/judgement.json").exists():
@@ -453,7 +460,17 @@ def build(R):
         rows, bad, more = r25.hypotheses(R, load, dec, pct); T["tab_hyp"] += rows; failed += bad; count += more
         rows, bad, more = r26.hypotheses(R, load, dec, pct); T["tab_hyp"] += rows; failed += bad; count += more
         rows, bad, more = r27.hypotheses(R, load, dec, pct); T["tab_hyp"] += rows; failed += bad; count += more
-    word = ("none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen")
+    if Path(R, "h_confirm/judgement.json").exists():
+        rows, bad, more = r37.hypotheses(R, load, dec, pct); T["tab_hyp"] += rows; failed += bad; count += more
+    if Path(R, "o_confirm/judgement.json").exists():
+        rows, bad, more = e19.hypotheses(R, load, dec, pct); T["tab_hyp"] += rows; failed += bad; count += more
+    if Path(R, "m_confirm/judgement.json").exists():
+        rows, bad, more = e20.hypotheses(R, load, dec, pct); T["tab_hyp"] += rows; failed += bad; count += more
+    if Path(R, "f_confirm/judgement.json").exists():
+        rows, bad, more = e21.hypotheses(R, load, dec, pct); T["tab_hyp"] += rows; failed += bad; count += more
+    if Path(R, "e_confirm/judgement.json").exists():
+        rows, bad, more = e22.hypotheses(R, load, dec, pct); T["tab_hyp"] += rows; failed += bad; count += more
+    word = ("none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen")
     o.add("HypAll", str(count), "*/judgement.json"); o.add("HypFailed", word[failed], "*/judgement.json"); o.add("HypFailedDelivered", word[failed + len(late)], "*/judgement.json, delivered/*.json")
 
     pc = load(R, "proof_checks/result.json")
@@ -617,7 +634,7 @@ def build(R):
     ec = {k: load(R, f"engine_checks/round16/{k}.json") for k in ("r_confirm", "n_confirm", "large", "k_confirm", "w_confirm")}; checks, nchk, lg = ec["r_confirm"]["runs"], ec["n_confirm"]["runs"], ec["large"]
     assert all(x["all_match"] for x in ec.values()) and all(x["match"] for x in checks + nchk + lg["runs"]) and len({ec[k]["engine_sha256"] for k in ("r_confirm", "n_confirm", "large")}) == 1
     ef = load(R, "engine_checks/round16/engine_files.json"); assert ef["engine_sha256"] == lg["engine_sha256"]      # the runs must come from the engine that is released
-    here = Path(__file__).resolve().parents[1] / "code/src/txagentrag/join"; released = {f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in here.glob("*.py") if f.name not in ("__init__.py", "cut.py")}      # cut.py (experiment 16) is newer than these runs and changes no file that they used; tests/test_ins2_cut.py checks it
+    here = Path(__file__).resolve().parents[1] / "code/src/txagentrag/join"; released = {f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in here.glob("*.py") if f.name not in ("__init__.py", "cut.py", "lists.py")}      # cut.py (experiment 16) and lists.py (Proposition 5) are newer than these runs and change no file that they used; tests/test_ins2_cut.py and tests/test_ins2_lists.py check them
     assert {"engine.py", "models.py", "statements.py", "presets.py"} <= set(released) and all(ef["files"][k] == v for k, v in released.items()), "engine checks belong to another version of the engine"
     for lrun, lname in ((lg["runs"][0], "Full"), (lg["runs"][-1], "Ds")):
         o.add(f"Large{lname}Sec", intc(lrun["join_seconds"]), "engine_checks/large.json (machine)"); o.add(f"Large{lname}Mem", f"{lrun['peak_memory_gb']:.1f}", "engine_checks/large.json (machine)")
@@ -778,7 +795,7 @@ def build(R):
     if Path(R, 'u_confirm/judgement.json').exists():
         r20.add_all(R, o, T, load, dec, pct, intc, rv, sp)
     if Path(R, 'v_confirm/judgement.json').exists():
-        r23.add_all(R, o, T, load, dec, pct, intc); r24.add_all(R, o, T, load, dec, pct, intc); r25.add_all(R, o, T, load, dec, pct, intc); r26.add_all(R, o, T, load, dec, pct, intc); r27.add_all(R, o, T, load, dec, pct, intc); r28.add_all(R, o, T, load, dec, pct, intc); r31.add_all(R, o, T, load, dec, pct, intc); r32.add_all(R, o, T, load, dec, pct, intc)
+        r23.add_all(R, o, T, load, dec, pct, intc); r24.add_all(R, o, T, load, dec, pct, intc); r25.add_all(R, o, T, load, dec, pct, intc); r26.add_all(R, o, T, load, dec, pct, intc); r27.add_all(R, o, T, load, dec, pct, intc); r28.add_all(R, o, T, load, dec, pct, intc); r31.add_all(R, o, T, load, dec, pct, intc); r32.add_all(R, o, T, load, dec, pct, intc); r37.add_all(R, o, T, load, dec, pct, intc); r38.add_all(R, o, T, load, dec, pct, intc); e19.add_all(R, o, T, load, dec, pct, intc); e20.add_all(R, o, T, load, dec, pct, intc); e21.add_all(R, o, T, load, dec, pct, intc); e22.add_all(R, o, T, load, dec, pct, intc); r48.add_all(R, o, T, load, dec, pct, intc)
     o.fig = W, ARM
     return o, st, ch
 
@@ -810,7 +827,7 @@ def figures(st, ch, out, loss=None):
     fig.tight_layout(rect=(0, 0, 1, .93)); h, lab = ax[0].get_legend_handles_labels()
     fig.legend(h, lab, frameon=False, loc="upper center", ncols=2, fontsize=8.6); fig.savefig(out / "contract_gap.pdf", metadata={"CreationDate": None}); plt.close(fig)
     if loss:
-        r25.figure(loss, out, plt, BL, OR, GR); r31.figure(loss, out, plt, BL, OR, GR)
+        r25.figure(loss, out, plt, BL, OR, GR); r31.figure(loss, out, plt, BL, OR, GR); e21.figure(loss, out, plt, BL, OR, GR)
     fig, a = plt.subplots(figsize=(4.6, 2.5))
     for w, c, mk, lab in (("Nat", OR, "s", "Statements (17,100 partners)"), ("A", BL, "o", "Chemistry A (570)"), ("B", "#6aa784", "^", "Chemistry B (330)")):
         n = sorted(W[w][0]["sweep"], key=int); v = np.array([[s["sweep"][k]["ahr"]["cost"] for s in W[w]] for k in n], float)

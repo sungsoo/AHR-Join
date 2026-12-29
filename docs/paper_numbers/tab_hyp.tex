@@ -5,7 +5,7 @@
 2 & H1 & Certifying final recall raises it by at least .02 over certifying survival (A) & .074 [.069, .078] & supported \\
 2 & H2 & Oracle calls are at most half of a full scan (final recall certified) & A: .323 [.310, .336]; B: .408 [.399, .417] & supported \\
 2 & H3 & The new definition costs at most 10\% more calls than the old one & A: .573 [.516, .630]; B: .108 [.090, .126] & not supported \\
-2 & H4 & Residual target finds at least .05 more than the overall-target policy (final recall) & A: .080 [.077, .082]; B: .058 [.053, .062] & supported$^\ddagger$ \\
+2 & H4 & Residual target finds at least .05 more than the overall-target policy (final recall) & A: .080 [.077, .082]; B: .058 [.053, .062] & not supported$^\ddagger$ \\
 3 & H1 & Residual target finds at least .05 more residual partners than SUPG on the whole result & A: .054 [.052, .056]; B: .075 [.073, .078] & supported \\
 3 & H2 & At most 10\% more calls than SUPG on the residual, for either proxy & $-$.448 to .168 (4 cases) & not supported \\
 3 & H3 & Not more than .02 below Splink at equal budget (pairs in one global order)$^\dagger$ & A: .340 [.313, .367]; B: .191 [.174, .209] & supported \\
@@ -19,12 +19,12 @@
 5 & H3 & Statements: oracle calls are at most half of a full scan & .765 [.749, .782] & not supported \\
 5 & H4 & Statements: qualifiers raise top-3 recall by at least .02 & .210 [.209, .212] & supported \\
 5 & H5 & Chemistry with tautomer key: exact stage alone exceeds overall recall .95 & .992 [.991, .992] & supported \\
-6 & H1 & Decidable queries, chemistry A and B: residual target finds at least .05 more & A: .077 [.074, .079]; B: .055 [.0497, .061] & supported$^\ddagger$ \\
+6 & H1 & Decidable queries, chemistry A and B: residual target finds at least .05 more & A: .077 [.074, .079]; B: .055 [.0497, .061] & not supported$^\ddagger$ \\
 6 & H2 & Decidable queries, statements with 4{,}000 exact queries added: the two policies differ by less than .01 & 0 & supported \\
 6 & H3 & Statements, calibration size by the rule: oracle calls are at most half of a full scan & .379 [.368, .391] & supported \\
 6 & H4 & Wrong certificates in at most 5\% of the samples, with the rule and with limits capped at 10 & 0 to .011 (7 cases) & supported \\
 7 & H1 & Natural pairs: wrong certificates in at most 5\% of the samples on each of four pairs & 0 to .010 (4 cases) & supported \\
-7 & H2 & Natural pairs: residual target finds at least .05 more on at least one of four pairs & 0 to .080 (4 cases) & supported$^\ddagger$ \\
+7 & H2 & Natural pairs: residual target finds at least .05 more on at least one of four pairs & 0 to .080 (4 cases) & not supported$^\ddagger$ \\
 7 & H3 & Natural pairs: oracle calls are at most half of a full scan on each of four pairs & .487 to .891 (4 cases) & not supported \\
 8 & H1 & All statements: an overall target of .99 costs at least 1.25 times the calls of \sys & 2.630 [2.582, 2.679] & supported \\
 8 & H2 & Statements, 90\% exact: an overall target of .98 finds at least .05 fewer residual partners than \sys & .097 [.094, .099] & supported \\
@@ -45,12 +45,12 @@
 12 & H3 & Amazon--Google, further key, trigrams: at most .75 of the calls of a complete scan & .384 [.380, .388] & supported \\
 12 & H4 & DBLP--Scholar, second half, further key, trigrams: policies differ by less than .01 in recall and 5\% in calls & recall .000, calls 1 (both chose the same limit in every sample) & supported \\
 12 & H5 & All cases, keys and scores: wrong certificates in at most 5\% of the samples & 0 to .026 (35 cases, upper limits at most .035) & supported \\
-13 & H1 & The formula of Proposition 2 and the simulation differ by at most .04 at the targets .90 and .97, for both policies & largest difference .019 (140 comparisons) & supported \\
+13 & H1 & The formula for a list of limits (Section~\ref{sec:s8}) and the simulation differ by at most .04 at the targets .90 and .97, for both policies & largest difference .019 (140 comparisons) & supported \\
 13 & H2 & After a further key the window is open in at least 5 more of 20 combinations of pair and score, at .90 and at .97 & .90: 3 to 16; .97: 6 to 18 & supported \\
 13 & H3 & Where the window is closed, the overall-target policy falls short in at most 5\% of the samples & at most 0.2\% (37 cases, upper limits at most 0.5\%) & supported \\
 13 & H4 & SUPG (formulas, rank as proxy) with an overall target delivers less than .95 of the residual partners in at least 20\% of the runs on DBLP--ACM and on Amazon--Google, further key & 14.6\% (limit 11.6\%); 3.6\% (limit 2.3\%) & not supported \\
 13 & H5 & Learned score, floor .01, further key: \sys delivers on average at least .95 of all residual partners, those below the floor included & Amazon--Google .963, DBLP--Scholar .954 & supported \\
-14 & H1 & The formula of Proposition 2(b) and the simulation differ by at most .04 in the share of runs in which the user receives less than the target & largest difference .023 (315 comparisons) & supported \\
+14 & H1 & The formula for a list of limits (Eq.~\eqref{eq:risk}) and the simulation differ by at most .04 in the share of runs in which the user receives less than the target & largest difference .023 (315 comparisons) & supported \\
 14 & H2 & SUPG (public code) with an overall target falls short on the residual at least 20 points more often with the further key than with the first, in at least 6 of 10 combinations & 10 of 10 & supported \\
 14 & H3 & On Amazon--Google with the further key, overall targets of .98 and .99 and a threefold sample each fail for at least 4 of 5 scores (more than 5\% short runs, or more than 20\% refusals, or more calls than \sys) & .98: 5, .99: 5, threefold sample: 5 & supported \\
 14 & H4 & There SUPG on the residual (public code) needs more calls than \sys for at least 4 of 5 scores & 5 of 5 (ratios 1.07 to 2.73) & supported \\
@@ -66,3 +66,40 @@
 16 & H3 & On DBLP--Scholar with the further key one cut needs fewer calls than BARGAIN on the residual for at least 4 of 5 scores & 4 of 5 (ratios .75 to 1.03) & supported \\
 16 & H4 & For each of five label budgets of BARGAIN on the residual, one cut needs fewer calls in at least two thirds of the cases & 34 to 35 of 35 & supported \\
 16 & H5 & The same with the mixed order as proxy of BARGAIN & 35 of 35 & supported \\
+17 & H1 & Free keys on DBLP--Scholar, all queries: with an overall target SUPG and BARGAIN each fall short on the residual in more than half of the runs for each of the five scores, and miss the overall target in at most 5\% of the runs & 76\% to 96\% short; target missed in at most 4\% & supported \\
+17 & H2 & The same with a perfect score & 85\% to 99\% & supported \\
+17 & H3 & One cut falls short in at most 5\% of the runs for each of the five scores, on all queries and on the second half & at most 3.3\% & supported \\
+17 & H4 & One cut needs at most half of the questions of a scan for at least 4 of 5 scores, median at most .25 & 5 of 5, median .09 & supported \\
+17 & H5 & One cut needs fewer questions than BARGAIN on the residual for at least 4 of 5 scores with its own budget and for at least 3 of 5 with each of five budgets & 5 of 5; with each budget 4 to 5 & supported \\
+17 & H6 & The whole join needs fewer questions with the free keys than with title and year alone for at least 4 of 5 scores & 0 of 5 (ratios 1.07 to 2.15) & not supported \\
+18 & H1 & With each of two language models as the verifier and in each of three cases, more than 5\% of the runs fall short or more than 5\% of the links for the residual are wrong & short 100\%, wrong links 18\% to 55\% & supported \\
+18 & H2 & If both models must say yes, more than half of the runs still fall short in each case & 100\% & supported \\
+18 & H3 & With the model as the order and a right verifier at most 5\% of the runs fall short in each of six combinations & at most 2.8\% & supported \\
+18 & H4 & The order of the model needs fewer questions to the verifier than the similarity in at least 5 of 6 combinations, median ratio at most .8 & 5 of 6, median .77 & supported \\
+18 & H5 & With the order of the model and an overall target SUPG and BARGAIN each fall short in more than half of the runs on DBLP--Scholar and on DBLP--ACM & 2\% to 96\% & not supported \\
+19 & H1 & One cut with the learned score for the candidates and trigrams for the order falls short in at most 5\% of the runs in each of nine cases & at most 3.8\% & supported \\
+19 & H2 & Behind the free keys, on all queries and on the second half, it asks at most .6 of the questions of one cut with the learned score for both jobs and at most .3 of a scan & .34 to .45; .13 to .20 of a scan & supported \\
+19 & H3 & It is cheaper than one cut with the learned score for both jobs in at least 5 of 7 other tasks & 7 of 7 (ratios .33 to 1) & supported \\
+19 & H4 & On the second half trigrams order as well as Llama~3.1 8B: at most as many questions & 5{,}491 against 6{,}493 & supported \\
+19 & H5 & With the two scores and an overall target SUPG, BARGAIN-U and BARGAIN-A each fall short in more than half of the runs behind the free keys & 89\% to 100\% & supported \\
+19 & H6 & Aimed at the residual behind the free keys, BARGAIN-A asks fewer questions than one cut and falls short in at most 5\% of the runs & 4{,}053 against 7{,}342; 0\% short & supported \\
+19 & H7 & Aimed at the residual, BARGAIN-A falls short in more than 5\% of the runs in at least 2 of 7 other tasks & 0 of 7; at most 2\% & not supported \\
+20 & H1 & Movies, all choices frozen: one cut falls short in at most 5\% of the runs in each of seven settings (four scores for both jobs, three orders of the learned candidates) & at most 4.1\% & supported \\
+20 & H2 & With an overall target BARGAIN-U falls short on the residual in more than 5\% of the runs in each of five settings and SUPG in at least three; both miss the overall target in at most 5\% & 50\% to 90\%; 0.5\% to 47\%, 4 of 5; missed in at most 5\% & supported \\
+20 & H3 & Aimed at the residual both fall short in at most 5\% of the runs in each of the five settings & at most 4\% & supported \\
+20 & H4 & Aimed at the residual BARGAIN-A falls short in more than 5\% of the runs in at least one of the five settings & 4 of 5, there 100\% & supported \\
+20 & H5 & With each of three string scores for both jobs one cut asks at most half of the questions of the scan with the same score & ratios .42 to .55 & not supported \\
+20 & H6 & Learned candidates in the order of trigrams need fewer questions than each of the four scores for both jobs & 30{,}842 against at least 40{,}785 & supported \\
+20 & H7 & More than 5\% of all residual partners lie below the floor of the learned score, and more than below that of trigrams & 76\% against 44\% & supported \\
+20 & H8 & The formula of Proposition~3 differs from the simulated share by at most .10 in each of six settings & at most .045 & supported \\
+20 & H9 & With a perfect score and an overall target BARGAIN-U falls short in more than 5\% of the runs & 91.5\% & supported \\
+21 & H1 & Movies, similarity by field with floor .5: at least 1.5 times as many residual partners as the learned score, for at most 1.1 times the questions of one cut & 1.63 and 1.63 times as many, .97 and .95 of the questions & supported \\
+21 & H2 & With floor .4 it covers at least 80\% of the residual partners that share a word with their query & 86\% and 86\% & supported \\
+21 & H3 & One cut falls short in at most 5\% of the runs with both floors & at most 4.1\% & supported \\
+21 & H4 & BARGAIN-U falls short in more than 5\% of the runs with an overall target and in at most 5\% with a residual target, with both floors & 31\% to 53\%; at most 1\% & supported \\
+21 & H5 & A pilot on 200 residual queries shows in at least 90\% of the repeats that floor .5 covers more partners than the learned score & 99\% and 99\% & supported \\
+21 & H6 & In each of the eight other tasks the same pilot shows this in at most 5\% of the repeats & 0 in seven, 17\% in DBLP--ACM, first key & not supported \\
+22 & H1 & The whole procedure (pilot of 30 partners, choice, one cut), nine tasks, on fresh halves and on all queries: one cut falls short in at most 5\% of the runs & at most 3.6\% & supported \\
+22 & H2 & The chosen way holds less than 90\% as many partners as the best way in at most 15\% of the runs & at most 13.7\% & supported \\
+22 & H3 & On average the procedure returns at least 90\% of the partners that the best way holds & at least 94\% & supported \\
+22 & H4 & Movies and DBLP--Scholar with three keys: pilot and one cut ask at most .80 times the questions of pilot and complete search & .61 to .75 & supported \\

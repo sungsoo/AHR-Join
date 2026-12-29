@@ -1,0 +1,66 @@
+{
+ "what": "DBLP-Scholar behind the free keys, all queries, one cut with the two scores. The independent program gave fewer questions than the runner in each of four runs, so we looked whether the two draw their samples differently. They do not: 20,000 repeats with each way of drawing agree, and so does the expected number of visited queries.",
+ "independent program": [
+  {
+   "seed": 99,
+   "partners": 1438,
+   "scan": 55036,
+   "largest difference of a similarity": 5.002664948960955e-13,
+   "runs": 2000,
+   "short": 0.0305,
+   "questions": 7244.0975,
+   "standard error": 32.74887305689884
+  },
+  {
+   "seed": 100,
+   "partners": 1438,
+   "scan": 55036,
+   "largest difference of a similarity": 5.002664948960955e-13,
+   "runs": 2000,
+   "short": 0.0325,
+   "questions": 7267.2285,
+   "standard error": 33.8620114530114
+  },
+  {
+   "seed": 101,
+   "partners": 1438,
+   "scan": 55036,
+   "largest difference of a similarity": 5.002664948960955e-13,
+   "runs": 2000,
+   "short": 0.0325,
+   "questions": 7303.0765,
+   "standard error": 33.640237712059566
+  },
+  {
+   "seed": 102,
+   "partners": 1438,
+   "scan": 55036,
+   "largest difference of a similarity": 5.002664948960955e-13,
+   "runs": 2000,
+   "short": 0.032,
+   "questions": 7256.803,
+   "standard error": 34.06097903166466
+  }
+ ],
+ "expected_visits": 4197.915218902015,
+ "draws": {
+  "runner": {
+   "repeats": 20000,
+   "visits": 4197.56325,
+   "questions": 7306.94285,
+   "standard_error": 11.135907702751217,
+   "short": 0.0315
+  },
+  "permutation": {
+   "repeats": 20000,
+   "visits": 4196.62,
+   "questions": 7305.80165,
+   "standard_error": 11.03200526741915,
+   "short": 0.03065
+  }
+ },
+ "common samples": {
+  "samples": 40,
+  "largest difference in questions": 0
+ }
+}

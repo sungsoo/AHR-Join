@@ -1,0 +1,12 @@
+{
+ "experiment": "m_confirm",
+ "plan_sha256": "6c3a38e89637c571cf52ae1ebccc2f97d66363f6e963810cad73cac5fdd4acea",
+ "date": "2026-12-29",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "H1 to H4 and H6 to H9 are supported, H5 is not: with trigrams alone one cut asked .545 of the questions of a scan, not at most .5 (Jaccard .448, words .424). coverage.json and the comparison with the released code of BARGAIN (original_movies.json, original_eight.json) were computed after the judgement and are descriptive.",
+ "author_confirmation": {
+  "date": "2026-12-29",
+  "statement": "The author checked experiment 20 and the later computations with it (among them coverage.json, titles.json and the comparison with the released code of BARGAIN: original_movies.json, original_eight.json, region.json) and adopted them (reply to the check sheets of experiments 20 to 22 on 2026-12-29: \"확인했고 모두 채택\").",
+  "not_supported": "H5 (one cut asks at most half of a scan with each of three string similarities) is not supported: with trigrams alone it asked .545. It is reported as such in Section 6 of the paper and in Table S1."
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "H1": {
+  "supported": true,
+  "short": {
+   "scholar_free_half": 0.021,
+   "scholar_free": 0.03,
+   "google_first": 0.0295,
+   "google_further": 0.016,
+   "acm_first": 0.0045,
+   "scholar_first": 0.028,
+   "scholar_further": 0.0285,
+   "abt_first": 0.0375,
+   "abt_further": 0.013
+  }
+ },
+ "H2": {
+  "supported": true,
+  "ratio to one score, ratio to the scan": {
+   "scholar_free_half": [
+    0.45286201111160096,
+    0.20015961867959606
+   ],
+   "scholar_free": [
+    0.34168681387977384,
+    0.1333028341624605
+   ]
+  }
+ },
+ "H3": {
+  "supported": true,
+  "ratio": {
+   "google_first": 0.5451494656117796,
+   "google_further": 0.7017403339020324,
+   "acm_first": 0.9973560281569825,
+   "scholar_first": 0.33353793127179887,
+   "scholar_further": 0.8850676115166844,
+   "abt_first": 0.47388297740996477,
+   "abt_further": 0.5216989242779062
+  }
+ },
+ "H4": {
+  "supported": true,
+  "questions": 5490.5785,
+  "order of the model": 6493.066
+ },
+ "H5": {
+  "supported": true,
+  "short": {
+   "BARGAIN-U": 0.895,
+   "BARGAIN-A": 1.0,
+   "SUPG": 0.89
+  }
+ },
+ "H6": {
+  "supported": true,
+  "BARGAIN-A": [
+   4053.185,
+   0.0
+  ],
+  "one cut": 7342.0535
+ },
+ "H7": {
+  "supported": false,
+  "short": {
+   "google_first": 0.015,
+   "google_further": 0.0,
+   "acm_first": 0.0,
+   "scholar_first": 0.02,
+   "scholar_further": 0.0,
+   "abt_first": 0.0,
+   "abt_further": 0.005
+  }
+ }
+}

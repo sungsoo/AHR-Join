@@ -25,14 +25,14 @@ def add_all(R, o, T, load, dec, pct, intc):
 
 
 def figure(o, out, plt, BL, OR, GR):
-    fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.55), sharey=True, gridspec_kw={"wspace": .08}); look = {"SUPG": ("o", "#7a4fa0"), "BARGAIN": ("^", OR), "AHR-Join, one cut": ("D", "#111111")}
+    fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.55), gridspec_kw={"wspace": .17}); look = {"SUPG": ("o", "#7a4fa0"), "BARGAIN": ("^", OR), "AHR-Join, one cut": ("D", "#111111")}
     for a, w, t in ((ax[0], "overall", "Target on the whole result"), (ax[1], "residual", "The same target on the records behind the keys")):
         a.axhline(5, color=GR, lw=.9, ls="--", zorder=1); a.axvline(1, color="#dddddd", lw=.9, zorder=0)
         for m, (mk, c) in look.items():
             v = o.price[w][m]
             if v:
                 a.scatter([x[0] for x in v], [100 * x[1] for x in v], s=20 if mk == "D" else 26, marker=mk, facecolor=c if mk == "D" else "none", edgecolor=c, linewidth=1, label=m, zorder=4 if mk == "D" else 3, clip_on=False)
-        a.set_title(t, fontsize=9.6); a.set_xlim(0, 1.45); a.set_ylim(-3, 103); a.set_xlabel("Questions to the verifier, relative to a scan", fontsize=9.2); a.set_xticks([0, .25, .5, .75, 1, 1.25])
-    ax[0].set_ylabel("Runs below .95 of\nthe hard records (%)", fontsize=9.2); ax[0].text(1.43, 7, "5%", fontsize=8.6, color=GR, ha="right", va="bottom"); ax[1].text(1.01, 97, "scan", fontsize=8.6, color=GR, va="top")
-    h, lab = ax[1].get_legend_handles_labels(); ax[1].legend(h, lab, frameon=False, fontsize=8.8, loc="center", handletextpad=.2)
+        a.set_title(t, fontsize=9.6); a.set_xlim(0, 1.45); a.set_ylim(*((-3, 103) if w == "overall" else (-.35, 7.5))); a.set_xlabel("Questions to the verifier, relative to a scan", fontsize=9.2); a.set_xticks([0, .25, .5, .75, 1, 1.25])
+    ax[0].set_ylabel("Runs below .95 of\nthe hard records (%)", fontsize=9.2); ax[0].text(1.43, 7, "5%", fontsize=8.6, color=GR, ha="right", va="bottom"); ax[1].text(1.01, 7.2, "scan", fontsize=8.6, color=GR, va="top"); ax[1].text(1.43, 5.1, "5%", fontsize=8.6, color=GR, ha="right", va="bottom")
+    h, lab = ax[1].get_legend_handles_labels(); ax[1].legend(h, lab, frameon=False, fontsize=8.8, loc="upper left", handletextpad=.2, borderaxespad=.1)
     fig.subplots_adjust(left=.095, right=.99, top=.9, bottom=.19); fig.savefig(out / "price.pdf", metadata={"CreationDate": None}); plt.close(fig)

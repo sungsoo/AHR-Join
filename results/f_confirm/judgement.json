@@ -1,0 +1,66 @@
+{
+ "H1": {
+  "supported": true,
+  "partners": {
+   "fresh": 1.6309941520467837,
+   "all": 1.634462444771723
+  },
+  "questions": {
+   "fresh": 0.967446038131276,
+   "all": 0.9521842882968634
+  }
+ },
+ "H2": {
+  "supported": true,
+  "held of those that share a word": {
+   "fresh": 0.8555466879489226,
+   "all": 0.8565496919367801
+  }
+ },
+ "H3": {
+  "supported": true,
+  "short": {
+   "fresh, fields5": 0.041,
+   "fresh, fields4": 0.0365,
+   "all, fields5": 0.0305,
+   "all, fields4": 0.0325
+  }
+ },
+ "H4": {
+  "supported": true,
+  "short": {
+   "overall": {
+    "fresh, fields5": 0.31,
+    "fresh, fields4": 0.315,
+    "all, fields5": 0.5,
+    "all, fields4": 0.525
+   },
+   "residual": {
+    "fresh, fields5": 0.0,
+    "fresh, fields4": 0.0,
+    "all, fields5": 0.005,
+    "all, fields4": 0.01
+   }
+  }
+ },
+ "H5": {
+  "supported": true,
+  "shown": {
+   "fresh": 0.9914,
+   "all": 0.9928
+  }
+ },
+ "H6": {
+  "supported": false,
+  "shown": {
+   "DBLP-Scholar, free": 0.0,
+   "DBLP-Scholar, name": 0.0,
+   "DBLP-Scholar, rare": 0.0,
+   "Amazon-Google, name": 0.0,
+   "Amazon-Google, rare": 0.0,
+   "DBLP-ACM, name": 0.1674,
+   "Abt-Buy, name": 0.0,
+   "Abt-Buy, rare": 0.0
+  }
+ }
+}

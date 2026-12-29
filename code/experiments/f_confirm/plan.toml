@@ -1,0 +1,70 @@
+# Experiment 21, asked for by the second simulated editorial screening (round 47): in experiment 20 the recommended score left 76% of the hard partners below its floor, and the paper named no repair with its price.
+# Locked after exploration on one half of the residual queries of experiment 20 and before the similarity by fields met the reference links of the other half or of any other pair.
+[study]
+title = "What the floor hides, and what a comparison field by field gives back"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: Does a similarity that compares title with title and names with names cover more of the hard partners of the movies at the same price?",
+  "RQ2: How many of the partners that remain outside share any word with their query?",
+  "RQ3: Does a small pilot show the difference beforehand, and does it keep the matcher where the matcher is at home?",
+]
+synthetic_data = "none"
+
+[data]
+source = "the two tables of movies of experiment 20 and, for H6, the four other natural pairs of the paper"
+halves = "a random half of the 18,608 residual queries (seed 2500) served the exploration; the fresh half holds the others; linked queries are divided in the same way (seed 2501). The results of experiment 20 for the learned score and the trigrams on all queries were known"
+
+[method]
+similarity = "the larger of two cosines of TF-IDF weights of character trigrams within words: title with title, names with names. A missing field gives 0. For products, which have names only, the similarity of names"
+floors = "two sets of candidates: similarity at least .5 (the price of the setting of experiment 20) and at least .4 (dearer, covers more), both chosen on the explored half"
+one_cut = "the same similarity selects and orders; beside it the frozen setting of experiment 20 (learned score selects, trigrams order). Order: similarity / sqrt(place). Contract of the paper: target .95, error .05"
+published = "BARGAIN with beta = 0 (BARGAIN-U) and .02 (BARGAIN-A) and SUPG as in experiment 20"
+pilot = "200 random residual queries, searched in both sets of candidates down to the floor; a one-sided sign test at level .05 on the queries for which only one of the two sets holds the partner"
+sharing = "a partner shares a word with its query if any word of three or more letters or digits, except 'the' and 'and', occurs in both records, in any field"
+
+[known_before]
+explored_half = "residual partners 6,986; learned score 1,685, similarity .5 2,760, similarity .4 3,241; one cut 15,990, 15,473 and 35,491 questions; at most 3.4% of the runs short; pilot of 200 queries shows .5 against the learned score in 99% of 2,000 repeats"
+candidates = "fresh half: learned 27,149, similarity .5 34,737, similarity .4 84,609; all: 54,488, 69,663, 169,859"
+
+[seeds]
+values = [2601, 2602]
+number = "2,000 samples for one cut, 200 for the other methods, 20,000 pilots"
+
+[[hypotheses]]
+id = "H1"
+statement = "More partners at the same price"
+criterion = "on the fresh half and on all queries: similarity at least .5 holds at least 1.5 times as many residual partners as the learned score, and one cut asks at most 1.1 times the questions of the frozen setting"
+falsify_if = "one of the four comparisons fails"
+
+[[hypotheses]]
+id = "H2"
+statement = "Nearly all that shares a word"
+criterion = "on both sets of queries: similarity at least .4 holds at least 80% of the residual partners that share a word with their query"
+falsify_if = "less in one of them"
+
+[[hypotheses]]
+id = "H3"
+statement = "One cut stays safe"
+criterion = "less than .95 of the residual partners above the floor in at most 5% of the runs for both floors and both sets of queries"
+falsify_if = "one above 5%"
+
+[[hypotheses]]
+id = "H4"
+statement = "An overall target still misses the hard records, a residual target does not"
+criterion = "for both floors and both sets of queries BARGAIN-U falls short in more than 5% of the runs with an overall target and in at most 5% with a residual target"
+falsify_if = "one of the eight comparisons fails"
+
+[[hypotheses]]
+id = "H5"
+statement = "A small pilot shows the difference"
+criterion = "on both sets of queries the pilot shows in at least 90% of the repeats that similarity at least .5 covers more partners than the learned score"
+falsify_if = "less in one of them"
+
+[[hypotheses]]
+id = "H6"
+statement = "Where the matcher is at home the pilot keeps it"
+criterion = "in each of the eight other tasks of the paper the same pilot shows this in at most 5% of the repeats"
+falsify_if = "more in one of them"
+
+[stopping]
+rule = "one run; no hypothesis is changed after it. Errors in the program are fixed, reported and all settings repeated"

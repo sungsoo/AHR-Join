@@ -1,0 +1,15 @@
+{
+ "residual partners": 13927,
+ "that share a word of three letters": 7466,
+ "largest difference of a similarity": 6.661338147750939e-16,
+ "queries searched completely": 150,
+ "with the same number of candidates": 150,
+ "by fields, floor .5": {
+  "partners": 5549,
+  "scan": 38092,
+  "runs": 4000,
+  "short": 0.02625,
+  "questions": 29646.44125,
+  "standard error": 51.456371000218326
+ }
+}

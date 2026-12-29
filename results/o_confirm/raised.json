@@ -1,0 +1,194 @@
+{
+ "seed": 2305,
+ "rows": [
+  {
+   "case": "scholar_free_half",
+   "partners": 702,
+   "below": 14,
+   "share": 0.019553072625698324,
+   "target": 0.9689458689458689,
+   "sample": 100,
+   "tolerated": 0,
+   "scan": 27410,
+   "runs": 2000,
+   "target .95": {
+    "calls": 5478.307,
+    "low_all": 0.1405,
+    "low_target": 0.026
+   },
+   "raised target": {
+    "calls": 6482.7165,
+    "low_all": 0.0375,
+    "low_target": 0.0375
+   }
+  },
+  {
+   "case": "scholar_free",
+   "partners": 1438,
+   "below": 30,
+   "share": 0.020435967302452316,
+   "target": 0.9698191933240612,
+   "sample": 100,
+   "tolerated": 0,
+   "scan": 55036,
+   "runs": 2000,
+   "target .95": {
+    "calls": 7325.3855,
+    "low_all": 0.1655,
+    "low_target": 0.0385
+   },
+   "raised target": {
+    "calls": 9819.1805,
+    "low_all": 0.039,
+    "low_target": 0.039
+   }
+  },
+  {
+   "case": "google_first",
+   "partners": 1224,
+   "below": 16,
+   "share": 0.012903225806451613,
+   "target": 0.9624183006535948,
+   "sample": 100,
+   "tolerated": 0,
+   "scan": 49690,
+   "runs": 2000,
+   "target .95": {
+    "calls": 10244.3035,
+    "low_all": 0.079,
+    "low_target": 0.024
+   },
+   "raised target": {
+    "calls": 14111.945,
+    "low_all": 0.0135,
+    "low_target": 0.0135
+   }
+  },
+  {
+   "case": "google_further",
+   "partners": 470,
+   "below": 13,
+   "share": 0.026915113871635612,
+   "target": 0.9762765957446807,
+   "sample": 125,
+   "tolerated": 0,
+   "scan": 51317,
+   "runs": 2000,
+   "target .95": {
+    "calls": 19798.8425,
+    "low_all": 0.196,
+    "low_target": 0.02
+   },
+   "raised target": {
+    "calls": 25766.874,
+    "low_all": 0.025,
+    "low_target": 0.025
+   }
+  },
+  {
+   "case": "acm_first",
+   "partners": 209,
+   "below": 5,
+   "share": 0.02336448598130841,
+   "target": 0.9727272727272727,
+   "sample": 109,
+   "tolerated": 0,
+   "scan": 565,
+   "runs": 2000,
+   "target .95": {
+    "calls": 453.8885,
+    "low_all": 0.0725,
+    "low_target": 0.002
+   },
+   "raised target": {
+    "calls": 502.232,
+    "low_all": 0.013,
+    "low_target": 0.013
+   }
+  },
+  {
+   "case": "scholar_first",
+   "partners": 3202,
+   "below": 45,
+   "share": 0.013858946720049276,
+   "target": 0.9633510306058712,
+   "sample": 100,
+   "tolerated": 0,
+   "scan": 56991,
+   "runs": 2000,
+   "target .95": {
+    "calls": 6827.106,
+    "low_all": 0.0985,
+    "low_target": 0.0305
+   },
+   "raised target": {
+    "calls": 8679.444,
+    "low_all": 0.0175,
+    "low_target": 0.0175
+   }
+  },
+  {
+   "case": "scholar_further",
+   "partners": 696,
+   "below": 25,
+   "share": 0.03467406380027739,
+   "target": 0.9841235632183908,
+   "sample": 188,
+   "tolerated": 0,
+   "scan": 162603,
+   "runs": 2000,
+   "target .95": {
+    "calls": 121328.0,
+    "low_all": 0.4225,
+    "low_target": 0.0155
+   },
+   "raised target": {
+    "calls": 131142.577,
+    "low_all": 0.0225,
+    "low_target": 0.0225
+   }
+  },
+  {
+   "case": "abt_first",
+   "partners": 1075,
+   "below": 7,
+   "share": 0.006469500924214418,
+   "target": 0.9561860465116279,
+   "sample": 100,
+   "tolerated": 0,
+   "scan": 3245,
+   "runs": 2000,
+   "target .95": {
+    "calls": 1517.5225,
+    "low_all": 0.043,
+    "low_target": 0.026
+   },
+   "raised target": {
+    "calls": 1602.2885,
+    "low_all": 0.005,
+    "low_target": 0.005
+   }
+  },
+  {
+   "case": "abt_further",
+   "partners": 363,
+   "below": 7,
+   "share": 0.01891891891891892,
+   "target": 0.9683195592286501,
+   "sample": 100,
+   "tolerated": 0,
+   "scan": 3640,
+   "runs": 2000,
+   "target .95": {
+    "calls": 2351.583,
+    "low_all": 0.0895,
+    "low_target": 0.015
+   },
+   "raised target": {
+    "calls": 2371.8785,
+    "low_all": 0.021,
+    "low_target": 0.021
+   }
+  }
+ ]
+}

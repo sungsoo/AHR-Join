@@ -1,0 +1,72 @@
+# Experiment 18, asked for by the simulated editorial screening of round 37: two editors missed a real verifier that errs.
+# Locked after exploration on the first half of the DBLP-Scholar queries only (runs/h_explore and scratch files), and before any question of this program was asked.
+# Boundary: this experiment measures what a language model does in the operator. A certificate that tolerates errors of the verifier is left to later work.
+[study]
+title = "A language model that errs: as the verifier and as the order"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: How often do two local language models overlook a partner or confirm a wrong pair, and what does that do to one cut if their answers are taken as the truth?",
+  "RQ2: Does the guarantee hold, and does the price fall, if the same model only orders the candidates and a right verifier confirms them?",
+]
+synthetic_data = "none"
+
+[data]
+cases = "DBLP-Scholar, second half, behind the free keys of experiment 17, learned score; DBLP-ACM, first key, TF-IDF of words; Abt-Buy, further key, TF-IDF of words"
+reason = "one case for each kind of key; the lists are short enough to ask two models about every candidate"
+questions = "every candidate above the floor of every residual query, and up to 1,000 right links of the exact stage (seed 2101) as easy pairs"
+right_verifier = "links of the benchmark, as in all experiments"
+
+[models]
+names = ["qwen2.5:7b-instruct", "llama3.1:8b"]
+program = "Ollama on the computer of the experiments; no text leaves it"
+prompt = "Do the following two records refer to the same publication (product)? Answer with 'Yes' if they do and 'No' if they do not. Then the two records, field by field (publication: title, authors, venue, year; product: name, manufacturer, price). System message: You compare records."
+answer = "first word only, temperature 0; yes if the probability of yes exceeds that of no; order: yes / (yes + no)"
+tuning = "none: no threshold, no examples, no training"
+
+[methods]
+verifier = "one cut in the order of the similarity; the first candidate to which the model says yes ends a query, in calibration and in execution"
+two_models = "yes only if both models say yes (a second confirmation), and yes if one of them does"
+order = "one cut with the order probability / sqrt(place) and a right verifier; compared with one cut in the order of the similarity on the same samples. The questions to the model are not counted as questions of the verifier but reported"
+overall_targets = "our version of BARGAIN and SUPG with the rules of the public code, with the order of the model and a right verifier"
+
+[exploration]
+used = "DBLP-Scholar, first half of the queries: up to a few hundred partners behind the free keys and as many non-matching candidates with a high score"
+seen = "qwen2.5 overlooked 56% to 59% of the partners and confirmed no wrong pair, area under the ROC curve .99; llama3.1 overlooked 5% and confirmed 2%, area .99; Kanana-2-30b overlooked 87%, area .92. qwen2.5 and llama3.1 were chosen because they are small, public and fast enough"
+not_seen = "any answer on the three cases of the plan"
+
+[seeds]
+values = [2101]
+number = "2,000 joins for one cut and 200 for the other methods"
+
+[[hypotheses]]
+id = "H1"
+statement = "A language model as the verifier breaks the contract"
+criterion = "for each of the two models and three cases the join delivers less than .95 of the true residual partners in more than 5% of the runs, or more than 5% of the links it returns for the residual are wrong"
+falsify_if = "one of the six combinations keeps both"
+
+[[hypotheses]]
+id = "H2"
+statement = "A second confirmation does not repair it"
+criterion = "if both models must say yes, less than .95 of the residual partners in more than half of the runs in each of the three cases"
+falsify_if = "one case does not"
+
+[[hypotheses]]
+id = "H3"
+statement = "As the order the same models leave the guarantee intact"
+criterion = "less than .95 of the residual partners in at most 5% of the runs in each of the six combinations"
+falsify_if = "one combination above 5%"
+
+[[hypotheses]]
+id = "H4"
+statement = "As the order the models lower the number of questions to the right verifier"
+criterion = "fewer questions than with the similarity as the order in at least 5 of 6 combinations, and a median ratio of at most .8"
+falsify_if = "fewer combinations or a larger median"
+
+[[hypotheses]]
+id = "H5"
+statement = "A better order does not replace the residual target"
+criterion = "with the order of either model and an overall target of .95, SUPG and BARGAIN each deliver less than .95 of the residual partners in more than half of the runs on DBLP-Scholar and on DBLP-ACM (on Abt-Buy the first key carries too little for this effect)"
+falsify_if = "one of the eight combinations does not"
+
+[stopping]
+rule = "one run; no hypothesis is changed after it. Errors in the program are fixed, reported and all cases repeated"

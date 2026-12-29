@@ -1,0 +1,14 @@
+{
+ "experiment": "o_confirm",
+ "plan_sha256": "859052dbc3361f2e5f883970c68c34a6ae5a8e568a86f4af1d983e8928cbdd36",
+ "date": "2026-12-29",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "H1 to H6 are supported, H7 is not: aimed at the residual and given the same candidates and the same order, the adaptive variant of BARGAIN fell short in at most 2% of the runs in every case, although we had expected it to be unsafe in at least two of the seven other tasks. The idea comes from the description variants.json of experiment 17; the plan was locked after exploration on the first half of the DBLP-Scholar queries behind the free keys.",
+ "author_confirmation": {
+  "date": "2026-12-29",
+  "statement": "The author checked experiment 19 and the later descriptive computations of Supplementary Section S25 (adaptive.json, below.json, same_candidates.json, fewest.json, raised.json) and adopted them (replies to the check sheet of experiments 17 to 19 on 2026-12-29: \"확인했고 모두 채택\"; then the request to build the text only on results that support the hypotheses). H1 to H6 serve as results in Section 5 of the paper.",
+  "not_supported": "H7 (BARGAIN-A, aimed at the residual, is unsafe in at least two of seven other tasks) is not supported: it was safe in all. It is reported as such in Section 6 of the paper, in Table S1 and in Section S25.",
+  "reporting": "Added on 2026-12-29 by the AI assistant for readers of this file, not a statement of the author: the request quoted above concerned the results section (Section 5), which builds on supported results. It led to no omission. Every planned hypothesis of this experiment (H1 to H7) is reported with its outcome in Table S1 of the supplement, and H7, which is not supported, also in Section 6 of the paper.",
+  "section_numbers": "The statement uses the section numbers of the version that the author checked. Supplementary Sections S22, S23, S24 and S25 of that version are now S18, S19, S20 and S21."
+ }
+}

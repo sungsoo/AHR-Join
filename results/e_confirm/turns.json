@@ -1,0 +1,451 @@
+{
+ "note": "After the verdicts of experiment 22, descriptive. What does it cost in selected pairs that rankings take turns (Proposition 5)?\n\n    python turns.py --work ../../../../results/e_confirm --output turns.json\n\nFor every task and both floors, 2,000 samples (seed 2705). With one sample of the partners that any ranking holds:\ncommon:          pairs that one cut through the common order selects\none suffices:    share of the runs in which some ranking alone meets the contract for all these partners, that is, has a prefix that leaves out at most c of the sampled ones\nratio:           the common cut against the shortest such prefix, at most k by Proposition 5 (b); mean and largest\nown cut:         pairs that one cut through a single ranking selects when the contract covers only the partners of this ranking (own samples); no factor bounds the common cut against it\nwhole_list.json holds an older figure (\"largest ratio of selected pairs, interleaved to best list\"): pairs needed for equally MANY partners at five marks. It is no ratio of cuts and the paper does not use it.\n",
+ "runs": 2000,
+ "rows": [
+  {
+   "pair": "Movies",
+   "key": "free",
+   "residual queries": 18608,
+   "floors": {
+    "0.4": {
+     "rankings": 3,
+     "partners": 6664,
+     "runs with a cut": 2000,
+     "common": 155013.401,
+     "one suffices": 0.3705,
+     "ratio, mean": 1.1937176052720915,
+     "ratio, largest": 1.9091373431438865,
+     "own cut": {
+      "two scores": {
+       "partners": 3395,
+       "pairs": 35831.1865
+      },
+      "title": {
+       "partners": 4012,
+       "pairs": 25926.437
+      },
+      "fields": {
+       "partners": 6492,
+       "pairs": 106272.7505
+      }
+     }
+    },
+    "0.5": {
+     "rankings": 3,
+     "partners": 6104,
+     "runs with a cut": 2000,
+     "common": 76772.4795,
+     "one suffices": 0.0,
+     "ratio, mean": null,
+     "ratio, largest": null,
+     "own cut": {
+      "two scores": {
+       "partners": 3395,
+       "pairs": 35723.761
+      },
+      "title": {
+       "partners": 3893,
+       "pairs": 12825.4835
+      },
+      "fields": {
+       "partners": 5549,
+       "pairs": 46337.98
+      }
+     }
+    }
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "residual queries": 60407,
+   "floors": {
+    "0.4": {
+     "rankings": 3,
+     "partners": 1468,
+     "runs with a cut": 2000,
+     "common": 8101.8875,
+     "one suffices": 1.0,
+     "ratio, mean": 1.078096072856094,
+     "ratio, largest": 2.2527185278126307,
+     "own cut": {
+      "two scores": {
+       "partners": 1438,
+       "pairs": 3876.893
+      },
+      "title": {
+       "partners": 1467,
+       "pairs": 9298.754
+      },
+      "fields": {
+       "partners": 1468,
+       "pairs": 52231.0405
+      }
+     }
+    },
+    "0.5": {
+     "rankings": 3,
+     "partners": 1465,
+     "runs with a cut": 2000,
+     "common": 6610.867,
+     "one suffices": 0.979,
+     "ratio, mean": 1.038244980051489,
+     "ratio, largest": 2.1400657098391838,
+     "own cut": {
+      "two scores": {
+       "partners": 1438,
+       "pairs": 3801.724
+      },
+      "title": {
+       "partners": 1453,
+       "pairs": 6236.8815
+      },
+      "fields": {
+       "partners": 1460,
+       "pairs": 30007.709
+      }
+     }
+    }
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "residual queries": 62274,
+   "floors": {
+    "0.4": {
+     "rankings": 3,
+     "partners": 3247,
+     "runs with a cut": 2000,
+     "common": 7477.7125,
+     "one suffices": 1.0,
+     "ratio, mean": 1.0755889750316872,
+     "ratio, largest": 2.1668246017778983,
+     "own cut": {
+      "two scores": {
+       "partners": 3202,
+       "pairs": 5386.6465
+      },
+      "title": {
+       "partners": 3246,
+       "pairs": 8616.639
+      },
+      "fields": {
+       "partners": 3247,
+       "pairs": 41685.442
+      }
+     }
+    },
+    "0.5": {
+     "rankings": 3,
+     "partners": 3243,
+     "runs with a cut": 2000,
+     "common": 6925.5135,
+     "one suffices": 0.9985,
+     "ratio, mean": 1.0745259842791912,
+     "ratio, largest": 1.9983136593591906,
+     "own cut": {
+      "two scores": {
+       "partners": 3202,
+       "pairs": 5427.17
+      },
+      "title": {
+       "partners": 3230,
+       "pairs": 7047.4485
+      },
+      "fields": {
+       "partners": 3238,
+       "pairs": 27751.0565
+      }
+     }
+    }
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "rare",
+   "residual queries": 59748,
+   "floors": {
+    "0.4": {
+     "rankings": 3,
+     "partners": 721,
+     "runs with a cut": 2000,
+     "common": 10666.5105,
+     "one suffices": 1.0,
+     "ratio, mean": 1.1041384903210205,
+     "ratio, largest": 2.312076065891473,
+     "own cut": {
+      "two scores": {
+       "partners": 696,
+       "pairs": 3757.699
+      },
+      "title": {
+       "partners": 721,
+       "pairs": 11648.645
+      },
+      "fields": {
+       "partners": 721,
+       "pairs": 45315.625
+      }
+     }
+    },
+    "0.5": {
+     "rankings": 3,
+     "partners": 717,
+     "runs with a cut": 2000,
+     "common": 7362.101,
+     "one suffices": 1.0,
+     "ratio, mean": 1.1453837879710869,
+     "ratio, largest": 2.2521201968380273,
+     "own cut": {
+      "two scores": {
+       "partners": 696,
+       "pairs": 3792.16
+      },
+      "title": {
+       "partners": 714,
+       "pairs": 5884.963
+      },
+      "fields": {
+       "partners": 717,
+       "pairs": 24181.116
+      }
+     }
+    }
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "name",
+   "residual queries": 3121,
+   "floors": {
+    "0.4": {
+     "rankings": 2,
+     "partners": 1234,
+     "runs with a cut": 2000,
+     "common": 10319.138,
+     "one suffices": 0.8235,
+     "ratio, mean": 1.0047546138389931,
+     "ratio, largest": 1.3159676999218546,
+     "own cut": {
+      "two scores": {
+       "partners": 1224,
+       "pairs": 8816.1445
+      },
+      "title": {
+       "partners": 1176,
+       "pairs": 4622.4235
+      }
+     }
+    },
+    "0.5": {
+     "rankings": 2,
+     "partners": 1231,
+     "runs with a cut": 2000,
+     "common": 9233.521,
+     "one suffices": 0.8895,
+     "ratio, mean": 0.9617730414077871,
+     "ratio, largest": 1.271868675511581,
+     "own cut": {
+      "two scores": {
+       "partners": 1224,
+       "pairs": 8524.57
+      },
+      "title": {
+       "partners": 1079,
+       "pairs": 3134.016
+      }
+     }
+    }
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "rare",
+   "residual queries": 2364,
+   "floors": {
+    "0.4": {
+     "rankings": 2,
+     "partners": 478,
+     "runs with a cut": 2000,
+     "common": 9840.462,
+     "one suffices": 0.4965,
+     "ratio, mean": 0.9463249518321684,
+     "ratio, largest": 1.370322341608003,
+     "own cut": {
+      "two scores": {
+       "partners": 470,
+       "pairs": 8113.7265
+      },
+      "title": {
+       "partners": 454,
+       "pairs": 3188.95
+      }
+     }
+    },
+    "0.5": {
+     "rankings": 2,
+     "partners": 476,
+     "runs with a cut": 2000,
+     "common": 8557.3425,
+     "one suffices": 0.652,
+     "ratio, mean": 0.8607440538084754,
+     "ratio, largest": 1.3378803777544597,
+     "own cut": {
+      "two scores": {
+       "partners": 470,
+       "pairs": 8294.256
+      },
+      "title": {
+       "partners": 406,
+       "pairs": 1886.3055
+      }
+     }
+    }
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "residual queries": 284,
+   "floors": {
+    "0.4": {
+     "rankings": 3,
+     "partners": 214,
+     "runs with a cut": 2000,
+     "common": 621.005,
+     "one suffices": 1.0,
+     "ratio, mean": 0.873649071377102,
+     "ratio, largest": 1.654867256637168,
+     "own cut": {
+      "two scores": {
+       "partners": 209,
+       "pairs": 424.7225
+      },
+      "title": {
+       "partners": 213,
+       "pairs": 755.5705
+      },
+      "fields": {
+       "partners": 214,
+       "pairs": 1158.8695
+      }
+     }
+    },
+    "0.5": {
+     "rankings": 3,
+     "partners": 214,
+     "runs with a cut": 2000,
+     "common": 619.117,
+     "one suffices": 1.0,
+     "ratio, mean": 0.7988141967815205,
+     "ratio, largest": 1.6371681415929205,
+     "own cut": {
+      "two scores": {
+       "partners": 209,
+       "pairs": 426.3235
+      },
+      "title": {
+       "partners": 210,
+       "pairs": 645.1865
+      },
+      "fields": {
+       "partners": 214,
+       "pairs": 1095.167
+      }
+     }
+    }
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "name",
+   "residual queries": 1082,
+   "floors": {
+    "0.4": {
+     "rankings": 2,
+     "partners": 1076,
+     "runs with a cut": 2000,
+     "common": 5076.0985,
+     "one suffices": 1.0,
+     "ratio, mean": 1.0270821142895392,
+     "ratio, largest": 1.1910048391688015,
+     "own cut": {
+      "two scores": {
+       "partners": 1075,
+       "pairs": 4886.3915
+      },
+      "title": {
+       "partners": 1016,
+       "pairs": 2034.451
+      }
+     }
+    },
+    "0.5": {
+     "rankings": 2,
+     "partners": 1075,
+     "runs with a cut": 2000,
+     "common": 4956.248,
+     "one suffices": 1.0,
+     "ratio, mean": 1.0238265662279469,
+     "ratio, largest": 1.2084078711985689,
+     "own cut": {
+      "two scores": {
+       "partners": 1075,
+       "pairs": 4904.5005
+      },
+      "title": {
+       "partners": 927,
+       "pairs": 1485.512
+      }
+     }
+    }
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "rare",
+   "residual queries": 370,
+   "floors": {
+    "0.4": {
+     "rankings": 2,
+     "partners": 364,
+     "runs with a cut": 2000,
+     "common": 3583.609,
+     "one suffices": 1.0,
+     "ratio, mean": 1.0000650691193973,
+     "ratio, largest": 1.1908127208480566,
+     "own cut": {
+      "two scores": {
+       "partners": 363,
+       "pairs": 3539.9095
+      },
+      "title": {
+       "partners": 316,
+       "pairs": 907.2265
+      }
+     }
+    },
+    "0.5": {
+     "rankings": 2,
+     "partners": 363,
+     "runs with a cut": 2000,
+     "common": 3533.6165,
+     "one suffices": 1.0,
+     "ratio, mean": 1.0033430959337781,
+     "ratio, largest": 1.2205438066465257,
+     "own cut": {
+      "two scores": {
+       "partners": 363,
+       "pairs": 3529.4395
+      },
+      "title": {
+       "partners": 280,
+       "pairs": 623.255
+      }
+     }
+    }
+   }
+  }
+ ]
+}

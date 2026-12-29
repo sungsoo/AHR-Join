@@ -1,0 +1,2436 @@
+{
+ "runs": 200,
+ "seed": 2302,
+ "rows": [
+  {
+   "case": "scholar_free_half",
+   "order": "trigram",
+   "partners": 702,
+   "scan": 27431,
+   "budget": 3895,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9943019943019942,
+     "p05": 0.9943019943019943,
+     "calls": 2240.045,
+     "partners_in_region": 0.9943019943019942,
+     "labels_paid": 366.935
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.978831908831909,
+     "p05": 0.9615384615384616,
+     "calls": 1917.79,
+     "partners_in_region": 0.9943019943019942,
+     "labels_paid": 806.265
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9796082621082621,
+     "p05": 0.9658119658119658,
+     "calls": 2027.465,
+     "partners_in_region": 0.9943019943019942,
+     "labels_paid": 1338.295
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9867378917378917,
+     "p05": 0.98005698005698,
+     "calls": 2219.03,
+     "partners_in_region": 0.9943019943019942,
+     "labels_paid": 1929.98
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9925498575498576,
+     "p05": 0.99002849002849,
+     "calls": 2361.91,
+     "partners_in_region": 0.9943019943019942,
+     "labels_paid": 2307.89
+    }
+   }
+  },
+  {
+   "case": "scholar_free_half",
+   "order": "tfidf",
+   "partners": 702,
+   "scan": 27431,
+   "budget": 3895,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9982905982905984,
+     "p05": 0.9971509971509972,
+     "calls": 13734.955,
+     "partners_in_region": 0.9982905982905984,
+     "labels_paid": 382.435
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9909900284900286,
+     "p05": 0.9757834757834758,
+     "calls": 3652.64,
+     "partners_in_region": 0.9971509971509974,
+     "labels_paid": 887.455
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9840170940170941,
+     "p05": 0.9686609686609686,
+     "calls": 3057.875,
+     "partners_in_region": 0.9971509971509974,
+     "labels_paid": 1605.98
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9846082621082621,
+     "p05": 0.9743589743589743,
+     "calls": 3533.035,
+     "partners_in_region": 0.9971509971509974,
+     "labels_paid": 2669.855
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9905698005698005,
+     "p05": 0.9843304843304843,
+     "calls": 4209.925,
+     "partners_in_region": 0.9971509971509974,
+     "labels_paid": 3855.625
+    }
+   }
+  },
+  {
+   "case": "scholar_free_half",
+   "order": "jaccard",
+   "partners": 702,
+   "scan": 27431,
+   "budget": 3895,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9980341880341881,
+     "p05": 0.9943019943019943,
+     "calls": 19558.46,
+     "partners_in_region": 0.9980341880341881,
+     "labels_paid": 384.49
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9904843304843305,
+     "p05": 0.9756410256410256,
+     "calls": 4131.35,
+     "partners_in_region": 0.9943019943019942,
+     "labels_paid": 890.725
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9793518518518518,
+     "p05": 0.9615384615384616,
+     "calls": 3212.195,
+     "partners_in_region": 0.9943019943019942,
+     "labels_paid": 1609.44
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9816880341880342,
+     "p05": 0.9715099715099715,
+     "calls": 3612.84,
+     "partners_in_region": 0.9943019943019942,
+     "labels_paid": 2671.215
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9874358974358975,
+     "p05": 0.9814102564102565,
+     "calls": 4237.04,
+     "partners_in_region": 0.9943019943019942,
+     "labels_paid": 3852.73
+    }
+   }
+  },
+  {
+   "case": "scholar_free_half",
+   "order": "neural",
+   "partners": 702,
+   "scan": 27431,
+   "budget": 3895,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.68,
+     "recall": 0.9496438746438745,
+     "p05": 0.9287749287749287,
+     "calls": 11155.07,
+     "partners_in_region": 0.9496438746438745,
+     "labels_paid": 381.685
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.97,
+     "recall": 0.9234259259259258,
+     "p05": 0.9044871794871795,
+     "calls": 4461.41,
+     "partners_in_region": 0.9296296296296294,
+     "labels_paid": 889.195
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.985,
+     "recall": 0.9161609686609686,
+     "p05": 0.8988603988603988,
+     "calls": 3978.21,
+     "partners_in_region": 0.9292022792022788,
+     "labels_paid": 1612.94
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.99,
+     "recall": 0.9176495726495726,
+     "p05": 0.9045584045584045,
+     "calls": 4213.885,
+     "partners_in_region": 0.9297720797720794,
+     "labels_paid": 2704.385
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.95,
+     "recall": 0.9256623931623932,
+     "p05": 0.9173789173789174,
+     "calls": 4937.145,
+     "partners_in_region": 0.933190883190883,
+     "labels_paid": 4082.32
+    }
+   }
+  },
+  {
+   "case": "scholar_free_half",
+   "order": "learned",
+   "partners": 702,
+   "scan": 27431,
+   "budget": 3895,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9202279202279199,
+     "p05": 0.9202279202279202,
+     "calls": 2313.61,
+     "partners_in_region": 0.9202279202279199,
+     "labels_paid": 366.805
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9073290598290599,
+     "p05": 0.8903133903133903,
+     "calls": 1921.095,
+     "partners_in_region": 0.9202279202279199,
+     "labels_paid": 805.675
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9075997150997153,
+     "p05": 0.8987891737891738,
+     "calls": 2066.43,
+     "partners_in_region": 0.9202279202279199,
+     "labels_paid": 1338.685
+    },
+    "1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9131552706552707,
+     "p05": 0.905982905982906,
+     "calls": 2248.425,
+     "partners_in_region": 0.9202279202279199,
+     "labels_paid": 1928.405
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9186752136752137,
+     "p05": 0.915954415954416,
+     "calls": 2369.43,
+     "partners_in_region": 0.9202279202279199,
+     "labels_paid": 2306.8
+    }
+   }
+  },
+  {
+   "case": "scholar_free",
+   "order": "trigram",
+   "partners": 1438,
+   "scan": 55078,
+   "budget": 3814,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9951321279554939,
+     "p05": 0.9930458970792768,
+     "calls": 19664.99,
+     "partners_in_region": 0.9951321279554939,
+     "labels_paid": 372.835
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.035,
+     "recall": 0.976481223922114,
+     "p05": 0.9540333796940195,
+     "calls": 3720.195,
+     "partners_in_region": 0.9935778859527121,
+     "labels_paid": 876.815
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9754833101529903,
+     "p05": 0.9610222531293463,
+     "calls": 3697.5,
+     "partners_in_region": 0.9934840055632824,
+     "labels_paid": 1596.76
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9776668984700972,
+     "p05": 0.9694019471488178,
+     "calls": 4056.58,
+     "partners_in_region": 0.9935152990264257,
+     "labels_paid": 2689.37
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9844575799721835,
+     "p05": 0.9770514603616134,
+     "calls": 5026.425,
+     "partners_in_region": 0.9948922114047289,
+     "labels_paid": 4246.945
+    }
+   }
+  },
+  {
+   "case": "scholar_free",
+   "order": "tfidf",
+   "partners": 1438,
+   "scan": 55078,
+   "budget": 3814,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 55048.335,
+     "partners_in_region": 1.0,
+     "labels_paid": 379.945
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9914847009735746,
+     "p05": 0.9770166898470097,
+     "calls": 7345.27,
+     "partners_in_region": 0.9972183588317111,
+     "labels_paid": 912.085
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9802607788595271,
+     "p05": 0.9631084840055633,
+     "calls": 5483.05,
+     "partners_in_region": 0.9972183588317111,
+     "labels_paid": 1733.805
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9794575799721835,
+     "p05": 0.9665855354659248,
+     "calls": 5981.435,
+     "partners_in_region": 0.9972183588317111,
+     "labels_paid": 3150.98
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9814742698191933,
+     "p05": 0.9721488178025034,
+     "calls": 7015.465,
+     "partners_in_region": 0.9972183588317111,
+     "labels_paid": 5267.19
+    }
+   }
+  },
+  {
+   "case": "scholar_free",
+   "order": "jaccard",
+   "partners": 1438,
+   "scan": 55078,
+   "budget": 3814,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 55051.35,
+     "partners_in_region": 1.0,
+     "labels_paid": 379.98
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9875278164116827,
+     "p05": 0.9735048678720445,
+     "calls": 8112.545,
+     "partners_in_region": 0.9916550764951318,
+     "labels_paid": 913.825
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.025,
+     "recall": 0.9738317107093185,
+     "p05": 0.9554589707927676,
+     "calls": 5430.215,
+     "partners_in_region": 0.9916550764951318,
+     "labels_paid": 1735.69
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9740055632823367,
+     "p05": 0.96105702364395,
+     "calls": 5893.705,
+     "partners_in_region": 0.9916550764951318,
+     "labels_paid": 3152.13
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.97615438108484,
+     "p05": 0.9666203059805285,
+     "calls": 6927.41,
+     "partners_in_region": 0.9916550764951318,
+     "labels_paid": 5265.55
+    }
+   }
+  },
+  {
+   "case": "scholar_free",
+   "order": "neural",
+   "partners": 1438,
+   "scan": 55078,
+   "budget": 3814,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 55102.22,
+     "partners_in_region": 1.0,
+     "labels_paid": 380.06
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9282997218358833,
+     "p05": 0.9122739916550765,
+     "calls": 8522.56,
+     "partners_in_region": 0.9346314325452016,
+     "labels_paid": 910.915
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9181849791376913,
+     "p05": 0.900452016689847,
+     "calls": 7286.255,
+     "partners_in_region": 0.9346314325452016,
+     "labels_paid": 1731.86
+    },
+    "1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9155354659248957,
+     "p05": 0.901182197496523,
+     "calls": 7229.065,
+     "partners_in_region": 0.9346314325452016,
+     "labels_paid": 3147.2
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9193706536856746,
+     "p05": 0.9095966620305981,
+     "calls": 7874.38,
+     "partners_in_region": 0.9346314325452016,
+     "labels_paid": 5262.015
+    }
+   }
+  },
+  {
+   "case": "scholar_free",
+   "order": "learned",
+   "partners": 1438,
+   "scan": 55078,
+   "budget": 3814,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.945,
+     "recall": 0.932969401947149,
+     "p05": 0.9290681502086231,
+     "calls": 7426.295,
+     "partners_in_region": 0.932969401947149,
+     "labels_paid": 370.195
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9136161335187759,
+     "p05": 0.8977399165507649,
+     "calls": 3485.205,
+     "partners_in_region": 0.9290681502086232,
+     "labels_paid": 869.645
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9104033379694019,
+     "p05": 0.8977746870653686,
+     "calls": 3679.08,
+     "partners_in_region": 0.9290681502086232,
+     "labels_paid": 1576.31
+    },
+    "1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9141759388038944,
+     "p05": 0.9047287899860917,
+     "calls": 4020.925,
+     "partners_in_region": 0.9290681502086232,
+     "labels_paid": 2632.75
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9211404728789987,
+     "p05": 0.9165159944367176,
+     "calls": 4427.425,
+     "partners_in_region": 0.9290681502086232,
+     "labels_paid": 3821.56
+    }
+   }
+  },
+  {
+   "case": "google_first",
+   "order": "trigram",
+   "partners": 1224,
+   "scan": 49745,
+   "budget": 4047,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9897671568627453,
+     "p05": 0.9877450980392157,
+     "calls": 13861.49,
+     "partners_in_region": 0.9897671568627453,
+     "labels_paid": 399.45
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.03,
+     "recall": 0.9799632352941177,
+     "p05": 0.9575163398692811,
+     "calls": 6033.645,
+     "partners_in_region": 0.9877450980392161,
+     "labels_paid": 963.825
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.05,
+     "recall": 0.9695792483660131,
+     "p05": 0.9500408496732026,
+     "calls": 5444.01,
+     "partners_in_region": 0.9877450980392161,
+     "labels_paid": 1827.835
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9699959150326797,
+     "p05": 0.9574754901960785,
+     "calls": 6059.495,
+     "partners_in_region": 0.9877450980392161,
+     "labels_paid": 3304.265
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9726633986928104,
+     "p05": 0.9631944444444445,
+     "calls": 7148.185,
+     "partners_in_region": 0.9877450980392161,
+     "labels_paid": 5470.055
+    }
+   }
+  },
+  {
+   "case": "google_first",
+   "order": "tfidf",
+   "partners": 1224,
+   "scan": 49745,
+   "budget": 4047,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9927941176470588,
+     "p05": 0.9828431372549019,
+     "calls": 31824.405,
+     "partners_in_region": 0.9927941176470588,
+     "labels_paid": 401.705
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9789828431372547,
+     "p05": 0.9631944444444445,
+     "calls": 6564.26,
+     "partners_in_region": 0.9828431372549017,
+     "labels_paid": 963.535
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.105,
+     "recall": 0.9641135620915032,
+     "p05": 0.9444444444444444,
+     "calls": 5425.185,
+     "partners_in_region": 0.9828431372549017,
+     "labels_paid": 1829.745
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.055,
+     "recall": 0.9637540849673202,
+     "p05": 0.9493055555555555,
+     "calls": 5931.02,
+     "partners_in_region": 0.9828431372549017,
+     "labels_paid": 3305.38
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9677246732026142,
+     "p05": 0.9575163398692811,
+     "calls": 7073.26,
+     "partners_in_region": 0.9828431372549017,
+     "labels_paid": 5469.0
+    }
+   }
+  },
+  {
+   "case": "google_first",
+   "order": "jaccard",
+   "partners": 1224,
+   "scan": 49745,
+   "budget": 4047,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9685130718954249,
+     "p05": 0.9616013071895425,
+     "calls": 14936.765,
+     "partners_in_region": 0.9685130718954249,
+     "labels_paid": 399.365
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.165,
+     "recall": 0.9562091503267974,
+     "p05": 0.9354575163398693,
+     "calls": 7029.025,
+     "partners_in_region": 0.9616013071895426,
+     "labels_paid": 962.595
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.68,
+     "recall": 0.9440236928104574,
+     "p05": 0.9272875816993464,
+     "calls": 6471.695,
+     "partners_in_region": 0.9616013071895426,
+     "labels_paid": 1826.915
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.795,
+     "recall": 0.9437785947712417,
+     "p05": 0.9321486928104575,
+     "calls": 6817.945,
+     "partners_in_region": 0.9616013071895426,
+     "labels_paid": 3302.93
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.72,
+     "recall": 0.9466625816993464,
+     "p05": 0.9379084967320261,
+     "calls": 7578.335,
+     "partners_in_region": 0.9616013071895426,
+     "labels_paid": 5467.855
+    }
+   }
+  },
+  {
+   "case": "google_first",
+   "order": "neural",
+   "partners": 1224,
+   "scan": 49745,
+   "budget": 4047,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.7,
+     "recall": 0.6940359477124184,
+     "p05": 0.5629084967320261,
+     "calls": 18283.55,
+     "partners_in_region": 0.6940359477124184,
+     "labels_paid": 396.345
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.5588602941176471,
+     "p05": 0.5490196078431373,
+     "calls": 4121.6,
+     "partners_in_region": 0.5629084967320263,
+     "labels_paid": 918.15
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.5536519607843137,
+     "p05": 0.5424836601307189,
+     "calls": 4082.74,
+     "partners_in_region": 0.5629084967320263,
+     "labels_paid": 1655.87
+    },
+    "1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.5555596405228759,
+     "p05": 0.548202614379085,
+     "calls": 4274.78,
+     "partners_in_region": 0.5629084967320263,
+     "labels_paid": 2736.615
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.5588562091503267,
+     "p05": 0.5547385620915033,
+     "calls": 4541.58,
+     "partners_in_region": 0.5629084967320263,
+     "labels_paid": 3914.49
+    }
+   }
+  },
+  {
+   "case": "google_first",
+   "order": "learned",
+   "partners": 1224,
+   "scan": 49745,
+   "budget": 4047,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.974640522875817,
+     "p05": 0.954248366013072,
+     "calls": 26756.02,
+     "partners_in_region": 0.974640522875817,
+     "labels_paid": 401.04
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.14,
+     "recall": 0.9522099673202615,
+     "p05": 0.9394607843137255,
+     "calls": 8633.53,
+     "partners_in_region": 0.9543709150326797,
+     "labels_paid": 965.26
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.89,
+     "recall": 0.9398733660130718,
+     "p05": 0.9231617647058824,
+     "calls": 7660.77,
+     "partners_in_region": 0.954983660130719,
+     "labels_paid": 1834.03
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.975,
+     "recall": 0.9365849673202614,
+     "p05": 0.9231617647058824,
+     "calls": 7367.1,
+     "partners_in_region": 0.9547385620915033,
+     "labels_paid": 3318.07
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.975,
+     "recall": 0.9405392156862746,
+     "p05": 0.930514705882353,
+     "calls": 7886.57,
+     "partners_in_region": 0.9548611111111112,
+     "labels_paid": 5507.19
+    }
+   }
+  },
+  {
+   "case": "google_further",
+   "order": "trigram",
+   "partners": 470,
+   "scan": 51378,
+   "budget": 10657,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9684042553191492,
+     "p05": 0.9680851063829787,
+     "calls": 8177.5,
+     "partners_in_region": 0.9684680851063833,
+     "labels_paid": 965.9
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.215,
+     "recall": 0.9570425531914895,
+     "p05": 0.9404255319148936,
+     "calls": 8201.26,
+     "partners_in_region": 0.9688510638297876,
+     "labels_paid": 2063.39
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.06,
+     "recall": 0.9619468085106382,
+     "p05": 0.948936170212766,
+     "calls": 8698.915,
+     "partners_in_region": 0.9708936170212769,
+     "labels_paid": 3315.305
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9677234042553191,
+     "p05": 0.9595744680851064,
+     "calls": 9311.795,
+     "partners_in_region": 0.9721702127659576,
+     "labels_paid": 4625.105
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9710638297872342,
+     "p05": 0.9659574468085106,
+     "calls": 9641.49,
+     "partners_in_region": 0.9719148936170214,
+     "labels_paid": 5317.92
+    }
+   }
+  },
+  {
+   "case": "google_further",
+   "order": "tfidf",
+   "partners": 470,
+   "scan": 51378,
+   "budget": 10657,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.99,
+     "recall": 0.9491914893617025,
+     "p05": 0.948936170212766,
+     "calls": 8200.49,
+     "partners_in_region": 0.9492553191489363,
+     "labels_paid": 966.935
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.98,
+     "recall": 0.9381063829787234,
+     "p05": 0.9211702127659575,
+     "calls": 8184.96,
+     "partners_in_region": 0.9495744680851067,
+     "labels_paid": 2064.715
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.875,
+     "recall": 0.9436914893617022,
+     "p05": 0.9296808510638297,
+     "calls": 8736.005,
+     "partners_in_region": 0.9529255319148937,
+     "labels_paid": 3328.77
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.84,
+     "recall": 0.9495106382978724,
+     "p05": 0.9404255319148936,
+     "calls": 9341.68,
+     "partners_in_region": 0.9540425531914895,
+     "labels_paid": 4622.395
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.87,
+     "recall": 0.9523191489361704,
+     "p05": 0.9468085106382979,
+     "calls": 9567.57,
+     "partners_in_region": 0.9530851063829789,
+     "labels_paid": 5240.795
+    }
+   }
+  },
+  {
+   "case": "google_further",
+   "order": "jaccard",
+   "partners": 470,
+   "scan": 51378,
+   "budget": 10657,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9618936170212765,
+     "p05": 0.9617021276595744,
+     "calls": 12755.155,
+     "partners_in_region": 0.9618936170212765,
+     "labels_paid": 1017.13
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.235,
+     "recall": 0.95381914893617,
+     "p05": 0.936063829787234,
+     "calls": 11180.885,
+     "partners_in_region": 0.9617021276595744,
+     "labels_paid": 2331.56
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.505,
+     "recall": 0.9490531914893617,
+     "p05": 0.9361702127659575,
+     "calls": 10937.91,
+     "partners_in_region": 0.9617021276595744,
+     "labels_paid": 4093.1
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.255,
+     "recall": 0.9526702127659574,
+     "p05": 0.9404255319148936,
+     "calls": 12039.645,
+     "partners_in_region": 0.9617021276595744,
+     "labels_paid": 6438.49
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9579893617021277,
+     "p05": 0.9531914893617022,
+     "calls": 13214.42,
+     "partners_in_region": 0.9617021276595744,
+     "labels_paid": 8557.225
+    }
+   }
+  },
+  {
+   "case": "google_further",
+   "order": "neural",
+   "partners": 470,
+   "scan": 51378,
+   "budget": 10657,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.5915319148936171,
+     "p05": 0.5872340425531914,
+     "calls": 9055.775,
+     "partners_in_region": 0.5913297872340426,
+     "labels_paid": 969.81
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.5862872340425532,
+     "p05": 0.5702127659574469,
+     "calls": 9065.685,
+     "partners_in_region": 0.5905106382978724,
+     "labels_paid": 2062.575
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.6067127659574468,
+     "p05": 0.574468085106383,
+     "calls": 9697.88,
+     "partners_in_region": 0.6118085106382979,
+     "labels_paid": 3354.685
+    },
+    "1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.602436170212766,
+     "p05": 0.5808510638297872,
+     "calls": 9752.825,
+     "partners_in_region": 0.6049255319148936,
+     "labels_paid": 4516.95
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.6116914893617021,
+     "p05": 0.5851063829787234,
+     "calls": 10061.03,
+     "partners_in_region": 0.6122978723404257,
+     "labels_paid": 5362.81
+    }
+   }
+  },
+  {
+   "case": "google_further",
+   "order": "learned",
+   "partners": 470,
+   "scan": 51378,
+   "budget": 10657,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7736063829787234,
+     "p05": 0.761595744680851,
+     "calls": 6499.52,
+     "partners_in_region": 0.7748936170212767,
+     "labels_paid": 881.55
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7764574468085107,
+     "p05": 0.7574468085106383,
+     "calls": 6590.9,
+     "partners_in_region": 0.7810957446808512,
+     "labels_paid": 1655.265
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7859574468085105,
+     "p05": 0.7638297872340426,
+     "calls": 7052.045,
+     "partners_in_region": 0.7891170212765958,
+     "labels_paid": 2314.2
+    },
+    "1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7879255319148936,
+     "p05": 0.7702127659574468,
+     "calls": 7131.835,
+     "partners_in_region": 0.7887872340425534,
+     "labels_paid": 2684.835
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7931063829787235,
+     "p05": 0.7723404255319148,
+     "calls": 7333.965,
+     "partners_in_region": 0.7933617021276598,
+     "labels_paid": 2965.435
+    }
+   }
+  },
+  {
+   "case": "acm_first",
+   "order": "trigram",
+   "partners": 209,
+   "scan": 562,
+   "budget": 269,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 568.05,
+     "partners_in_region": 1.0,
+     "labels_paid": 26.535
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 573.625,
+     "partners_in_region": 1.0,
+     "labels_paid": 63.905
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 582.47,
+     "partners_in_region": 1.0,
+     "labels_paid": 122.155
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.998755980861244,
+     "p05": 0.9904306220095693,
+     "calls": 587.915,
+     "partners_in_region": 1.0,
+     "labels_paid": 223.505
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9898803827751195,
+     "p05": 0.9665071770334929,
+     "calls": 556.43,
+     "partners_in_region": 1.0,
+     "labels_paid": 377.15
+    }
+   }
+  },
+  {
+   "case": "acm_first",
+   "order": "tfidf",
+   "partners": 209,
+   "scan": 562,
+   "budget": 269,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 569.89,
+     "partners_in_region": 1.0,
+     "labels_paid": 26.6
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 574.96,
+     "partners_in_region": 1.0,
+     "labels_paid": 64.02
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 583.7,
+     "partners_in_region": 1.0,
+     "labels_paid": 122.24
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9989952153110048,
+     "p05": 0.9904306220095693,
+     "calls": 591.395,
+     "partners_in_region": 1.0,
+     "labels_paid": 224.21
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9892344497607656,
+     "p05": 0.9710526315789474,
+     "calls": 543.26,
+     "partners_in_region": 1.0,
+     "labels_paid": 377.12
+    }
+   }
+  },
+  {
+   "case": "acm_first",
+   "order": "jaccard",
+   "partners": 209,
+   "scan": 562,
+   "budget": 269,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 566.14,
+     "partners_in_region": 1.0,
+     "labels_paid": 26.56
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 571.225,
+     "partners_in_region": 1.0,
+     "labels_paid": 63.93
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 580.525,
+     "partners_in_region": 1.0,
+     "labels_paid": 122.02
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9994976076555023,
+     "p05": 0.9952153110047847,
+     "calls": 588.115,
+     "partners_in_region": 1.0,
+     "labels_paid": 224.11
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9908133971291866,
+     "p05": 0.9760765550239234,
+     "calls": 533.76,
+     "partners_in_region": 1.0,
+     "labels_paid": 376.35
+    }
+   }
+  },
+  {
+   "case": "acm_first",
+   "order": "neural",
+   "partners": 209,
+   "scan": 562,
+   "budget": 269,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 569.365,
+     "partners_in_region": 1.0,
+     "labels_paid": 26.595
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 574.03,
+     "partners_in_region": 1.0,
+     "labels_paid": 64.11
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 583.23,
+     "partners_in_region": 1.0,
+     "labels_paid": 121.555
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9995693779904307,
+     "p05": 1.0,
+     "calls": 596.89,
+     "partners_in_region": 1.0,
+     "labels_paid": 224.43
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9906459330143541,
+     "p05": 0.9712918660287081,
+     "calls": 589.36,
+     "partners_in_region": 1.0,
+     "labels_paid": 376.91
+    }
+   }
+  },
+  {
+   "case": "acm_first",
+   "order": "learned",
+   "partners": 209,
+   "scan": 562,
+   "budget": 269,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 565.21,
+     "partners_in_region": 1.0,
+     "labels_paid": 26.57
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 571.09,
+     "partners_in_region": 1.0,
+     "labels_paid": 64.01
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 579.93,
+     "partners_in_region": 1.0,
+     "labels_paid": 122.09
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9993540669856459,
+     "p05": 0.9952153110047847,
+     "calls": 586.09,
+     "partners_in_region": 1.0,
+     "labels_paid": 224.195
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9904306220095694,
+     "p05": 0.9712918660287081,
+     "calls": 538.39,
+     "partners_in_region": 1.0,
+     "labels_paid": 377.235
+    }
+   }
+  },
+  {
+   "case": "scholar_first",
+   "order": "trigram",
+   "partners": 3202,
+   "scan": 57053,
+   "budget": 1778,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 56995.69,
+     "partners_in_region": 1.0,
+     "labels_paid": 177.8
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.997457838850718,
+     "p05": 0.9975015615240475,
+     "calls": 9000.415,
+     "partners_in_region": 0.9975015615240471,
+     "labels_paid": 436.525
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9772673329169269,
+     "p05": 0.9562304809494067,
+     "calls": 5597.03,
+     "partners_in_region": 0.9975015615240471,
+     "labels_paid": 851.285
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9741349156777014,
+     "p05": 0.9578388507183011,
+     "calls": 5648.34,
+     "partners_in_region": 0.9975015615240471,
+     "labels_paid": 1625.11
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9727717051842599,
+     "p05": 0.9625078076202374,
+     "calls": 6146.505,
+     "partners_in_region": 0.9975015615240471,
+     "labels_paid": 2975.195
+    }
+   }
+  },
+  {
+   "case": "scholar_first",
+   "order": "tfidf",
+   "partners": 3202,
+   "scan": 57053,
+   "budget": 1778,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 56996.955,
+     "partners_in_region": 1.0,
+     "labels_paid": 177.74
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9959150530918177,
+     "p05": 0.9959400374765771,
+     "calls": 9031.105,
+     "partners_in_region": 0.9959400374765772,
+     "labels_paid": 436.445
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.025,
+     "recall": 0.9750624609618989,
+     "p05": 0.9553247970018739,
+     "calls": 6210.24,
+     "partners_in_region": 0.9959400374765772,
+     "labels_paid": 851.03
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9718004372267334,
+     "p05": 0.9562460961898813,
+     "calls": 6194.595,
+     "partners_in_region": 0.9959400374765772,
+     "labels_paid": 1625.065
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9720112429731418,
+     "p05": 0.9606339787632729,
+     "calls": 6573.795,
+     "partners_in_region": 0.9959400374765772,
+     "labels_paid": 2973.82
+    }
+   }
+  },
+  {
+   "case": "scholar_first",
+   "order": "jaccard",
+   "partners": 3202,
+   "scan": 57053,
+   "budget": 1778,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 57009.57,
+     "partners_in_region": 1.0,
+     "labels_paid": 177.83
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9896720799500313,
+     "p05": 0.9896939412866959,
+     "calls": 9103.57,
+     "partners_in_region": 0.9896939412866957,
+     "labels_paid": 436.345
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9716942535915052,
+     "p05": 0.955949406620862,
+     "calls": 6198.415,
+     "partners_in_region": 0.9896939412866957,
+     "labels_paid": 850.905
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.045,
+     "recall": 0.9659072454715804,
+     "p05": 0.9509525296689569,
+     "calls": 6063.45,
+     "partners_in_region": 0.9896939412866957,
+     "labels_paid": 1624.705
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9654372267332917,
+     "p05": 0.9562773266708308,
+     "calls": 6478.435,
+     "partners_in_region": 0.9896939412866957,
+     "labels_paid": 2973.67
+    }
+   }
+  },
+  {
+   "case": "scholar_first",
+   "order": "neural",
+   "partners": 3202,
+   "scan": 57053,
+   "budget": 1778,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 57099.5,
+     "partners_in_region": 1.0,
+     "labels_paid": 177.845
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9827841973766397,
+     "p05": 0.967207995003123,
+     "calls": 36966.645,
+     "partners_in_region": 0.9827841973766397,
+     "labels_paid": 441.48
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.055,
+     "recall": 0.9626795752654593,
+     "p05": 0.9493597751405372,
+     "calls": 16810.405,
+     "partners_in_region": 0.9672079950031233,
+     "labels_paid": 871.065
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.515,
+     "recall": 0.9483338538413492,
+     "p05": 0.932214241099313,
+     "calls": 11959.545,
+     "partners_in_region": 0.9672079950031233,
+     "labels_paid": 1700.465
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.75,
+     "recall": 0.9446689569019364,
+     "p05": 0.9297158026233604,
+     "calls": 11314.18,
+     "partners_in_region": 0.9672079950031233,
+     "labels_paid": 3247.195
+    }
+   }
+  },
+  {
+   "case": "scholar_first",
+   "order": "learned",
+   "partners": 3202,
+   "scan": 57053,
+   "budget": 1778,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 57055.95,
+     "partners_in_region": 1.0,
+     "labels_paid": 177.84
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9528419737663961,
+     "p05": 0.952841973766396,
+     "calls": 9316.605,
+     "partners_in_region": 0.9528419737663961,
+     "labels_paid": 436.29
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.985,
+     "recall": 0.9352638975640224,
+     "p05": 0.9178013741411618,
+     "calls": 5624.53,
+     "partners_in_region": 0.9528419737663961,
+     "labels_paid": 850.935
+    },
+    "1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9304434728294817,
+     "p05": 0.9165990006246096,
+     "calls": 5674.38,
+     "partners_in_region": 0.9528419737663961,
+     "labels_paid": 1624.575
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9293800749531543,
+     "p05": 0.9175359150530918,
+     "calls": 6275.86,
+     "partners_in_region": 0.9528419737663961,
+     "labels_paid": 2973.805
+    }
+   }
+  },
+  {
+   "case": "scholar_further",
+   "order": "trigram",
+   "partners": 696,
+   "scan": 162632,
+   "budget": 22851,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9789152298850574,
+     "p05": 0.9640804597701149,
+     "calls": 113794.86,
+     "partners_in_region": 0.9928160919540227,
+     "labels_paid": 1825.315
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9836566091954023,
+     "p05": 0.9755028735632184,
+     "calls": 114415.46,
+     "partners_in_region": 0.9928160919540227,
+     "labels_paid": 3344.09
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.989346264367816,
+     "p05": 0.9855603448275863,
+     "calls": 114956.955,
+     "partners_in_region": 0.9928160919540227,
+     "labels_paid": 4356.235
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.992442528735632,
+     "p05": 0.9913793103448276,
+     "calls": 115192.895,
+     "partners_in_region": 0.9928160919540227,
+     "labels_paid": 4759.27
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9928160919540227,
+     "p05": 0.992816091954023,
+     "calls": 115216.775,
+     "partners_in_region": 0.9928160919540227,
+     "labels_paid": 4799.605
+    }
+   }
+  },
+  {
+   "case": "scholar_further",
+   "order": "tfidf",
+   "partners": 696,
+   "scan": 162632,
+   "budget": 22851,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.06,
+     "recall": 0.9668390804597701,
+     "p05": 0.9497126436781609,
+     "calls": 114405.745,
+     "partners_in_region": 0.9815517241379311,
+     "labels_paid": 1835.66
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9728376436781607,
+     "p05": 0.9626436781609196,
+     "calls": 114969.205,
+     "partners_in_region": 0.9829310344827588,
+     "labels_paid": 3480.085
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.978462643678161,
+     "p05": 0.9741379310344828,
+     "calls": 115489.925,
+     "partners_in_region": 0.9830459770114942,
+     "labels_paid": 4705.19
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9822772988505747,
+     "p05": 0.9798850574712644,
+     "calls": 115893.575,
+     "partners_in_region": 0.9832183908045977,
+     "labels_paid": 5410.64
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9827945402298852,
+     "p05": 0.9813218390804598,
+     "calls": 115858.475,
+     "partners_in_region": 0.9828735632183907,
+     "labels_paid": 5436.63
+    }
+   }
+  },
+  {
+   "case": "scholar_further",
+   "order": "jaccard",
+   "partners": 696,
+   "scan": 162632,
+   "budget": 22851,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.085,
+     "recall": 0.9645402298850576,
+     "p05": 0.9468390804597702,
+     "calls": 114219.675,
+     "partners_in_region": 0.9798850574712644,
+     "labels_paid": 1822.24
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9689727011494252,
+     "p05": 0.959698275862069,
+     "calls": 114603.64,
+     "partners_in_region": 0.9798850574712644,
+     "labels_paid": 3341.115
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9762356321839082,
+     "p05": 0.9727011494252874,
+     "calls": 115017.725,
+     "partners_in_region": 0.9798850574712644,
+     "labels_paid": 4355.925
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9795402298850575,
+     "p05": 0.978448275862069,
+     "calls": 115199.8,
+     "partners_in_region": 0.9798850574712644,
+     "labels_paid": 4759.02
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9798850574712644,
+     "p05": 0.9798850574712644,
+     "calls": 115218.795,
+     "partners_in_region": 0.9798850574712644,
+     "labels_paid": 4799.595
+    }
+   }
+  },
+  {
+   "case": "scholar_further",
+   "order": "neural",
+   "partners": 696,
+   "scan": 162632,
+   "budget": 22851,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8783477011494253,
+     "p05": 0.8635057471264368,
+     "calls": 115006.935,
+     "partners_in_region": 0.8922413793103451,
+     "labels_paid": 1823.46
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8829813218390804,
+     "p05": 0.8735632183908046,
+     "calls": 115081.355,
+     "partners_in_region": 0.8922413793103451,
+     "labels_paid": 3344.88
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8889367816091953,
+     "p05": 0.8850574712643678,
+     "calls": 115192.415,
+     "partners_in_region": 0.8922413793103451,
+     "labels_paid": 4356.575
+    },
+    "1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8919755747126439,
+     "p05": 0.8908045977011494,
+     "calls": 115253.205,
+     "partners_in_region": 0.8922413793103451,
+     "labels_paid": 4758.895
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8922413793103451,
+     "p05": 0.8922413793103449,
+     "calls": 115260.935,
+     "partners_in_region": 0.8922413793103451,
+     "labels_paid": 4799.665
+    }
+   }
+  },
+  {
+   "case": "scholar_further",
+   "order": "learned",
+   "partners": 696,
+   "scan": 162632,
+   "budget": 22851,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8910847701149425,
+     "p05": 0.8807471264367817,
+     "calls": 112785.73,
+     "partners_in_region": 0.9022988505747128,
+     "labels_paid": 1476.42
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8987859195402299,
+     "p05": 0.8936781609195402,
+     "calls": 112836.085,
+     "partners_in_region": 0.9022988505747128,
+     "labels_paid": 2179.54
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9018534482758622,
+     "p05": 0.9008620689655172,
+     "calls": 112853.305,
+     "partners_in_region": 0.9022988505747128,
+     "labels_paid": 2379.595
+    },
+    "1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9022988505747128,
+     "p05": 0.9022988505747126,
+     "calls": 112854.99,
+     "partners_in_region": 0.9022988505747128,
+     "labels_paid": 2399.865
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9022988505747128,
+     "p05": 0.9022988505747126,
+     "calls": 112855.0,
+     "partners_in_region": 0.9022988505747128,
+     "labels_paid": 2400.0
+    }
+   }
+  },
+  {
+   "case": "abt_first",
+   "order": "trigram",
+   "partners": 1075,
+   "scan": 5974,
+   "budget": 305,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3261.215,
+     "partners_in_region": 1.0,
+     "labels_paid": 30.0
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3298.26,
+     "partners_in_region": 1.0,
+     "labels_paid": 75.99
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3370.3,
+     "partners_in_region": 1.0,
+     "labels_paid": 151.96
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3518.9,
+     "partners_in_region": 1.0,
+     "labels_paid": 304.805
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.025,
+     "recall": 0.9717348837209303,
+     "p05": 0.9590232558139535,
+     "calls": 1760.555,
+     "partners_in_region": 0.9726046511627906,
+     "labels_paid": 581.235
+    }
+   }
+  },
+  {
+   "case": "abt_first",
+   "order": "tfidf",
+   "partners": 1075,
+   "scan": 5974,
+   "budget": 305,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4196.04,
+     "partners_in_region": 1.0,
+     "labels_paid": 29.995
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4228.445,
+     "partners_in_region": 1.0,
+     "labels_paid": 75.995
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4293.915,
+     "partners_in_region": 1.0,
+     "labels_paid": 151.97
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4441.81,
+     "partners_in_region": 1.0,
+     "labels_paid": 304.88
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9842651162790697,
+     "p05": 0.9841860465116279,
+     "calls": 2675.095,
+     "partners_in_region": 0.9842651162790697,
+     "labels_paid": 593.76
+    }
+   }
+  },
+  {
+   "case": "abt_first",
+   "order": "jaccard",
+   "partners": 1075,
+   "scan": 5974,
+   "budget": 305,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4044.705,
+     "partners_in_region": 1.0,
+     "labels_paid": 30.0
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4080.18,
+     "partners_in_region": 1.0,
+     "labels_paid": 76.0
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4143.87,
+     "partners_in_region": 1.0,
+     "labels_paid": 151.97
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4280.915,
+     "partners_in_region": 1.0,
+     "labels_paid": 304.89
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9855953488372093,
+     "p05": 0.9795348837209302,
+     "calls": 3044.95,
+     "partners_in_region": 0.9855953488372093,
+     "labels_paid": 599.49
+    }
+   }
+  },
+  {
+   "case": "abt_first",
+   "order": "neural",
+   "partners": 1075,
+   "scan": 5974,
+   "budget": 305,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 10475.72,
+     "partners_in_region": 1.0,
+     "labels_paid": 30.0
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 10503.585,
+     "partners_in_region": 1.0,
+     "labels_paid": 75.985
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 10568.215,
+     "partners_in_region": 1.0,
+     "labels_paid": 151.975
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 10704.665,
+     "partners_in_region": 1.0,
+     "labels_paid": 304.83
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.955,
+     "recall": 0.8651116279069767,
+     "p05": 0.8520930232558139,
+     "calls": 3758.285,
+     "partners_in_region": 0.8651116279069767,
+     "labels_paid": 596.14
+    }
+   }
+  },
+  {
+   "case": "abt_first",
+   "order": "learned",
+   "partners": 1075,
+   "scan": 5974,
+   "budget": 305,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5988.68,
+     "partners_in_region": 1.0,
+     "labels_paid": 29.995
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6022.12,
+     "partners_in_region": 1.0,
+     "labels_paid": 75.985
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6096.725,
+     "partners_in_region": 1.0,
+     "labels_paid": 151.965
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6247.455,
+     "partners_in_region": 1.0,
+     "labels_paid": 304.88
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8784790697674418,
+     "p05": 0.8622325581395349,
+     "calls": 1497.99,
+     "partners_in_region": 0.8911627906976741,
+     "labels_paid": 545.305
+    }
+   }
+  },
+  {
+   "case": "abt_further",
+   "order": "trigram",
+   "partners": 363,
+   "scan": 5942,
+   "budget": 771,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3696.805,
+     "partners_in_region": 1.0,
+     "labels_paid": 76.985
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3800.63,
+     "partners_in_region": 1.0,
+     "labels_paid": 192.835
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 3669.03,
+     "partners_in_region": 1.0,
+     "labels_paid": 383.63
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9989256198347107,
+     "p05": 1.0,
+     "calls": 2522.83,
+     "partners_in_region": 0.9989256198347107,
+     "labels_paid": 722.115
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9958815426997245,
+     "p05": 0.975068870523416,
+     "calls": 2909.87,
+     "partners_in_region": 1.0,
+     "labels_paid": 1325.65
+    }
+   }
+  },
+  {
+   "case": "abt_further",
+   "order": "tfidf",
+   "partners": 363,
+   "scan": 5942,
+   "budget": 771,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4527.705,
+     "partners_in_region": 1.0,
+     "labels_paid": 76.945
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4622.69,
+     "partners_in_region": 1.0,
+     "labels_paid": 192.875
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9822038567493112,
+     "p05": 0.9586776859504132,
+     "calls": 3914.905,
+     "partners_in_region": 0.9822038567493112,
+     "labels_paid": 380.92
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9596418732782368,
+     "p05": 0.9586776859504132,
+     "calls": 2972.365,
+     "partners_in_region": 0.9596418732782368,
+     "labels_paid": 720.12
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.08,
+     "recall": 0.9566666666666666,
+     "p05": 0.9449035812672176,
+     "calls": 3282.165,
+     "partners_in_region": 0.9587741046831953,
+     "labels_paid": 1327.135
+    }
+   }
+  },
+  {
+   "case": "abt_further",
+   "order": "jaccard",
+   "partners": 363,
+   "scan": 5942,
+   "budget": 771,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4325.52,
+     "partners_in_region": 1.0,
+     "labels_paid": 76.98
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 4413.05,
+     "partners_in_region": 1.0,
+     "labels_paid": 192.87
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9862396694214876,
+     "p05": 0.9586776859504132,
+     "calls": 3945.96,
+     "partners_in_region": 0.9862396694214876,
+     "labels_paid": 381.77
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9607438016528925,
+     "p05": 0.9586776859504132,
+     "calls": 2924.235,
+     "partners_in_region": 0.9607438016528925,
+     "labels_paid": 724.765
+    },
+    "2": {
+     "runs": 200,
+     "low": 0.085,
+     "recall": 0.9583057851239668,
+     "p05": 0.9476584022038568,
+     "calls": 3267.15,
+     "partners_in_region": 0.96,
+     "labels_paid": 1338.575
+    }
+   }
+  },
+  {
+   "case": "abt_further",
+   "order": "neural",
+   "partners": 363,
+   "scan": 5942,
+   "budget": 771,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 7850.665,
+     "partners_in_region": 1.0,
+     "labels_paid": 76.985
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 7929.64,
+     "partners_in_region": 1.0,
+     "labels_paid": 192.865
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.025,
+     "recall": 0.9963498622589532,
+     "p05": 1.0,
+     "calls": 7960.47,
+     "partners_in_region": 0.9963498622589532,
+     "labels_paid": 385.35
+    },
+    "1": {
+     "runs": 200,
+     "low": 0.765,
+     "recall": 0.9005371900826448,
+     "p05": 0.8705234159779615,
+     "calls": 5198.535,
+     "partners_in_region": 0.9005371900826448,
+     "labels_paid": 751.195
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8705234159779616,
+     "p05": 0.8705234159779615,
+     "calls": 4655.485,
+     "partners_in_region": 0.8705234159779616,
+     "labels_paid": 1432.19
+    }
+   }
+  },
+  {
+   "case": "abt_further",
+   "order": "learned",
+   "partners": 363,
+   "scan": 5942,
+   "budget": 771,
+   "rows": {
+    "0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 5994.955,
+     "partners_in_region": 1.0,
+     "labels_paid": 76.985
+    },
+    "0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "calls": 6107.945,
+     "partners_in_region": 1.0,
+     "labels_paid": 192.8
+    },
+    "0.5": {
+     "runs": 200,
+     "low": 0.98,
+     "recall": 0.735426997245179,
+     "p05": 0.7300275482093664,
+     "calls": 1973.745,
+     "partners_in_region": 0.735426997245179,
+     "labels_paid": 342.24
+    },
+    "1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7234022038567494,
+     "p05": 0.7107438016528925,
+     "calls": 1919.845,
+     "partners_in_region": 0.7300275482093664,
+     "labels_paid": 577.065
+    },
+    "2": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7244903581267218,
+     "p05": 0.7162534435261708,
+     "calls": 2020.83,
+     "partners_in_region": 0.7300275482093664,
+     "labels_paid": 871.5
+    }
+   }
+  }
+ ]
+}

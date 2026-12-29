@@ -1,0 +1,47 @@
+[
+ {
+  "pair": "Movies",
+  "key": "free",
+  "floor": 0.5,
+  "runs": 400,
+  "partners": 6104,
+  "partners, program": 6104,
+  "questions": 49422.3775,
+  "standard error": 359.09815409323295,
+  "questions, program": 48799.452,
+  "returned": 5973.1375,
+  "returned, program": 5966.4435,
+  "short": 0.0225,
+  "short, program": 0.033
+ },
+ {
+  "pair": "DBLP-Scholar",
+  "key": "free",
+  "floor": 0.4,
+  "runs": 400,
+  "partners": 1468,
+  "partners, program": 1468,
+  "questions": 18092.19,
+  "standard error": 260.576999496149,
+  "questions, program": 18479.7015,
+  "returned": 1441.025,
+  "returned, program": 1441.2145,
+  "short": 0.025,
+  "short, program": 0.029
+ },
+ {
+  "pair": "Amazon-Google",
+  "key": "rare",
+  "floor": 0.4,
+  "runs": 400,
+  "partners": 478,
+  "partners, program": 478,
+  "questions": 15410.21,
+  "standard error": 102.08142391012578,
+  "questions, program": 15357.5685,
+  "returned": 470.45,
+  "returned, program": 470.4365,
+  "short": 0.02,
+  "short, program": 0.0155
+ }
+]

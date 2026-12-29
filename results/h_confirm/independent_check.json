@@ -1,0 +1,17 @@
+{
+ "queries": 64263,
+ "matchable": 5218,
+ "links": 3856,
+ "right": 3746,
+ "residual queries": 60407,
+ "partners above the floor": 1463,
+ "below": 5,
+ "candidate pairs": 4087392,
+ "scan": 3899659,
+ "one cut": {
+  "runs": 1000,
+  "seed": 77,
+  "low": 0.035,
+  "calls": 322394.929
+ }
+}

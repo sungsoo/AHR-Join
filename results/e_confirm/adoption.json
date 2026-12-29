@@ -1,0 +1,11 @@
+{
+ "experiment": "e_confirm",
+ "plan_sha256": "2ddc3f6de41b015f56437d7adc098b611aa63b5cdb890877850db2e5c8dd64ca",
+ "date": "2026-12-29",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "H1 to H4 are supported. The first run stopped while judgement.json was written, because a numpy boolean cannot be written as JSON; that line was repaired and everything repeated with identical numbers, so the runner differs from the hash in plan.lock.json in this line only. The list of ways was written when the number of partners above every floor was known (results/f_confirm/floors.json): the experiment tests the choice from the list, not the list. On the movies the procedure asks about twice the questions of the two scores of the paper for nearly twice the partners, and a complete search of the titles with floor .5 asks a third of its questions for 3,893 instead of about 6,290 partners. After the verdicts we computed whole_list.json (rankings in turn as in Proposition 5, a stricter pilot, what the choice costs), turns.json (pairs that a cut through the common order selects), hindsight.json (the cheapest complete search for somebody who knows the links; it replaces the field \"cheapest check in hindsight\" of whole_list.json, which had tried only three scores and no title, name or field floor below .4), budgets.json (other label budgets), independent_whole_list.json and engine_whole_list.json; they are descriptive and use queries that we had explored. first_run.json is the output of the first run; it differs from procedure.json in time and runner hash only.",
+ "author_confirmation": {
+  "date": "2026-12-29",
+  "statement": "The author checked experiment 22, the later computations with it (whole_list.json, turns.json, hindsight.json, budgets.json, engine_whole_list.json, independent_whole_list.json), Proposition 5 with its proof, and the sentence on any method after Eq. (6) of the paper, and adopted them (reply to the check sheets of experiments 20 to 22 on 2026-12-29: \"확인했고 모두 채택\")."
+ }
+}

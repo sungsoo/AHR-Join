@@ -1,0 +1,12 @@
+{
+ "experiment": "f_confirm",
+ "plan_sha256": "1e4bacdfc806f636396503949525ef5a36491cf4d9908cb373eceaa470a58cf1",
+ "date": "2026-12-29",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "H1 to H5 are supported, H6 is not: on DBLP-ACM behind the first key the pilot showed in 16.7% of the repeats that the similarity by fields covers more partners than the learned score, not in at most 5%. There the pilot sees 200 of the 284 residual queries, and the difference is real (214 against 209 partners); in the seven other tasks it never showed one. floors.json (other floors, computed after the reference links were known) is descriptive. It contains a result that narrows the claim about the saving: on DBLP-Scholar behind the free keys the similarity of titles alone with floor .5 covers 1,453 partners and one cut then asks about 6,600 questions, fewer than with the two scores that the paper recommends (7,342 for 1,438 partners).",
+ "author_confirmation": {
+  "date": "2026-12-29",
+  "statement": "The author checked experiment 21 and the later computation of other floors (floors.json) and adopted them (reply to the check sheets of experiments 20 to 22 on 2026-12-29: \"확인했고 모두 채택\").",
+  "not_supported": "H6 (the pilot rarely shows that the similarity by fields covers more partners) is not supported: it did so in 16.7% of the repeats on DBLP-ACM. It is reported as such in Section 6 of the paper and in Table S1."
+ }
+}

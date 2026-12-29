@@ -1,0 +1,60 @@
+# Experiment 22, asked for by the third simulated editorial screening (round 47): a complete check of the titles with a middle floor asks fewer questions on the movies than the recommended join, a pilot of 200 queries sees almost no partner where partners are rare, and the recommended sequence (count, pilot, choice, one cut) had never been run as a whole.
+# Locked after exploration on one half of the residual queries of every task and before the sequence ran on the other halves or on all queries.
+[study]
+title = "The whole procedure: count, pilot, choice of the floor, one cut"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: Does one cut keep its guarantee when a pilot has chosen the way of selection?",
+  "RQ2: Does a pilot that stops at a number of partners, not of queries, choose well on every task?",
+  "RQ3: What does one cut save against a complete search of the way that the pilot chose?",
+]
+synthetic_data = "none"
+
+[data]
+source = "the nine tasks of the paper: movies, DBLP-Scholar with three keys, Amazon-Google and Abt-Buy with two, DBLP-ACM with one"
+halves = "of every task a random half of the residual queries served the exploration (seed 2700 and the length of the name of the task); the fresh half holds the others"
+
+[method]
+ways = "the learned score with its preset floor, ordered by trigrams (the two scores of the paper); the similarity of titles (products: names) with floors .4, .5 and .6; the similarity by field with floors .4, .5 and .6 (not for products, which have names only)"
+pilot = "random residual queries are searched one after the other in the union of all ways until 30 partners are found; the search of a query ends at its partner"
+choice = "of the ways that hold at least 95% as many of the found partners as the way that holds most, the one with the fewest candidates"
+one_cut = "on the residual queries that the pilot did not see, with the contract of the paper (target .95, error .05) and a fresh sample; if the sample would hold every partner, or fewer than 100 remain, a complete search. The queries of the pilot keep the partners that it found"
+best = "the way that holds most residual partners (known only afterwards)"
+
+[known_before]
+explored_half = "two trials of 300 runs per task: at most 4.7% of the runs short; chosen way below 90% of the best way in at most 12.7% of the runs; mean share of the best way's partners returned .953 to .988; pilot and one cut against pilot and complete search .74 on the movies, .71 to .84 on DBLP-Scholar. A pilot of 50 partners, a tolerance of 90%, floors of .3 and shorter lists of ways were tried and not taken"
+other = "the number of partners above every floor on all queries (experiment 21, floors.json), and that the similarity of titles or names with floor .5 covers less than 90% of the best way in five of the nine tasks"
+
+[seeds]
+values = [2701]
+number = "2,000 runs per task and part"
+
+[[hypotheses]]
+id = "H1"
+statement = "One cut stays safe after the choice"
+criterion = "less than .95 of the partners above the chosen floor among the remaining queries in at most 5% of the runs, in each of the nine tasks, on the fresh half and on all queries"
+falsify_if = "one of the 18 cases above 5%"
+
+[[hypotheses]]
+id = "H2"
+statement = "The pilot chooses well"
+criterion = "the chosen way holds less than 90% as many residual partners as the best way in at most 15% of the runs, in each of the 18 cases"
+falsify_if = "one of the 18 cases above 15%"
+
+[[hypotheses]]
+id = "H3"
+statement = "The whole procedure returns nearly what the best way can find"
+criterion = "on average at least 90% of the residual partners that the best way holds, in each of the 18 cases"
+falsify_if = "one of the 18 cases below 90%"
+
+[[hypotheses]]
+id = "H4"
+statement = "One cut saves against a complete search of the same way"
+criterion = "on all queries of the movies and of DBLP-Scholar with each of its three keys: pilot and one cut ask on average at most .80 times the questions of pilot and complete search"
+falsify_if = "one of the four above .80"
+
+[descriptive]
+rows = "for every task the complete search and one cut of each way; the price of the pilot; the complete search of titles or names with floor .5; how often a pilot of 200 queries (experiment 21) and the pilot of this plan notice a loss as large as that of the learned score on the movies"
+
+[stopping]
+rule = "one run; no hypothesis is changed after it. Errors in the program are fixed, reported and all settings repeated"

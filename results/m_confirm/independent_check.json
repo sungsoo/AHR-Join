@@ -1,0 +1,21 @@
+{
+ "free links": 9007,
+ "right": 8869,
+ "residual partners": 13927,
+ "share below the floor": {
+  "words": 0.47684354132261075,
+  "trigrams": 0.4425935233718676,
+  "no common word": 0.4570977238457672,
+  "no common trigram": 0.15854096359589287,
+  "learned": 0.7562289078767861
+ },
+ "largest difference of a similarity": 5.00155472593633e-13,
+ "two scores": {
+  "partners": 3395,
+  "scan": 45726,
+  "runs": 1000,
+  "short": 0.024,
+  "questions": 30917.567,
+  "standard error": 114.08016450510144
+ }
+}

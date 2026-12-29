@@ -1,0 +1,14 @@
+{
+ "experiment": "l_confirm",
+ "plan_sha256": "05aa3705e439c36596a8bd02bf3d41f751369e79066ccff2defe787537e43a97",
+ "date": "2026-12-28",
+ "basis": "Judged by the assistant (Claude) against the locked criteria, within the review loop that the user delegated.",
+ "note": "H1 to H4 are supported, H5 is not: with the order of Qwen and an overall target SUPG fell short in 1.5% of the runs on DBLP-Scholar, where it asked .99 of the questions of a scan, and in 47.5% on DBLP-ACM. Ollama returns only the ten most likely first words; a 'yes' outside them is stored as 0 and ranked by the place in the list (independent_check_ties.json repeats the joins with the similarity instead; no criterion changes).",
+ "author_confirmation": {
+  "date": "2026-12-29",
+  "statement": "The author checked experiment 18 and the later description of other verification rules (rules.json, Supplementary Section S24) and adopted them (replies to the check sheet of experiments 17 to 19 on 2026-12-29: \"확인했고 모두 채택\"; then the request to build the text only on results that support the hypotheses). H1 to H4 serve as results in Section 5 of the paper.",
+  "not_supported": "H5 (with the order of a model and an overall target both methods fall short in more than half of the runs in all eight combinations) is not supported: it holds in six. It is reported as such in Section 6 of the paper, in Table S1 and in Section S23.",
+  "reporting": "Added on 2026-12-29 by the AI assistant for readers of this file, not a statement of the author: the request quoted above concerned the results section (Section 5), which builds on supported results. It led to no omission. Every planned hypothesis of this experiment (H1 to H5) is reported with its outcome in Table S1 of the supplement, and H5, which is not supported, also in Section 6 of the paper.",
+  "section_numbers": "The statement uses the section numbers of the version that the author checked. Supplementary Sections S22, S23, S24 and S25 of that version are now S18, S19, S20 and S21."
+ }
+}

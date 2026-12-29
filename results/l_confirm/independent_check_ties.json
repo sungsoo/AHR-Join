@@ -1,0 +1,233 @@
+{
+ "ties by similarity": true,
+ "rows": [
+  {
+   "case": "scholar",
+   "model": "qwen2.5:7b-instruct",
+   "role": "verifier",
+   "here": {
+    "runs": 500,
+    "low": 1.0,
+    "recall": 0.4226467236467237,
+    "calls": 18622.716,
+    "wrong": 0.21095273023029323
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 1.0,
+    "recall": 0.42276210826210825,
+    "calls": 18952.384,
+    "wrong": 0.2115307553865009
+   }
+  },
+  {
+   "case": "scholar",
+   "model": "qwen2.5:7b-instruct",
+   "role": "order",
+   "here": {
+    "runs": 500,
+    "low": 0.024,
+    "recall": 0.9820826210826211,
+    "calls": 10221.462,
+    "wrong": 0.0
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 0.028,
+    "recall": 0.9828041310541312,
+    "calls": 11418.8445,
+    "wrong": null
+   }
+  },
+  {
+   "case": "scholar",
+   "model": "llama3.1:8b",
+   "role": "verifier",
+   "here": {
+    "runs": 500,
+    "low": 1.0,
+    "recall": 0.8901025641025638,
+    "calls": 22017.916,
+    "wrong": 0.5523445434880976
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 1.0,
+    "recall": 0.8901025641025637,
+    "calls": 21955.6135,
+    "wrong": 0.5521714724794895
+   }
+  },
+  {
+   "case": "scholar",
+   "model": "llama3.1:8b",
+   "role": "order",
+   "here": {
+    "runs": 500,
+    "low": 0.016,
+    "recall": 0.9835470085470085,
+    "calls": 6514.586,
+    "wrong": 0.0
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 0.022,
+    "recall": 0.9830199430199431,
+    "calls": 6493.066,
+    "wrong": null
+   }
+  },
+  {
+   "case": "acm",
+   "model": "qwen2.5:7b-instruct",
+   "role": "verifier",
+   "here": {
+    "runs": 500,
+    "low": 1.0,
+    "recall": 0.49978504672897195,
+    "calls": 3475.978,
+    "wrong": 0.17942819990003983
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 1.0,
+    "recall": 0.4998200934579439,
+    "calls": 3481.332,
+    "wrong": 0.1795647928148755
+   }
+  },
+  {
+   "case": "acm",
+   "model": "qwen2.5:7b-instruct",
+   "role": "order",
+   "here": {
+    "runs": 500,
+    "low": 0.002,
+    "recall": 0.9889252336448598,
+    "calls": 966.35,
+    "wrong": 0.0
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 0.0025,
+    "recall": 0.9894345794392525,
+    "calls": 966.549,
+    "wrong": null
+   }
+  },
+  {
+   "case": "acm",
+   "model": "llama3.1:8b",
+   "role": "verifier",
+   "here": {
+    "runs": 500,
+    "low": 1.0,
+    "recall": 0.8687850467289718,
+    "calls": 466.976,
+    "wrong": 0.2841708953850739
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 1.0,
+    "recall": 0.8687079439252334,
+    "calls": 470.509,
+    "wrong": 0.2839618819230718
+   }
+  },
+  {
+   "case": "acm",
+   "model": "llama3.1:8b",
+   "role": "order",
+   "here": {
+    "runs": 500,
+    "low": 0.004,
+    "recall": 0.9890373831775702,
+    "calls": 1198.456,
+    "wrong": 0.0
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 0.0045,
+    "recall": 0.9892336448598132,
+    "calls": 1198.117,
+    "wrong": null
+   }
+  },
+  {
+   "case": "abt",
+   "model": "qwen2.5:7b-instruct",
+   "role": "verifier",
+   "here": {
+    "runs": 500,
+    "low": 1.0,
+    "recall": 0.5674245014245014,
+    "calls": 5122.328,
+    "wrong": 0.19737906123268897
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 1.0,
+    "recall": 0.5668589743589744,
+    "calls": 5095.644,
+    "wrong": 0.19756922875671235
+   }
+  },
+  {
+   "case": "abt",
+   "model": "qwen2.5:7b-instruct",
+   "role": "order",
+   "here": {
+    "runs": 500,
+    "low": 0.006,
+    "recall": 0.9864216524216525,
+    "calls": 1930.074,
+    "wrong": 0.0
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 0.009,
+    "recall": 0.9858960113960115,
+    "calls": 1839.411,
+    "wrong": null
+   }
+  },
+  {
+   "case": "abt",
+   "model": "llama3.1:8b",
+   "role": "verifier",
+   "here": {
+    "runs": 500,
+    "low": 1.0,
+    "recall": 0.5876524216524217,
+    "calls": 2280.96,
+    "wrong": 0.3989549515389432
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 1.0,
+    "recall": 0.587542735042735,
+    "calls": 2281.0115,
+    "wrong": 0.3990213633319684
+   }
+  },
+  {
+   "case": "abt",
+   "model": "llama3.1:8b",
+   "role": "order",
+   "here": {
+    "runs": 500,
+    "low": 0.014,
+    "recall": 0.9854131054131053,
+    "calls": 1785.008,
+    "wrong": 0.0
+   },
+   "stored": {
+    "runs": 2000,
+    "low": 0.01,
+    "recall": 0.986034188034188,
+    "calls": 1785.257,
+    "wrong": null
+   }
+  }
+ ]
+}

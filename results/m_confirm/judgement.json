@@ -1,0 +1,152 @@
+{
+ "H1": {
+  "supported": true,
+  "short": {
+   "jaccard": 0.0285,
+   "tfidf": 0.0255,
+   "trigram": 0.03,
+   "learned": 0.035,
+   "learned + jaccard": 0.031,
+   "learned + tfidf": 0.0405,
+   "learned + trigram": 0.034
+  }
+ },
+ "H2": {
+  "supported": true,
+  "short, overall target missed": {
+   "BARGAIN-U": {
+    "jaccard": [
+     0.57,
+     0.03
+    ],
+    "tfidf": [
+     0.61,
+     0.05
+    ],
+    "trigram": [
+     0.5,
+     0.01
+    ],
+    "learned": [
+     0.9,
+     0.02
+    ],
+    "learned + trigram": [
+     0.845,
+     0.035
+    ]
+   },
+   "SUPG": {
+    "jaccard": [
+     0.12,
+     0.0
+    ],
+    "tfidf": [
+     0.18,
+     0.0
+    ],
+    "trigram": [
+     0.19,
+     0.0
+    ],
+    "learned": [
+     0.005,
+     0.005
+    ],
+    "learned + trigram": [
+     0.47,
+     0.0
+    ]
+   }
+  }
+ },
+ "H3": {
+  "supported": true,
+  "short": {
+   "BARGAIN-U": {
+    "jaccard": 0.02,
+    "tfidf": 0.04,
+    "trigram": 0.04,
+    "learned": 0.02,
+    "learned + trigram": 0.015
+   },
+   "SUPG": {
+    "jaccard": 0.0,
+    "tfidf": 0.01,
+    "trigram": 0.0,
+    "learned": 0.0,
+    "learned + trigram": 0.0
+   }
+  }
+ },
+ "H4": {
+  "supported": true,
+  "short": {
+   "jaccard": 1.0,
+   "tfidf": 1.0,
+   "trigram": 1.0,
+   "learned": 1.0,
+   "learned + trigram": 0.0
+  }
+ },
+ "H5": {
+  "supported": false,
+  "one cut / scan": {
+   "jaccard": 0.4479186299822728,
+   "tfidf": 0.42382036795618866,
+   "trigram": 0.5452092519006159
+  }
+ },
+ "H6": {
+  "supported": true,
+  "questions": {
+   "jaccard": 774948.053,
+   "tfidf": 404750.5705,
+   "trigram": 2815595.2435,
+   "learned": 40784.7505,
+   "learned + trigram": 30842.4785
+  }
+ },
+ "H7": {
+  "supported": true,
+  "share below the floor": {
+   "jaccard": 0.5222948230056724,
+   "tfidf": 0.47684354132261075,
+   "trigram": 0.4425935233718676,
+   "learned": 0.7562289078767861
+  }
+ },
+ "H8": {
+  "supported": true,
+  "predicted, simulated": {
+   "jaccard": [
+    0.7134819487506932,
+    0.725
+   ],
+   "tfidf": [
+    0.6755241504489606,
+    0.72
+   ],
+   "trigram": [
+    0.6464339219413182,
+    0.64
+   ],
+   "learned": [
+    0.9608467308448554,
+    0.98
+   ],
+   "learned + trigram": [
+    0.9515473307798676,
+    0.94
+   ],
+   "perfect": [
+    0.9524647892645041,
+    0.965
+   ]
+  }
+ },
+ "H9": {
+  "supported": true,
+  "short": 0.915
+ }
+}

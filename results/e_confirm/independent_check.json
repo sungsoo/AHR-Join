@@ -1,0 +1,41 @@
+[
+ {
+  "pair": "Movies",
+  "key": "free",
+  "runs": 400,
+  "pilot": 505.0525,
+  "pilot, standard error": 7.610872177196188,
+  "pilot, program": 508.3345,
+  "one cut": 63316.76,
+  "one cut, standard error": 536.7594802540581,
+  "one cut, program": 63109.561,
+  "short": 13,
+  "candidates equal": true
+ },
+ {
+  "pair": "DBLP-Scholar",
+  "key": "free",
+  "runs": 400,
+  "pilot": 3301.76,
+  "pilot, standard error": 32.07518960146494,
+  "pilot, program": 3339.037,
+  "one cut": 5335.3025,
+  "one cut, standard error": 138.65382151435898,
+  "one cut, program": 5503.6325,
+  "short": 11,
+  "candidates equal": true
+ },
+ {
+  "pair": "Amazon-Google",
+  "key": "rare",
+  "runs": 400,
+  "pilot": 2947.0875,
+  "pilot, standard error": 34.36590535307073,
+  "pilot, program": 2954.525,
+  "one cut": 6910.9625,
+  "one cut, standard error": 313.88403968050005,
+  "one cut, program": 6427.208,
+  "short": 5,
+  "candidates equal": true
+ }
+]

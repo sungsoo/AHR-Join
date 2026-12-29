@@ -1,0 +1,1031 @@
+{
+ "note": "After the verdicts of experiment 22, descriptive. The planned procedure lets a pilot choose one way of selection; its guarantee covers the partners above the chosen floor only. This program counts every version against ALL residual partners, and adds a version without a choice.\n\n    python whole_list.py --work ../../../../results/e_confirm --output whole_list.json\n\ntwo scores:      the fixed setting of the paper (a learned score selects, trigrams order), no pilot\npilot:           as planned (30 partners; a way may miss 5% of them)\nstrict pilot:    60 partners; a way may miss none of them\nwhole list .4:   the candidates of all ways of the plan together; the contract covers every partner that some way holds. Order: the lists (learned, titles, fields) in turn, one pair from each, without repetition (Proposition 5); one cut\nwhole list .5:   the same without the lists between .4 and .5\nSeed 2703, 2,000 runs on all residual queries. The locked functions of run_e_confirm.py are used unchanged. \"cheapest check in hindsight\": the cheapest complete search down to one floor of one score (steps of .01) that finds at least as many partners as the run finds on average; it needs the links.\n",
+ "runs": 2000,
+ "rows": [
+  {
+   "pair": "Movies",
+   "key": "free",
+   "residual queries": 18608,
+   "residual partners, all": 13927,
+   "partners of the best way": 6492,
+   "two scores": {
+    "questions": 30750.62,
+    "questions, 5th and 95th percentile": [
+     24762.6,
+     37907.1
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 3328.871,
+    "mean share of all residual partners": 0.2390228333453005,
+    "below .95 of its own set": 0.0395,
+    "below .95 of the best way": 1.0,
+    "below .95 of all residual partners": 1.0,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.92,
+     "partners": 3332,
+     "questions": 4385
+    },
+    "partners it holds": 3395,
+    "candidates": 54488,
+    "complete search": 45726
+   },
+   "pilot": {
+    "questions": 63455.726,
+    "questions, 5th and 95th percentile": [
+     32713.0,
+     77105.99999999997
+    ],
+    "of these for the pilot": 506.1895,
+    "partners returned": 6286.3895,
+    "mean share of all residual partners": 0.45138145329216633,
+    "below .95 of its own set": 0.027,
+    "below .95 of the best way": 0.0885,
+    "below .95 of all residual partners": 1.0,
+    "cheapest check in hindsight": {
+     "score": "fields",
+     "floor": 0.42,
+     "partners": 6332,
+     "questions": 76458
+    }
+   },
+   "strict pilot": {
+    "questions": 66225.877,
+    "questions, 5th and 95th percentile": [
+     53736.95,
+     77235.65
+    ],
+    "of these for the pilot": 1012.5145,
+    "partners returned": 6348.5505,
+    "mean share of all residual partners": 0.45584479787463206,
+    "below .95 of its own set": 0.0235,
+    "below .95 of the best way": 0.0235,
+    "below .95 of all residual partners": 1.0,
+    "cheapest check in hindsight": {
+     "score": "fields",
+     "floor": 0.41,
+     "partners": 6404,
+     "questions": 83826
+    }
+   },
+   "whole list .4": {
+    "questions": 94816.7825,
+    "questions, 5th and 95th percentile": [
+     76779.25,
+     104799.45
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 6513.459,
+    "mean share of all residual partners": 0.4676857183887413,
+    "below .95 of its own set": 0.026,
+    "below .95 of the best way": 0.0005,
+    "below .95 of all residual partners": 1.0,
+    "cheapest check in hindsight": null,
+    "partners it holds": 6664,
+    "candidates": 197562,
+    "complete search": 113581,
+    "lists": 3,
+    "largest ratio of selected pairs, interleaved to best list": 1.27781047675103
+   },
+   "whole list .5": {
+    "questions": 48799.452,
+    "questions, 5th and 95th percentile": [
+     37834.8,
+     61116.049999999996
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 5966.4435,
+    "mean share of all residual partners": 0.42840837940690746,
+    "below .95 of its own set": 0.033,
+    "below .95 of the best way": 1.0,
+    "below .95 of all residual partners": 1.0,
+    "cheapest check in hindsight": {
+     "score": "fields",
+     "floor": 0.45,
+     "partners": 6054,
+     "questions": 57925
+    },
+    "partners it holds": 6104,
+    "candidates": 107395,
+    "complete search": 65944,
+    "lists": 3,
+    "largest ratio of selected pairs, interleaved to best list": 1.27781047675103
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "free",
+   "residual queries": 60407,
+   "residual partners, all": 1468,
+   "partners of the best way": 1468,
+   "two scores": {
+    "questions": 7328.6365,
+    "questions, 5th and 95th percentile": [
+     5725.0,
+     10306.05
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 1411.566,
+    "mean share of all residual partners": 0.9615572207084468,
+    "below .95 of its own set": 0.031,
+    "below .95 of the best way": 0.159,
+    "below .95 of all residual partners": 0.159,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.58,
+     "partners": 1414,
+     "questions": 6788
+    },
+    "partners it holds": 1438,
+    "candidates": 55446,
+    "complete search": 55036
+   },
+   "pilot": {
+    "questions": 8759.048,
+    "questions, 5th and 95th percentile": [
+     6187.7,
+     12793.849999999999
+    ],
+    "of these for the pilot": 3329.6885,
+    "partners returned": 1395.015,
+    "mean share of all residual partners": 0.950282697547684,
+    "below .95 of its own set": 0.0245,
+    "below .95 of the best way": 0.568,
+    "below .95 of all residual partners": 0.568,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.59,
+     "partners": 1400,
+     "questions": 6379
+    }
+   },
+   "strict pilot": {
+    "questions": 17724.2635,
+    "questions, 5th and 95th percentile": [
+     10593.6,
+     36087.3
+    ],
+    "of these for the pilot": 6633.056,
+    "partners returned": 1427.266,
+    "mean share of all residual partners": 0.9722520435967303,
+    "below .95 of its own set": 0.0265,
+    "below .95 of the best way": 0.1025,
+    "below .95 of all residual partners": 0.1025,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.56,
+     "partners": 1428,
+     "questions": 7826
+    }
+   },
+   "whole list .4": {
+    "questions": 18479.7015,
+    "questions, 5th and 95th percentile": [
+     13576.7,
+     33559.9
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 1441.2145,
+    "mean share of all residual partners": 0.9817537465940055,
+    "below .95 of its own set": 0.029,
+    "below .95 of the best way": 0.029,
+    "below .95 of all residual partners": 0.029,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.53,
+     "partners": 1444,
+     "questions": 10955
+    },
+    "partners it holds": 1468,
+    "candidates": 179428,
+    "complete search": 162719,
+    "lists": 3,
+    "largest ratio of selected pairs, interleaved to best list": 1.5527876631079478
+   },
+   "whole list .5": {
+    "questions": 12244.1955,
+    "questions, 5th and 95th percentile": [
+     9245.35,
+     19947.6
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 1437.998,
+    "mean share of all residual partners": 0.9795626702997275,
+    "below .95 of its own set": 0.0275,
+    "below .95 of the best way": 0.033,
+    "below .95 of all residual partners": 0.033,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.53,
+     "partners": 1444,
+     "questions": 10955
+    },
+    "partners it holds": 1465,
+    "candidates": 98956,
+    "complete search": 91337,
+    "lists": 3,
+    "largest ratio of selected pairs, interleaved to best list": 1.5527876631079478
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "name",
+   "residual queries": 62274,
+   "residual partners, all": 3247,
+   "partners of the best way": 3247,
+   "two scores": {
+    "questions": 6869.5725,
+    "questions, 5th and 95th percentile": [
+     5553.0,
+     9252.749999999998
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 3142.132,
+    "mean share of all residual partners": 0.9677031105635971,
+    "below .95 of its own set": 0.0295,
+    "below .95 of the best way": 0.095,
+    "below .95 of all residual partners": 0.095,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.6,
+     "partners": 3156,
+     "questions": 7905
+    },
+    "partners it holds": 3202,
+    "candidates": 57699,
+    "complete search": 56991
+   },
+   "pilot": {
+    "questions": 7256.6545,
+    "questions, 5th and 95th percentile": [
+     6065.0,
+     9763.0
+    ],
+    "of these for the pilot": 1536.4195,
+    "partners returned": 3111.0645,
+    "mean share of all residual partners": 0.958135047736372,
+    "below .95 of its own set": 0.0325,
+    "below .95 of the best way": 0.2625,
+    "below .95 of all residual partners": 0.2625,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.62,
+     "partners": 3113,
+     "questions": 7236
+    }
+   },
+   "strict pilot": {
+    "questions": 11212.299,
+    "questions, 5th and 95th percentile": [
+     7875.55,
+     20794.1
+    ],
+    "of these for the pilot": 3092.885,
+    "partners returned": 3155.974,
+    "mean share of all residual partners": 0.9719661225746844,
+    "below .95 of its own set": 0.026,
+    "below .95 of the best way": 0.0965,
+    "below .95 of all residual partners": 0.0965,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.6,
+     "partners": 3156,
+     "questions": 7905
+    }
+   },
+   "whole list .4": {
+    "questions": 12196.852,
+    "questions, 5th and 95th percentile": [
+     9648.85,
+     20542.649999999994
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 3184.949,
+    "mean share of all residual partners": 0.9808897443794272,
+    "below .95 of its own set": 0.0315,
+    "below .95 of the best way": 0.0315,
+    "below .95 of all residual partners": 0.0315,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.57,
+     "partners": 3195,
+     "questions": 9206
+    },
+    "partners it holds": 3247,
+    "candidates": 203936,
+    "complete search": 165683,
+    "lists": 3,
+    "largest ratio of selected pairs, interleaved to best list": 1.259649964037401
+   },
+   "whole list .5": {
+    "questions": 9329.015,
+    "questions, 5th and 95th percentile": [
+     7567.95,
+     12744.749999999998
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 3179.9285,
+    "mean share of all residual partners": 0.9793435478903604,
+    "below .95 of its own set": 0.033,
+    "below .95 of the best way": 0.036,
+    "below .95 of all residual partners": 0.036,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.58,
+     "partners": 3181,
+     "questions": 8721
+    },
+    "partners it holds": 3243,
+    "candidates": 110766,
+    "complete search": 93643,
+    "lists": 3,
+    "largest ratio of selected pairs, interleaved to best list": 1.259649964037401
+   }
+  },
+  {
+   "pair": "DBLP-Scholar",
+   "key": "rare",
+   "residual queries": 59748,
+   "residual partners, all": 721,
+   "partners of the best way": 721,
+   "two scores": {
+    "questions": 10506.6845,
+    "questions, 5th and 95th percentile": [
+     7889.95,
+     15214.499999999998
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 683.9855,
+    "mean share of all residual partners": 0.9486622746185853,
+    "below .95 of its own set": 0.0225,
+    "below .95 of the best way": 0.435,
+    "below .95 of all residual partners": 0.435,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.61,
+     "partners": 687,
+     "questions": 4200
+    },
+    "partners it holds": 696,
+    "candidates": 52201,
+    "complete search": 51833
+   },
+   "pilot": {
+    "questions": 10982.551,
+    "questions, 5th and 95th percentile": [
+     7482.8,
+     16186.5
+    ],
+    "of these for the pilot": 6387.735,
+    "partners returned": 688.7095,
+    "mean share of all residual partners": 0.9552142857142858,
+    "below .95 of its own set": 0.0195,
+    "below .95 of the best way": 0.4385,
+    "below .95 of all residual partners": 0.4385,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.6,
+     "partners": 689,
+     "questions": 4506
+    }
+   },
+   "strict pilot": {
+    "questions": 23686.953,
+    "questions, 5th and 95th percentile": [
+     15468.8,
+     39074.7
+    ],
+    "of these for the pilot": 12780.2045,
+    "partners returned": 703.3665,
+    "mean share of all residual partners": 0.9755429958391123,
+    "below .95 of its own set": 0.0145,
+    "below .95 of the best way": 0.0775,
+    "below .95 of all residual partners": 0.0775,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.56,
+     "partners": 705,
+     "questions": 6147
+    }
+   },
+   "whole list .4": {
+    "questions": 30494.776,
+    "questions, 5th and 95th percentile": [
+     21939.85,
+     43743.25
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 708.7185,
+    "mean share of all residual partners": 0.9829660194174756,
+    "below .95 of its own set": 0.023,
+    "below .95 of the best way": 0.023,
+    "below .95 of all residual partners": 0.023,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.54,
+     "partners": 710,
+     "questions": 8289
+    },
+    "partners it holds": 721,
+    "candidates": 166068,
+    "complete search": 153484,
+    "lists": 3,
+    "largest ratio of selected pairs, interleaved to best list": 1.4813895781637718
+   },
+   "whole list .5": {
+    "questions": 18003.6315,
+    "questions, 5th and 95th percentile": [
+     12942.8,
+     27433.75
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 704.949,
+    "mean share of all residual partners": 0.9777378640776698,
+    "below .95 of its own set": 0.0215,
+    "below .95 of the best way": 0.0345,
+    "below .95 of all residual partners": 0.0345,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.56,
+     "partners": 705,
+     "questions": 6147
+    },
+    "partners it holds": 717,
+    "candidates": 90928,
+    "complete search": 85195,
+    "lists": 3,
+    "largest ratio of selected pairs, interleaved to best list": 1.4813895781637718
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "name",
+   "residual queries": 3121,
+   "residual partners, all": 1240,
+   "partners of the best way": 1224,
+   "two scores": {
+    "questions": 10164.899,
+    "questions, 5th and 95th percentile": [
+     6984.5,
+     17048.5
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 1202.075,
+    "mean share of all residual partners": 0.9694153225806452,
+    "below .95 of its own set": 0.023,
+    "below .95 of the best way": 0.023,
+    "below .95 of all residual partners": 0.0795,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.03,
+     "partners": 1204,
+     "questions": 21938
+    },
+    "partners it holds": 1224,
+    "candidates": 54788,
+    "complete search": 49690
+   },
+   "pilot": {
+    "questions": 6846.602,
+    "questions, 5th and 95th percentile": [
+     3530.9,
+     13895.499999999998
+    ],
+    "of these for the pilot": 1218.3845,
+    "partners returned": 1163.3665,
+    "mean share of all residual partners": 0.9381987903225807,
+    "below .95 of its own set": 0.022,
+    "below .95 of the best way": 0.432,
+    "below .95 of all residual partners": 0.668,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.41,
+     "partners": 1167,
+     "questions": 4309
+    }
+   },
+   "strict pilot": {
+    "questions": 11271.5795,
+    "questions, 5th and 95th percentile": [
+     5504.65,
+     18482.85
+    ],
+    "of these for the pilot": 2445.3705,
+    "partners returned": 1196.729,
+    "mean share of all residual partners": 0.9651040322580645,
+    "below .95 of its own set": 0.0205,
+    "below .95 of the best way": 0.0875,
+    "below .95 of all residual partners": 0.192,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.05,
+     "partners": 1198,
+     "questions": 17176
+    }
+   },
+   "whole list .4": {
+    "questions": 10488.5765,
+    "questions, 5th and 95th percentile": [
+     7187.85,
+     17389.45
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 1211.696,
+    "mean share of all residual partners": 0.977174193548387,
+    "below .95 of its own set": 0.0215,
+    "below .95 of the best way": 0.01,
+    "below .95 of all residual partners": 0.0375,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.02,
+     "partners": 1213,
+     "questions": 29312
+    },
+    "partners it holds": 1234,
+    "candidates": 56824,
+    "complete search": 50176,
+    "lists": 2,
+    "largest ratio of selected pairs, interleaved to best list": 1.034960695076541
+   },
+   "whole list .5": {
+    "questions": 10323.283,
+    "questions, 5th and 95th percentile": [
+     7266.5,
+     17093.35
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 1208.7385,
+    "mean share of all residual partners": 0.9747891129032258,
+    "below .95 of its own set": 0.0295,
+    "below .95 of the best way": 0.0205,
+    "below .95 of all residual partners": 0.0455,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.02,
+     "partners": 1213,
+     "questions": 29312
+    },
+    "partners it holds": 1231,
+    "candidates": 55269,
+    "complete search": 49820,
+    "lists": 2,
+    "largest ratio of selected pairs, interleaved to best list": 1.0342298288508558
+   }
+  },
+  {
+   "pair": "Amazon-Google",
+   "key": "rare",
+   "residual queries": 2364,
+   "residual partners, all": 483,
+   "partners of the best way": 470,
+   "two scores": {
+    "questions": 15056.7835,
+    "questions, 5th and 95th percentile": [
+     11772.35,
+     18663.899999999998
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 462.637,
+    "mean share of all residual partners": 0.9578405797101449,
+    "below .95 of its own set": 0.0165,
+    "below .95 of the best way": 0.0165,
+    "below .95 of all residual partners": 0.198,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.02,
+     "partners": 463,
+     "questions": 26610
+    },
+    "partners it holds": 470,
+    "candidates": 49618,
+    "complete search": 46641
+   },
+   "pilot": {
+    "questions": 9283.181,
+    "questions, 5th and 95th percentile": [
+     4128.55,
+     19681.55
+    ],
+    "of these for the pilot": 2960.446,
+    "partners returned": 450.7755,
+    "mean share of all residual partners": 0.9332826086956523,
+    "below .95 of its own set": 0.0105,
+    "below .95 of the best way": 0.231,
+    "below .95 of all residual partners": 0.7135,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.4,
+     "partners": 454,
+     "questions": 3163
+    }
+   },
+   "strict pilot": {
+    "questions": 17613.6085,
+    "questions, 5th and 95th percentile": [
+     7294.25,
+     23277.5
+    ],
+    "of these for the pilot": 5938.656,
+    "partners returned": 461.4305,
+    "mean share of all residual partners": 0.9553426501035197,
+    "below .95 of its own set": 0.005,
+    "below .95 of the best way": 0.0515,
+    "below .95 of all residual partners": 0.2965,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.02,
+     "partners": 463,
+     "questions": 26610
+    }
+   },
+   "whole list .4": {
+    "questions": 15357.5685,
+    "questions, 5th and 95th percentile": [
+     11940.4,
+     18989.2
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 470.4365,
+    "mean share of all residual partners": 0.973988612836439,
+    "below .95 of its own set": 0.0155,
+    "below .95 of the best way": 0.003,
+    "below .95 of all residual partners": 0.042,
+    "cheapest check in hindsight": null,
+    "partners it holds": 478,
+    "candidates": 51215,
+    "complete search": 47109,
+    "lists": 2,
+    "largest ratio of selected pairs, interleaved to best list": 1.0287610619469028
+   },
+   "whole list .5": {
+    "questions": 15080.7985,
+    "questions, 5th and 95th percentile": [
+     11956.7,
+     18668.199999999997
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 468.5445,
+    "mean share of all residual partners": 0.9700714285714286,
+    "below .95 of its own set": 0.018,
+    "below .95 of the best way": 0.0035,
+    "below .95 of all residual partners": 0.0635,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.01,
+     "partners": 470,
+     "questions": 46641
+    },
+    "partners it holds": 476,
+    "candidates": 49988,
+    "complete search": 46764,
+    "lists": 2,
+    "largest ratio of selected pairs, interleaved to best list": 1.106301718650541
+   }
+  },
+  {
+   "pair": "DBLP-ACM",
+   "key": "name",
+   "residual queries": 284,
+   "residual partners, all": 214,
+   "partners of the best way": 214,
+   "two scores": {
+    "questions": 454.0585,
+    "questions, 5th and 95th percentile": [
+     389.0,
+     519.0
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 206.8355,
+    "mean share of all residual partners": 0.9665210280373832,
+    "below .95 of its own set": 0.002,
+    "below .95 of the best way": 0.0785,
+    "below .95 of all residual partners": 0.0785,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.97,
+     "partners": 207,
+     "questions": 360
+    },
+    "partners it holds": 209,
+    "candidates": 706,
+    "complete search": 565
+   },
+   "pilot": {
+    "questions": 560.552,
+    "questions, 5th and 95th percentile": [
+     479.0,
+     645.05
+    ],
+    "of these for the pilot": 158.589,
+    "partners returned": 206.0965,
+    "mean share of all residual partners": 0.9630677570093458,
+    "below .95 of its own set": 0.0005,
+    "below .95 of the best way": 0.112,
+    "below .95 of all residual partners": 0.112,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.97,
+     "partners": 207,
+     "questions": 360
+    }
+   },
+   "strict pilot": {
+    "questions": 786.33,
+    "questions, 5th and 95th percentile": [
+     623.0,
+     917.0
+    ],
+    "of these for the pilot": 318.678,
+    "partners returned": 210.8565,
+    "mean share of all residual partners": 0.9853107476635514,
+    "below .95 of its own set": 0.0,
+    "below .95 of the best way": 0.0085,
+    "below .95 of all residual partners": 0.0085,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.49,
+     "partners": 211,
+     "questions": 609
+    }
+   },
+   "whole list .4": {
+    "questions": 758.802,
+    "questions, 5th and 95th percentile": [
+     636.95,
+     876.0
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 211.6905,
+    "mean share of all residual partners": 0.9892079439252336,
+    "below .95 of its own set": 0.004,
+    "below .95 of the best way": 0.004,
+    "below .95 of all residual partners": 0.004,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.46,
+     "partners": 212,
+     "questions": 646
+    },
+    "partners it holds": 214,
+    "candidates": 3319,
+    "complete search": 1111,
+    "lists": 3,
+    "largest ratio of selected pairs, interleaved to best list": 1.2448979591836735
+   },
+   "whole list .5": {
+    "questions": 664.389,
+    "questions, 5th and 95th percentile": [
+     559.0,
+     767.0
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 211.71,
+    "mean share of all residual partners": 0.9892990654205608,
+    "below .95 of its own set": 0.0035,
+    "below .95 of the best way": 0.0035,
+    "below .95 of all residual partners": 0.0035,
+    "cheapest check in hindsight": {
+     "score": "title",
+     "floor": 0.46,
+     "partners": 212,
+     "questions": 646
+    },
+    "partners it holds": 214,
+    "candidates": 2175,
+    "complete search": 912,
+    "lists": 3,
+    "largest ratio of selected pairs, interleaved to best list": 1.2448979591836735
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "name",
+   "residual queries": 1082,
+   "residual partners, all": 1082,
+   "partners of the best way": 1075,
+   "two scores": {
+    "questions": 1516.1015,
+    "questions, 5th and 95th percentile": [
+     1215.95,
+     1967.05
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 1055.788,
+    "mean share of all residual partners": 0.9757744916820702,
+    "below .95 of its own set": 0.023,
+    "below .95 of the best way": 0.023,
+    "below .95 of all residual partners": 0.0425,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.04,
+     "partners": 1068,
+     "questions": 1453
+    },
+    "partners it holds": 1075,
+    "candidates": 273037,
+    "complete search": 3245
+   },
+   "pilot": {
+    "questions": 1388.3745,
+    "questions, 5th and 95th percentile": [
+     1044.9,
+     1976.1
+    ],
+    "of these for the pilot": 108.248,
+    "partners returned": 1021.445,
+    "mean share of all residual partners": 0.9440341959334566,
+    "below .95 of its own set": 0.0225,
+    "below .95 of the best way": 0.522,
+    "below .95 of all residual partners": 0.53,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.04,
+     "partners": 1068,
+     "questions": 1453
+    }
+   },
+   "strict pilot": {
+    "questions": 1652.454,
+    "questions, 5th and 95th percentile": [
+     1238.95,
+     2166.05
+    ],
+    "of these for the pilot": 229.4385,
+    "partners returned": 1054.678,
+    "mean share of all residual partners": 0.9747486136783735,
+    "below .95 of its own set": 0.024,
+    "below .95 of the best way": 0.0555,
+    "below .95 of all residual partners": 0.0695,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.04,
+     "partners": 1068,
+     "questions": 1453
+    }
+   },
+   "whole list .4": {
+    "questions": 1479.3465,
+    "questions, 5th and 95th percentile": [
+     1199.0,
+     1905.1
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 1056.3285,
+    "mean share of all residual partners": 0.9762740295748614,
+    "below .95 of its own set": 0.034,
+    "below .95 of the best way": 0.0285,
+    "below .95 of all residual partners": 0.053,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.04,
+     "partners": 1068,
+     "questions": 1453
+    },
+    "partners it holds": 1076,
+    "candidates": 273278,
+    "complete search": 3027,
+    "lists": 2,
+    "largest ratio of selected pairs, interleaved to best list": 1.0244565217391304
+   },
+   "whole list .5": {
+    "questions": 1507.2985,
+    "questions, 5th and 95th percentile": [
+     1208.0,
+     1952.1
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 1055.024,
+    "mean share of all residual partners": 0.975068391866913,
+    "below .95 of its own set": 0.034,
+    "below .95 of the best way": 0.034,
+    "below .95 of all residual partners": 0.052,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.04,
+     "partners": 1068,
+     "questions": 1453
+    },
+    "partners it holds": 1075,
+    "candidates": 273069,
+    "complete search": 3238,
+    "lists": 2,
+    "largest ratio of selected pairs, interleaved to best list": 1.0224598930481283
+   }
+  },
+  {
+   "pair": "Abt-Buy",
+   "key": "rare",
+   "residual queries": 370,
+   "residual partners, all": 370,
+   "partners of the best way": 363,
+   "two scores": {
+    "questions": 1158.7085,
+    "questions, 5th and 95th percentile": [
+     705.0,
+     1685.1
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 357.8365,
+    "mean share of all residual partners": 0.9671256756756756,
+    "below .95 of its own set": 0.0135,
+    "below .95 of the best way": 0.0135,
+    "below .95 of all residual partners": 0.085,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.02,
+     "partners": 358,
+     "questions": 2011
+    },
+    "partners it holds": 363,
+    "candidates": 92560,
+    "complete search": 2458
+   },
+   "pilot": {
+    "questions": 1335.088,
+    "questions, 5th and 95th percentile": [
+     568.5500000000001,
+     2042.05
+    ],
+    "of these for the pilot": 274.2115,
+    "partners returned": 354.482,
+    "mean share of all residual partners": 0.9580594594594596,
+    "below .95 of its own set": 0.0055,
+    "below .95 of the best way": 0.092,
+    "below .95 of all residual partners": 0.1445,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.05,
+     "partners": 355,
+     "questions": 648
+    }
+   },
+   "strict pilot": {
+    "questions": 1600.264,
+    "questions, 5th and 95th percentile": [
+     978.85,
+     2262.05
+    ],
+    "of these for the pilot": 548.7845,
+    "partners returned": 358.9225,
+    "mean share of all residual partners": 0.9700608108108109,
+    "below .95 of its own set": 0.005,
+    "below .95 of the best way": 0.005,
+    "below .95 of all residual partners": 0.044,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.01,
+     "partners": 363,
+     "questions": 2458
+    }
+   },
+   "whole list .4": {
+    "questions": 1092.9735,
+    "questions, 5th and 95th percentile": [
+     687.0,
+     1632.0
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 358.885,
+    "mean share of all residual partners": 0.9699594594594594,
+    "below .95 of its own set": 0.01,
+    "below .95 of the best way": 0.0075,
+    "below .95 of all residual partners": 0.0585,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.01,
+     "partners": 363,
+     "questions": 2458
+    },
+    "partners it holds": 364,
+    "candidates": 92604,
+    "complete search": 2251,
+    "lists": 2,
+    "largest ratio of selected pairs, interleaved to best list": 1.011049723756906
+   },
+   "whole list .5": {
+    "questions": 1167.6585,
+    "questions, 5th and 95th percentile": [
+     707.0,
+     1738.2499999999998
+    ],
+    "of these for the pilot": 0.0,
+    "partners returned": 357.817,
+    "mean share of all residual partners": 0.967072972972973,
+    "below .95 of its own set": 0.0145,
+    "below .95 of the best way": 0.0145,
+    "below .95 of all residual partners": 0.087,
+    "cheapest check in hindsight": {
+     "score": "learned",
+     "floor": 0.02,
+     "partners": 358,
+     "questions": 2011
+    },
+    "partners it holds": 363,
+    "candidates": 92567,
+    "complete search": 2460,
+    "lists": 2,
+    "largest ratio of selected pairs, interleaved to best list": 1.0186335403726707
+   }
+  }
+ ]
+}

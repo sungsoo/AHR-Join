@@ -1,0 +1,12 @@
+N 736 scan 27647 pi 0.719
+n 100.0
+learned              scan  27647 calib   3785 | mixed    11846 low  1.3 | raw    14473 low  1.3
+jaccard              scan  27635 calib   3783 | mixed     7224 low  2.2 | raw     7699 low  3.2
+tfidf                scan  27629 calib   3782 | mixed     5719 low  2.7 | raw     6061 low  1.8
+trigram              scan  27626 calib   3782 | mixed     5398 low  2.2 | raw     5594 low  2.3
+neural               scan  27659 calib   3786 | mixed    12641 low  1.8 | raw    15154 low  2.8
+mean tri+learned     scan  27631 calib   3782 | mixed     6755 low  2.0 | raw     6956 low  1.8
+prod                 scan  27637 calib   3783 | mixed     8628 low  1.8 | raw     9243 low  1.8
+rank mean            scan  27624 calib   3781 | mixed     8180 low  1.2 | raw     7964 low  1.8
+mean of 3 strings    scan  27626 calib   3782 | mixed     5377 low  2.3 | raw     5593 low  3.2
+mean of 5 ranks      scan  27624 calib   3781 | mixed     7221 low  1.5 | raw     6748 low  2.3

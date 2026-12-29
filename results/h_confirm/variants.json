@@ -1,0 +1,5773 @@
+{
+ "seed": 2202,
+ "beta": 0.02,
+ "r": 150,
+ "rows": [
+  {
+   "workload": "DBLP-Scholar",
+   "key": "free",
+   "score": "jaccard",
+   "partners": 1463,
+   "pi": 0.719139950086389,
+   "scan": 3899659,
+   "status": "sampled",
+   "budget": 265687,
+   "pairs": 4087392,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8906766917293234,
+     "p05": 0.8424812030075188,
+     "overall": 0.9692954501823766,
+     "overall_missed": 0.04,
+     "calls": 4246.695,
+     "labels_paid": 2005.33,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9822282980177716,
+     "short_in_region": 0.035
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 200,
+     "low": 0.16,
+     "recall": 0.9568489405331511,
+     "p05": 0.9419002050580998,
+     "overall": 0.9568489405331511,
+     "overall_missed": 0.16,
+     "calls": 5665.855,
+     "labels_paid": 2325.995,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9760765550239233,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.84,
+     "recall": 0.9433629528366371,
+     "p05": 0.9330143540669856,
+     "overall": 0.9840929161067383,
+     "overall_missed": 0.0,
+     "calls": 11988.7,
+     "labels_paid": 11499.715,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9822282980177716,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.973291182501709,
+     "p05": 0.9706083390293917,
+     "overall": 0.973291182501709,
+     "overall_missed": 0.0,
+     "calls": 9214.665,
+     "labels_paid": 8997.43,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9760765550239233,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9822282980177716,
+     "p05": 0.9822282980177717,
+     "overall": 0.9950086388942216,
+     "overall_missed": 0.0,
+     "calls": 15343.985,
+     "labels_paid": 15343.975,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9822282980177716,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9760765550239233,
+     "p05": 0.9760765550239234,
+     "overall": 0.9760765550239233,
+     "overall_missed": 0.0,
+     "calls": 9600.0,
+     "labels_paid": 9600.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9760765550239233,
+     "short_in_region": 0.005
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3902724.36,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3905759.39,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.995516062884484,
+     "calls": 2716642.83,
+     "all_pairs": 0.665
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.986049213943951,
+     "calls": 527716.13,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9826076555023924,
+     "calls": 941562.295,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "free",
+   "score": "tfidf",
+   "partners": 1466,
+   "pi": 0.7187260168841136,
+   "scan": 761296,
+   "status": "sampled",
+   "budget": 51565,
+   "pairs": 819784,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.99387448840382,
+     "p05": 0.9884038199181446,
+     "overall": 0.9982770529547199,
+     "overall_missed": 0.0,
+     "calls": 362145.925,
+     "labels_paid": 445.42,
+     "whole_region": 0.465,
+     "partners_in_region": 0.9939392905866302,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9914358799454297,
+     "p05": 0.9788540245566166,
+     "overall": 0.9914358799454297,
+     "overall_missed": 0.0,
+     "calls": 456345.835,
+     "labels_paid": 510.48,
+     "whole_region": 0.595,
+     "partners_in_region": 0.9914358799454297,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8913881309686221,
+     "p05": 0.86081173260573,
+     "overall": 0.9694503069838833,
+     "overall_missed": 0.0,
+     "calls": 5478.345,
+     "labels_paid": 3649.505,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9884242837653479,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.065,
+     "recall": 0.9605013642564803,
+     "p05": 0.9474420190995908,
+     "overall": 0.9605013642564803,
+     "overall_missed": 0.065,
+     "calls": 6479.4,
+     "labels_paid": 3993.005,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9788540245566165,
+     "short_in_region": 0.035
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.07,
+     "recall": 0.9738301500682128,
+     "p05": 0.9481582537517054,
+     "overall": 0.9926391020721412,
+     "overall_missed": 0.0,
+     "calls": 15953.71,
+     "labels_paid": 15757.48,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9886698499317871,
+     "short_in_region": 0.035
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9786698499317871,
+     "p05": 0.9781718963165075,
+     "overall": 0.9786698499317871,
+     "overall_missed": 0.0,
+     "calls": 9572.16,
+     "labels_paid": 9555.52,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9788540245566165,
+     "short_in_region": 0.03
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 762231.505,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 763152.255,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9952762619372442,
+     "calls": 539462.81,
+     "all_pairs": 0.66
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9853069577080491,
+     "calls": 118475.59,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9821793997271487,
+     "calls": 186854.225,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "free",
+   "score": "trigram",
+   "partners": 1468,
+   "pi": 0.7184503260452627,
+   "scan": 5779566,
+   "status": "sampled",
+   "budget": 396215,
+   "pairs": 6049622,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8894652588555858,
+     "p05": 0.8616825613079019,
+     "overall": 0.9688789796701189,
+     "overall_missed": 0.0,
+     "calls": 3318.56,
+     "labels_paid": 2015.26,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9840871934604906,
+     "short_in_region": 0.02
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9616689373297003,
+     "p05": 0.9529972752043597,
+     "overall": 0.9616689373297003,
+     "overall_missed": 0.015,
+     "calls": 3956.185,
+     "labels_paid": 2698.355,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9775204359673028,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9799523160762942,
+     "p05": 0.973433242506812,
+     "overall": 0.9943555811277329,
+     "overall_missed": 0.0,
+     "calls": 6674.195,
+     "labels_paid": 6619.775,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9850136239782016,
+     "short_in_region": 0.02
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9775136239782019,
+     "p05": 0.9775204359673024,
+     "overall": 0.9775136239782019,
+     "overall_missed": 0.0,
+     "calls": 4799.405,
+     "labels_paid": 4798.835,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9775204359673028,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9851226158038148,
+     "p05": 0.9836512261580381,
+     "overall": 0.9958112773302646,
+     "overall_missed": 0.0,
+     "calls": 7040.0,
+     "labels_paid": 7040.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9851226158038148,
+     "short_in_region": 0.045
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9775204359673028,
+     "p05": 0.9775204359673024,
+     "overall": 0.9775204359673028,
+     "overall_missed": 0.0,
+     "calls": 4800.0,
+     "labels_paid": 4800.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9775204359673028,
+     "short_in_region": 0.03
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 5784082.995,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 5788514.72,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9910115803814713,
+     "calls": 464935.42,
+     "all_pairs": 0.01
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9837295640326974,
+     "calls": 746320.34,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9818222070844687,
+     "calls": 1394377.57,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "free",
+   "score": "neural",
+   "partners": 1454,
+   "pi": 0.7203846153846154,
+   "scan": 39572325,
+   "status": "sampled",
+   "budget": 2697693,
+   "pairs": 40576936,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6675894085281981,
+     "p05": 0.6581499312242091,
+     "overall": 0.9070528846153845,
+     "overall_missed": 1.0,
+     "calls": 6819.1,
+     "labels_paid": 6639.125,
+     "whole_region": 0.0,
+     "partners_in_region": 0.683493810178817,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6701685006877579,
+     "p05": 0.6581843191196699,
+     "overall": 0.6701685006877579,
+     "overall_missed": 1.0,
+     "calls": 6158.275,
+     "labels_paid": 6052.725,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6707702888583219,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6878266850068775,
+     "p05": 0.671939477303989,
+     "overall": 0.9127115384615385,
+     "overall_missed": 1.0,
+     "calls": 8384.0,
+     "labels_paid": 8384.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6878266850068775,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6707702888583219,
+     "p05": 0.6581843191196699,
+     "overall": 0.6707702888583219,
+     "overall_missed": 1.0,
+     "calls": 6240.0,
+     "labels_paid": 6240.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6707702888583219,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.686382393397524,
+     "p05": 0.671939477303989,
+     "overall": 0.9123076923076923,
+     "overall_missed": 1.0,
+     "calls": 8144.0,
+     "labels_paid": 8144.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.686382393397524,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6665749656121045,
+     "p05": 0.6581843191196699,
+     "overall": 0.6665749656121045,
+     "overall_missed": 1.0,
+     "calls": 5760.0,
+     "labels_paid": 5760.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6665749656121045,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 39588648.65,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 39604758.45,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 39636231.6,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9876891334250345,
+     "calls": 21834296.675,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.983012379642366,
+     "calls": 18026853.875,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "free",
+   "score": "learned",
+   "partners": 1438,
+   "pi": 0.722608024691358,
+   "scan": 55078,
+   "status": "sampled",
+   "budget": 3733,
+   "pairs": 55446,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 55078.09,
+     "labels_paid": 17.845,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 55078.315,
+     "labels_paid": 36.99,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 55081.615,
+     "labels_paid": 320.22,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.9,
+     "recall": 0.9361613351877608,
+     "p05": 0.9290681502086231,
+     "overall": 0.9361613351877608,
+     "overall_missed": 0.9,
+     "calls": 9695.43,
+     "labels_paid": 363.335,
+     "whole_region": 0.1,
+     "partners_in_region": 0.9361613351877608,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8381223922114046,
+     "p05": 0.810778859527121,
+     "overall": 0.9550964506172839,
+     "overall_missed": 0.13,
+     "calls": 3543.95,
+     "labels_paid": 1913.615,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9329624478442281,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9140333796940194,
+     "p05": 0.9047287899860917,
+     "overall": 0.9140333796940194,
+     "overall_missed": 1.0,
+     "calls": 4010.945,
+     "labels_paid": 2595.35,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9290681502086232,
+     "short_in_region": 0.015
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 55086.39,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.045,
+     "recall": 0.9967072322670376,
+     "calls": 52867.255,
+     "all_pairs": 0.955
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9967802503477051,
+     "calls": 52379.84,
+     "all_pairs": 0.93
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9900799721835883,
+     "calls": 38529.375,
+     "all_pairs": 0.33
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9825104311543811,
+     "calls": 27198.065,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "free",
+   "score": "perfect",
+   "partners": 1463,
+   "pi": 0.719139950086389,
+   "scan": 3899659,
+   "status": "sampled",
+   "budget": 268246,
+   "pairs": 4087392,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 200,
+     "low": 0.995,
+     "recall": 0.902053998632946,
+     "p05": 0.8680451127819548,
+     "overall": 0.9724908811672105,
+     "overall_missed": 0.0,
+     "calls": 2407.97,
+     "labels_paid": 1435.75,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9866917293233084,
+     "p05": 0.9801777170198223,
+     "overall": 0.9866917293233084,
+     "overall_missed": 0.0,
+     "calls": 2103.69,
+     "labels_paid": 1618.08,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.02
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9898598769651401,
+     "p05": 0.9856117566643883,
+     "overall": 0.9971520445382991,
+     "overall_missed": 0.0,
+     "calls": 5473.28,
+     "labels_paid": 5396.29,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.02
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2399.985,
+     "labels_paid": 2399.985,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.005
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 5744.0,
+     "labels_paid": 5744.0,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2400.0,
+     "labels_paid": 2400.0,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.005
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3902750.685,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9941216678058784,
+     "calls": 152099.51,
+     "all_pairs": 0.005
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9859808612440191,
+     "calls": 260709.725,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.983010936431989,
+     "calls": 503428.58,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9846992481203009,
+     "calls": 943440.855,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "free",
+   "score": "jaccard",
+   "partners": 713,
+   "pi": 0.7235362543621559,
+   "scan": 1955442,
+   "status": "sampled",
+   "budget": 271527,
+   "pairs": 2045304,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8795932678821878,
+     "p05": 0.8484572230014026,
+     "overall": 0.9667119038386971,
+     "overall_missed": 0.005,
+     "calls": 1879.355,
+     "labels_paid": 1294.705,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9571178120617112,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 200,
+     "low": 0.915,
+     "recall": 0.9424754558204769,
+     "p05": 0.9312762973352033,
+     "overall": 0.9424754558204769,
+     "overall_missed": 0.915,
+     "calls": 2281.12,
+     "labels_paid": 1675.005,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9537096774193546,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9584852734922862,
+     "p05": 0.9551192145862553,
+     "overall": 0.9885226832105468,
+     "overall_missed": 0.0,
+     "calls": 3622.32,
+     "labels_paid": 3608.22,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9608345021037868,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9539551192145861,
+     "p05": 0.9509116409537167,
+     "overall": 0.9539551192145861,
+     "overall_missed": 0.0,
+     "calls": 2674.625,
+     "labels_paid": 2673.955,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9539761570827489,
+     "short_in_region": 0.03
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9597475455820478,
+     "p05": 0.9565217391304348,
+     "overall": 0.9888716556804965,
+     "overall_missed": 0.0,
+     "calls": 3596.0,
+     "labels_paid": 3596.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9597475455820478,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9541093969144459,
+     "p05": 0.9509116409537167,
+     "overall": 0.9541093969144459,
+     "overall_missed": 0.0,
+     "calls": 2688.0,
+     "labels_paid": 2688.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9541093969144459,
+     "short_in_region": 0.03
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 1958419.105,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 1961300.7,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9954628330995792,
+     "calls": 1327243.505,
+     "all_pairs": 0.62
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9880014025245442,
+     "calls": 486165.79,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9878541374474054,
+     "calls": 843474.385,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "free",
+   "score": "tfidf",
+   "partners": 714,
+   "pi": 0.7232558139534884,
+   "scan": 380986,
+   "status": "sampled",
+   "budget": 53432,
+   "pairs": 410502,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9901260504201681,
+     "p05": 0.9873949579831933,
+     "overall": 0.997267441860465,
+     "overall_missed": 0.0,
+     "calls": 107508.29,
+     "labels_paid": 453.775,
+     "whole_region": 0.27,
+     "partners_in_region": 0.9907983193277312,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 200,
+     "low": 0.25,
+     "recall": 0.9530042016806723,
+     "p05": 0.9355742296918768,
+     "overall": 0.9530042016806723,
+     "overall_missed": 0.25,
+     "calls": 2278.75,
+     "labels_paid": 487.825,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9565826330532212,
+     "short_in_region": 0.005
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.995,
+     "recall": 0.9114705882352943,
+     "p05": 0.880812324929972,
+     "overall": 0.9754999999999999,
+     "overall_missed": 0.0,
+     "calls": 3943.47,
+     "labels_paid": 3290.715,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9873949579831932,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.41,
+     "recall": 0.9518417366946779,
+     "p05": 0.9453781512605042,
+     "overall": 0.9518417366946779,
+     "overall_missed": 0.41,
+     "calls": 2453.595,
+     "labels_paid": 2239.195,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9563025210084034,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9866806722689077,
+     "p05": 0.9845938375350141,
+     "overall": 0.996313953488372,
+     "overall_missed": 0.0,
+     "calls": 7651.235,
+     "labels_paid": 7647.18,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9873949579831932,
+     "short_in_region": 0.02
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9577030812324929,
+     "p05": 0.9537815126050421,
+     "overall": 0.9577030812324929,
+     "overall_missed": 0.0,
+     "calls": 2735.99,
+     "labels_paid": 2735.985,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9577030812324929,
+     "short_in_region": 0.005
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 381955.965,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 382895.73,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9939145658263305,
+     "calls": 238517.605,
+     "all_pairs": 0.525
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9878991596638655,
+     "calls": 110625.615,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9869187675070029,
+     "calls": 167457.985,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "free",
+   "score": "trigram",
+   "partners": 716,
+   "pi": 0.7226955848179706,
+   "scan": 2897700,
+   "status": "sampled",
+   "budget": 396673,
+   "pairs": 3032058,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 200,
+     "low": 0.975,
+     "recall": 0.9244972067039106,
+     "p05": 0.8980446927374302,
+     "overall": 0.9790627420604184,
+     "overall_missed": 0.0,
+     "calls": 2113.455,
+     "labels_paid": 1662.04,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9903072625698326,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.980691340782123,
+     "p05": 0.9706005586592178,
+     "overall": 0.980691340782123,
+     "overall_missed": 0.0,
+     "calls": 3441.875,
+     "labels_paid": 2704.705,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9930167597765361,
+     "short_in_region": 0.04
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.990537709497207,
+     "p05": 0.9902234636871509,
+     "overall": 0.9973760650658408,
+     "overall_missed": 0.0,
+     "calls": 3532.55,
+     "labels_paid": 3530.145,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9910055865921791,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9930027932960894,
+     "p05": 0.9930167597765364,
+     "overall": 0.9930027932960894,
+     "overall_missed": 0.0,
+     "calls": 4799.19,
+     "labels_paid": 4798.835,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9930167597765361,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9908659217877098,
+     "p05": 0.9902234636871509,
+     "overall": 0.9974670797831143,
+     "overall_missed": 0.0,
+     "calls": 3428.0,
+     "labels_paid": 3428.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9908659217877098,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9930167597765361,
+     "p05": 0.9930167597765364,
+     "overall": 0.9930167597765361,
+     "overall_missed": 0.0,
+     "calls": 4800.0,
+     "labels_paid": 4800.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9930167597765361,
+     "short_in_region": 0.005
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2902158.38,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2906470.695,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9929120111731842,
+     "calls": 429137.055,
+     "all_pairs": 0.015
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9863896648044692,
+     "calls": 698176.595,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9887011173184359,
+     "calls": 1232756.74,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "free",
+   "score": "neural",
+   "partners": 711,
+   "pi": 0.7240977881257276,
+   "scan": 19801574,
+   "status": "sampled",
+   "budget": 2717927,
+   "pairs": 20285654,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6811884669479606,
+     "p05": 0.659634317862166,
+     "overall": 0.9120391928599145,
+     "overall_missed": 1.0,
+     "calls": 4641.15,
+     "labels_paid": 4612.2,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6846694796061884,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6848804500703236,
+     "p05": 0.6848804500703235,
+     "overall": 0.6848804500703236,
+     "overall_missed": 1.0,
+     "calls": 4792.925,
+     "labels_paid": 4783.725,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6849507735583685,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.680239099859353,
+     "p05": 0.6610407876230661,
+     "overall": 0.9117772603802873,
+     "overall_missed": 1.0,
+     "calls": 4436.0,
+     "labels_paid": 4436.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.680239099859353,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6849507735583685,
+     "p05": 0.6849507735583685,
+     "overall": 0.6849507735583685,
+     "overall_missed": 1.0,
+     "calls": 4800.0,
+     "labels_paid": 4800.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6849507735583685,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6728551336146273,
+     "p05": 0.6610407876230661,
+     "overall": 0.9097400077609624,
+     "overall_missed": 1.0,
+     "calls": 3836.0,
+     "labels_paid": 3836.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6728551336146273,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6849507735583685,
+     "p05": 0.6849507735583685,
+     "overall": 0.6849507735583685,
+     "overall_missed": 1.0,
+     "calls": 4800.0,
+     "labels_paid": 4800.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6849507735583685,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 19817225.8,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 19832310.2,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9995428973277075,
+     "calls": 19572483.775,
+     "all_pairs": 0.975
+    },
+    "SUPG, residual, x2": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9881504922644163,
+     "calls": 12263835.55,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9872362869198312,
+     "calls": 11870226.65,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "free",
+   "score": "learned",
+   "partners": 702,
+   "pi": 0.7266355140186916,
+   "scan": 27431,
+   "status": "sampled",
+   "budget": 3911,
+   "pairs": 27626,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 27431.095,
+     "labels_paid": 18.375,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 27431.805,
+     "labels_paid": 38.975,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.895,
+     "recall": 0.9005270655270655,
+     "p05": 0.8318376068376069,
+     "overall": 0.9728076323987538,
+     "overall_missed": 0.035,
+     "calls": 3593.67,
+     "labels_paid": 279.365,
+     "whole_region": 0.055,
+     "partners_in_region": 0.9286609686609687,
+     "short_in_region": 0.005
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.995,
+     "recall": 0.9206267806267803,
+     "p05": 0.9202279202279202,
+     "overall": 0.9206267806267803,
+     "overall_missed": 0.995,
+     "calls": 2439.125,
+     "labels_paid": 367.615,
+     "whole_region": 0.005,
+     "partners_in_region": 0.9206267806267803,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8603561253561253,
+     "p05": 0.838960113960114,
+     "overall": 0.961826323987539,
+     "overall_missed": 0.0,
+     "calls": 2202.415,
+     "labels_paid": 1662.7,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9236182336182337,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.913468660968661,
+     "p05": 0.9074074074074074,
+     "overall": 0.913468660968661,
+     "overall_missed": 1.0,
+     "calls": 2248.455,
+     "labels_paid": 1928.16,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9202279202279199,
+     "short_in_region": 0.015
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 27441.445,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9982905982905983,
+     "calls": 26968.435,
+     "all_pairs": 0.98
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9978490028490029,
+     "calls": 26637.475,
+     "all_pairs": 0.955
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9912108262108262,
+     "calls": 18506.74,
+     "all_pairs": 0.265
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9873219373219374,
+     "calls": 15666.485,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar, second half",
+   "key": "free",
+   "score": "perfect",
+   "partners": 713,
+   "pi": 0.7235362543621559,
+   "scan": 1955442,
+   "status": "sampled",
+   "budget": 264601,
+   "pairs": 2045304,
+   "rows": {
+    "BARGAIN .02, overall, x0.01": {
+     "runs": 200,
+     "low": 0.965,
+     "recall": 0.91992286115007,
+     "p05": 0.8877980364656382,
+     "overall": 0.9778615742535867,
+     "overall_missed": 0.0,
+     "calls": 1611.98,
+     "labels_paid": 1247.11,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.035
+    },
+    "BARGAIN .02, residual, x0.01": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9949719495091165,
+     "p05": 0.9901823281907434,
+     "overall": 0.9949719495091165,
+     "overall_missed": 0.0,
+     "calls": 1153.72,
+     "labels_paid": 1069.405,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9992286115007013,
+     "p05": 0.9971949509116409,
+     "overall": 0.999786739046142,
+     "overall_missed": 0.0,
+     "calls": 2866.78,
+     "labels_paid": 2864.44,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1200.0,
+     "labels_paid": 1200.0,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2876.0,
+     "labels_paid": 2876.0,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.04
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1200.0,
+     "labels_paid": 1200.0,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 1958342.015,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9934081346423562,
+     "calls": 201948.935,
+     "all_pairs": 0.04
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9880154277699859,
+     "calls": 248537.865,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9887237026647966,
+     "calls": 466149.81,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9932398316970545,
+     "calls": 825160.03,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 1224,
+   "pi": 0.0384917517674784,
+   "scan": 53994,
+   "status": "sampled",
+   "budget": 4446,
+   "pairs": 104964,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9863970588235292,
+     "p05": 0.9534313725490197,
+     "overall": 0.9869206598586017,
+     "overall_missed": 0.005,
+     "calls": 41431.21,
+     "labels_paid": 441.83,
+     "whole_region": 0.715,
+     "partners_in_region": 0.9863970588235292,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9926960784313725,
+     "p05": 0.9534313725490197,
+     "overall": 0.9926960784313725,
+     "overall_missed": 0.005,
+     "calls": 47482.38,
+     "labels_paid": 442.89,
+     "whole_region": 0.85,
+     "partners_in_region": 0.9926960784313725,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.96,
+     "recall": 0.935951797385621,
+     "p05": 0.9174019607843137,
+     "overall": 0.9384171249018067,
+     "overall_missed": 0.94,
+     "calls": 9529.965,
+     "labels_paid": 3948.81,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9531004901960781,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.97,
+     "recall": 0.9364746732026145,
+     "p05": 0.9182598039215686,
+     "overall": 0.9364746732026145,
+     "overall_missed": 0.97,
+     "calls": 9625.645,
+     "labels_paid": 3971.35,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9534313725490194,
+     "short_in_region": 0.015
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 54514.54,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 55035.27,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 56056.975,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9994035947712419,
+     "calls": 57185.965,
+     "all_pairs": 0.975
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9886315359477124,
+     "calls": 38074.87,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 1233,
+   "pi": 0.038221528861154444,
+   "scan": 61170,
+   "status": "sampled",
+   "budget": 4943,
+   "pairs": 117071,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9725628548256284,
+     "p05": 0.9586374695863747,
+     "overall": 0.9736115444617783,
+     "overall_missed": 0.0,
+     "calls": 18829.78,
+     "labels_paid": 485.105,
+     "whole_region": 0.23,
+     "partners_in_region": 0.9725628548256284,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9949148418491484,
+     "p05": 0.9845904298459043,
+     "overall": 0.9949148418491484,
+     "overall_missed": 0.0,
+     "calls": 44346.205,
+     "labels_paid": 491.935,
+     "whole_region": 0.67,
+     "partners_in_region": 0.9949148418491484,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.815,
+     "recall": 0.9446715328467152,
+     "p05": 0.9318734793187348,
+     "overall": 0.9467862714508581,
+     "overall_missed": 0.695,
+     "calls": 6305.58,
+     "labels_paid": 3881.4,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9607137064071369,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.07,
+     "recall": 0.9663787510137876,
+     "p05": 0.9488645579886456,
+     "overall": 0.9663787510137876,
+     "overall_missed": 0.07,
+     "calls": 8441.485,
+     "labels_paid": 4359.08,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9844728304947281,
+     "short_in_region": 0.02
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 61748.605,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 62318.51,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 63444.56,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9959691808596918,
+     "calls": 55950.285,
+     "all_pairs": 0.795
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9865652879156528,
+     "calls": 27182.945,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "trigram",
+   "partners": 1236,
+   "pi": 0.03813229571984436,
+   "scan": 127117,
+   "status": "sampled",
+   "budget": 10065,
+   "pairs": 235547,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.055,
+     "recall": 0.9647046925566342,
+     "p05": 0.9489886731391586,
+     "overall": 0.9660505836575877,
+     "overall_missed": 0.045,
+     "calls": 5502.16,
+     "labels_paid": 951.71,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9694498381877019,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.04,
+     "recall": 0.9701011326860842,
+     "p05": 0.9514563106796117,
+     "overall": 0.9701011326860842,
+     "overall_missed": 0.04,
+     "calls": 6175.69,
+     "labels_paid": 963.225,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9727831715210354,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.07,
+     "recall": 0.9583131067961165,
+     "p05": 0.9497977346278317,
+     "overall": 0.9599027237354085,
+     "overall_missed": 0.035,
+     "calls": 7832.36,
+     "labels_paid": 6357.23,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9714886731391584,
+     "short_in_region": 0.02
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.962156148867314,
+     "p05": 0.9530744336569579,
+     "overall": 0.962156148867314,
+     "overall_missed": 0.005,
+     "calls": 8267.37,
+     "labels_paid": 6607.35,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9749190938511325,
+     "short_in_region": 0.015
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 128269.51,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 129401.945,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 131646.6,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9931270226537217,
+     "calls": 66231.3,
+     "all_pairs": 0.285
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9851860841423948,
+     "calls": 43402.44,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "neural",
+   "partners": 1129,
+   "pi": 0.04159592529711375,
+   "scan": 918338,
+   "status": "sampled",
+   "budget": 82491,
+   "pairs": 1358681,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.4211691762621788,
+     "p05": 0.4003542958370239,
+     "overall": 0.4452461799660441,
+     "overall_missed": 1.0,
+     "calls": 5219.71,
+     "labels_paid": 4240.885,
+     "whole_region": 0.0,
+     "partners_in_region": 0.4243489813994686,
+     "short_in_region": 0.02
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.5511293179805138,
+     "p05": 0.5402568644818423,
+     "overall": 0.5511293179805138,
+     "overall_missed": 1.0,
+     "calls": 15372.445,
+     "labels_paid": 6712.535,
+     "whole_region": 0.0,
+     "partners_in_region": 0.5597874224977858,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.4354782993799823,
+     "p05": 0.40566873339238263,
+     "overall": 0.4589601018675722,
+     "overall_missed": 1.0,
+     "calls": 6918.125,
+     "labels_paid": 6904.58,
+     "whole_region": 0.0,
+     "partners_in_region": 0.4355093002657219,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.5594198405668734,
+     "p05": 0.5580159433126661,
+     "overall": 0.5594198405668734,
+     "overall_missed": 1.0,
+     "calls": 19098.715,
+     "labels_paid": 18938.985,
+     "whole_region": 0.0,
+     "partners_in_region": 0.5597874224977858,
+     "short_in_region": 0.01
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 924168.655,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 929912.885,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 941264.835,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9994729849424269,
+     "calls": 958442.145,
+     "all_pairs": 0.975
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.987666076173605,
+     "calls": 880481.065,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "learned",
+   "partners": 1224,
+   "pi": 0.0384917517674784,
+   "scan": 49745,
+   "status": "sampled",
+   "budget": 4110,
+   "pairs": 54788,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.97046977124183,
+     "p05": 0.9534313725490197,
+     "overall": 0.9716064414768263,
+     "overall_missed": 0.0,
+     "calls": 23419.12,
+     "labels_paid": 404.67,
+     "whole_region": 0.355,
+     "partners_in_region": 0.97046977124183,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9766993464052288,
+     "p05": 0.954248366013072,
+     "overall": 0.9766993464052288,
+     "overall_missed": 0.0,
+     "calls": 28602.57,
+     "labels_paid": 407.165,
+     "whole_region": 0.48,
+     "partners_in_region": 0.9766993464052288,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.98,
+     "recall": 0.9353962418300654,
+     "p05": 0.9215277777777777,
+     "overall": 0.9378829536527888,
+     "overall_missed": 0.975,
+     "calls": 7190.815,
+     "labels_paid": 3323.345,
+     "whole_region": 0.0,
+     "partners_in_region": 0.953937908496732,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.975,
+     "recall": 0.9372549019607844,
+     "p05": 0.9239787581699347,
+     "overall": 0.9372549019607844,
+     "overall_missed": 0.975,
+     "calls": 7374.835,
+     "labels_paid": 3353.505,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9544934640522876,
+     "short_in_region": 0.015
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 49825.435,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.02,
+     "recall": 0.9985661764705881,
+     "calls": 49049.765,
+     "all_pairs": 0.98
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.04,
+     "recall": 0.9913316993464053,
+     "calls": 41687.07,
+     "all_pairs": 0.775
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9884558823529411,
+     "calls": 34849.27,
+     "all_pairs": 0.34
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9842933006535947,
+     "calls": 28198.32,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "name",
+   "score": "perfect",
+   "partners": 1224,
+   "pi": 0.0384917517674784,
+   "scan": 53994,
+   "status": "sampled",
+   "budget": 4512,
+   "pairs": 104964,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9855596405228758,
+     "p05": 0.9590277777777778,
+     "overall": 0.9861154752553023,
+     "overall_missed": 0.005,
+     "calls": 1452.12,
+     "labels_paid": 406.815,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9876266339869281,
+     "p05": 0.9679738562091503,
+     "overall": 0.9876266339869281,
+     "overall_missed": 0.005,
+     "calls": 1465.375,
+     "labels_paid": 418.25,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9933415032679739,
+     "p05": 0.9893790849673203,
+     "overall": 0.9935978004713276,
+     "overall_missed": 0.0,
+     "calls": 2135.165,
+     "labels_paid": 1947.495,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.03
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9936070261437909,
+     "p05": 0.9893790849673203,
+     "overall": 0.9936070261437909,
+     "overall_missed": 0.0,
+     "calls": 2223.915,
+     "labels_paid": 2034.38,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.01
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 54493.74,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 54989.175,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9937091503267975,
+     "calls": 5725.1,
+     "all_pairs": 0.005
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.986875,
+     "calls": 9545.22,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.983047385620915,
+     "calls": 17186.67,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 472,
+   "pi": 0.6306729264475743,
+   "scan": 55955,
+   "status": "sampled",
+   "budget": 11337,
+   "pairs": 76924,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7726800847457628,
+     "p05": 0.7117584745762712,
+     "overall": 0.916044600938967,
+     "overall_missed": 0.975,
+     "calls": 6713.64,
+     "labels_paid": 868.745,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8146822033898308,
+     "short_in_region": 0.02
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9279661016949151,
+     "p05": 0.9279661016949152,
+     "overall": 0.9279661016949151,
+     "overall_missed": 1.0,
+     "calls": 10020.005,
+     "labels_paid": 1075.885,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9279661016949151,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8125953389830508,
+     "p05": 0.7923728813559322,
+     "overall": 0.9307863849765258,
+     "overall_missed": 0.87,
+     "calls": 8468.67,
+     "labels_paid": 3892.39,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8254872881355934,
+     "short_in_region": 0.03
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9195127118644068,
+     "p05": 0.9088983050847458,
+     "overall": 0.9195127118644068,
+     "overall_missed": 1.0,
+     "calls": 12136.085,
+     "labels_paid": 6656.815,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9279661016949151,
+     "short_in_region": 0.03
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 56852.765,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 57719.325,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 59367.16,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9948093220338984,
+     "calls": 53034.33,
+     "all_pairs": 0.39
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9888771186440678,
+     "calls": 47643.315,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 476,
+   "pi": 0.6287051482059283,
+   "scan": 61826,
+   "status": "sampled",
+   "budget": 12666,
+   "pairs": 87468,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8431407563025209,
+     "p05": 0.7983193277310925,
+     "overall": 0.9417589703588143,
+     "overall_missed": 0.79,
+     "calls": 6769.46,
+     "labels_paid": 946.115,
+     "whole_region": 0.0,
+     "partners_in_region": 0.887857142857143,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.985,
+     "recall": 0.8936974789915968,
+     "p05": 0.8802521008403361,
+     "overall": 0.8936974789915968,
+     "overall_missed": 0.985,
+     "calls": 7554.56,
+     "labels_paid": 1124.375,
+     "whole_region": 0.0,
+     "partners_in_region": 0.895840336134454,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8850210084033613,
+     "p05": 0.8718487394957983,
+     "overall": 0.957308892355694,
+     "overall_missed": 0.0,
+     "calls": 8503.995,
+     "labels_paid": 4043.135,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8956722689075631,
+     "short_in_region": 0.035
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.985,
+     "recall": 0.8985714285714286,
+     "p05": 0.8886554621848739,
+     "overall": 0.8985714285714286,
+     "overall_missed": 0.985,
+     "calls": 9253.385,
+     "labels_paid": 4741.46,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9014285714285717,
+     "short_in_region": 0.01
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 62879.83,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 63899.17,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 65840.62,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9927836134453781,
+     "calls": 46418.375,
+     "all_pairs": 0.08
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.988844537815126,
+     "calls": 48407.95,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 479,
+   "pi": 0.6272373540856031,
+   "scan": 128109,
+   "status": "sampled",
+   "budget": 26458,
+   "pairs": 177817,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.895,
+     "recall": 0.925125260960334,
+     "p05": 0.8788100208768267,
+     "overall": 0.9720894941634242,
+     "overall_missed": 0.015,
+     "calls": 8532.12,
+     "labels_paid": 2114.625,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9749478079331942,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9245511482254696,
+     "p05": 0.9101252609603341,
+     "overall": 0.9245511482254696,
+     "overall_missed": 1.0,
+     "calls": 7976.2,
+     "labels_paid": 2036.43,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9373695198329856,
+     "short_in_region": 0.005
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9681315240083507,
+     "p05": 0.9623173277661795,
+     "overall": 0.9881206225680934,
+     "overall_missed": 0.0,
+     "calls": 12556.045,
+     "labels_paid": 8184.875,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9749478079331942,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9372442588726514,
+     "p05": 0.9352818371607515,
+     "overall": 0.9372442588726514,
+     "overall_missed": 1.0,
+     "calls": 9062.07,
+     "labels_paid": 4781.14,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9373695198329856,
+     "short_in_region": 0.02
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 130108.77,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 132039.78,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 135665.91,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9921711899791232,
+     "calls": 76439.3,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9893736951983297,
+     "calls": 86107.17,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "neural",
+   "partners": 439,
+   "pi": 0.6473895582329318,
+   "scan": 863917,
+   "status": "sampled",
+   "budget": 196838,
+   "pairs": 1031865,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.386503416856492,
+     "p05": 0.3462414578587699,
+     "overall": 0.7836746987951806,
+     "overall_missed": 1.0,
+     "calls": 8569.975,
+     "labels_paid": 3595.67,
+     "whole_region": 0.0,
+     "partners_in_region": 0.39091116173120727,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.44059225512528466,
+     "p05": 0.4328018223234624,
+     "overall": 0.44059225512528466,
+     "overall_missed": 1.0,
+     "calls": 10030.39,
+     "labels_paid": 5218.415,
+     "whole_region": 0.0,
+     "partners_in_region": 0.44087699316628687,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.3943507972665148,
+     "p05": 0.3462414578587699,
+     "overall": 0.786441767068273,
+     "overall_missed": 1.0,
+     "calls": 10209.025,
+     "labels_paid": 5582.11,
+     "whole_region": 0.0,
+     "partners_in_region": 0.39447608200455575,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.44241457858769917,
+     "p05": 0.4328018223234624,
+     "overall": 0.44241457858769917,
+     "overall_missed": 1.0,
+     "calls": 10232.15,
+     "labels_paid": 5663.985,
+     "whole_region": 0.0,
+     "partners_in_region": 0.44241457858769917,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 870964.69,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 877733.8,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 890684.44,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9941571753986332,
+     "calls": 858843.31,
+     "all_pairs": 0.425
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9887243735763098,
+     "calls": 849977.89,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "learned",
+   "partners": 470,
+   "pi": 0.6316614420062696,
+   "scan": 51378,
+   "status": "sampled",
+   "budget": 10705,
+   "pairs": 49618,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7247553191489362,
+     "p05": 0.6914893617021277,
+     "overall": 0.8986167711598746,
+     "overall_missed": 1.0,
+     "calls": 5742.8,
+     "labels_paid": 588.315,
+     "whole_region": 0.0,
+     "partners_in_region": 0.7702127659574469,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.775468085106383,
+     "p05": 0.7595744680851064,
+     "overall": 0.775468085106383,
+     "overall_missed": 1.0,
+     "calls": 6512.94,
+     "labels_paid": 886.13,
+     "whole_region": 0.0,
+     "partners_in_region": 0.7774468085106383,
+     "short_in_region": 0.005
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7690106382978723,
+     "p05": 0.7659574468085106,
+     "overall": 0.9149177115987461,
+     "overall_missed": 1.0,
+     "calls": 5878.365,
+     "labels_paid": 1520.735,
+     "whole_region": 0.0,
+     "partners_in_region": 0.7702127659574469,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7879468085106385,
+     "p05": 0.7702127659574468,
+     "overall": 0.7879468085106385,
+     "overall_missed": 1.0,
+     "calls": 7130.435,
+     "labels_paid": 2686.43,
+     "whole_region": 0.0,
+     "partners_in_region": 0.7887872340425532,
+     "short_in_region": 0.04
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 51454.27,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.999436170212766,
+     "calls": 51343.37,
+     "all_pairs": 0.995
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9967234042553191,
+     "calls": 49350.035,
+     "all_pairs": 0.925
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9921170212765957,
+     "calls": 43291.22,
+     "all_pairs": 0.355
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9867340425531915,
+     "calls": 37914.82,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Amazon-Google",
+   "key": "rare",
+   "score": "perfect",
+   "partners": 472,
+   "pi": 0.6306729264475743,
+   "scan": 55955,
+   "status": "sampled",
+   "budget": 11751,
+   "pairs": 76924,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.49,
+     "recall": 0.9487817796610171,
+     "p05": 0.9064618644067797,
+     "overall": 0.9810837245696401,
+     "overall_missed": 0.0,
+     "calls": 5417.395,
+     "labels_paid": 629.19,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.03
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9883368644067798,
+     "p05": 0.9745762711864406,
+     "overall": 0.9883368644067798,
+     "overall_missed": 0.0,
+     "calls": 5366.715,
+     "labels_paid": 752.945,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9990889830508476,
+     "p05": 0.9957627118644068,
+     "overall": 0.9996635367762127,
+     "overall_missed": 0.0,
+     "calls": 5758.715,
+     "labels_paid": 1526.64,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 5425.03,
+     "labels_paid": 1199.935,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.02
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 56810.64,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 57660.735,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9923940677966102,
+     "calls": 15653.04,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9909004237288136,
+     "calls": 24692.56,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.994406779661017,
+     "calls": 39164.315,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 214,
+   "pi": 0.9036470058532192,
+   "scan": 1781,
+   "status": "sampled",
+   "budget": 788,
+   "pairs": 11417,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1810.06,
+     "labels_paid": 42.43,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1834.825,
+     "labels_paid": 77.81,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.995,
+     "recall": 0.803177570093458,
+     "p05": 0.616588785046729,
+     "overall": 0.9810355695632598,
+     "overall_missed": 0.005,
+     "calls": 663.24,
+     "labels_paid": 472.005,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9953271028037384,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9897663551401871,
+     "p05": 0.9719626168224299,
+     "overall": 0.9897663551401871,
+     "overall_missed": 0.0,
+     "calls": 818.89,
+     "labels_paid": 588.875,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9953271028037384,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 1937.585,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2091.43,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2392.245,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2965.42,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 4005.815,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 214,
+   "pi": 0.9036470058532192,
+   "scan": 1761,
+   "status": "sampled",
+   "budget": 815,
+   "pairs": 8388,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1786.995,
+     "labels_paid": 42.83,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1813.215,
+     "labels_paid": 80.76,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.995,
+     "recall": 0.7962383177570094,
+     "p05": 0.6214953271028038,
+     "overall": 0.9803669518235029,
+     "overall_missed": 0.005,
+     "calls": 677.145,
+     "labels_paid": 486.225,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.02
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9888084112149533,
+     "p05": 0.9719626168224299,
+     "overall": 0.9888084112149533,
+     "overall_missed": 0.01,
+     "calls": 838.54,
+     "labels_paid": 600.035,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9953271028037384,
+     "short_in_region": 0.01
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 1907.12,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2050.07,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2329.735,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2852.82,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9946495327102803,
+     "calls": 3466.79,
+     "all_pairs": 0.675
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "trigram",
+   "partners": 214,
+   "pi": 0.9036470058532192,
+   "scan": 6846,
+   "status": "sampled",
+   "budget": 3266,
+   "pairs": 46721,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 7089.045,
+     "labels_paid": 288.4,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9978738317757009,
+     "p05": 0.9953271028037384,
+     "overall": 0.9978738317757009,
+     "overall_missed": 0.0,
+     "calls": 4222.655,
+     "labels_paid": 311.3,
+     "whole_region": 0.545,
+     "partners_in_region": 0.9978738317757009,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8019158878504672,
+     "p05": 0.7242990654205608,
+     "overall": 0.9809140027014859,
+     "overall_missed": 0.0,
+     "calls": 1487.025,
+     "labels_paid": 1406.785,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9938084112149533,
+     "p05": 0.985981308411215,
+     "overall": 0.9938084112149533,
+     "overall_missed": 0.0,
+     "calls": 1240.9,
+     "labels_paid": 1208.595,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9959345794392525,
+     "short_in_region": 0.01
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 7523.29,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 8187.78,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 9486.435,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 11949.5,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9990420560747664,
+     "calls": 16127.625,
+     "all_pairs": 0.945
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "neural",
+   "partners": 213,
+   "pi": 0.904054054054054,
+   "scan": 49885,
+   "status": "sampled",
+   "budget": 24045,
+   "pairs": 198634,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.62537558685446,
+     "p05": 0.5070422535211268,
+     "overall": 0.9640563063063063,
+     "overall_missed": 0.02,
+     "calls": 1230.205,
+     "labels_paid": 1136.26,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8356807511737087,
+     "short_in_region": 0.035
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8198122065727699,
+     "p05": 0.8028169014084507,
+     "overall": 0.8198122065727699,
+     "overall_missed": 1.0,
+     "calls": 1757.76,
+     "labels_paid": 1523.765,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8262910798122067,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8323708920187793,
+     "p05": 0.8262910798122066,
+     "overall": 0.9839166666666668,
+     "overall_missed": 0.0,
+     "calls": 2772.31,
+     "labels_paid": 2771.735,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8356807511737087,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8262910798122067,
+     "p05": 0.8262910798122066,
+     "overall": 0.8262910798122067,
+     "overall_missed": 1.0,
+     "calls": 2399.915,
+     "labels_paid": 2399.865,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8262910798122067,
+     "short_in_region": 0.01
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 54249.105,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 58440.945,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 66542.935,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 81276.795,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9994600938967136,
+     "calls": 105509.285,
+     "all_pairs": 0.98
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "learned",
+   "partners": 209,
+   "pi": 0.9056859205776173,
+   "scan": 562,
+   "status": "sampled",
+   "budget": 260,
+   "pairs": 706,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 562.38,
+     "labels_paid": 3.405,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 564.82,
+     "labels_paid": 25.58,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.945,
+     "recall": 0.8018660287081338,
+     "p05": 0.5677033492822967,
+     "overall": 0.9813131768953067,
+     "overall_missed": 0.01,
+     "calls": 302.865,
+     "labels_paid": 57.05,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.999377990430622,
+     "p05": 1.0,
+     "overall": 0.999377990430622,
+     "overall_missed": 0.0,
+     "calls": 588.82,
+     "labels_paid": 217.435,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 567.05,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 572.895,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9998803827751196,
+     "calls": 581.09,
+     "all_pairs": 0.99
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.991291866028708,
+     "calls": 500.2,
+     "all_pairs": 0.205
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9943779904306218,
+     "calls": 544.255,
+     "all_pairs": 0.005
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "name",
+   "score": "perfect",
+   "partners": 214,
+   "pi": 0.9036470058532192,
+   "scan": 1781,
+   "status": "sampled",
+   "budget": 811,
+   "pairs": 11417,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1812.495,
+     "labels_paid": 44.71,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1840.225,
+     "labels_paid": 80.795,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7741355140186917,
+     "p05": 0.6072429906542056,
+     "overall": 0.9782372805042775,
+     "overall_missed": 0.0,
+     "calls": 321.64,
+     "labels_paid": 204.725,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9923130841121496,
+     "p05": 0.9766355140186916,
+     "overall": 0.9923130841121496,
+     "overall_missed": 0.0,
+     "calls": 518.55,
+     "labels_paid": 450.865,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.015
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 1937.15,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2090.215,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2394.32,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2968.77,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9960747663551401,
+     "calls": 2875.94,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 48,
+   "pi": 0.9783881134624043,
+   "scan": 1899,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 48,
+   "pi": 0.9783881134624043,
+   "scan": 1827,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 48,
+   "pi": 0.9783881134624043,
+   "scan": 6922,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "neural",
+   "partners": 48,
+   "pi": 0.9783881134624043,
+   "scan": 47514,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "learned",
+   "partners": 44,
+   "pi": 0.9801533603969328,
+   "scan": 698,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-ACM",
+   "key": "rare",
+   "score": "perfect",
+   "partners": 48,
+   "pi": 0.9783881134624043,
+   "scan": 1899,
+   "status": "exhaustive"
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 3239,
+   "pi": 0.3780721966205837,
+   "scan": 3910983,
+   "status": "sampled",
+   "budget": 122583,
+   "pairs": 4311801,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.755,
+     "recall": 0.9473510342698365,
+     "p05": 0.9410311824637234,
+     "overall": 0.9672561443932411,
+     "overall_missed": 0.0,
+     "calls": 7712.32,
+     "labels_paid": 6213.595,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9714726767520838,
+     "short_in_region": 0.03
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9649953689410313,
+     "p05": 0.960481630132757,
+     "overall": 0.9649953689410313,
+     "overall_missed": 0.0,
+     "calls": 9224.045,
+     "labels_paid": 7498.84,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9785859833281879,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9712457548626119,
+     "p05": 0.9660389008953381,
+     "overall": 0.9821169354838709,
+     "overall_missed": 0.0,
+     "calls": 10149.375,
+     "labels_paid": 10147.465,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9712750849027478,
+     "short_in_region": 0.035
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9783158382216735,
+     "p05": 0.9759184933621489,
+     "overall": 0.9783158382216735,
+     "overall_missed": 0.0,
+     "calls": 11945.99,
+     "labels_paid": 11944.07,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9783389935165175,
+     "short_in_region": 0.01
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3913859.245,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3916714.285,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9945847483791294,
+     "calls": 2505290.9,
+     "all_pairs": 0.62
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9848795924668107,
+     "calls": 280234.595,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9781552948440876,
+     "calls": 470002.0,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 3244,
+   "pi": 0.37770957222328794,
+   "scan": 766650,
+   "status": "sampled",
+   "budget": 23496,
+   "pairs": 899771,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.45,
+     "recall": 0.9500924784217015,
+     "p05": 0.9207614056720098,
+     "overall": 0.9689430270477652,
+     "overall_missed": 0.045,
+     "calls": 6606.52,
+     "labels_paid": 1979.295,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9904438964241677,
+     "short_in_region": 0.035
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.17,
+     "recall": 0.9575154130702836,
+     "p05": 0.9435881627620222,
+     "overall": 0.9575154130702836,
+     "overall_missed": 0.17,
+     "calls": 6488.36,
+     "labels_paid": 2109.18,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9805795314426635,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9699953760789148,
+     "p05": 0.9648581997533908,
+     "overall": 0.9813284097448686,
+     "overall_missed": 0.0,
+     "calls": 13460.01,
+     "labels_paid": 12150.945,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9904438964241677,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9761744759556105,
+     "p05": 0.9731812577065352,
+     "overall": 0.9761744759556105,
+     "overall_missed": 0.0,
+     "calls": 10720.105,
+     "labels_paid": 10012.225,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9822441430332921,
+     "short_in_region": 0.035
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 767535.31,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 768408.055,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9945098643649816,
+     "calls": 511382.515,
+     "all_pairs": 0.645
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9844528360049322,
+     "calls": 61045.305,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9784386559802712,
+     "calls": 95204.27,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "trigram",
+   "partners": 3247,
+   "pi": 0.3774923312883436,
+   "scan": 5796698,
+   "status": "sampled",
+   "budget": 180253,
+   "pairs": 6406125,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9697951955651369,
+     "p05": 0.9672466892516168,
+     "overall": 0.9811972776073621,
+     "overall_missed": 0.0,
+     "calls": 7047.275,
+     "labels_paid": 6445.6,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9805974745919311,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9805820757622421,
+     "p05": 0.9777948875885433,
+     "overall": 0.9805820757622421,
+     "overall_missed": 0.0,
+     "calls": 9394.65,
+     "labels_paid": 8578.875,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9886433631044043,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9805974745919311,
+     "p05": 0.980597474591931,
+     "overall": 0.9879217791411042,
+     "overall_missed": 0.0,
+     "calls": 7611.0,
+     "labels_paid": 7611.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9805974745919311,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.988643363104404,
+     "p05": 0.9876809362488451,
+     "overall": 0.988643363104404,
+     "overall_missed": 0.0,
+     "calls": 10799.85,
+     "labels_paid": 10799.775,
+     "whole_region": 0.0,
+     "partners_in_region": 0.988643363104404,
+     "short_in_region": 0.025
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 5801073.575,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 5805452.425,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.993293809670465,
+     "calls": 487325.05,
+     "all_pairs": 0.05
+    },
+    "SUPG, residual, x2": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9847397597782569,
+     "calls": 357149.175,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9773560209424084,
+     "calls": 685638.25,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "neural",
+   "partners": 3216,
+   "pi": 0.3797492767598843,
+   "scan": 39658251,
+   "status": "sampled",
+   "budget": 1255592,
+   "pairs": 41914543,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.805674751243781,
+     "p05": 0.8003731343283582,
+     "overall": 0.8794696239151399,
+     "overall_missed": 1.0,
+     "calls": 20373.975,
+     "labels_paid": 20306.55,
+     "whole_region": 0.0,
+     "partners_in_region": 0.806141169154229,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.8100435323383085,
+     "p05": 0.8041044776119403,
+     "overall": 0.8100435323383085,
+     "overall_missed": 1.0,
+     "calls": 22847.375,
+     "labels_paid": 22723.15,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8103855721393035,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.8044931592039802,
+     "p05": 0.8003731343283582,
+     "overall": 0.8787367405978784,
+     "overall_missed": 1.0,
+     "calls": 19611.0,
+     "labels_paid": 19611.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8044931592039802,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.8064598880597014,
+     "p05": 0.8041044776119403,
+     "overall": 0.8064598880597014,
+     "overall_missed": 1.0,
+     "calls": 20640.0,
+     "labels_paid": 20640.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8064598880597014,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 39675076.075,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 39691630.375,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 40,
+     "low": 0.025,
+     "recall": 0.996455223880597,
+     "calls": 36965631.55,
+     "all_pairs": 0.925
+    },
+    "SUPG, residual, x2": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9859375,
+     "calls": 16706977.3,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9808613184079601,
+     "calls": 12309161.1,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "learned",
+   "partners": 3202,
+   "pi": 0.380777412492748,
+   "scan": 57053,
+   "status": "sampled",
+   "budget": 1834,
+   "pairs": 57699,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 57055.295,
+     "labels_paid": 149.715,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 57056.145,
+     "labels_paid": 182.82,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.975,
+     "recall": 0.9278326046221111,
+     "p05": 0.9000156152404747,
+     "overall": 0.9553123187004448,
+     "overall_missed": 0.245,
+     "calls": 6073.005,
+     "labels_paid": 1576.36,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9647095565271704,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9307370393504061,
+     "p05": 0.91816052467208,
+     "overall": 0.9307370393504061,
+     "overall_missed": 1.0,
+     "calls": 5695.795,
+     "labels_paid": 1670.995,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9528419737663961,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 57060.08,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.105,
+     "recall": 0.994030293566521,
+     "calls": 51768.87,
+     "all_pairs": 0.895
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.03,
+     "recall": 0.9936039975015615,
+     "calls": 49411.055,
+     "all_pairs": 0.805
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9881292941911306,
+     "calls": 33868.25,
+     "all_pairs": 0.185
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9810977514053717,
+     "calls": 24518.805,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "name",
+   "score": "perfect",
+   "partners": 3239,
+   "pi": 0.3780721966205837,
+   "scan": 3910983,
+   "status": "sampled",
+   "budget": 121058,
+   "pairs": 4311801,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9795893794380981,
+     "p05": 0.9746681074405681,
+     "overall": 0.9873060675883256,
+     "overall_missed": 0.0,
+     "calls": 6323.895,
+     "labels_paid": 5458.67,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.035
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9962735412164249,
+     "p05": 0.9944427292374189,
+     "overall": 0.9962735412164249,
+     "overall_missed": 0.0,
+     "calls": 4669.59,
+     "labels_paid": 4416.06,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 7610.99,
+     "labels_paid": 7610.98,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 4800.0,
+     "labels_paid": 4800.0,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.015
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3913815.03,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9926397036122259,
+     "calls": 294372.505,
+     "all_pairs": 0.06
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9851975918493361,
+     "calls": 122254.2,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9787357209015128,
+     "calls": 237988.995,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9766100648348255,
+     "calls": 459912.93,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 714,
+   "pi": 0.8629295450182377,
+   "scan": 3994027,
+   "status": "sampled",
+   "budget": 565488,
+   "pairs": 3974926,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9542927170868347,
+     "p05": 0.9523809523809523,
+     "overall": 0.9937348819351124,
+     "overall_missed": 0.0,
+     "calls": 115486.33,
+     "labels_paid": 5071.675,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9551820728291317,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9581022408963585,
+     "p05": 0.9551820728291317,
+     "overall": 0.9581022408963585,
+     "overall_missed": 0.0,
+     "calls": 116036.075,
+     "labels_paid": 5621.845,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9581302521008404,
+     "short_in_region": 0.005
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9551820728291317,
+     "p05": 0.9551820728291317,
+     "overall": 0.9938567863313496,
+     "overall_missed": 0.0,
+     "calls": 115497.0,
+     "labels_paid": 5085.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9551820728291317,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9578011204481794,
+     "p05": 0.9551820728291317,
+     "overall": 0.9578011204481794,
+     "overall_missed": 0.0,
+     "calls": 115930.41,
+     "labels_paid": 5520.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9578011204481794,
+     "short_in_region": 0.005
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3997282.28,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 4000410.24,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9944957983193277,
+     "calls": 2751587.465,
+     "all_pairs": 0.605
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9889495798319328,
+     "calls": 1176136.41,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9872478991596639,
+     "calls": 1838669.2,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 718,
+   "pi": 0.8622674084020717,
+   "scan": 786235,
+   "status": "sampled",
+   "budget": 111593,
+   "pairs": 716193,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8055013927576602,
+     "p05": 0.760376044568245,
+     "overall": 0.9732112027623249,
+     "overall_missed": 0.0,
+     "calls": 117538.185,
+     "labels_paid": 6491.46,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9721448467966576,
+     "short_in_region": 0.035
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.885,
+     "recall": 0.9380431754874651,
+     "p05": 0.9317548746518106,
+     "overall": 0.9380431754874651,
+     "overall_missed": 0.885,
+     "calls": 115422.28,
+     "labels_paid": 4636.88,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9422910863509748,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9710793871866295,
+     "p05": 0.9693593314763231,
+     "overall": 0.9960166890466143,
+     "overall_missed": 0.0,
+     "calls": 125040.025,
+     "labels_paid": 14641.645,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9721448467966576,
+     "short_in_region": 0.02
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.885,
+     "recall": 0.9417618384401113,
+     "p05": 0.9387186629526463,
+     "overall": 0.9417618384401113,
+     "overall_missed": 0.885,
+     "calls": 115768.57,
+     "labels_paid": 5351.985,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9417618384401113,
+     "short_in_region": 0.005
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 787831.87,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 789369.43,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9928203342618386,
+     "calls": 464571.985,
+     "all_pairs": 0.305
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9873676880222841,
+     "calls": 333031.15,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9876949860724232,
+     "calls": 448754.305,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 721,
+   "pi": 0.8617714723926381,
+   "scan": 5819557,
+   "status": "sampled",
+   "budget": 803426,
+   "pairs": 5864095,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9791955617198337,
+     "p05": 0.9791955617198336,
+     "overall": 0.9971242331288345,
+     "overall_missed": 0.0,
+     "calls": 115492.875,
+     "labels_paid": 5083.625,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9791955617198337,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9774618585298196,
+     "p05": 0.9764216366158114,
+     "overall": 0.9774618585298196,
+     "overall_missed": 0.0,
+     "calls": 115807.825,
+     "labels_paid": 5399.8,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9774618585298196,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9791955617198337,
+     "p05": 0.9791955617198336,
+     "overall": 0.9971242331288345,
+     "overall_missed": 0.0,
+     "calls": 115494.0,
+     "labels_paid": 5085.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9791955617198337,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9768377253814148,
+     "p05": 0.9764216366158114,
+     "overall": 0.9768377253814148,
+     "overall_missed": 0.0,
+     "calls": 115448.6,
+     "labels_paid": 5040.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9768377253814148,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 5824970.75,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 5830205.65,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9917822468793343,
+     "calls": 1158408.9,
+     "all_pairs": 0.05
+    },
+    "SUPG, residual, x2": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9867545076282941,
+     "calls": 1518043.825,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.987621359223301,
+     "calls": 2579611.025,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "neural",
+   "partners": 713,
+   "pi": 0.8630952380952381,
+   "scan": 39676211,
+   "status": "sampled",
+   "budget": 5501593,
+   "pairs": 40052098,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6481416549789621,
+     "p05": 0.6409537166900421,
+     "overall": 0.9518289170506913,
+     "overall_missed": 0.0,
+     "calls": 116869.125,
+     "labels_paid": 6285.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6481416549789621,
+     "short_in_region": 0.05
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6401823281907433,
+     "p05": 0.638148667601683,
+     "overall": 0.6401823281907433,
+     "overall_missed": 1.0,
+     "calls": 115627.75,
+     "labels_paid": 5040.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6401823281907433,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6467040673211781,
+     "p05": 0.6409537166900421,
+     "overall": 0.9516321044546852,
+     "overall_missed": 0.0,
+     "calls": 116629.9,
+     "labels_paid": 6045.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6467040673211781,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 40,
+     "low": 1.0,
+     "recall": 0.6422159887798037,
+     "p05": 0.638148667601683,
+     "overall": 0.6422159887798037,
+     "overall_missed": 1.0,
+     "calls": 115866.5,
+     "labels_paid": 5280.0,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6422159887798037,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 39692429.175,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 39707919.9,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 39737421.5,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9883941093969144,
+     "calls": 26483649.425,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 40,
+     "low": 0.0,
+     "recall": 0.9869915848527349,
+     "calls": 24469195.6,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "learned",
+   "partners": 696,
+   "pi": 0.8659217877094972,
+   "scan": 162632,
+   "status": "sampled",
+   "budget": 23369,
+   "pairs": 52201,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7091522988505747,
+     "p05": 0.6348419540229885,
+     "overall": 0.9610036601810826,
+     "overall_missed": 0.045,
+     "calls": 112718.26,
+     "labels_paid": 1143.92,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9123563218390806,
+     "short_in_region": 0.03
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8912931034482758,
+     "p05": 0.8807471264367817,
+     "overall": 0.8912931034482758,
+     "overall_missed": 1.0,
+     "calls": 112792.085,
+     "labels_paid": 1498.445,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9022988505747128,
+     "short_in_region": 0.03
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8816020114942528,
+     "p05": 0.8706896551724138,
+     "overall": 0.9841254093623578,
+     "overall_missed": 0.0,
+     "calls": 115202.715,
+     "labels_paid": 4642.695,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9123563218390806,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.9022988505747128,
+     "p05": 0.9022988505747126,
+     "overall": 0.9022988505747128,
+     "overall_missed": 1.0,
+     "calls": 112854.99,
+     "labels_paid": 2399.89,
+     "whole_region": 0.0,
+     "partners_in_region": 0.9022988505747128,
+     "short_in_region": 0.005
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.999375,
+     "calls": 162176.745,
+     "all_pairs": 0.99
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.015,
+     "recall": 0.9954382183908046,
+     "calls": 157560.24,
+     "all_pairs": 0.79
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.01,
+     "recall": 0.9876149425287357,
+     "calls": 148285.735,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9866522988505747,
+     "calls": 144725.005,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9898994252873564,
+     "calls": 150982.495,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "DBLP-Scholar",
+   "key": "rare",
+   "score": "perfect",
+   "partners": 714,
+   "pi": 0.8629295450182377,
+   "scan": 3994027,
+   "status": "sampled",
+   "budget": 558299,
+   "pairs": 3974926,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.998844537815126,
+     "p05": 0.9971988795518207,
+     "overall": 0.9998416202726051,
+     "overall_missed": 0.0,
+     "calls": 115460.165,
+     "labels_paid": 5069.395,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.02
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 111588.0,
+     "labels_paid": 1200.0,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.03
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 115473.0,
+     "labels_paid": 5085.0,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 111588.0,
+     "labels_paid": 1200.0,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.005
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3997215.68,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9936974789915968,
+     "calls": 380761.745,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9873669467787116,
+     "calls": 631687.07,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9881022408963586,
+     "calls": 1083512.025,
+     "all_pairs": 0.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9938795518207283,
+     "calls": 1816697.905,
+     "all_pairs": 0.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "jaccard",
+   "partners": 1057,
+   "pi": 0.00937207122774133,
+   "scan": 2930,
+   "status": "sampled",
+   "budget": 274,
+   "pairs": 35650,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2945.625,
+     "labels_paid": 26.99,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2945.38,
+     "labels_paid": 26.995,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 3144.115,
+     "labels_paid": 273.065,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 3142.68,
+     "labels_paid": 273.075,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2987.83,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3046.505,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3159.33,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3389.365,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3843.3,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "tfidf",
+   "partners": 1063,
+   "pi": 0.009319664492078284,
+   "scan": 2746,
+   "status": "sampled",
+   "budget": 259,
+   "pairs": 34355,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2758.48,
+     "labels_paid": 24.975,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2758.975,
+     "labels_paid": 24.985,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2947.865,
+     "labels_paid": 258.275,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2946.905,
+     "labels_paid": 258.225,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2799.745,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2854.905,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2965.21,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3181.42,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3609.74,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "trigram",
+   "partners": 1080,
+   "pi": 0.009174311926605505,
+   "scan": 1585,
+   "status": "sampled",
+   "budget": 145,
+   "pairs": 58952,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1594.905,
+     "labels_paid": 20.0,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1594.97,
+     "labels_paid": 20.0,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1699.2,
+     "labels_paid": 144.885,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1700.29,
+     "labels_paid": 144.9,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 1619.335,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 1652.835,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 1722.015,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 1859.24,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2130.69,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "neural",
+   "partners": 1058,
+   "pi": 0.009363295880149813,
+   "scan": 21147,
+   "status": "sampled",
+   "budget": 1994,
+   "pairs": 319517,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 21292.115,
+     "labels_paid": 198.98,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 21290.93,
+     "labels_paid": 198.93,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8165642722117203,
+     "p05": 0.8166351606805293,
+     "overall": 0.8182818352059923,
+     "overall_missed": 1.0,
+     "calls": 6078.25,
+     "labels_paid": 1896.195,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8166351606805294,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7318336483931946,
+     "p05": 0.7107277882797731,
+     "overall": 0.7318336483931946,
+     "overall_missed": 1.0,
+     "calls": 4214.985,
+     "labels_paid": 1816.38,
+     "whole_region": 0.0,
+     "partners_in_region": 0.7375047258979205,
+     "short_in_region": 0.005
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 21581.06,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 22023.93,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 22892.01,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 24615.685,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 28030.8,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "learned",
+   "partners": 1075,
+   "pi": 0.009216589861751152,
+   "scan": 5974,
+   "status": "sampled",
+   "budget": 540,
+   "pairs": 273037,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 6001.005,
+     "labels_paid": 53.995,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 6002.35,
+     "labels_paid": 54.0,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8790418604651162,
+     "p05": 0.8567441860465116,
+     "overall": 0.8801566820276499,
+     "overall_missed": 1.0,
+     "calls": 1475.765,
+     "labels_paid": 488.55,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8911627906976741,
+     "short_in_region": 0.01
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.8799023255813953,
+     "p05": 0.8613953488372093,
+     "overall": 0.8799023255813953,
+     "overall_missed": 1.0,
+     "calls": 1480.87,
+     "labels_paid": 490.33,
+     "whole_region": 0.0,
+     "partners_in_region": 0.8911627906976741,
+     "short_in_region": 0.015
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 6101.785,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 6227.76,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 6485.33,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 6994.09,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 8005.96,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "name",
+   "score": "perfect",
+   "partners": 1057,
+   "pi": 0.00937207122774133,
+   "scan": 2930,
+   "status": "sampled",
+   "budget": 262,
+   "pairs": 35650,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2923.7,
+     "labels_paid": 25.99,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2923.775,
+     "labels_paid": 25.995,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 3097.655,
+     "labels_paid": 261.27,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 3094.935,
+     "labels_paid": 261.245,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2975.775,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3026.12,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3124.175,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3319.06,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3695.87,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "jaccard",
+   "partners": 349,
+   "pi": 0.6741363211951448,
+   "scan": 3083,
+   "status": "sampled",
+   "budget": 628,
+   "pairs": 14139,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 3106.31,
+     "labels_paid": 40.3,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 3115.665,
+     "labels_paid": 61.92,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.9,
+     "recall": 0.864297994269341,
+     "p05": 0.8107449856733525,
+     "overall": 0.95577964519141,
+     "overall_missed": 0.14,
+     "calls": 2780.465,
+     "labels_paid": 520.28,
+     "whole_region": 0.1,
+     "partners_in_region": 0.8710601719197707,
+     "short_in_region": 0.005
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.97,
+     "recall": 0.7760028653295129,
+     "p05": 0.7220630372492837,
+     "overall": 0.7760028653295129,
+     "overall_missed": 0.97,
+     "calls": 2546.46,
+     "labels_paid": 572.515,
+     "whole_region": 0.03,
+     "partners_in_region": 0.7759598853868195,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3195.785,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3308.4,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3523.855,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3952.425,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 4773.235,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "tfidf",
+   "partners": 351,
+   "pi": 0.6728797763280522,
+   "scan": 2998,
+   "status": "sampled",
+   "budget": 594,
+   "pairs": 13166,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 3021.52,
+     "labels_paid": 37.43,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 3025.66,
+     "labels_paid": 58.875,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.865,
+     "recall": 0.8782763532763533,
+     "p05": 0.8603988603988604,
+     "overall": 0.9601817334575955,
+     "overall_missed": 0.025,
+     "calls": 2774.59,
+     "labels_paid": 496.15,
+     "whole_region": 0.135,
+     "partners_in_region": 0.8792450142450141,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.7,
+     "recall": 0.9162393162393164,
+     "p05": 0.8803418803418803,
+     "overall": 0.9162393162393164,
+     "overall_missed": 0.7,
+     "calls": 3010.15,
+     "labels_paid": 570.865,
+     "whole_region": 0.3,
+     "partners_in_region": 0.9162393162393164,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3101.74,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3205.12,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3408.78,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3813.57,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 4571.11,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "trigram",
+   "partners": 368,
+   "pi": 0.6623853211009174,
+   "scan": 1978,
+   "status": "sampled",
+   "budget": 316,
+   "pairs": 24154,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1992.63,
+     "labels_paid": 15.495,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 1996.115,
+     "labels_paid": 30.995,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2239.925,
+     "labels_paid": 290.125,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 2252.375,
+     "labels_paid": 314.365,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2049.525,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2121.965,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2264.68,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 2547.125,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3101.84,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "neural",
+   "partners": 354,
+   "pi": 0.671003717472119,
+   "scan": 13531,
+   "status": "sampled",
+   "budget": 3624,
+   "pairs": 109283,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 13760.2,
+     "labels_paid": 340.43,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.065,
+     "recall": 0.9801694915254237,
+     "p05": 0.6949152542372882,
+     "overall": 0.9801694915254237,
+     "overall_missed": 0.065,
+     "calls": 13060.69,
+     "labels_paid": 360.895,
+     "whole_region": 0.935,
+     "partners_in_region": 0.9801694915254237,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7158333333333334,
+     "p05": 0.675,
+     "overall": 0.9065102230483271,
+     "overall_missed": 1.0,
+     "calls": 4944.31,
+     "labels_paid": 2802.645,
+     "whole_region": 0.0,
+     "partners_in_region": 0.768361581920904,
+     "short_in_region": 0.015
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.689774011299435,
+     "p05": 0.6778248587570621,
+     "overall": 0.689774011299435,
+     "overall_missed": 1.0,
+     "calls": 4267.52,
+     "labels_paid": 2560.43,
+     "whole_region": 0.0,
+     "partners_in_region": 0.6957344632768363,
+     "short_in_region": 0.01
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 14250.45,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 14957.065,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 16366.57,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 19144.955,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 24408.56,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "learned",
+   "partners": 363,
+   "pi": 0.6654377880184332,
+   "scan": 5942,
+   "status": "sampled",
+   "budget": 1432,
+   "pairs": 92560,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 6046.105,
+     "labels_paid": 122.385,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 6056.9,
+     "labels_paid": 142.945,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7002341597796143,
+     "p05": 0.6666666666666666,
+     "overall": 0.8997096774193548,
+     "overall_missed": 1.0,
+     "calls": 2073.08,
+     "labels_paid": 776.82,
+     "whole_region": 0.0,
+     "partners_in_region": 0.7493112947658404,
+     "short_in_region": 0.04
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 1.0,
+     "recall": 0.7234022038567494,
+     "p05": 0.7134986225895317,
+     "overall": 0.7234022038567494,
+     "overall_missed": 1.0,
+     "calls": 2010.3,
+     "labels_paid": 839.91,
+     "whole_region": 0.0,
+     "partners_in_region": 0.7300275482093664,
+     "short_in_region": 0.025
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 6264.085,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 6584.4,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 7213.305,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 8455.155,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 10871.65,
+     "all_pairs": 1.0
+    }
+   }
+  },
+  {
+   "workload": "Abt-Buy",
+   "key": "rare",
+   "score": "perfect",
+   "partners": 349,
+   "pi": 0.6741363211951448,
+   "scan": 3083,
+   "status": "sampled",
+   "budget": 655,
+   "pairs": 14139,
+   "rows": {
+    "BARGAIN .02, overall, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 3109.63,
+     "labels_paid": 43.25,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, residual, x0.1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "p05": 1.0,
+     "overall": 1.0,
+     "overall_missed": 0.0,
+     "calls": 3082.89,
+     "labels_paid": 64.875,
+     "whole_region": 1.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.0
+    },
+    "BARGAIN .02, overall, x1": {
+     "runs": 200,
+     "low": 0.31,
+     "recall": 0.9572779369627508,
+     "p05": 0.9024355300859599,
+     "overall": 0.986078431372549,
+     "overall_missed": 0.01,
+     "calls": 1834.665,
+     "labels_paid": 437.2,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.025
+    },
+    "BARGAIN .02, residual, x1": {
+     "runs": 200,
+     "low": 0.005,
+     "recall": 0.9873352435530086,
+     "p05": 0.9684813753581661,
+     "overall": 0.9873352435530086,
+     "overall_missed": 0.005,
+     "calls": 1556.5,
+     "labels_paid": 406.28,
+     "whole_region": 0.0,
+     "partners_in_region": 1.0,
+     "short_in_region": 0.04
+    },
+    "SUPG, residual, x0.25": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3165.57,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x0.5": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3253.805,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x1": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3420.935,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x2": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 1.0,
+     "calls": 3784.49,
+     "all_pairs": 1.0
+    },
+    "SUPG, residual, x4": {
+     "runs": 200,
+     "low": 0.0,
+     "recall": 0.9940114613180515,
+     "calls": 3639.24,
+     "all_pairs": 0.0
+    }
+   }
+  }
+ ]
+}

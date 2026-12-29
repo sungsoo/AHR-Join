@@ -1,0 +1,19 @@
+{
+ "model": "llama3.1:8b",
+ "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+ "details": {
+  "parent_model": "",
+  "format": "gguf",
+  "family": "llama",
+  "families": [
+   "llama"
+  ],
+  "parameter_size": "8.0B",
+  "quantization_level": "Q4_K_M",
+  "context_length": 131072,
+  "embedding_length": 4096,
+  "runner": "ggml"
+ },
+ "ollama": "0.40.26",
+ "example": "Do the following two records refer to the same publication? Answer with 'Yes' if they do and 'No' if they do not.\nRecord 1: title: supporting incremental join queries on ranked inputs, authors: a natsev , y chang , j smith , c li , j vitter, venue: vldb, year: 2001\nRecord 2: title: li. , c. , and vitter . j. 2001 . supporting incremental join queries on ranked inputs, authors: a natsev , y chang , j smith, venue: proceedings of the very large data bases conference ( vldb ;"
+}

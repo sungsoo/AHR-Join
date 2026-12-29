@@ -1,0 +1,182 @@
+{
+ "started": "2026-12-29T00:33:23",
+ "ended": "2026-12-29T00:35:05",
+ "all_match": true,
+ "runs": [
+  {
+   "case": "scholar_free",
+   "seed": 17,
+   "queries": 64263,
+   "match": true,
+   "join_seconds": 99.7,
+   "peak_memory_gb": 0.4,
+   "status": "certified",
+   "engine": {
+    "n": 100,
+    "calibration": 4013,
+    "execution": 3879,
+    "matches": 5280,
+    "correct": 5170,
+    "cut": 0.390692269868
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 4013,
+    "execution": 3879,
+    "matches": 5280,
+    "correct": 5170,
+    "cut": 0.390692269868
+   }
+  },
+  {
+   "case": "acm_first",
+   "seed": 17,
+   "queries": 2294,
+   "match": true,
+   "join_seconds": 1.3,
+   "peak_memory_gb": 0.15,
+   "status": "certified",
+   "engine": {
+    "n": 100,
+    "calibration": 248,
+    "execution": 190,
+    "matches": 2217,
+    "correct": 2214,
+    "cut": 0.346045746111
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 248,
+    "execution": 190,
+    "matches": 2217,
+    "correct": 2214,
+    "cut": 0.346045746111
+   }
+  },
+  {
+   "case": "abt_first",
+   "seed": 17,
+   "queries": 1092,
+   "match": true,
+   "join_seconds": 1.1,
+   "peak_memory_gb": 0.27,
+   "status": "certified",
+   "engine": {
+    "n": 100,
+    "calibration": 117,
+    "execution": 1129,
+    "matches": 1057,
+    "correct": 1057,
+    "cut": 0.214641852052
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 117,
+    "execution": 1129,
+    "matches": 1057,
+    "correct": 1057,
+    "cut": 0.214641852052
+   }
+  },
+  {
+   "case": "google_first",
+   "seed": 17,
+   "queries": 3226,
+   "match": true,
+   "join_seconds": 3.0,
+   "peak_memory_gb": 0.18,
+   "status": "certified",
+   "engine": {
+    "n": 100,
+    "calibration": 5215,
+    "execution": 4765,
+    "matches": 1308,
+    "correct": 1252,
+    "cut": 0.185986016611
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 5215,
+    "execution": 4765,
+    "matches": 1308,
+    "correct": 1252,
+    "cut": 0.185986016611
+   }
+  },
+  {
+   "case": "acm_first",
+   "seed": 29,
+   "queries": 2294,
+   "match": true,
+   "join_seconds": 1.3,
+   "peak_memory_gb": 0.15,
+   "status": "certified",
+   "engine": {
+    "n": 100,
+    "calibration": 214,
+    "execution": 158,
+    "matches": 2215,
+    "correct": 2212,
+    "cut": 0.4472135955
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 214,
+    "execution": 158,
+    "matches": 2215,
+    "correct": 2212,
+    "cut": 0.4472135955
+   }
+  },
+  {
+   "case": "abt_first",
+   "seed": 29,
+   "queries": 1092,
+   "match": true,
+   "join_seconds": 1.1,
+   "peak_memory_gb": 0.28,
+   "status": "certified",
+   "engine": {
+    "n": 100,
+    "calibration": 121,
+    "execution": 1157,
+    "matches": 1062,
+    "correct": 1062,
+    "cut": 0.187559226997
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 121,
+    "execution": 1157,
+    "matches": 1062,
+    "correct": 1062,
+    "cut": 0.187559226997
+   }
+  },
+  {
+   "case": "google_first",
+   "seed": 29,
+   "queries": 3226,
+   "match": true,
+   "join_seconds": 3.0,
+   "peak_memory_gb": 0.18,
+   "status": "certified",
+   "engine": {
+    "n": 100,
+    "calibration": 4510,
+    "execution": 12609,
+    "matches": 1325,
+    "correct": 1269,
+    "cut": 0.06049615936
+   },
+   "reference": {
+    "n": 100,
+    "calibration": 4510,
+    "execution": 12609,
+    "matches": 1325,
+    "correct": 1269,
+    "cut": 0.06049615936
+   }
+  }
+ ]
+}

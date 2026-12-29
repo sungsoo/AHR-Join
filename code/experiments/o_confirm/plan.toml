@@ -1,0 +1,79 @@
+# Experiment 19. Not asked for by a review: it follows from a computation after experiment 18 (variants.py of experiment 17), in which the adaptive variant of BARGAIN was far cheaper behind the free keys with string scores than one cut with any of our five scores.
+# Locked after exploration on the first half of the DBLP-Scholar queries behind the free keys (runs/s_explore), and before any run of this program on the second half, on all queries, behind another key or on another pair.
+[study]
+title = "One score for the candidates, another for the order"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: Does one cut stay safe and get cheaper if one score keeps the lists of candidates short and another orders the pairs?",
+  "RQ2: Is a plain string score as good an order as a small language model?",
+  "RQ3: What do the published methods do with the same candidates and the same order?",
+]
+synthetic_data = "none"
+
+[data]
+main = "DBLP-Scholar behind the free keys of experiment 17: the second half of the queries (none of the exploration) and all queries"
+other_tasks = "the seven tasks of experiment 16 with more than 100 residual partners: first and further key on Amazon-Google, DBLP-Scholar (all queries) and Abt-Buy, first key on DBLP-ACM"
+reference = "links of the benchmark, as in experiments 14 to 18"
+
+[methods]
+candidates = "all pairs with a learned score of at least .01 (trained on the other pair of the same kind, as in experiments 12 to 18). They define which partners count."
+two_scores = "one cut; order of the pairs: trigram similarity (cosine of TF-IDF vectors of character trigrams, as in experiment 14) divided by the square root of the place of the candidate in the list of its query, sorted by trigram similarity; ties by the learned score. Calibration and execution ask about the candidates of a query in the same order"
+one_score = "one cut with the learned score for both jobs, on the same samples; and the cheapest of the five one-score cuts of experiments 16 and 17 (stored results)"
+scan = "every residual query down to the floor, by the learned score (the cheapest scan of the five scores in each publication task)"
+published = "BARGAIN with beta = 0 (BARGAIN-U) and beta = .02 (BARGAIN-A) and SUPG (public rules) on the same candidates with the trigram similarity as proxy, label budget equal to the mean number of calibration questions of the two-score cut; overall and residual target of .95"
+described_only = "the orders by words (TF-IDF), Jaccard and embedding, the trigram similarity without the square root, and the mean of the three string scores"
+
+[exploration]
+used = "DBLP-Scholar behind the free keys, first half of the queries (split seed 1401), 736 partners, 600 samples"
+seen = "one cut with the learned score for both jobs 11,846 questions, with nine other orders 5,377 to 12,641 (trigrams 5,398, mean of the three string scores 5,377, words 5,719, Jaccard 7,224, embedding 12,641, four mixtures of trigrams and the learned score 6,755 to 8,628), without the square root 5,593 to 15,154; scan 27,647; at most 3.2% short runs in all 20 settings. With the trigram order (100 runs): residual target BARGAIN-U 5,908 questions, BARGAIN-A 2,333, SUPG 6,580, at most 1% short; overall target 80% to 93% short"
+known_before = "all results of experiments 11 to 18 with single scores on every pair, and variants.json (BARGAIN-A with single scores behind the free keys: short in no run or hardly any with the three string scores at 4,800 to 9,600 questions, in every run with the embedding and the learned score)"
+not_seen = "any result with two scores on the second half, on all queries, behind the first or the further key, or on another pair"
+
+[seeds]
+values = [2301]
+number = "2,000 samples for one cut (the same samples for every order) and 200 for the published methods"
+
+[[hypotheses]]
+id = "H1"
+statement = "One cut with two scores is safe"
+criterion = "less than .95 of the residual partners above the floor in at most 5% of the runs in each of the nine cases (two behind the free keys, seven other tasks)"
+falsify_if = "one case above 5%"
+
+[[hypotheses]]
+id = "H2"
+statement = "Behind the free keys two scores are much cheaper than one"
+criterion = "second half and all queries: at most .6 of the questions of one cut with the learned score for both jobs, and at most .3 of a scan"
+falsify_if = "one of the four ratios is larger"
+
+[[hypotheses]]
+id = "H3"
+statement = "The gain is not a property of one task"
+criterion = "fewer questions than one cut with the learned score for both jobs in at least 5 of the 7 other tasks"
+falsify_if = "fewer tasks"
+
+[[hypotheses]]
+id = "H4"
+statement = "A string score orders as well as a small language model"
+criterion = "second half behind the free keys: at most as many questions as one cut in the order of Llama 3.1 8B in experiment 18 (6,493), which orders the same candidates"
+falsify_if = "more questions"
+
+[[hypotheses]]
+id = "H5"
+statement = "A better order does not repair an overall target"
+criterion = "all queries behind the free keys: with an overall target BARGAIN-U, BARGAIN-A and SUPG each deliver less than .95 of the residual partners in more than half of the runs"
+falsify_if = "one of them does not"
+
+[[hypotheses]]
+id = "H6"
+statement = "Behind the free keys the adaptive variant is cheaper than our certificate"
+criterion = "all queries, residual target: BARGAIN-A needs fewer questions than one cut with two scores and falls short in at most 5% of the runs"
+falsify_if = "one of the two does not hold"
+
+[[hypotheses]]
+id = "H7"
+statement = "But the adaptive variant is not safe everywhere"
+criterion = "residual target: BARGAIN-A falls short in more than 5% of the runs in at least 2 of the 7 other tasks"
+falsify_if = "fewer tasks"
+
+[stopping]
+rule = "one run; no hypothesis is changed after it. Errors in the program are fixed, reported and all cases repeated"

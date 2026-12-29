@@ -1,0 +1,79 @@
+{
+ "started": "2026-12-29T10:08:20",
+ "ended": "2026-12-29T10:13:29",
+ "all_match": true,
+ "runs": [
+  {
+   "case": "movies, by fields",
+   "seed": 17,
+   "queries": 27615,
+   "match": true,
+   "join_seconds": 305.5,
+   "status": "certified",
+   "engine": {
+    "n": 141,
+    "calibration": 1035,
+    "execution": 25240,
+    "matches": 14372,
+    "correct": 14234,
+    "cut": 0.230668519386
+   },
+   "reference": {
+    "n": 141,
+    "calibration": 1035,
+    "execution": 25240,
+    "matches": 14372,
+    "correct": 14234,
+    "cut": 0.230668519386
+   }
+  },
+  {
+   "case": "movies, by fields",
+   "seed": 29,
+   "queries": 27615,
+   "match": true,
+   "join_seconds": 305.4,
+   "status": "certified",
+   "engine": {
+    "n": 151,
+    "calibration": 886,
+    "execution": 30076,
+    "matches": 14470,
+    "correct": 14332,
+    "cut": 0.172929542677
+   },
+   "reference": {
+    "n": 151,
+    "calibration": 886,
+    "execution": 30076,
+    "matches": 14470,
+    "correct": 14332,
+    "cut": 0.172929542677
+   }
+  },
+  {
+   "case": "movies, by fields",
+   "seed": 43,
+   "queries": 27615,
+   "match": true,
+   "join_seconds": 307.8,
+   "status": "certified",
+   "engine": {
+    "n": 131,
+    "calibration": 1093,
+    "execution": 32976,
+    "matches": 14514,
+    "correct": 14376,
+    "cut": 0.13984037857
+   },
+   "reference": {
+    "n": 131,
+    "calibration": 1093,
+    "execution": 32976,
+    "matches": 14514,
+    "correct": 14376,
+    "cut": 0.13984037857
+   }
+  }
+ ]
+}

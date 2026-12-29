@@ -1,0 +1,95 @@
+# Experiment 20, asked for by the simulated editorial screening of round 46: all three editors missed a second natural pair with a large residual on which nothing was chosen.
+# Locked before the reference links of this pair were read. What was seen before: the columns and random rows of the two tables, the first three links and the number of lines of the reference file, and the counts below, none of which uses the links.
+[study]
+title = "Everything frozen, a new domain"
+venue = "Information Sciences (Elsevier)"
+research_questions = [
+  "RQ1: Do the findings hold on a natural pair from another domain if keys, scores, floors, order and rule are taken over unchanged?",
+  "RQ2: What does the recommended pair of scores do if the matcher was trained in another domain?",
+]
+synthetic_data = "none, except the perfect score of H9. The program was tested with a made-up reference before the lock"
+
+[data]
+source = "movies of IMDb and DBpedia, the pair with 27,615 and 23,182 records in the folder data/ccer/D10 of AI-team-UoA/pyJedAI (Apache-2.0), downloaded with the author's approval"
+queries = "the 27,615 records of the file imdb.csv (title, starring, writer, editor), of which 11,283 have no title"
+left = "the 23,182 records of the file dbpedia.csv (title with the year in parentheses, actor name, director name, year, genre)"
+preparation = "text in parentheses is removed from titles and names; 'authors' are the actor and then the director or writer; the queries have no year, so year and genre are not used"
+reference = "the links of the collection; links that the free keys propose are accepted without a question, and those that disagree with the reference are counted as wrong"
+
+[frozen]
+free_keys = "the chain of experiment 17 without a change. Its first key needs a year and never applies here"
+scores = "Jaccard, TF-IDF of words and of trigrams (floor .10) and the learned score (floor .01) of experiments 12 to 19, trained on DBLP-ACM. The embedding is only a feature of the learned score: 115 million of 431 million pairs lie above its floor, too many to simulate"
+order = "score / sqrt(place in the list of the query), as in experiments 16 to 19"
+rule = "Section 3.7 of the paper: the learned score selects if a count shows that it leaves fewer candidates than the trigram similarity (54,488 against 8,663,462, counted before the lock); trigrams order"
+contract = "target .95, error .05, sample size as in all experiments"
+
+[methods]
+one_cut = "seven settings: each of the four scores for both jobs; learned candidates in the order of trigrams, of words and of Jaccard"
+published = "BARGAIN with beta = 0 (BARGAIN-U) and beta = .02 (BARGAIN-A), the exact test of Proposition 3 and SUPG (public rules), overall and residual target of .95, label budget equal to the mean number of calibration questions of one cut in the same setting"
+five_settings = "in H2 to H4 and H8: each of the four scores alone, and learned candidates with trigrams"
+scan = "every residual query down to the floor in decreasing order of the score that orders"
+
+[known_before]
+other_pairs = "all results of experiments 3 to 19 on the four other pairs"
+this_pair = "the free keys link 9,007 queries and leave 18,608; candidates above the floors: Jaccard 2,736,135, words 1,550,296, trigrams 8,663,462, learned 54,488"
+
+[seeds]
+values = [2401]
+number = "2,000 samples for one cut and 200 for the other methods, a fifth where a setting has more than 10 million pairs"
+
+[[hypotheses]]
+id = "H1"
+statement = "One cut is safe"
+criterion = "less than .95 of the residual partners above the floor in at most 5% of the runs in each of the seven settings"
+falsify_if = "one setting above 5%"
+
+[[hypotheses]]
+id = "H2"
+statement = "An overall target misses the hard records"
+criterion = "with an overall target BARGAIN-U falls short on the residual partners in more than 5% of the runs in each of the five settings and SUPG in at least three of them, and both miss the overall target itself in at most 5% of the runs"
+falsify_if = "one of these does not hold"
+
+[[hypotheses]]
+id = "H3"
+statement = "Moving the target to the residual repairs this"
+criterion = "aimed at the residual, BARGAIN-U and SUPG fall short in at most 5% of the runs in each of the five settings"
+falsify_if = "one method and setting above 5%"
+
+[[hypotheses]]
+id = "H4"
+statement = "The adaptive variant depends on the score"
+criterion = "aimed at the residual, BARGAIN-A falls short in more than 5% of the runs in at least one of the five settings"
+falsify_if = "at most 5% in all five"
+
+[[hypotheses]]
+id = "H5"
+statement = "One cut saves much where a scan asks many questions per partner"
+criterion = "with each of the three string scores for both jobs one cut asks at most half of the questions of the scan with the same score"
+falsify_if = "one score above half"
+
+[[hypotheses]]
+id = "H6"
+statement = "The rule finds the cheapest setting"
+criterion = "learned candidates in the order of trigrams need fewer questions than one cut with each of the four scores for both jobs"
+falsify_if = "one of them needs fewer"
+
+[[hypotheses]]
+id = "H7"
+statement = "A matcher from another domain covers fewer partners"
+criterion = "more than 5% of all residual partners lie below the floor of the learned score, and more than below the floor of the trigram similarity"
+falsify_if = "one of the two does not hold"
+
+[[hypotheses]]
+id = "H8"
+statement = "The formula of Proposition 3 predicts the failures"
+criterion = "exact test with an overall target: predicted and simulated share of runs whose selected pairs contain less than .95 of the residual partners differ by at most .10 in each of the five settings and with the perfect score"
+falsify_if = "one difference above .10"
+
+[[hypotheses]]
+id = "H9"
+statement = "A perfect score does not prevent the failure"
+criterion = "learned candidates, a score that ranks every partner first, overall target: BARGAIN-U falls short in more than 5% of the runs"
+falsify_if = "at most 5%"
+
+[stopping]
+rule = "one run; no hypothesis is changed after it. Errors in the program are fixed, reported and all settings repeated"
